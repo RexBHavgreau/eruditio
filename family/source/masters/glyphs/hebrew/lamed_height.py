@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""lamed_height.py - lower the lamed of Regular and Bold, and draw its short alternate.
+"""lamed_height.py - the three heights of the lamed in Regular and Bold.
 
 USAGE
     python3 lamed_height.py [--write] [STYLE ...]
@@ -13,10 +13,11 @@ CHEAT SHEET (from the repository root)
     python3 family/source/masters/glyphs/hebrew/lamed_height.py --write    both masters
 
 WHAT IT DOES
-    lamed          its neck is shortened by 79 units and its flag moved down whole. Done once: a lamed that is already lower is left alone.
-    lamed.short    uni05DC.short, drawn from the lamed for tight lines: a shorter neck and a flag smaller in proportion, with
-                   both sides of the neck redrawn as even curves. Remade each time.
-    with dagesh    uniFB3C.short refers to it. Stylistic set 3 (features/hebrew/short-lamed.fea) puts both in.
+    uni05DC.tall     the lamed as first drawn. Never changed here: to redraw the lamed, redraw this one and run the script again.
+    uni05DC          the normal lamed, made from the tall one: 79 units lower, the flag whole, the neck redrawn as even curves.
+    uni05DC.short    for tight lines, made from the normal one: lower again, the flag smaller in proportion, the neck redrawn.
+    uniFB3C...       the lamed with dagesh refers to these in all three heights.
+Stylistic set 3 puts in the short lamed and set 4 the tall one (features/hebrew/lamed-heights.fea).
 The Italic's lamed is as low as the short one already. The SFD is edited as text; FontForge never saves it.
 """
 import argparse
@@ -31,13 +32,19 @@ import cyrillic_smallcaps as sc      # noqa: E402
 MASTERS = HERE.parent.parent
 SHOULDER = 560                                                        # the neck begins here
 DROP = 79
-#              old height, bottom of the flag before it is lowered, the neck's middle
-FORM = {"Regular": (930, 832, 80), "Bold": (940, 838, 80)}
+#              bottom of the tall lamed's flag, the neck's middle
+FORM = {"Regular": (832, 80), "Bold": (838, 80)}
 SHORT = {"Regular": 800, "Bold": 815}                                 # the short lamed's height
 FLAG = .84                                                            # its flag, against the lamed's
 
-# the short neck's two sides, each two curves: from the flag's tip to the shoulder, and from the shoulder up to the flag
-NECK = {
+# each neck's two sides, two curves each: from the flag's tip to the shoulder, and from the shoulder up to the flag
+NORMAL_NECK = {
+    "Regular": [[(120, 875), [(105, 838), (96, 792), (96, 738)], [(96, 604), (148, 541), (290, 540)]],
+                [(99, 470), [(74, 509), (56, 572), (56, 631)], [(56, 678), (63, 718), (73, 754)]]],
+    "Bold": [[(120, 895), [(107, 858), (102, 812), (102, 756)], [(102, 630), (152, 576), (290, 575)]],
+             [(82, 480), [(62, 514), (50, 578), (50, 646)], [(50, 690), (57, 732), (69, 770)]]],
+}
+SHORT_NECK = {
     "Regular": [[(114, 790), [(101, 758), (95, 722), (95, 686)], [(95, 588), (152, 541), (290, 540)]],
                 [(99, 470), [(74, 509), (57, 560), (57, 606)], [(57, 638), (63, 666), (74, 688)]]],
     "Bold": [[(114, 810), [(103, 778), (100, 742), (100, 706)], [(100, 612), (156, 571), (290, 570)]],
@@ -89,9 +96,18 @@ def shorten(cs, flag, mid, top):
 
 
 def swap(m, name, cs):
+    """new outlines for a letter, changing nothing else about it"""
     b = m.block[name]
     i = b.index("SplineSet" + m.nl, b.index("Fore")) + len("SplineSet" + m.nl)
     m.read(b[:i] + m.nl.join(sc.spline(cs)) + m.nl + b[b.index("EndSplineSet", i):])
+
+
+def alternate(m, base, end, cs):
+    """base with another ending to its name: the same width, anchors and dagesh, other outlines"""
+    g, name = m.g[base], base + end
+    refs = [(r + end if r == m.by[0x5DC] else r, t) for r, t in m.refs(base)]
+    m.put(name, g["w"], refs, cs, [(k, x, y) for k, x, y, _ in g["anchors"]])
+    m.block[name] = m.block[name].replace("Flags: W", f"GlyphClass: 2{m.nl}Flags: W")
 
 
 def main():
@@ -104,20 +120,17 @@ def main():
         if s not in FORM:
             sys.exit(f"no style {s}: use Regular or Bold (-h for help)")
         m = sc.Master(MASTERS / f"Eruditio{s}.sfd")
-        old, flag, mid = FORM[s]
+        flag, mid = FORM[s]
         lamed, dagesh = m.by[0x5DC], m.by[0xFB3C]
-        was = m.box(lamed)[3]
-        if was > old:
-            swap(m, lamed, lower(sc.contours(m.g[lamed]["own"]), flag))
-        cs = shorten(sc.contours(m.g[lamed]["own"]), flag - DROP, mid, SHORT[s])
-        cs = redraw(cs, NECK[s])
-        for name, base in ((lamed + ".short", lamed), (dagesh + ".short", dagesh)):
-            g = m.g[base]
-            at = [(k, x, y) for k, x, y, _ in g["anchors"]]
-            refs = [(name.replace(dagesh, lamed) if r == lamed else r, t) for r, t in m.refs(base)]
-            m.put(name, g["w"], refs, cs if base == lamed else (), at)
-            m.block[name] = m.block[name].replace("Flags: W", f"GlyphClass: 2{m.nl}Flags: W")
-        print(f"{s}: lamed {was:.0f} -> {m.box(lamed)[3]:.0f}, short lamed {m.box(lamed + '.short')[3]:.0f}")
+        if lamed + ".tall" not in m.g:
+            alternate(m, lamed, ".tall", sc.contours(m.g[lamed]["own"]))
+        tall = sc.contours(m.g[lamed + ".tall"]["own"])
+        normal = redraw(lower(tall, flag), NORMAL_NECK[s])
+        swap(m, lamed, normal)
+        alternate(m, lamed, ".short", redraw(shorten(normal, flag - DROP, mid, SHORT[s]), SHORT_NECK[s]))
+        for end in (".tall", ".short"):
+            alternate(m, dagesh, end, ())
+        print(f"{s}: " + ", ".join(f"{w} {m.box(lamed + e)[3]:.0f}" for w, e in (("tall", ".tall"), ("normal", ""), ("short", ".short"))))
         if a.write:
             m.save()
 

@@ -13,6 +13,6 @@
     "features/hebrew/double-vowels.fea",
     "features/hebrew/ayin-clear.fea",
     "features/hebrew/vav-holam.fea",
-    "features/hebrew/short-lamed.fea"
+    "features/hebrew/lamed-heights.fea"
   ]
 }

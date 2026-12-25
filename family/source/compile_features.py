@@ -34,15 +34,15 @@ import re
 import sys
 
 # alternates that every rule about the plain letter must also cover: {alternate: letter}
-TWINS = {"uni05DC.short": "uni05DC"}
+TWINS = {"uni05DC.short": "uni05DC", "uni05DC.tall": "uni05DC"}
 
 
 def with_twins(path, glyphs):
     """The feature file, with each alternate the font has named beside its letter; as an open file for feaLib."""
     with open(path, encoding="utf-8") as f:
-        text = f.read()
+        text = source = f.read()
     for twin, letter in TWINS.items():
-        if twin in glyphs and twin not in text:          # the file that makes the swap names it itself
+        if twin in glyphs and twin not in source:          # the file that makes the swap names it itself
             name = re.compile(r"(?<![\w.])" + re.escape(letter) + r"(?![\w.])")
             lines = []
             for line in text.split("\n"):
