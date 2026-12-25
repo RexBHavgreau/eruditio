@@ -17,12 +17,13 @@ WHAT IT DOES
     uni05DC          the normal lamed, made from the tall one: 79 units lower, the flag whole, the neck redrawn as even curves.
     uni05DC.short    for tight lines, made from the normal one: lower again, the flag smaller in proportion, the neck redrawn.
     uniFB3C...       the lamed with dagesh refers to these in all three heights.
+    The shorter the lamed, the further its neck leans to the right (LEAN).
 Stylistic set 3 puts in the short lamed and set 4 the tall one (features/hebrew/lamed-heights.fea).
 The Italic's lamed is as low as the short one already. The SFD is edited as text; FontForge never saves it.
 """
 import argparse
 import sys
-from math import hypot
+from math import hypot, radians, tan
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -35,6 +36,8 @@ DROP = 79
 #              bottom of the tall lamed's flag, the neck's middle
 FORM = {"Regular": (832, 80), "Bold": (838, 80)}
 SHORT = {"Regular": 800, "Bold": 815}                                 # the short lamed's height
+LEAN = {"normal": 7, "short": 14}                                      # degrees to the right: the shorter the neck, the more it leans
+FOOT = {"Regular": 541, "Bold": 573}                                  # the neck leans from here up
 FLAG = .84                                                            # its flag, against the lamed's
 
 # each neck's two sides, two curves each: from the flag's tip to the shoulder, and from the shoulder up to the flag
@@ -71,6 +74,12 @@ def redraw(cs, runs):
             k = (k + 1) % len(out)
         out = new + rest
     return [out if k is c else k for k in cs]
+
+
+def lean(cs, foot, degrees):
+    """tip the neck and flag to the right, from the foot of the neck up"""
+    k = tan(radians(degrees))
+    return sc.move(cs, lambda x, y: (x + k * max(0, y - foot), y))
 
 
 def lower(cs, flag):
@@ -130,8 +139,9 @@ def main():
             m.read(b[:k] + drawn[i:j] + b[n:])
         tall = sc.contours(m.g[lamed + ".tall"]["own"])
         normal = redraw(lower(tall, flag), NORMAL_NECK[s])
-        swap(m, lamed, normal)
-        alternate(m, lamed, ".short", redraw(shorten(normal, flag - DROP, mid, SHORT[s]), SHORT_NECK[s]))
+        swap(m, lamed, lean(normal, FOOT[s], LEAN["normal"]))
+        short = redraw(shorten(normal, flag - DROP, mid, SHORT[s]), SHORT_NECK[s])
+        alternate(m, lamed, ".short", lean(short, FOOT[s], LEAN["short"]))
         for end in (".tall", ".short"):
             alternate(m, dagesh, end, ())
         print(f"{s}: " + ", ".join(f"{w} {m.box(lamed + e)[3]:.0f}" for w, e in (("tall", ".tall"), ("normal", ""), ("short", ".short"))))
