@@ -42,8 +42,20 @@ FORM = {"Italic": (SLANT, .88, .99, 0, 0, .88, 0, 0),
         "Bold": (0, 1, 447 / 436, 54, 3, .86, 24, 12),
         "BoldItalic": (SLANT, .92, 1, 55, 9, .8, 26, 12)}
 GAPS = (("ʦ", "t", "s"), ("ʣ", "d", "z"), ("ʧ", "t", "ʃ"), ("ʤ", "d", "ʒ"), ("ʨ", "t", "ɕ"), ("ʥ", "d", "ʑ"), ("ɮ", "l", "ʒ"))
-# ʛ with an even stem: made heavier, the small bends of Regular's would show
-SMOOTH = {"ʛ": "M266 -5 c310 -5,331 -2,366 2 c400 7,440 20,473 39 c464 58,460 84,460 112 c460 138,460 156,464 169 c476 175,495 180,508 183 c511 190,511 202,509 212"
+# without the small bends of Regular's stem (ʛ) and tail ends, which show once they are made heavier
+SMOOTH = {"ʃ": ("M188 31 l188 475 c188 572,191 656,250 656 c296 656,291 593,320 593 c344 593,356 614,356 656 c341 682,309 695,261 695 "
+                 "c162 695,112 578,112 438 l112 -13 c112 -110,119 -194,60 -194 c14 -194,19 -131,-10 -131 c-34 -131,-46 -152,-46 -194 "
+                 "c-31 -220,1 -233,49 -233 c148 -233,188 -116,188 31"),
+          "ʂ": ("M175 -11 c258 -11,329 48,329 127 c329 153,313 182,287 202 c250 230,184 263,143 295 c126 308,123 323,123 343 c123 382,147 402,195 402 "
+                 "c235 402,270 361,277 324 c278 319,283 317,292 317 c301 317,305 319,305 322 c304 359,300 393,293 424 c284 425,269 428,247 432 c224 "
+                 "435,206 437,191 437 c114 437,46 387,46 315 c46 274,72 238,124 208 c163 183,179 184,221 151 c240 135,248 116,248 93 c248 49,218 25,175 "
+                 "25 c126 25,77 72,69 112 c68 116,63 118,53 118 c50 118,46 116,41 112 c41 10,46 -60,70 -118 c92 -170,134 -214,165 -231 l175 -211 c154 "
+                 "-195,138 -176,124 -142 c110 -106,101 -52,99 2 c122 -7,146 -11,175 -11 "),
+          "ʐ": ("M49 0 l334 0 c335 -48,346 -86,364 -120 c390 -170,432 -214,463 -231 l473 -211 c452 -195,436 -176,421 -142 c402 -98,394 -44,394 4 c394 "
+                 "48,402 84,407 119 c402 127,393 131,378 131 c374 131,371 127,370 120 c355 69,334 40,278 40 l147 40 c139 40,135 42,135 47 c135 50,137 "
+                 "54,142 61 l396 402 c396 415,395 423,393 426 c349 421,308 418,271 418 l149 418 c125 418,93 420,54 424 c53 408,50 385,45 357 c40 328,38 "
+                 "312,38 309 c38 307,42 306,49 306 c63 306,71 308,73 312 c77 325,82 385,138 385 l287 384 l30 27 c29 26,29 25,29 23 c29 16,36 8,49 0 "),
+          "ʛ": "M266 -5 c310 -5,331 -2,366 2 c400 7,440 20,473 39 c464 58,460 84,460 112 c460 138,460 156,464 169 c476 175,495 180,508 183 c511 190,511 202,509 212"
                " c468 209,440 208,426 208 c411 208,378 209,326 212 c323 204,323 192,326 183 c342 182,366 178,379 169 c384 154,386 135,386 114"
                " l386 57 c386 52,384 49,381 47 c363 38,333 33,291 33 c188 33,113 132,113 231 c113 336,183 424,278 424 c363 424,411 394,423 334"
                " c425 332,429 331,434 331 c447 331,453 334,453 341 l453 400 c453 478,470 540,505 540 c535 540,540 494,562 494 c581 494,591 511,591 543"
@@ -126,6 +138,8 @@ def cut(cs, y, x, up):
 def graft(cs, y, x, up, part, reach=1.0):
     """cut that stem off and join another letter's part on, its two edges moved to meet the stem's"""
     rest, (start, stay), (gone, went) = cut(cs, y, x, up)
+    if (part[0][1] - y) * (1 if up else -1) < -.5:
+        raise ValueError(f"the part starts on the wrong side of {y}: the outline would turn back")
     if abs(went[-1][1][-1][0] - gone[0]) > 200 or any(abs(q[0] - x) > 200 for _, a in went for q in a):
         raise ValueError(f"the cut at {y} takes more than the stem")
     p0, segs = part
@@ -144,7 +158,12 @@ def graft(cs, y, x, up, part, reach=1.0):
         out.append((k, new))
     if abs(p1[1] - e1[1]) > .5:
         out.append(("l", [e1]))
-    return rest + [stay + out]
+    new, at = [], start
+    for k, a in stay + out:                   # cut where a point was already: no empty piece
+        if any(max(abs(q[0] - at[0]), abs(q[1] - at[1])) > .6 for q in a):
+            new.append((k, a))
+            at = a[-1]
+    return rest + [new]
 
 
 def legged(cs, donor):
@@ -252,21 +271,71 @@ class Style:
             w = round(bounds(new)[2] + (rw - eb[2]) * self.bear)
         self.g[c] = (w, [(base, 0, 0, ID)], new)
 
+    def own_letters(self, tail):
+        """the Bold Italic's hooked and tailed letters, which were Italic's made heavier: on its own d l m n r instead"""
+        for c, base, y, up in (("ɖ", "d", 480, True), ("ɭ", "l", 400, True)):
+            old, own = self.own(c), self.own(base)
+            self.joined(c, graft(old, y, mid_stem(old, y), True, cut(own, y, mid_stem(own, y), True)[2]), base)
+        for c, base, donor, right in (("ɳ", "n", "ɳ", True), ("ɱ", "m", "ŋ", True), ("ɲ", "n", "ɲ", False)):
+            cs = self.own(base)
+            self.joined(c, graft(cs, 200, mid_stem(cs, 200, right), False, self.part(donor, 200, False, right)), base)
+        cs = self.own("r")
+        self.joined("ɽ", graft(cs, 200, mid_stem(cs, 200, False), False, self.part("ɽ", 200, False, False)), "r")
+        cs = self.own("ɹ")
+        self.joined("ɻ", graft(cs, 146, mid_stem(cs, 146), False, tail), "ɹ")
+
+    def hooked_g(self):
+        """the bolds' ʛ: their own ɢ, its upper end drawn out into a hook"""
+        old = self.width("ʛ") - bounds(self.own("ʛ"))[2]
+        cs = self.own("ɢ")
+        c = max(cs, key=lambda q: abs(sc.area(q)))
+        ends = [a[-1] for _, a in c]
+        top = max(range(len(c)), key=lambda i: ends[i][1])
+        low = max((i for i in range(len(c)) if 400 < ends[i][1] < 430), key=lambda i: ends[i][1])        # the bowl's inner top
+        end = max(p[0] for p in ends if 325 < p[1] < 345)
+        k, (tx, ty), (bx, by) = self.kx, ends[top], ends[low]
+        X = end - 8
+        q = lambda *v: ("c", [(X + x * k, y) for x, y in v])        # noqa: E731
+        jx = X - 82 * k
+        hook = [("c", [(tx + (jx - tx) * .4, ty), (tx + (jx - tx) * .75, ty - 4), (jx, ty - 12)]),
+                q((-66, 540), (-4, 594), (68, 594)), q((106, 594), (132, 580), (146, 554)), q((146, 520), (134, 500), (110, 500)),
+                q((88, 500), (84, 548), (56, 548)), q((20, 548), (0, 482), (0, 402)), ("l", [(X, 343)]),
+                q((0, 335), (-7, 332), (-20, 332)), q((-26, 332), (-30, 333), (-32, 336)),
+                ("c", [(X - 44 * k, 396), (bx + 70 * k, by), (bx, by)])]
+        n = len(c)
+        keep = [c[(low + 1 + i) % n] for i in range((top - low) % n)]
+        new = [keep + hook]
+        self.g["ʛ"] = (round(bounds(new)[2] + old), [], new)
+
+    def barred(self):
+        """Bold's barred letters: its own i, u and o with an even bar"""
+        for c, base in (("ɨ", "i"), ("ʉ", "u"), ("ɵ", "o")):
+            e = edges(self.own(c), 208)
+            dx, by = (self.width(c) - self.width(base)) / 2, {n: chr(g["u"]) for n, g in self.m.g.items() if g["u"] > 0}
+            parts = [(by[n], t[4] + dx, t[5], t[:4]) for n, t in self.m.refs(self.m.by[ord(base)])] or [(base, dx, 0, ID)]
+            self.g[c] = (self.width(c), parts, [ro.box(e[0], 183, e[-1], 233)])
+
     def build(self):
         italic, g = bool(self.slant), self.g
         f = self.own("f")
-        hook = cut(f, 450, mid_stem(f, 450), True)[2]
+        hook = cut(f, 480, mid_stem(f, 480), True)[2]        # above the place where it joins: the outline must not turn back
         tail = self.part("ɖ", 60, False, x=mid_stem(self.own("ɖ"), 0))
+        if self.style == "BoldItalic":
+            self.own_letters(tail)
+        if self.style == "Bold":
+            self.barred()
         for c, base, right in (("ɓ", "b", False), ("ɗ", "d", True), ("ɦ", "h", False), ("ɧ", "h", False)):
             cs = self.own(base)
-            cs = graft(cs, 490, mid_stem(cs, 490, right), True, hook, .84)
+            cs = graft(cs, 464, mid_stem(cs, 464, right), True, hook, .84)
             if c == "ɧ":
                 cs = graft(cs, 190, mid_stem(cs, 190), False, self.part("ŋ", 190, False))
             self.joined(c, cs, base, 45 if c == "ɗ" else 0)       # its hook hangs far out
         t = self.own("t")
         self.joined("ʈ", graft(t, 170, mid_stem(t, 170), False, tail), "t")
-        for c in "ʂʐɠʛⱱɾɤɞɕʑ":
+        for c in "ʂʐɠʛⱱɾɤɞɕʑ" + "ʃ" * (self.style == "Bold"):
             self.drawn(c)
+        if self.thick:
+            self.hooked_g()
         self.drawn("ʊ")
         self.joined("ɰ", legged(self.own("ɯ"), self.own("ɥ")), "ɯ")
         r = self.own("ɹ")
@@ -301,6 +370,10 @@ class Style:
         self.added("ɚ", "ə", y=218)
         self.added("ɝ", "ɜ", y=214)
         self.drawn("˞", True)
+        if self.thick:                      # its thin start does not take the weight well: drawn anew
+            k = self.kx
+            new = ro.stroke([(18 * k, 238), ((32 * k, 196), (80 * k, 184), (106 * k, 232)), ((124 * k, 264), (136 * k, 292), (172 * k, 296))], [22, 60, 34])
+            self.g["˞"] = (self.g["˞"][0], [], [new])
         l, tilde = bounds(self.own("l")), bounds(self.own("\u0334"))
         lm = mid_stem(self.own("l"), 330)
         g["ɫ"] = (self.width("l"), [("l", 0, 0, ID), ("\u0334", lm - (tilde[0] + tilde[2]) / 2, 330 - (tilde[1] + tilde[3]) / 2, ID)], [])
@@ -353,7 +426,7 @@ class Style:
             at = []
             if unicodedata.category(c) == "Ll":
                 b = bounds(self.own(self.base(c)))
-                x, high = (b[0] + b[2]) / 2, (700 if c in ro.TALL else 430)
+                x, high = (b[0] + b[2]) / 2, (700 if c in ro.TALL + "ʃɖɭ" else 430)
                 low = ro.foot(bounds(self.own(c))[1])
                 at = [("top", x + k * high, high), ("bottom", x + k * low, low)]
             m.put(name(c), w, [(name(r), (*t, x + k * y, y)) for r, x, y, t in refs], slanted(cs, k), at, ord(c))
@@ -363,7 +436,7 @@ class Style:
     @staticmethod
     def base(c):
         """the letter whose middle carries the accents"""
-        return dict(zip("ɓɗɦɧʈɰɺʝɟɚɝ", "bdhhtɯɹȷȷəɜ")).get(c, c)
+        return dict(zip("ɓɗɦɧʈɰɺʝɟɚɝɖɭɳɱɲɽɻ", "bdhhtɯɹȷȷəɜdlnmnrɹ")).get(c, c)
 
     def marks(self):
         m = self.m

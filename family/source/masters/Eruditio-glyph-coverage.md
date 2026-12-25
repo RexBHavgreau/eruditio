@@ -60,3 +60,5 @@ One unencoded Regular glyph has no Italic counterpart on purpose: `uni05E2.short
 All four styles have the whole International Phonetic Alphabet: letters, clicks, ligatures, tone letters, arrows and accents. Regular's 72 additions were built by `glyphs/ipa/ipa_roman.py`, those of the other styles by `glyphs/ipa/ipa_styles.py`; both explain themselves with `-h`.
 
 In the italics some letters look alike, because the italic a has one story: a and ɑ, ɐ and ɒ. Set phonetic text upright where the difference matters.
+
+Bold Italic's small capitals, glottal stops, and Cyrillic and Greek capitals without a Latin twin are Bold's, narrowed and slanted, by `glyphs/bold/bold_italic_upright.py`.
