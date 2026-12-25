@@ -1,0 +1,226 @@
+# Italic variant of substitutions.fea (generated): entries for glyphs the italic lacks are removed.
+# Latin substitution features: liga, dlig, c2sc, smcp, zero, onum, lnum, pnum, tnum.
+#
+# Figures: the default figures are tabular lining. onum gives oldstyle, pnum
+# proportional; together they give proportional oldstyle (.osf), and onum with
+# tnum tabular oldstyle (.tosf). Spacing: masters/glyphs/figures/figures.py.
+#
+# Glyph classes are defined here because FontForge does not share classes
+# between separately merged FEA files.
+#
+# Derived from Crimson-Roman.fea (googlefonts/Crimson), SIL OFL 1.1.
+# Copyright 2010 The Crimson Text Project Authors.
+
+include(../common/languagesystems.fea);
+
+@smallcaps = [
+	a.sc b.sc c.sc d.sc e.sc f.sc g.sc h.sc
+	i.sc j.sc k.sc l.sc m.sc n.sc o.sc p.sc
+	q.sc r.sc s.sc t.sc u.sc v.sc w.sc x.sc
+	y.sc z.sc agrave.sc aacute.sc acircumflex.sc atilde.sc adieresis.sc aring.sc
+	ae.sc ccedilla.sc egrave.sc eacute.sc ecircumflex.sc edieresis.sc igrave.sc iacute.sc
+	icircumflex.sc idieresis.sc eth.sc ntilde.sc ograve.sc oacute.sc ocircumflex.sc otilde.sc
+	odieresis.sc oslash.sc ugrave.sc uacute.sc ucircumflex.sc udieresis.sc yacute.sc thorn.sc
+	amacron.sc abreve.sc aogonek.sc cacute.sc ccircumflex.sc cdotaccent.sc ccaron.sc dcaron.sc
+	dcroat.sc emacron.sc ebreve.sc edotaccent.sc eogonek.sc ecaron.sc gcircumflex.sc gbreve.sc
+	gdotaccent.sc gcommaaccent.sc hcircumflex.sc hbar.sc itilde.sc imacron.sc ibreve.sc iogonek.sc
+	ij.sc jcircumflex.sc kcommaaccent.sc lacute.sc lcommaaccent.sc lcaron.sc ldot.sc lslash.sc
+	nacute.sc ncommaaccent.sc ncaron.sc eng.sc omacron.sc obreve.sc ohungarumlaut.sc oe.sc
+	racute.sc rcommaaccent.sc rcaron.sc sacute.sc scircumflex.sc scedilla.sc scaron.sc tcaron.sc
+	tbar.sc utilde.sc umacron.sc ubreve.sc uring.sc uhungarumlaut.sc uogonek.sc wcircumflex.sc
+	ycircumflex.sc ydieresis.sc zacute.sc zdotaccent.sc aringacute.sc aeacute.sc oslashacute.sc
+];
+
+@uppercase.c2sc = [
+	A B C D E F G H
+	I J K L M N O P
+	Q R S T U V W X
+	Y Z Agrave Aacute Acircumflex Atilde Adieresis Aring
+	AE Ccedilla Egrave Eacute Ecircumflex Edieresis Igrave Iacute
+	Icircumflex Idieresis Eth Ntilde Ograve Oacute Ocircumflex Otilde
+	Odieresis Oslash Ugrave Uacute Ucircumflex Udieresis Yacute Thorn
+	Amacron Abreve Aogonek Cacute Ccircumflex Cdotaccent Ccaron Dcaron
+	Dcroat Emacron Ebreve Edotaccent Eogonek Ecaron Gcircumflex Gbreve
+	Gdotaccent Gcommaaccent Hcircumflex Hbar Itilde Imacron Ibreve Iogonek
+	IJ Jcircumflex Kcommaaccent Lacute Lcommaaccent Lcaron Ldot Lslash
+	Nacute Ncommaaccent Ncaron Eng Omacron Obreve Ohungarumlaut OE
+	Racute Rcommaaccent Rcaron Sacute Scircumflex Scedilla Scaron Tcaron
+	Tbar Utilde Umacron Ubreve Uring Uhungarumlaut Uogonek Wcircumflex
+	Ycircumflex Ydieresis Zacute Zdotaccent AEacute Oslashacute
+];
+
+@smallcaps.c2sc = [
+	a.sc b.sc c.sc d.sc e.sc f.sc g.sc h.sc
+	i.sc j.sc k.sc l.sc m.sc n.sc o.sc p.sc
+	q.sc r.sc s.sc t.sc u.sc v.sc w.sc x.sc
+	y.sc z.sc agrave.sc aacute.sc acircumflex.sc atilde.sc adieresis.sc aring.sc
+	ae.sc ccedilla.sc egrave.sc eacute.sc ecircumflex.sc edieresis.sc igrave.sc iacute.sc
+	icircumflex.sc idieresis.sc eth.sc ntilde.sc ograve.sc oacute.sc ocircumflex.sc otilde.sc
+	odieresis.sc oslash.sc ugrave.sc uacute.sc ucircumflex.sc udieresis.sc yacute.sc thorn.sc
+	amacron.sc abreve.sc aogonek.sc cacute.sc ccircumflex.sc cdotaccent.sc ccaron.sc dcaron.sc
+	dcroat.sc emacron.sc ebreve.sc edotaccent.sc eogonek.sc ecaron.sc gcircumflex.sc gbreve.sc
+	gdotaccent.sc gcommaaccent.sc hcircumflex.sc hbar.sc itilde.sc imacron.sc ibreve.sc iogonek.sc
+	ij.sc jcircumflex.sc kcommaaccent.sc lacute.sc lcommaaccent.sc lcaron.sc ldot.sc lslash.sc
+	nacute.sc ncommaaccent.sc ncaron.sc eng.sc omacron.sc obreve.sc ohungarumlaut.sc oe.sc
+	racute.sc rcommaaccent.sc rcaron.sc sacute.sc scircumflex.sc scedilla.sc scaron.sc tcaron.sc
+	tbar.sc utilde.sc umacron.sc ubreve.sc uring.sc uhungarumlaut.sc uogonek.sc wcircumflex.sc
+	ycircumflex.sc ydieresis.sc zacute.sc zdotaccent.sc aeacute.sc oslashacute.sc
+];
+
+@lowercase = [
+	a b c d e f g h
+	i j k l m n o p
+	q r s t u v w x
+	y z agrave aacute acircumflex atilde adieresis aring
+	ae ccedilla egrave eacute ecircumflex edieresis igrave iacute
+	icircumflex idieresis eth ntilde ograve oacute ocircumflex otilde
+	odieresis oslash ugrave uacute ucircumflex udieresis yacute thorn
+	amacron abreve aogonek cacute ccircumflex cdotaccent ccaron dcaron
+	dcroat emacron ebreve edotaccent eogonek ecaron gcircumflex gbreve
+	gdotaccent gcommaaccent hcircumflex hbar itilde imacron ibreve iogonek
+	ij jcircumflex kcommaaccent lacute lcommaaccent lcaron ldot lslash
+	nacute ncommaaccent ncaron eng omacron obreve ohungarumlaut oe
+	racute rcommaaccent rcaron sacute scircumflex scedilla scaron tcaron
+	tbar utilde umacron ubreve uring uhungarumlaut uogonek wcircumflex
+	ycircumflex ydieresis zacute zdotaccent aringacute aeacute oslashacute
+];
+
+@digits = [
+	zero one two three four five six seven
+	eight nine
+];
+
+@digits.onum = [
+	zero.osf one.osf two.osf three.osf four.osf five.osf six.osf seven.osf
+	eight.osf nine.osf
+];
+
+@digits.pnum = [
+	zero.prop one.prop two.prop three.prop four.prop five.prop six.prop
+	seven.prop eight.prop nine.prop
+];
+
+@digits.tosf = [
+	zero.tosf one.tosf two.tosf three.tosf four.tosf five.tosf six.tosf
+	seven.tosf eight.tosf nine.tosf
+];
+
+# Ligatures.  Every f ligature is standard (liga), so letters whose shapes
+# overlap are always joined, never printed on top of each other.  Th is a
+# stylistic choice and is discretionary (dlig) only.  The italic also puts the
+# ss ligature in liga (see substitutions-italic.fea).
+
+# Two or three em dashes in a row become the two- or three-em dash, one
+# unbroken line.  (Longer runs are closed up by the kerning: see gen_kern.py.)
+
+feature liga {
+	sub emdash emdash emdash by uni2E3B;
+	sub emdash emdash by uni2E3A;
+	sub f f b by f_f_b;
+	sub f f h by f_f_h;
+	sub f f i by f_f_i;
+	sub f f j by f_f_j;
+	sub f f k by f_f_k;
+	sub f f l by f_f_l;
+	sub f b by f_b;
+	sub f f by f_f;
+	sub f h by f_h;
+	sub f i by fi;
+	sub f j by f_j;
+	sub f k by f_k;
+	sub f l by fl;
+	sub s s by s_s;
+
+	language TRK exclude_dflt;
+} liga;
+
+feature dlig {
+	sub T h by T_h;
+
+	language TRK exclude_dflt;
+} dlig;
+
+feature c2sc {
+	sub @uppercase.c2sc by @smallcaps.c2sc;
+	sub Idotaccent by Idotaccent.sc;
+	sub Zcaron by zcaron.sc;
+	sub uni1E9E by germandbls.sc;
+	sub Ymacron by uni0233.sc;
+	sub Tcedilla by tcedilla.sc;
+	sub Scommaaccent by uni0219.sc;
+	sub Tcommaaccent by uni021B.sc;
+	sub Acaron by uni01CE.sc;
+	sub Icaron by uni01D0.sc;
+	sub Ocaron by uni01D2.sc;
+	sub Ucaron by uni01D4.sc;
+	sub uni01D5 by uni01D6.sc;
+	sub Udieresisacute by uni01D8.sc;
+	sub Udieresiscaron by uni01DA.sc;
+	sub Udieresisgrave by uni01DC.sc;
+	sub AEmacron by uni01E3.sc;
+
+	language TRK exclude_dflt;
+} c2sc;
+
+feature smcp {
+	sub @lowercase   by @smallcaps;
+	sub jdotless by j.sc;  # TODO: dotlessj.sc (upstream wrote uni0237, which
+	                          # FontForge resolved to the wrong glyph, tcaron)
+	sub kgreenlandic by kgreenlandic.sc;
+	sub germandbls by germandbls.sc;
+	sub longs by s.sc;
+	sub zcaron by zcaron.sc;
+	sub ymacron by uni0233.sc;
+	sub tcedilla by tcedilla.sc;
+	sub idotless by idotless.sc;
+	sub scommaaccent by uni0219.sc;
+	sub tcommaaccent by uni021B.sc;
+	sub acaron by uni01CE.sc;
+	sub icaron by uni01D0.sc;
+	sub ocaron by uni01D2.sc;
+	sub ucaron by uni01D4.sc;
+	sub udieresismacron by uni01D6.sc;
+	sub udieresisacute by uni01D8.sc;
+	sub udieresiscaron by uni01DA.sc;
+	sub udieresisgrave by uni01DC.sc;
+	sub aemacron by uni01E3.sc;
+
+	language TRK exclude_dflt;
+} smcp;
+
+feature zero {
+	sub zero by zero.zero;
+
+	language TRK exclude_dflt;
+} zero;
+
+# The figure features are applied in this order, each from what the ones
+# before it left: onum, lnum, pnum, tnum.
+feature onum {
+	sub @digits by @digits.onum;
+	sub @digits.pnum by @digits.onum;
+
+	language TRK exclude_dflt;
+} onum;
+
+feature lnum {
+	sub @digits.onum by @digits;
+	sub @digits.tosf by @digits;
+
+	language TRK exclude_dflt;
+} lnum;
+
+feature pnum {
+	sub @digits by @digits.pnum;
+	sub @digits.tosf by @digits.onum;
+
+	language TRK exclude_dflt;
+} pnum;
+
+feature tnum {
+	sub @digits.pnum by @digits;
+	sub @digits.onum by @digits.tosf;
+
+	language TRK exclude_dflt;
+} tnum;
+

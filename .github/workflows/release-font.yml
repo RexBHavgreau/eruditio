@@ -1,0 +1,184 @@
+name: Release font files
+
+# When a release is published, builds the Regular, Italic, Bold, and Bold Italic SFD sources at
+# the release's tag, stamps the tag on each style as the font version, tests all eight
+# files, and attaches each style's TrueType (.ttf) and OpenType CFF (.otf) files.
+#
+# Tag releases with the font version: v0.001, v0.002 ... (in development, below 1.000),
+# then v1.000 when the font is ready, optionally with a label: v0.004-beta.
+# Mark releases below v1.000 as pre-releases. See .github/scripts/release_font.py -h.
+#
+# To rebuild the files of an existing release, run this workflow by hand (Actions >
+# Release font files > Run workflow) and give the release's tag.
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag of an existing release to (re)build, e.g. v0.001"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-font-${{ github.event.release.tag_name || inputs.tag }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+    steps:
+      - name: Check the tag is a font version
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! [[ "$TAG" =~ ^v?[0-9]+\.[0-9]{3}(-[0-9A-Za-z.]+)?$ ]]; then
+            echo "::error::Release tag '$TAG' is not a font version. Use v0.001, v0.002 ... v1.000, optionally with a label such as v0.004-beta."
+            exit 1
+          fi
+
+      - name: Check out the release tag
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+
+      - name: Install FontForge
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fontforge
+
+      - name: Install Python libraries
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m pip install --user fonttools uharfbuzz numpy scipy pillow skia-pathops
+
+      - name: Check the master SFDs for FontForge's Compacted flag
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Re-saving a master in FontForge can add "Compacted: 1" to the header. With it,
+          # FontForge cannot find glyphs by their uniXXXX names and the build fails.
+          if grep -a -l '^Compacted' family/source/masters/*.sfd; then
+            echo "::error::The SFD files listed above have a 'Compacted' header line. Delete that line."
+            exit 1
+          fi
+
+      - name: Check for white spots at overlaps
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 .github/scripts/overlap_holes.py \
+            family/source/masters/EruditioRegular.sfd \
+            family/source/masters/EruditioItalic.sfd \
+            family/source/masters/EruditioBold.sfd \
+            family/source/masters/EruditioBoldItalic.sfd
+
+      - name: Check that built letters follow their base letters
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 .github/scripts/reference_check.py \
+            family/source/masters/EruditioRegular.sfd \
+            family/source/masters/EruditioItalic.sfd \
+            family/source/masters/EruditioBold.sfd \
+            family/source/masters/EruditioBoldItalic.sfd
+
+      - name: Build and stamp Regular, Italic, Bold, and Bold Italic
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("family/source")
+          base = json.loads((root / "build-config.json").read_text(encoding="utf-8"))
+          for style in ("Regular", "Italic", "Bold", "BoldItalic"):
+              config = dict(base)
+              config["source_sfd"] = f"masters/Eruditio{style}.sfd"
+              config["output_font"] = f"../build/Eruditio{style}.otf"
+              if style == "Bold":
+                  # Bold takes its own feature lists from build-config-bold.json: its own
+                  # generated kerning (kern-bold.fea), and no kaf-dagesh.fea, which is tuned
+                  # to Regular's final kaf (Bold's has other clearances).
+                  bold = json.loads((root / "build-config-bold.json").read_text(encoding="utf-8"))
+                  config["feature_files"] = bold["feature_files"]
+                  config["compiled_feature_files"] = bold["compiled_feature_files"]
+              if style in ("Italic", "BoldItalic"):
+                  # The italics take their own Latin substitutions, generated kerning and
+                  # Hebrew mark rules, as their build-config files list them.
+                  italic = json.loads((root / f"build-config-{style}.json").read_text(encoding="utf-8"))
+                  config["feature_files"] = italic["feature_files"]
+                  config["compiled_feature_files"] = italic["compiled_feature_files"]
+              (root / f"build-config-{style}.json").write_text(
+                  json.dumps(config, indent=2) + "\n", encoding="utf-8"
+              )
+          PY
+          for style in Regular Italic Bold BoldItalic; do
+            config="family/source/build-config-${style}.json"
+            fontforge -lang=py -script family/source/build.py --config "$config"
+            font="family/build/Eruditio${style}.otf"
+            test -f "$font"
+            python3 .github/scripts/release_font.py "$font" "$TAG" release "$style"
+          done
+          ls -l release
+
+      - name: Structural tests on both files
+        shell: bash
+        run: |
+          set -euo pipefail
+          for f in release/*.ttf release/*.otf; do
+            echo "== $f"; python3 .github/scripts/font_tests.py "$f"
+          done
+
+      - name: Fetch Hebrew corpus (MAM-basics)
+        uses: actions/checkout@v4
+        with:
+          repository: bdenckla/MAM-basics
+          path: mam-basics
+          fetch-depth: 1
+          sparse-checkout: |
+            Taamey-D/qa-in
+            gh-pages/taamey-d/Taamey_D.html
+
+      - name: Hebrew collision check on the TrueType file
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 .github/scripts/extract_hebrew_corpus.py mam-basics qa/hebrew-corpus
+          ttf="$(find release -maxdepth 1 -type f -name "Eruditio-Regular-*.ttf" -print -quit)"
+          test -n "$ttf"
+          python3 .github/scripts/collision_check.py "$ttf" --script hebrew \
+            --corpus qa/hebrew-corpus/taamey_d_problem_words.txt \
+            --corpus qa/hebrew-corpus/taamey_d_qa_cases.txt \
+            --out qa/hebrew-problem --summary qa/hebrew-problem.json --fail-over 0
+
+      - name: Attach the files to the release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cp family/OFL.txt release/OFL.txt
+          gh release upload "$TAG" release/*.ttf release/*.otf release/OFL.txt --clobber --repo "$GITHUB_REPOSITORY"
+
+      - name: Summarize
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo "### Font release $TAG"
+            echo
+            for f in release/*; do [ -e "$f" ] && echo "- \`$(basename "$f")\` ($(stat -c %s "$f") bytes)"; done
+            echo
+            echo "Install the \`.ttf\` for Word. In Word, File > Options > Save > Embed fonts in the file keeps the document's Hebrew displaying on computers without the font."
+          } >> "$GITHUB_STEP_SUMMARY"

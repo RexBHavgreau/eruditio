@@ -1,0 +1,244 @@
+name: Font preview and QA
+
+# Builds the font from the SFD and FEA sources, runs structural tests and
+# mark/accent collision checks (Greek always; Hebrew once the font has Hebrew
+# letters, using Ben Denckla's Taamey D problem words and the MAM word list),
+# and renders a PDF/PNG specimen so a pull request can be reviewed visually.
+# The built font binary is NOT published: only specimen and report files are
+# uploaded.  Hebrew corpora are downloaded at run time and never committed
+# (MAM is CC-BY-SA 4.0).
+
+on:
+  pull_request:
+    paths:
+      - "family/source/**"
+      - ".github/scripts/**"
+      - ".github/qa/**"
+      - ".github/workflows/font-preview.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: font-preview-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@v4
+
+      - name: Install FontForge and PDF tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fontforge poppler-utils
+
+      - name: Install Python libraries for the specimen
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m pip install --user fonttools uharfbuzz reportlab skia-pathops scipy pillow numpy
+
+      - name: Check the master SFDs for FontForge's Compacted flag
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Re-saving a master in FontForge can add "Compacted: 1" to the header. With it,
+          # FontForge cannot find glyphs by their uniXXXX names and the build fails.
+          if grep -a -l '^Compacted' family/source/masters/*.sfd; then
+            echo "::error::The SFD files listed above have a 'Compacted' header line. Delete that line."
+            exit 1
+          fi
+
+      - name: Check for white spots at overlaps
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 .github/scripts/overlap_holes.py \
+            family/source/masters/EruditioRegular.sfd \
+            family/source/masters/EruditioItalic.sfd \
+            family/source/masters/EruditioBold.sfd \
+            family/source/masters/EruditioBoldItalic.sfd
+
+      - name: Check that built letters follow their base letters
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 .github/scripts/reference_check.py \
+            family/source/masters/EruditioRegular.sfd \
+            family/source/masters/EruditioItalic.sfd \
+            family/source/masters/EruditioBold.sfd \
+            family/source/masters/EruditioBoldItalic.sfd
+
+      - name: Build the font
+        shell: bash
+        run: |
+          set -euo pipefail
+          fontforge -lang=py -script family/source/build.py \
+            --config family/source/build-config.json
+          fontforge -lang=py -script family/source/build.py \
+            --config family/source/build-config-bold.json
+          fontforge -lang=py -script family/source/build.py \
+            --config family/source/build-config-Italic.json
+          fontforge -lang=py -script family/source/build.py \
+            --config family/source/build-config-BoldItalic.json
+          ls -l family/build
+
+      - name: Structural font tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          font="$(realpath "family/source/$(python3 -c "import json;print(json.load(open('family/source/build-config.json'))['output_font'])")")"
+          echo "FONT=$font" >> "$GITHUB_ENV"
+          python3 .github/scripts/font_tests.py "$font"
+          bold="$(realpath "family/source/$(python3 -c "import json;print(json.load(open('family/source/build-config-bold.json'))['output_font'])")")"
+          echo "BOLD_FONT=$bold" >> "$GITHUB_ENV"
+          python3 .github/scripts/font_tests.py "$bold"
+          italic="$(realpath "family/source/$(python3 -c "import json;print(json.load(open('family/source/build-config-Italic.json'))['output_font'])")")"
+          echo "ITALIC_FONT=$italic" >> "$GITHUB_ENV"
+          python3 .github/scripts/font_tests.py "$italic"
+          bold_italic="$(realpath "family/source/$(python3 -c "import json;print(json.load(open('family/source/build-config-BoldItalic.json'))['output_font'])")")"
+          echo "BOLD_ITALIC_FONT=$bold_italic" >> "$GITHUB_ENV"
+          python3 .github/scripts/font_tests.py "$bold_italic"
+
+      - name: Greek collision check
+        id: greek
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p qa
+          python3 .github/scripts/gen_greek_edge_cases.py qa/greek_edge_cases.txt
+          rc=0
+          for form in nfc nfd; do
+            # Natural running text: no real ink overlap is allowed.
+            python3 .github/scripts/collision_check.py "$FONT" --script greek --normalize $form \
+              --corpus .github/qa/greek/natural.txt --out qa/greek-natural-$form \
+              --summary qa/greek-natural-$form.json --fail-over 0 || rc=1
+            # Exhaustive edge cases (unusual stackings included): must not get worse.
+            python3 .github/scripts/collision_check.py "$FONT" --script greek --normalize $form \
+              --corpus qa/greek_edge_cases.txt --out qa/greek-edge-$form \
+              --summary qa/greek-edge-$form.json --fail-over 220 || rc=1
+          done
+          exit $rc
+
+      - name: Fetch Hebrew corpus (MAM-basics)
+        uses: actions/checkout@v4
+        with:
+          repository: bdenckla/MAM-basics
+          path: mam-basics
+          fetch-depth: 1
+          sparse-checkout: |
+            Taamey-D/qa-in
+            gh-pages/taamey-d/Taamey_D.html
+            uxlc/out/uxlc-words.json
+
+      - name: Hebrew collision check
+        shell: bash
+        run: |
+          set -euo pipefail
+          n="$(python3 - <<'PY'
+          import os
+          from fontTools.ttLib import TTFont
+          c = TTFont(os.environ["FONT"]).getBestCmap()
+          print(sum(1 for k in c if 0x5D0 <= k <= 0x5EA), sum(1 for k in c if 0x591 <= k <= 0x5C7))
+          PY
+          )"
+          letters="${n% *}"; marks="${n#* }"
+          if [ "$letters" -lt 22 ] || [ "$marks" -lt 40 ]; then
+            echo "Font has $letters of 27 Hebrew letters and $marks niqqud/ta'amim marks; Hebrew collision checks skipped until the marks exist." | tee qa/hebrew-skipped.txt
+            exit 0
+          fi
+          python3 .github/scripts/extract_hebrew_corpus.py mam-basics qa/hebrew-corpus
+          # Ben Denckla's known-hard words and MAM's documentation cases: no overlap allowed.
+          python3 .github/scripts/collision_check.py "$FONT" --script hebrew \
+            --corpus qa/hebrew-corpus/taamey_d_problem_words.txt \
+            --corpus qa/hebrew-corpus/taamey_d_qa_cases.txt \
+            --out qa/hebrew-problem --summary qa/hebrew-problem.json --fail-over 0
+          python3 .github/scripts/collision_check.py "$ITALIC_FONT" --script hebrew \
+            --corpus qa/hebrew-corpus/taamey_d_problem_words.txt \
+            --corpus qa/hebrew-corpus/taamey_d_qa_cases.txt \
+            --out qa/hebrew-problem-italic --summary qa/hebrew-problem-italic.json --fail-over 0
+          python3 .github/scripts/collision_check.py "$BOLD_ITALIC_FONT" --script hebrew \
+            --corpus qa/hebrew-corpus/taamey_d_problem_words.txt \
+            --corpus qa/hebrew-corpus/taamey_d_qa_cases.txt \
+            --out qa/hebrew-problem-bold-italic --summary qa/hebrew-problem-bold-italic.json --fail-over 0
+          # Every MAM/UXLC word: reported, ranked by frequency, not yet gating.
+          python3 .github/scripts/collision_check.py "$FONT" --script hebrew \
+            --corpus qa/hebrew-corpus/mam_bible_words.txt \
+            --out qa/hebrew-bible --summary qa/hebrew-bible.json
+          # Every word of the Leningrad Codex as tanach.us publishes it (UXLC): the text most
+          # students copy. Reported, not yet gating.
+          python3 .github/scripts/collision_check.py "$FONT" --script hebrew \
+            --corpus qa/hebrew-corpus/uxlc_words.txt \
+            --out qa/hebrew-uxlc --summary qa/hebrew-uxlc.json
+
+      - name: Render the specimen
+        if: always()
+        id: render
+        shell: bash
+        run: |
+          set -euo pipefail
+          font="$(python3 -c "import json;print(json.load(open('family/source/build-config.json'))['output_font'])")"
+          font="family/source/${font}"
+          font="$(realpath "$font")"
+          if [ -n "${{ github.event.pull_request.number }}" ]; then
+            label="PR #${{ github.event.pull_request.number }} @ ${GITHUB_SHA::7}"
+          else
+            label="${GITHUB_REF_NAME} @ ${GITHUB_SHA::7}"
+          fi
+          mkdir -p preview
+          # The words the collision checks above recorded get a page of their own (at most 20).
+          python3 .github/scripts/font_specimen.py \
+            --font "$font" --bold-font "$(realpath family/build/EruditioBold.otf)" \
+            --out preview/specimen.pdf --label "$label" \
+            --collisions "Hebrew problem words=qa/hebrew-problem" \
+            --collisions "Hebrew Bible (MAM)=qa/hebrew-bible" \
+            --collisions "Leningrad Codex (UXLC)=qa/hebrew-uxlc" \
+            --collisions "Greek natural text (NFC)=qa/greek-natural-nfc" \
+            --collisions "Greek natural text (NFD)=qa/greek-natural-nfd"
+          pdftoppm -png -r 110 preview/specimen.pdf preview/page
+          ls -l preview
+
+      - name: Upload the specimen and QA reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: font-specimen
+          path: |
+            preview/
+            qa/greek-*
+            qa/hebrew-*
+            !qa/hebrew-corpus/**
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Summarize
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo "### Font preview"
+            echo
+            echo "The specimen PDF and page images are attached to this run as the **font-specimen** artifact."
+            echo
+            echo "| Page | File |"
+            echo "|---|---|"
+            for f in preview/page-*.png; do echo "| $(basename "$f" .png) | \`$(basename "$f")\` |"; done
+            echo "| Full PDF | \`specimen.pdf\` |"
+            echo
+            echo "### Collision checks (words with real ink overlap)"
+            echo
+            echo "| Check | Words tested | With overlap | Near-touch only |"
+            echo "|---|---|---|---|"
+            for j in qa/*.json; do
+              [ -e "$j" ] || continue
+              python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print('| %s | %s | %s | %s |'%(sys.argv[1][3:-5],d['distinct_words'],d['overlap_words'],d['tight_words']))" "$j"
+            done
+            if [ -e qa/hebrew-skipped.txt ]; then echo; cat qa/hebrew-skipped.txt; fi
+          } >> "$GITHUB_STEP_SUMMARY"

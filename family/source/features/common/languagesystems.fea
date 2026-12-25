@@ -1,0 +1,13 @@
+# Language systems shared by every Eruditio feature file.
+#
+# FontForge's mergeFeature() parses each FEA file on its own, so declarations
+# made in one merged file do not carry over to the next. Feature files must
+# therefore include() this file themselves rather than relying on build order.
+#
+# Derived from Crimson-Roman.fea (googlefonts/Crimson), SIL OFL 1.1.
+
+languagesystem DFLT dflt;
+languagesystem cyrl dflt;
+languagesystem grek dflt;
+languagesystem latn dflt;
+languagesystem latn TRK;

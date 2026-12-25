@@ -1,0 +1,25 @@
+# Italic only. Written by hand.
+# Room between a Hebrew letter and the sign after it. The Italic's ! and ? lean past their own width, which
+# Latin text needs, but after a Hebrew letter that side meets the letter; final tsadi's tail meets a comma.
+languagesystem hebr dflt;
+
+lookup HebItPunct {
+  lookupflag IgnoreMarks;
+  pos [uni05EA] exclam' <0 0 105 0>;
+  pos [uni05E9] exclam' <0 0 85 0>;
+  pos [uni05D9 uni05DE uni05E8 uni05D4] exclam' <0 0 70 0>;
+  pos [uni05D1 uni05D5 uni05E6 uni05DA uni05E0 uni05E5 uni05D8 uni05E4 uni05DD uni05D7 uni05DB uni05E2] exclam' <0 0 60 0>;
+  pos [uni05D2 uni05D3 uni05DF uni05D0 uni05E7 uni05DC uni05D6] exclam' <0 0 40 0>;
+  pos [uni05E1 uni05E3] exclam' <0 0 20 0>;
+  pos [uni05E9] question' <0 0 75 0>;
+  pos [uni05D9 uni05DE uni05E8 uni05D4 uni05D8 uni05DA uni05D5 uni05D1 uni05EA uni05D0 uni05D3] question' <0 0 45 0>;
+  pos [uni05D7 uni05D6 uni05E5 uni05DF uni05E7 uni05E6] question' <0 0 30 0>;
+  pos [uni05E5] comma' <0 0 60 0>;
+  pos [uni05EA] comma' <0 0 20 0>;
+  pos [uni05E5] uni05C3' <0 0 30 0>;
+} HebItPunct;
+
+feature kern {
+  script hebr;
+  lookup HebItPunct;
+} kern;

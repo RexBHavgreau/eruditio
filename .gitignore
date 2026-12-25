@@ -1,0 +1,27 @@
+# Font build artifacts
+*.otf
+*.ttf
+*.woff
+*.woff2
+*.eot
+
+# Font editor and temporary files
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Python tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / workspace state
+.vscode/
+.idea/
+
+# local QA/preview output
+/preview/
+/qa/

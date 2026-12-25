@@ -1,0 +1,30 @@
+# Spacing kerning for the upright lowercase (Regular and Bold): a source for gen_kern.py,
+# added to kern.fea and kern-stored.fea (whose classes it uses, so it is read after them).
+#
+# Eruditio's stems carry long foot serifs, so a stem sits about 85 units inside its side
+# bearing at mid-height, against o's 37. Two stems meet at a normal distance (the serifs
+# set it), but a stem next to a round letter stands too far off: "no", "he", "nd", "on",
+# "bo" look loose. Tightening the stems' side bearings would close the serifs up in "nn"
+# and "il", so these pairs are kerned instead.
+
+@sp_stem_right  = [@stored_k1_n @stored_k1_i @stored_k1_l @stored_k1_a @stored_k1_u];   # h m n, i, d l, a, u
+@sp_round_left  = [@stored_k2_o];                                                          # c d e o q
+@sp_round_right = [b bdotaccent bdotbelow bmacronbelow o oacute obreve ocaron ocircumflex odieresis
+                   odotbelow ograve ohungarumlaut omacron oslash oslashacute otilde otildeacute
+                   otildedieresis p pacute pdotaccent thorn];                               # b o p (not e: its right is open)
+@sp_stem_left   = [@stored_k2_l @stored_k2_n @stored_k2_i @stored_k2_p @stored_k2_u];   # b h k l, m n r, i, p, u
+@sp_o           = [o oacute obreve ocaron ocircumflex odieresis odotbelow ograve ohungarumlaut omacron
+                   oslash oslashacute otilde otildeacute otildedieresis];
+
+lookup spacing_kerning {
+    pos @sp_stem_right @sp_round_left -15;
+    pos @sp_round_right @sp_stem_left -15;
+    pos @sp_o @stored_k2_v -20;     # o before v and w: added to the -10 or -11 they already have
+    # the single-story a and the turned one: their curved foot comes close to a diagonal
+    pos y uni0252 25;
+    pos v uni0252 22;
+    pos w uni0252 18;
+    pos uni0251 uni028C 15;
+} spacing_kerning;
+
+feature kern { lookup spacing_kerning; } kern;

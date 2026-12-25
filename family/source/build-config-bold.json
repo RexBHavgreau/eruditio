@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "source_sfd": "masters/EruditioBold.sfd",
+  "output_font": "../build/EruditioBold.otf",
+  "feature_files": [
+    "features/latin/substitutions.fea"
+  ],
+  "compiled_feature_files": [
+    "features/cyrillic/smallcaps.fea",
+    "features/common/kern-bold.fea",
+    "features/hebrew/below-pairs.fea",
+    "features/hebrew/lone-marks.fea",
+    "features/hebrew/double-vowels.fea",
+    "features/hebrew/ayin-clear.fea",
+    "features/hebrew/vav-holam.fea"
+  ]
+}

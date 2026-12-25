@@ -1,0 +1,32 @@
+# Italic only. Written by hand.
+# A holam moves right where the next letter would touch it: final tsadi's arm rises higher than
+# any other letter's top (not after lamed, whose stem leaves no room), and two shins in a row bring the holam of one next to the shin dot of the other.
+# Zarqa and zinor, the widest accents, move right on a lamed, clear of its stem.
+languagesystem hebr dflt;
+
+@HebItHolam = [uni05B9 uni05BA];
+@HebItHolamAndDots = [uni05B9 uni05BA uni05C1];
+
+lookup HebItHolamRight { pos @HebItHolam <55 0 0 0>; } HebItHolamRight;
+lookup HebItHolamRightABit { pos @HebItHolam <20 0 0 0>; } HebItHolamRightABit;
+
+lookup HebItHolamClear {
+  lookupflag UseMarkFilteringSet @HebItHolamAndDots;
+  ignore pos uni05DC @HebItHolam' uni05E5;
+  pos @HebItHolam' lookup HebItHolamRight uni05E5;
+  pos uni05E9 uni05C1 @HebItHolam' lookup HebItHolamRightABit uni05E9 uni05C1;
+  pos uni05E9 @HebItHolam' lookup HebItHolamRightABit uni05C1 uni05E9 uni05C1;
+} HebItHolamClear;
+
+@HebItZarqa = [uni0598 uni05AE];
+lookup HebItZarqaRight { pos @HebItZarqa <30 0 0 0>; } HebItZarqaRight;
+lookup HebItLamedZarqa {
+  lookupflag UseMarkFilteringSet @HebItZarqa;
+  pos uni05DC @HebItZarqa' lookup HebItZarqaRight;
+} HebItLamedZarqa;
+
+feature mkmk {
+  script hebr;
+  lookup HebItHolamClear;
+  lookup HebItLamedZarqa;
+} mkmk;

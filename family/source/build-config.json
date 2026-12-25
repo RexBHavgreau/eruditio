@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "source_sfd": "masters/EruditioRegular.sfd",
+  "output_font": "../build/EruditioRegular.otf",
+  "feature_files": [
+    "features/latin/substitutions.fea"
+  ],
+  "compiled_feature_files": [
+    "features/cyrillic/smallcaps.fea",
+    "features/common/kern-regular.fea",
+    "features/hebrew/below-pairs.fea",
+    "features/hebrew/kaf-dagesh.fea",
+    "features/hebrew/lone-marks.fea",
+    "features/hebrew/double-vowels.fea",
+    "features/hebrew/ayin-clear.fea",
+    "features/hebrew/vav-holam.fea"
+  ]
+}

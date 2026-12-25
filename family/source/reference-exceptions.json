@@ -1,0 +1,43 @@
+{
+  "all": {
+    "Ka-cy": "drawn separately in Crimson, not the Latin letter K",
+    "SigmaLunateSymbol": "drawn separately in Crimson, not the Latin letter C",
+    "sigmaLunateSymbol": "drawn separately in Crimson, not the Latin letter c",
+    "omicron": "drawn separately in Crimson, not the Latin letter o",
+    "Upsilon": "has curled arms; not the Latin Y",
+    "varia": "the Greek grave has its own shape",
+    "psilioxia": "copy: breathing and accent in one outline",
+    "psilivaria": "breathing and accent drawn together",
+    "psiliperispomeni": "breathing and accent drawn together",
+    "aogonek.sc": "copy: letter and ogonek in one outline",
+    "eogonek.sc": "copy: letter and ogonek in one outline",
+    "iogonek.sc": "copy: letter and ogonek in one outline",
+    "uogonek.sc": "copy: letter and ogonek in one outline",
+    "u-cy.sc": "Cyrillic U has its own capital, not the Latin Y"
+  },
+  "Regular": {
+    "notequal": "copy: sign and slash merged into one outline",
+    "notelement": "copy: sign and slash merged into one outline",
+    "uni2284": "copy: sign and slash merged into one outline",
+    "uni219A": "copy: sign and slash merged into one outline",
+    "uni219B": "copy: sign and slash merged into one outline",
+    "uni21AE": "copy: sign and slash merged into one outline",
+    "uni226E": "copy: sign and slash merged into one outline",
+    "uni226F": "copy: sign and slash merged into one outline",
+    "uni2270": "copy: sign and slash merged into one outline",
+    "uni2271": "copy: sign and slash merged into one outline",
+    "uni0343": "copy: the same mark as uni0313"
+  },
+  "Italic": {
+    "notequal": "copy: sign and slash merged into one outline",
+    "uni0385": "dots drawn lower and closer together to fit the accent"
+  },
+  "Bold": {
+    "notelement": "copy: sign and slash merged into one outline",
+    "uni0343": "copy: the same mark as uni0313"
+  },
+  "BoldItalic": {
+    "notequal": "copy: sign and slash merged into one outline",
+    "uni0385": "dots drawn lower and closer together to fit the accent"
+  }
+}
