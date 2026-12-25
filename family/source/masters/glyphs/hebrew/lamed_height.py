@@ -124,6 +124,10 @@ def main():
         lamed, dagesh = m.by[0x5DC], m.by[0xFB3C]
         if lamed + ".tall" not in m.g:
             alternate(m, lamed, ".tall", sc.contours(m.g[lamed]["own"]))
+            drawn, b = m.block[lamed], m.block[lamed + ".tall"]          # the outline word for word, not rounded
+            part = lambda t: (t.index("SplineSet" + m.nl, t.index("Fore")), t.index("EndSplineSet"))        # noqa: E731
+            (i, j), (k, n) = part(drawn), part(b)
+            m.read(b[:k] + drawn[i:j] + b[n:])
         tall = sc.contours(m.g[lamed + ".tall"]["own"])
         normal = redraw(lower(tall, flag), NORMAL_NECK[s])
         swap(m, lamed, normal)
