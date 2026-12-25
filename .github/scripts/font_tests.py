@@ -8,6 +8,7 @@ Checks:
   * precomposed letters (Unicode Lu/Ll/Lt) are never GDEF mark glyphs
     (a mark class makes HarfBuzz zero their advance and collapse the word);
   * combining marks (category Mn) are GDEF marks;
+  * single line spacing is 1.35 and the same in the hhea and OS/2 typo values;
   * letters and signs with a width of their own (the accent ´, the letter ḏ) are not GDEF marks
     and do not attach to the letter before them;
   * no character is taller or deeper than the clipping limits for Windows;
@@ -39,6 +40,8 @@ BLOCKS = {
                                    if unicodedata.category(chr(c)) in ("Lu", "Ll", "Lt")],
 }
 
+LINE_SPACING = 1.35      # times the type size, the same in every style and program
+
 
 def main(path):
     tt = TTFont(path)
@@ -63,6 +66,13 @@ def main(path):
     if wide:
         fails.append("spacing characters classed as marks, so they are drawn with no width: " + " ".join(wide))
     glyphs = tt.getGlyphSet()
+    hhea = (tt["hhea"].ascent, tt["hhea"].descent, tt["hhea"].lineGap)
+    typo = (os2.sTypoAscender, os2.sTypoDescender, os2.sTypoLineGap)
+    if hhea != typo or not os2.fsSelection & 1 << 7:
+        fails.append(f"line spacing differs between programs: hhea {hhea}, OS/2 typo {typo}, USE_TYPO_METRICS {bool(os2.fsSelection & 1 << 7)}")
+    spacing = (typo[0] - typo[1] + typo[2]) / tt["head"].unitsPerEm
+    if abs(spacing - LINE_SPACING) > .002:
+        fails.append(f"single line spacing is {spacing:.3f}, not {LINE_SPACING}")
     clipped = []
     for c, g in cmap.items():
         pen = BoundsPen(glyphs)
