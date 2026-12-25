@@ -32,9 +32,9 @@ OS2TypoAOffset: 1
 OS2TypoDescent: 0
 OS2TypoDOffset: 1
 OS2TypoLinegap: 92
-OS2WinAscent: 1038
+OS2WinAscent: 1090
 OS2WinAOffset: 0
-OS2WinDescent: 357
+OS2WinDescent: 370
 OS2WinDOffset: 0
 HheadAscent: 1038
 HheadAOffset: 0
@@ -627,7 +627,6 @@ GlyphClass: 2
 Flags: W
 AnchorPoint: "ogonek" 577 30 basechar 0
 AnchorPoint: "top" 454 658 basechar 0
-AnchorPoint: "top" 454 658 mark 0
 AnchorPoint: "top_viet" 541 920 basechar 0
 LayerCount: 2
 Fore
@@ -8709,7 +8708,6 @@ Width: 216
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 90 433 mark 0
 AnchorPoint: "top" 168 655 basechar 0
 LayerCount: 2
 Fore
@@ -9615,7 +9613,6 @@ Width: 444
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 170 -225 mark 0
 AnchorPoint: "top" 219 663 basechar 0
 AnchorPoint: "bottom" 205 0 basechar 0
 AnchorPoint: "center" 225 215 basechar 0
@@ -9815,7 +9812,6 @@ Width: 233
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 157 449 mark 0
 AnchorPoint: "top" 195 642 basechar 0
 LayerCount: 2
 Fore
@@ -10494,7 +10490,6 @@ Width: 389
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 163 439 mark 0
 AnchorPoint: "top" 204 650 basechar 0
 LayerCount: 2
 Fore
@@ -10720,7 +10715,6 @@ Width: 405
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "bottom" 37 -1 mark 0
 AnchorPoint: "bottom" 27 -153 basechar 0
 LayerCount: 2
 Fore
@@ -10825,7 +10819,6 @@ Width: 390
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 164 441 mark 0
 AnchorPoint: "top" 276 612 basechar 0
 LayerCount: 2
 Fore
@@ -11940,7 +11933,6 @@ Width: 279
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 226 422 mark 0
 AnchorPoint: "top" 252 555 basechar 0
 LayerCount: 2
 Fore
@@ -12140,7 +12132,6 @@ Width: 465
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 212 -233 mark 0
 AnchorPoint: "top" 417 658 basechar 0
 AnchorPoint: "bottom" 178 0 basechar 0
 AnchorPoint: "center" 219 215 basechar 0
@@ -12246,7 +12237,6 @@ Width: 112
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 116 424 mark 0
 AnchorPoint: "top" 147 589 basechar 0
 LayerCount: 2
 Fore
@@ -15369,7 +15359,6 @@ Width: 228
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 225 445 mark 0
 AnchorPoint: "top" 181 654 basechar 0
 LayerCount: 2
 Fore
@@ -15936,7 +15925,6 @@ Width: 490
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 191 -230 mark 0
 AnchorPoint: "top" 188 658 basechar 0
 AnchorPoint: "bottom" 229 0 basechar 0
 AnchorPoint: "center" 262 329 basechar 0
@@ -16155,7 +16143,6 @@ Width: 282
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 140 429 mark 0
 AnchorPoint: "top" 240 640 basechar 0
 LayerCount: 2
 Fore
@@ -16780,7 +16767,6 @@ Width: 285
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 131 430 mark 0
 AnchorPoint: "top" 162 595 basechar 0
 LayerCount: 2
 Fore
@@ -16851,7 +16837,6 @@ Width: 314
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 101 -230 mark 0
 AnchorPoint: "top" 222 643 basechar 0
 AnchorPoint: "bottom" 129 0 basechar 0
 AnchorPoint: "ogonek" 248 10 basechar 0
@@ -17171,7 +17156,6 @@ Width: 462
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 217 -230 mark 0
 AnchorPoint: "top" 314 658 basechar 0
 AnchorPoint: "bottom" 278 0 basechar 0
 LayerCount: 2
@@ -17598,7 +17582,6 @@ Width: 295
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 119 -230 mark 0
 AnchorPoint: "top" 223 658 basechar 0
 AnchorPoint: "bottom" 135 0 basechar 0
 AnchorPoint: "center" 161 329 basechar 0
@@ -17784,7 +17767,6 @@ Width: 353
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 184 426 mark 0
 AnchorPoint: "top" 206 538 basechar 0
 LayerCount: 2
 Fore
@@ -18436,7 +18418,6 @@ Width: 519
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 256 -230 mark 0
 AnchorPoint: "top" 304 430 basechar 0
 AnchorPoint: "bottom" 280 0 basechar 0
 LayerCount: 2
@@ -19080,7 +19061,6 @@ Width: 203
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "ogonek" 150 8 mark 0
 LayerCount: 2
 Fore
 Refer: 593 808 N 1 0 0 1 0 0 2
@@ -21223,7 +21203,6 @@ Width: 225
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 152 428 mark 0
 AnchorPoint: "top" 198 669 basechar 0
 LayerCount: 2
 Fore
@@ -21316,7 +21295,6 @@ Width: 437
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 138 -230 mark 0
 AnchorPoint: "top" 268 430 basechar 0
 AnchorPoint: "bottom" 137 0 basechar 0
 LayerCount: 2
@@ -22588,7 +22566,6 @@ Width: 270
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 171 437 mark 0
 AnchorPoint: "top" 234 586 basechar 0
 LayerCount: 2
 Fore
@@ -22725,7 +22702,6 @@ Width: 300
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 101 -224 mark 0
 AnchorPoint: "top" 152 430 basechar 0
 AnchorPoint: "bottom" 125 3 basechar 0
 AnchorPoint: "center" 111 215 basechar 0
@@ -25325,7 +25301,6 @@ Width: 431
 VWidth: 0
 GlyphClass: 2
 Flags: W
-AnchorPoint: "top" 181 -227 mark 0
 AnchorPoint: "top" 298 430 basechar 0
 AnchorPoint: "bottom" 168 0 basechar 0
 AnchorPoint: "center" 209 215 basechar 0

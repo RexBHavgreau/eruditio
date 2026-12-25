@@ -34,9 +34,9 @@ OS2TypoAOffset: 1
 OS2TypoDescent: 0
 OS2TypoDOffset: 1
 OS2TypoLinegap: 92
-OS2WinAscent: 1038
+OS2WinAscent: 1090
 OS2WinAOffset: 0
-OS2WinDescent: 357
+OS2WinDescent: 370
 OS2WinDOffset: 0
 HheadAscent: 1038
 HheadAOffset: 0
@@ -20479,9 +20479,9 @@ StartChar: breve
 Encoding: 728 728 554
 GlifName: breve
 Width: 238
+GlyphClass: 2
 VWidth: 0
 Flags: W
-AnchorPoint: "top" 119 430 mark 0
 AnchorPoint: "top" 119 618 basechar 0
 LayerCount: 2
 Fore
@@ -21124,9 +21124,9 @@ StartChar: caron
 Encoding: 711 711 573
 GlifName: caron
 Width: 220
+GlyphClass: 2
 VWidth: 0
 Flags: W
-AnchorPoint: "top" 110 430 mark 0
 AnchorPoint: "top" 110 591 basechar 0
 LayerCount: 2
 Fore
@@ -23099,9 +23099,9 @@ StartChar: dieresis
 Encoding: 168 168 630
 GlifName: dieresis
 Width: 299
+GlyphClass: 2
 VWidth: 0
 Flags: W
-AnchorPoint: "top" 150 430 mark 0
 AnchorPoint: "top" 150 570 basechar 0
 LayerCount: 2
 Fore
@@ -37524,9 +37524,9 @@ StartChar: ogonek
 Encoding: 731 731 996
 GlifName: ogonek
 Width: 216
+GlyphClass: 2
 VWidth: 0
 Flags: W
-AnchorPoint: "ogonek" 229 16 mark 0
 LayerCount: 2
 Fore
 Refer: 997 808 N 1 0 0 1 -5 0 2
@@ -45258,9 +45258,9 @@ StartChar: tilde
 Encoding: 732 732 1211
 GlifName: tilde
 Width: 302
+GlyphClass: 2
 VWidth: 0
 Flags: W
-AnchorPoint: "top" 151 430 mark 0
 AnchorPoint: "top" 151 562 basechar 0
 LayerCount: 2
 Fore
@@ -45407,9 +45407,9 @@ StartChar: tonos
 Encoding: 900 900 1215
 GlifName: tonos
 Width: 193
+GlyphClass: 2
 VWidth: 0
 Flags: W
-AnchorPoint: "top" 97 430 mark 0
 LayerCount: 2
 Fore
 SplineSet
