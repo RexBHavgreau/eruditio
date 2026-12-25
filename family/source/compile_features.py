@@ -28,7 +28,32 @@ WHAT IT DOES
     drops the whole table without a word. fontTools shares the glyph lists and moves lookups to
     32-bit extension offsets where needed: the same rules take about a third of the space.
 """
+import io
+import os
+import re
 import sys
+
+# alternates that every rule about the plain letter must also cover: {alternate: letter}
+TWINS = {"uni05DC.short": "uni05DC"}
+
+
+def with_twins(path, glyphs):
+    """The feature file, with each alternate the font has named beside its letter; as an open file for feaLib."""
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    for twin, letter in TWINS.items():
+        if twin in glyphs and twin not in text:          # the file that makes the swap names it itself
+            name = re.compile(r"(?<![\w.])" + re.escape(letter) + r"(?![\w.])")
+            lines = []
+            for line in text.split("\n"):
+                code, mark, note = line.partition("#")
+                parts = re.split(r"(\[[^\]]*\])", code)
+                parts = [name.sub(letter + " " + twin if p.startswith("[") else "[" + letter + " " + twin + "]", p) for p in parts]
+                lines.append("".join(parts) + mark + note)
+            text = "\n".join(lines)
+    out = io.StringIO(text)
+    out.name = os.path.abspath(path)
+    return out
 
 
 def walk_records(obj, loff, seen=None):
@@ -174,7 +199,7 @@ def main(argv):
         for tag in ("GSUB", "GPOS", "GDEF"):
             if tag in add:
                 del add[tag]
-        addOpenTypeFeatures(add, fea, tables=["GSUB", "GPOS", "GDEF"])
+        addOpenTypeFeatures(add, with_twins(fea, set(add.getGlyphOrder())), tables=["GSUB", "GPOS", "GDEF"])
         setoff = add_mark_sets(base, add)
         for tag in ("GSUB", "GPOS"):
             merge_layout(base, add, tag, setoff)
