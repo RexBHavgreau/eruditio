@@ -30637,6 +30637,8 @@ Width: 535
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 264 215 basechar 0
+AnchorPoint: "top" 264 694 basechar 0
+AnchorPoint: "bottom" 264 0 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -39846,6 +39848,7 @@ VWidth: 0
 Flags: HW
 AnchorPoint: "center" 254 215 basechar 0
 AnchorPoint: "top" 276 430 basechar 0
+AnchorPoint: "bottom" 254 0 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -59700,6 +59703,8 @@ StartChar: uni0262
 Encoding: 610 610 1900
 Width: 539
 Flags: HW
+AnchorPoint: "top" 270 430 basechar 0
+AnchorPoint: "bottom" 270 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 772 -1 N 1 0 0 1 0 0 2
@@ -59709,6 +59714,8 @@ StartChar: uni026A
 Encoding: 618 618 1901
 Width: 271
 Flags: HW
+AnchorPoint: "top" 134 430 basechar 0
+AnchorPoint: "bottom" 134 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 828 -1 N 1 0 0 1 0 0 2
@@ -59718,6 +59725,8 @@ StartChar: uni0274
 Encoding: 628 628 1902
 Width: 578
 Flags: HW
+AnchorPoint: "top" 290 430 basechar 0
+AnchorPoint: "bottom" 290 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 951 -1 N 1 0 0 1 0 0 2
@@ -59727,6 +59736,8 @@ StartChar: uni0276
 Encoding: 630 630 1903
 Width: 736
 Flags: HW
+AnchorPoint: "top" 368 430 basechar 0
+AnchorPoint: "bottom" 368 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 995 -1 N 1 0 0 1 0 0 2
@@ -59736,6 +59747,8 @@ StartChar: uni0280
 Encoding: 640 640 1904
 Width: 520
 Flags: HW
+AnchorPoint: "top" 258 430 basechar 0
+AnchorPoint: "bottom" 258 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 1113 -1 N 1 0 0 1 0 0 2
@@ -59745,6 +59758,8 @@ StartChar: uni028F
 Encoding: 655 655 1905
 Width: 523
 Flags: HW
+AnchorPoint: "top" 260 430 basechar 0
+AnchorPoint: "bottom" 260 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 1320 -1 N 1 0 0 1 0 0 2
@@ -59754,6 +59769,8 @@ StartChar: uni0299
 Encoding: 665 665 1906
 Width: 457
 Flags: HW
+AnchorPoint: "top" 229 430 basechar 0
+AnchorPoint: "bottom" 229 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 541 -1 N 1 0 0 1 0 0 2
@@ -59763,6 +59780,8 @@ StartChar: uni029C
 Encoding: 668 668 1907
 Width: 558
 Flags: HW
+AnchorPoint: "top" 277 430 basechar 0
+AnchorPoint: "bottom" 277 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 801 -1 N 1 0 0 1 0 0 2
@@ -59772,6 +59791,8 @@ StartChar: uni029F
 Encoding: 671 671 1908
 Width: 443
 Flags: HW
+AnchorPoint: "top" 222 430 basechar 0
+AnchorPoint: "bottom" 222 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 911 -1 N 1 0 0 1 0 0 2
@@ -59781,6 +59802,8 @@ StartChar: uni0281
 Encoding: 641 641 1909
 Width: 520
 Flags: HW
+AnchorPoint: "top" 258 430 basechar 0
+AnchorPoint: "bottom" 258 0 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -64661,6 +64684,8 @@ StartChar: uni0283
 Encoding: 643 643 2043
 Width: 300
 Flags: HW
+AnchorPoint: "top" 155 695 basechar 0
+AnchorPoint: "bottom" 155 -233 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -64829,6 +64854,8 @@ StartChar: uni0295
 Encoding: 661 661 2053
 Width: 405
 Flags: HW
+AnchorPoint: "top" 201 695 basechar 0
+AnchorPoint: "bottom" 201 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 2052 660 N -1 0 0 1 402 0 2
@@ -64838,6 +64865,8 @@ StartChar: uni0296
 Encoding: 662 662 2054
 Width: 405
 Flags: HW
+AnchorPoint: "top" 201 695 basechar 0
+AnchorPoint: "bottom" 201 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 2052 660 N 1 0 0 -1 0 692 2
@@ -67402,7 +67431,7 @@ Width: 314
 VWidth: 0
 Flags: W
 AnchorPoint: "top" 157 717 basechar 0
-AnchorPoint: "bottom" 157 0 basechar 0
+AnchorPoint: "bottom" 157 -231 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -67440,7 +67469,7 @@ Width: 359
 VWidth: 0
 Flags: W
 AnchorPoint: "top" 180 430 basechar 0
-AnchorPoint: "bottom" 180 0 basechar 0
+AnchorPoint: "bottom" 180 -231 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -67481,7 +67510,7 @@ Width: 482
 VWidth: 0
 Flags: W
 AnchorPoint: "top" 241 430 basechar 0
-AnchorPoint: "bottom" 241 0 basechar 0
+AnchorPoint: "bottom" 241 -231 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -67655,7 +67684,7 @@ Width: 505
 VWidth: 0
 Flags: W
 AnchorPoint: "top" 252 717 basechar 0
-AnchorPoint: "bottom" 252 0 basechar 0
+AnchorPoint: "bottom" 252 -231 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -67703,7 +67732,7 @@ Width: 570
 VWidth: 0
 Flags: W
 AnchorPoint: "top" 285 430 basechar 0
-AnchorPoint: "bottom" 285 0 basechar 0
+AnchorPoint: "bottom" 285 -227 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -67936,7 +67965,7 @@ Width: 800
 VWidth: 0
 Flags: W
 AnchorPoint: "top" 400 430 basechar 0
-AnchorPoint: "bottom" 400 0 basechar 0
+AnchorPoint: "bottom" 400 -264 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -68249,7 +68278,7 @@ Width: 440
 VWidth: 0
 Flags: W
 AnchorPoint: "top" 220 430 basechar 0
-AnchorPoint: "bottom" 220 0 basechar 0
+AnchorPoint: "bottom" 220 -103 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -68283,7 +68312,7 @@ Width: 480
 VWidth: 0
 Flags: W
 AnchorPoint: "top" 240 430 basechar 0
-AnchorPoint: "bottom" 240 0 basechar 0
+AnchorPoint: "bottom" 240 -109 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -68325,7 +68354,7 @@ Width: 290
 VWidth: 0
 Flags: W
 AnchorPoint: "top" 145 430 basechar 0
-AnchorPoint: "bottom" 145 0 basechar 0
+AnchorPoint: "bottom" 145 -258 basechar 0
 LayerCount: 2
 Fore
 SplineSet

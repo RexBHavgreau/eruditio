@@ -339,6 +339,36 @@ def put_mark(m, u, cs, where):
     m.block[name] = b.replace("Flags: W", m.nl.join(lines))
 
 
+def foot(low):
+    """where an accent below attaches: the baseline, or the end of a tail"""
+    return round(low) if low < -60 else 0
+
+
+def attach(m, k_slant=0):
+    """give every phonetic letter the points accents attach to, and the italics' ring, tilde and dots below theirs"""
+    done = []
+    for u in [*range(0x250, 0x2B0), 0x2C71, *map(ord, "jħøβθχ")]:
+        c = m.by.get(u)
+        if not c or unic(chr(u)) != "Ll" and chr(u) not in "ʔʕʖʡʢ":
+            continue
+        have = {a for a, _, _, kind in m.g[c]["anchors"] if kind == "basechar"}
+        x0, y0, x1, y1 = m.box(cs=sc.move(sc.contours(m.segs(c)), lambda x, y: (x - k_slant * y, y)))
+        for a, y in (("top", round(y1) if y1 > 500 else 430), ("bottom", foot(y0))):
+            if a not in have:
+                m.anchor(c, a, (x0 + x1) / 2 + k_slant * y, y)
+                done.append(chr(u))
+    for u in (0x325, 0x330, 0x324):
+        c = m.by[u]
+        if not any(k == "mark" for *_, k in m.g[c]["anchors"]):
+            x0, y0, x1, y1 = m.box(cs=sc.move(sc.contours(m.segs(c)), lambda x, y: (x - k_slant * y, y)))
+            b = re.sub(r'^AnchorPoint: .*\r?\n', "", m.block[c], flags=re.M)
+            i, x = b.index("LayerCount:"), (x0 + x1) / 2
+            m.read(b[:i] + f'AnchorPoint: "bottom" {round(x)} 0 mark 0{m.nl}'
+                   f'AnchorPoint: "bottom" {round(x + k_slant * y0)} {round(y0)} basechar 0{m.nl}' + b[i:])
+            done.append(chr(u))
+    return sorted(set(done))
+
+
 TALL = "ʈɓɗɦɧʄɺɫɬɮʡʢʦʣʧʤʨʥ"
 
 
@@ -353,10 +383,11 @@ def main():
         name = m.by.get(ord(c)) or f"uni{ord(c):04X}"
         at = []
         if c.isalpha() and unic(c) == "Ll":
-            at = [("top", w / 2, 717 if c in TALL else 430), ("bottom", w / 2, 0)]
+            at = [("top", w / 2, 717 if c in TALL else 430), ("bottom", w / 2, foot(m.box(cs=cs)[1]) if cs else 0)]
         m.put(name, w, refs, cs, at, ord(c))
     for u, (cs, where) in mk.items():
         put_mark(m, u, cs, where)
+    print("accents can now be set on: " + ("".join(attach(m)) or "(all could already)"))
     print(f"{len(g)} letters and signs: {''.join(g)}\n{len(mk)} accents: {' '.join(f'{u:04X}' for u in mk)}")
     if a.write:
         m.save()
