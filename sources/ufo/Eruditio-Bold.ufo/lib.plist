@@ -326,33 +326,18 @@
       <string>zcaron</string>
       <string>longs</string>
       <string>uni0180</string>
-      <string>uni0181</string>
       <string>uni0186</string>
       <string>Dtail</string>
-      <string>uni018A</string>
       <string>uni018E</string>
-      <string>uni018F</string>
-      <string>uni0190</string>
-      <string>uni0193</string>
-      <string>uni0194</string>
-      <string>uni0196</string>
       <string>uni0197</string>
       <string>uni019A</string>
       <string>uni019C</string>
-      <string>uni019D</string>
-      <string>uni019F</string>
       <string>Ohorn</string>
       <string>ohorn</string>
-      <string>uni01A6</string>
-      <string>uni01A9</string>
-      <string>uni01AE</string>
       <string>Uhorn</string>
       <string>uhorn</string>
-      <string>uni01B1</string>
-      <string>uni01B2</string>
       <string>uni01B5</string>
       <string>uni01B6</string>
-      <string>uni01B7</string>
       <string>uni01C0</string>
       <string>uni01C1</string>
       <string>uni01C2</string>
@@ -695,7 +680,6 @@
       <string>sigmaLunateDottedSymbol</string>
       <string>sigmaLunateDottedReversedSymbol</string>
       <string>questiongreek</string>
-      <string>uni037F</string>
       <string>tonos</string>
       <string>uni0385</string>
       <string>Alphatonos</string>
@@ -931,9 +915,7 @@
       <string>uni04D3</string>
       <string>uni04D6</string>
       <string>uni04D7</string>
-      <string>uni04D8</string>
       <string>schwa-cy</string>
-      <string>uni04DA</string>
       <string>uni04DB</string>
       <string>uni04DC</string>
       <string>uni04DD</string>
@@ -1073,7 +1055,6 @@
       <string>uni1D65</string>
       <string>uni1D66</string>
       <string>uni1D67</string>
-      <string>uni1D7D</string>
       <string>uni1D9C</string>
       <string>uni1DA0</string>
       <string>uni1DBB</string>
@@ -1872,7 +1853,6 @@
       <string>reversedRotatedFloralHeartBullet</string>
       <string>rotatedFloralHeartBullet</string>
       <string>uni2C63</string>
-      <string>uni2C64</string>
       <string>uni2C65</string>
       <string>uni2C6F</string>
       <string>uni2C71</string>
@@ -1880,14 +1860,7 @@
       <string>uni2E3B</string>
       <string>uniA71B</string>
       <string>uniA71C</string>
-      <string>uniA78D</string>
-      <string>uniA792</string>
       <string>uniA793</string>
-      <string>uniA7AA</string>
-      <string>uniA7AD</string>
-      <string>uniA7AE</string>
-      <string>uniA7B2</string>
-      <string>uniA7CB</string>
       <string>gravecomb.case</string>
       <string>acutecomb.case</string>
       <string>circumflexcomb.case</string>
@@ -2357,6 +2330,7 @@
       <string>uni027E.sc</string>
       <string>uni0281.sc</string>
       <string>uni0282.sc</string>
+      <string>uni0283.sc</string>
       <string>uni0284.sc</string>
       <string>uni0287.sc</string>
       <string>uni0288.sc</string>
@@ -2546,6 +2520,7 @@
       <string>alphaypogegrammeni.sc</string>
       <string>etaypogegrammeni.sc</string>
       <string>omegaypogegrammeni.sc</string>
+      <string>uni2C63.sc</string>
       <string>uni2C71.sc</string>
       <string>uniA793.sc</string>
       <string>fi.sc</string>
@@ -2553,7 +2528,6 @@
       <string>f_f.sc</string>
       <string>f_f_i.sc</string>
       <string>f_f_l.sc</string>
-      <string>uni1D7D.sc</string>
     </array>
     <key>public.openTypeCategories</key>
     <dict>
@@ -5569,23 +5543,9 @@
       <string>base</string>
       <key>uni0180.sc</key>
       <string>base</string>
-      <key>uni0181</key>
-      <string>base</string>
       <key>uni0186</key>
       <string>base</string>
-      <key>uni018A</key>
-      <string>base</string>
       <key>uni018E</key>
-      <string>base</string>
-      <key>uni018F</key>
-      <string>base</string>
-      <key>uni0190</key>
-      <string>base</string>
-      <key>uni0193</key>
-      <string>base</string>
-      <key>uni0194</key>
-      <string>base</string>
-      <key>uni0196</key>
       <string>base</string>
       <key>uni0197</key>
       <string>base</string>
@@ -5595,27 +5555,11 @@
       <string>base</string>
       <key>uni019C</key>
       <string>base</string>
-      <key>uni019D</key>
-      <string>base</string>
-      <key>uni019F</key>
-      <string>base</string>
-      <key>uni01A6</key>
-      <string>base</string>
-      <key>uni01A9</key>
-      <string>base</string>
-      <key>uni01AE</key>
-      <string>base</string>
-      <key>uni01B1</key>
-      <string>base</string>
-      <key>uni01B2</key>
-      <string>base</string>
       <key>uni01B5</key>
       <string>base</string>
       <key>uni01B6</key>
       <string>base</string>
       <key>uni01B6.sc</key>
-      <string>base</string>
-      <key>uni01B7</key>
       <string>base</string>
       <key>uni01C0</key>
       <string>base</string>
@@ -6053,6 +5997,8 @@
       <string>base</string>
       <key>uni0283</key>
       <string>base</string>
+      <key>uni0283.sc</key>
+      <string>base</string>
       <key>uni0284</key>
       <string>base</string>
       <key>uni0284.sc</key>
@@ -6367,8 +6313,6 @@
       <string>mark</string>
       <key>uni036F</key>
       <string>mark</string>
-      <key>uni037F</key>
-      <string>base</string>
       <key>uni0385</key>
       <string>base</string>
       <key>uni0387</key>
@@ -6402,10 +6346,6 @@
       <key>uni04D7</key>
       <string>base</string>
       <key>uni04D7.sc</key>
-      <string>base</string>
-      <key>uni04D8</key>
-      <string>base</string>
-      <key>uni04DA</key>
       <string>base</string>
       <key>uni04DB</key>
       <string>base</string>
@@ -6714,10 +6654,6 @@
       <key>uni1D66</key>
       <string>base</string>
       <key>uni1D67</key>
-      <string>base</string>
-      <key>uni1D7D</key>
-      <string>base</string>
-      <key>uni1D7D.sc</key>
       <string>base</string>
       <key>uni1D9C</key>
       <string>base</string>
@@ -7279,7 +7215,7 @@
       <string>base</string>
       <key>uni2C63</key>
       <string>base</string>
-      <key>uni2C64</key>
+      <key>uni2C63.sc</key>
       <string>base</string>
       <key>uni2C65</key>
       <string>base</string>
@@ -7299,23 +7235,9 @@
       <string>base</string>
       <key>uniA71C</key>
       <string>base</string>
-      <key>uniA78D</key>
-      <string>base</string>
-      <key>uniA792</key>
-      <string>base</string>
       <key>uniA793</key>
       <string>base</string>
       <key>uniA793.sc</key>
-      <string>base</string>
-      <key>uniA7AA</key>
-      <string>base</string>
-      <key>uniA7AD</key>
-      <string>base</string>
-      <key>uniA7AE</key>
-      <string>base</string>
-      <key>uniA7B2</key>
-      <string>base</string>
-      <key>uniA7CB</key>
       <string>base</string>
       <key>uniFB1D</key>
       <string>base</string>

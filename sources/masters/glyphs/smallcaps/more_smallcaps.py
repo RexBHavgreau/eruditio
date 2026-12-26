@@ -19,7 +19,7 @@ WHAT EACH LETTER GETS
                        but the dialytika stays and iota subscript becomes a full iota
     ligatures, digraphs (fi, dz)   their letters' small capitals side by side
     a capital in the font (Ɔ, Ɖ)   that capital, reduced, or its parts' small capitals
-    phonetic letters without one (ɒ ɜ)   their own shape at small-capital size, so that no sound sign
+    phonetic letters without one   their own shape at small-capital size, so that no sound sign
                                    turns into another; ɢ ʀ and the like share g, r
     µ (micro)          its own shape: a unit must not turn into M
 
@@ -52,22 +52,6 @@ PARTS = {"ŉ": "ʼn", "ﬀ": "ff", "ﬁ": "fi", "ﬂ": "fl", "ﬃ": "ffi", "ﬄ"
 SYMBOL = dict(zip("ϐϑϕϖϰϱϵςϳ", "βθφπκρεσj"))
 ID = (1, 0, 0, 1)
 nfd, nfc = (lambda c: unicodedata.normalize("NFD", c)), (lambda c: unicodedata.normalize("NFC", c))
-
-
-# ɤ and its capital, a pair too new for the Unicode data of older Pythons
-NEW = {"\u0264": "\ua7cb"}
-
-
-def kind(c):
-    return "Lu" if c in NEW.values() else unicodedata.category(c)
-
-
-def upper(c):
-    return NEW.get(c) or c.upper()
-
-
-def lower(c):
-    return next((a for a, b in NEW.items() if b == c), c.lower())
 
 
 def covered(style):
@@ -173,7 +157,7 @@ class Maker:
             cs = sc.grow(sc.move(sc.contours(m.segs(cap)), lambda x, y: (fx(x), y * sy + dy)), dx, dy)
             w = g[cap]["w"] * sx + more
             x0, _, x1, _ = self.upright(cs)
-            if not self.k and unicodedata.name(chr(g[cap]["u"]), "LATIN").startswith("LATIN"):       # a bar stays within its letter's width
+            if not self.k and unicodedata.name(chr(g[cap]["u"])).startswith("LATIN"):       # a bar stays within its letter's width
                 left = max(0, 14 - x0)
                 cs, w = sc.move(cs, lambda x, y: (x + left, y)), max(w, x1 + 14) + left
             return self.put(name, w, cs=cs)
@@ -210,7 +194,7 @@ class Maker:
         if n not in self.made:
             u = self.m.g[n]["u"]
             c = chr(u) if u > 0 else ""
-            if not c or kind(c) not in ("Ll", "Lu", "Lt"):
+            if not c or unicodedata.category(c) not in ("Ll", "Lu", "Lt"):
                 return None
             self.made[n] = self.make(c, n)
         return self.made[n]
@@ -219,7 +203,7 @@ class Maker:
         return self.small(self.glyph(c))
 
     def make(self, c, n):
-        low = lower(c) if len(lower(c)) == 1 else c
+        low = c.lower() if len(c.lower()) == 1 else c
         if low != c and self.glyph(low):            # a capital shares its lowercase letter's
             return self.of(low)
         name = n + ".sc"
@@ -250,12 +234,12 @@ class Maker:
             return base
         if len(d) > 1:
             return self.accented(name, self.of(d[0]), d[1:])
-        cap = self.glyph(upper(c)) if len(upper(c)) == 1 and upper(c) != c else n if kind(c) == "Lu" else None
+        cap = self.glyph(c.upper()) if len(c.upper()) == 1 and c.upper() != c else n if unicodedata.category(c) == "Lu" else None
         return self.capital(name, cap) if cap else self.raised(name, n)
 
     def build(self):
         for u in sorted(self.m.by):
-            if kind(chr(u)) in ("Ll", "Lu", "Lt"):
+            if unicodedata.category(chr(u)) in ("Ll", "Lu", "Lt"):
                 self.small(self.m.by[u])
         for n in ("f_f", "f_f_i", "f_f_l"):         # ﬀ ﬃ ﬄ, which the masters know only by name
             if self.m.g[n]["u"] < 0:
@@ -290,7 +274,7 @@ def main():
         text = HEAD
         for tag, kinds in (("c2sc", ("Lu", "Lt")), ("smcp", ("Ll",))):
             text += f"feature {tag} {{\n" + "".join(f"\tsub {n} by {made[n]};\n" for n in sorted(made)
-                                                      if (kind(chr(m.g[n]["u"])) if m.g[n]["u"] > 0 else "Ll") in kinds) + f"}} {tag};\n\n"
+                                                      if (unicodedata.category(chr(m.g[n]["u"])) if m.g[n]["u"] > 0 else "Ll") in kinds) + f"}} {tag};\n\n"
         tail = "-italic" if "Italic" in style else ""
         if rules.setdefault(tail, text) != text:
             a, b = (set(x.split("\n")) for x in (rules[tail], text))

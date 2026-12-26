@@ -48,7 +48,6 @@ BLOCKS = {
                                    if unicodedata.category(chr(c)) in ("Lu", "Ll", "Lt")],
 }
 
-NEWER = {0xA7CB}        # Ɤ, Unicode 16: real, but too new for the Unicode data of Python 3.12 and 3.13
 COVERAGE = Path(__file__).resolve().parents[1] / "qa/coverage.txt"
 # marks that stand beside or between letters, or that programs replace by others
 LOOSE = {0x315, 0x31A, 0x31B, 0x340, 0x341, 0x344, 0x34F, 0x35C, 0x361}
@@ -170,7 +169,7 @@ def main(path):
                 fails.append(f"U+{cp:04X} {name}: has no place on {' '.join(lost)}")
         if 0xFB1D <= cp < 0xFB4F and unicodedata.decomposition(chr(cp)) and name not in split:
             fails.append(f"U+{cp:04X} {name}: is not taken apart into letter and point")
-        if cat == "Cn" and cp not in NEWER:
+        if cat == "Cn":
             fails.append(f"U+{cp:04X} {name}: not a character in Unicode")
     listed = {c for a, b in re.findall(r"^U\+(\w+)(?:-(\w+))?", COVERAGE.read_text(encoding="utf-8"), re.M)
               for c in range(int(a, 16), int(b or a, 16) + 1)}
