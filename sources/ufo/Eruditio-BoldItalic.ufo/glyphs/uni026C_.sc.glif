@@ -1,80 +1,35 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni026C.sc" format="2">
-  <advance width="338"/>
+  <advance width="381"/>
   <outline>
     <contour>
-      <point x="394.3" y="369.9" type="line"/>
-      <point x="355.8" y="308.6"/>
-      <point x="295.7" y="270.1"/>
-      <point x="193.9" y="270.1" type="curve"/>
-      <point x="73.8" y="270.1"/>
-      <point x="9.4" y="307.7"/>
-      <point x="19.8" y="355.9" type="curve"/>
-      <point x="30.5" y="406.2"/>
-      <point x="95.2" y="428.8"/>
-      <point x="148.3" y="402.2" type="curve"/>
-      <point x="184.4" y="383.8"/>
-      <point x="206.1" y="345.8"/>
-      <point x="213.5" y="299.9" type="curve"/>
-      <point x="174.2" y="286.6" type="line"/>
-      <point x="168.7" y="321.5"/>
-      <point x="148.8" y="348.2"/>
-      <point x="121.4" y="362.2" type="curve"/>
-      <point x="101.3" y="372.2"/>
-      <point x="76.5" y="374.8"/>
-      <point x="72.4" y="355.9" type="curve"/>
-      <point x="65.4" y="323.0"/>
-      <point x="122.6" y="320.4"/>
-      <point x="204.7" y="320.4" type="curve"/>
-      <point x="284.6" y="320.4"/>
-      <point x="336.2" y="334.3"/>
-      <point x="366.4" y="382.4" type="curve"/>
+      <point x="312.7" y="325.0" type="curve"/>
+      <point x="285.2" y="335.7" type="line"/>
+      <point x="262.7" y="303.3"/>
+      <point x="223.9" y="293.5"/>
+      <point x="162.9" y="293.5" type="curve"/>
+      <point x="101.5" y="293.5"/>
+      <point x="59.1" y="294.5"/>
+      <point x="63.3" y="313.7" type="curve"/>
+      <point x="65.8" y="324.9"/>
+      <point x="82.9" y="321.7"/>
+      <point x="96.8" y="315.7" type="curve"/>
+      <point x="118.0" y="306.5"/>
+      <point x="132.8" y="287.8"/>
+      <point x="137.7" y="264.1" type="curve"/>
+      <point x="173.6" y="274.7" type="line"/>
+      <point x="166.7" y="307.5"/>
+      <point x="148.8" y="335.1"/>
+      <point x="119.2" y="348.0" type="curve"/>
+      <point x="75.7" y="366.7"/>
+      <point x="24.8" y="350.7"/>
+      <point x="16.9" y="314.9" type="curve"/>
+      <point x="9.4" y="280.9"/>
+      <point x="61.0" y="253.8"/>
+      <point x="155.5" y="253.8" type="curve"/>
+      <point x="236.2" y="253.8"/>
+      <point x="282.6" y="281.9"/>
     </contour>
-    <contour>
-      <point x="145.9" y="-8.1" type="curve"/>
-      <point x="116.3" y="-8.1"/>
-      <point x="91.8" y="12.1"/>
-      <point x="91.8" y="49.5" type="curve"/>
-      <point x="91.8" y="64.7"/>
-      <point x="101.0" y="113.2"/>
-      <point x="106.1" y="141.6" type="curve"/>
-      <point x="185.6" y="550.1" type="line"/>
-      <point x="191.8" y="581.4"/>
-      <point x="194.8" y="601.6"/>
-      <point x="194.8" y="609.7" type="curve"/>
-      <point x="194.8" y="624.9"/>
-      <point x="178.5" y="632.0"/>
-      <point x="144.8" y="632.0" type="curve"/>
-      <point x="142.8" y="632.0"/>
-      <point x="141.8" y="635.0"/>
-      <point x="141.8" y="640.0" type="curve"/>
-      <point x="141.8" y="649.1"/>
-      <point x="144.8" y="657.2"/>
-      <point x="151.0" y="663.3" type="curve"/>
-      <point x="184.6" y="663.3"/>
-      <point x="285.6" y="687.6"/>
-      <point x="319.3" y="702.7" type="curve"/>
-      <point x="326.4" y="699.7"/>
-      <point x="329.5" y="691.6"/>
-      <point x="329.5" y="680.5" type="curve"/>
-      <point x="329.5" y="666.3"/>
-      <point x="315.2" y="607.7"/>
-      <point x="312.1" y="590.5" type="curve"/>
-      <point x="221.3" y="129.4" type="line"/>
-      <point x="220.3" y="122.3"/>
-      <point x="219.3" y="115.3"/>
-      <point x="219.3" y="106.2" type="curve"/>
-      <point x="219.3" y="90.0"/>
-      <point x="222.4" y="81.9"/>
-      <point x="229.5" y="81.9" type="curve"/>
-      <point x="249.9" y="81.9"/>
-      <point x="292.7" y="120.3"/>
-      <point x="304.0" y="135.5" type="curve"/>
-      <point x="308.0" y="135.5"/>
-      <point x="323.3" y="116.3"/>
-      <point x="323.3" y="111.2" type="curve"/>
-      <point x="310.1" y="74.8"/>
-      <point x="204.0" y="-8.1"/>
-    </contour>
+    <component base="l.sc" xOffset="37.8784"/>
   </outline>
 </glyph>

@@ -78,6 +78,7 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 - Latin accents also sit on the dotted circle.
 - Figures are proportional by default. For columns that line up, turn on tabular figures (`tnum`).
 - Every letter has a small capital, including Greek, Vietnamese and phonetic letters. Greek small capitals drop accents and breathings, as capitals do.
+- The phonetic and African letters have their capitals (Ɓ Ɗ Ə Ɛ Ɠ Ɣ Ɲ Ɵ Ʃ Ʊ Ʋ Ʒ and others), and Ᵽ its lowercase. Ә and Ӛ join the Cyrillic.
 - Bold П and Π no longer touch the next letter.
 - Small capitals no longer stop at fi, fl and the like.
 - The stylistic sets have names.

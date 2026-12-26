@@ -276,6 +276,9 @@ def accent_bases(font):
     return out
 
 
+# capitals of phonetic letters, and the letter each is built on
+BUILT_ON = dict(zip(map(ord, "ƁƊƓƝƟƦƮƲͿⱤᵽꞒꞪꞭꞮꞲ"), "BDGNORTUJRpCHLIJ"))
+OWN_SHAPE = [*map(ord, "ƏƐƔƖƩƱƷ"), 0xA78D, 0xA7CB]
 LONG_DASHES = {"uni2E3A": "emdash", "uni2E3B": "emdash"}
 
 
@@ -517,6 +520,32 @@ SHARED = [*map(ord, "ðħŋβθχ")]
 BESIDE = [*range(0x61, 0x7B), *map(ord, "æçøœ()[]/")]
 
 
+def kern_apart(out, outl, own, beside, c, minimum):
+    """every pair with a glyph of own in it, the other one from own or beside, that is closer than c units"""
+    gs = sorted(own | beside); n = 0
+    if not own:
+        return n
+    R = np.array([outl.profile(g)[0] for g in gs])
+    for l in gs:
+        d = outl.grown_right(l, c)[None, :] - R
+        k = np.ceil(np.where(np.isfinite(d), d, -np.inf).max(axis=1) - outl.width(l))
+        for i in np.nonzero(k > 0)[0]:
+            if (l in own or gs[i] in own) and k[i] - out.get((l, gs[i]), 0) >= minimum:
+                out[(l, gs[i])] = int(k[i]); n += 1
+    return n
+
+
+def separate_capitals(final, outl, font, c, minimum=4):
+    """the same for the capitals of phonetic letters, and for the small capitals of both"""
+    cmap = font.getBestCmap(); names = set(font.getGlyphOrder()); out = dict(final)
+    at = lambda us: {cmap[u] for u in us if u in cmap}
+    small = lambda gs: {g + ".sc" for g in gs} & names
+    latin = at([*range(0x41, 0x5B), *range(0x61, 0x7B)])
+    capitals, phonetic = at([*BUILT_ON, *OWN_SHAPE]), at(PHONETIC)
+    n = kern_apart(out, outl, capitals, latin | phonetic, c, minimum)
+    return out, n + kern_apart(out, outl, small(phonetic | capitals), small(latin), c, minimum)
+
+
 def separate_phonetic(final, outl, font, c, minimum=4):
     """phonetic letters closer than c units to each other, a lowercase letter, a bracket or a slash: kerned apart"""
     cmap = font.getBestCmap()
@@ -626,6 +655,9 @@ def main():
         print("stylistic set 2: %d pairs added from the default letters" % n)
     if "uni1E9E" in names:
         pairs, n = inherit(pairs, {"uni1E9E": "B"}); print("capital eszett: %d pairs added from B" % n)
+    cmap = font.getBestCmap()
+    pairs, n = inherit(pairs, {cmap[u]: cmap[ord(b)] for u, b in BUILT_ON.items() if u in cmap})
+    print("capitals of phonetic letters: %d pairs added from the letters they are built on" % n)
     pairs, n, t, k = small_capitals(pairs, font)
     print("small capitals: %d pairs added; %d of the %d letters match a Latin small capital" % (n, t, k))
     pairs, n = figures(pairs, names)
@@ -645,6 +677,8 @@ def main():
     print("separation %d: %d letter-punctuation pairs kerned apart" % (a.separate, len(sep)))
     final, n = separate_phonetic(final, outl, font, a.letters)
     print("phonetic letters %d: %d pairs kerned apart" % (a.letters, n))
+    final, n = separate_capitals(final, outl, font, a.letters)
+    print("their capitals and small capitals: %d pairs kerned apart" % n)
     final, n = join_dashes(final, outl, font); print("dashes: %d pairs joined" % n)
     nl, nr, nc, ne = write(a.out, pairs, final, a.clearance, os.path.basename(a.font), a.separate)
     print("wrote %s: %d left and %d right classes, %d class pairs, %d single pairs" % (a.out, nl, nr, nc, ne))
