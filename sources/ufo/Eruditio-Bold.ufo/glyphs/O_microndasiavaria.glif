@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omicrondasiavaria" format="2">
+  <advance width="963"/>
+  <unicode hex="1F4B"/>
+  <outline>
+    <component base="Omicron" xOffset="203.0"/>
+    <component base="dasiavaria" xOffset="-84.0" yOffset="-37.0"/>
+  </outline>
+</glyph>

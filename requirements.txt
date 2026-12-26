@@ -1,0 +1,7 @@
+# What sources/build.sh needs: Google Fonts' build tools and the FontForge-to-UFO converter.
+fontmake==3.12.2
+fonttools==4.69.1
+gftools==0.10.11
+sfdLib==2.0.0.post0
+ufo2ft==3.11.0
+ufoLib2==0.19.1

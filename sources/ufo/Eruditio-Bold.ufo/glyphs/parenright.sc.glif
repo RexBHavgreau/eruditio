@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenright.sc" format="2">
+  <advance width="265"/>
+  <outline>
+    <contour>
+      <point x="220.5" y="211.450195312" type="curve" smooth="yes"/>
+      <point x="220.5" y="25.83984375"/>
+      <point x="97.5" y="-70.0703125"/>
+      <point x="41.25" y="-93.5302734375" type="curve"/>
+      <point x="37.5" y="-91.4599609375"/>
+      <point x="33.75" y="-76.9697265625"/>
+      <point x="34.5" y="-74.900390625" type="curve"/>
+      <point x="63.75" y="-51.4404296875"/>
+      <point x="137.25" y="52.0595703125"/>
+      <point x="137.25" y="211.450195312" type="curve" smooth="yes"/>
+      <point x="137.25" y="370.83984375"/>
+      <point x="63.75" y="474.33984375"/>
+      <point x="34.5" y="497.799804688" type="curve"/>
+      <point x="33.75" y="499.870117188"/>
+      <point x="37.5" y="514.360351562"/>
+      <point x="41.25" y="516.4296875" type="curve"/>
+      <point x="97.5" y="492.969726562"/>
+      <point x="220.5" y="397.059570312"/>
+    </contour>
+  </outline>
+</glyph>

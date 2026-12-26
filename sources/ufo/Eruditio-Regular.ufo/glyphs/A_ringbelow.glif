@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aringbelow" format="2">
+  <advance width="675"/>
+  <unicode hex="1E00"/>
+  <outline>
+    <component base="ring" xOffset="245.0" yOffset="-728.0"/>
+    <component base="A"/>
+  </outline>
+</glyph>

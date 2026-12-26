@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhorn" format="2">
+  <advance width="551"/>
+  <unicode hex="01B0"/>
+  <outline>
+    <contour>
+      <point x="494.8" y="397.0" type="line"/>
+      <point x="525.4" y="404.3"/>
+      <point x="547.6" y="413.2"/>
+      <point x="572.8" y="432.1" type="curve" smooth="yes"/>
+      <point x="590.6" y="445.4"/>
+      <point x="601.6" y="461.1"/>
+      <point x="606.1" y="480.0" type="curve" smooth="yes"/>
+      <point x="610.6" y="503.5"/>
+      <point x="606.6" y="522.2"/>
+      <point x="595.1" y="536.0" type="curve"/>
+      <point x="547.5" y="536.0"/>
+      <point x="521.2" y="524.1"/>
+      <point x="516.4" y="499.0" type="curve" smooth="yes"/>
+      <point x="511.4" y="477.8"/>
+      <point x="530.3" y="469.8"/>
+      <point x="528.3" y="458.7" type="curve" smooth="yes"/>
+      <point x="526.8" y="449.7"/>
+      <point x="511.4" y="443.3"/>
+      <point x="462.2" y="438.5" type="curve"/>
+      <point x="449.6" y="399.3" type="line"/>
+    </contour>
+    <component base="u"/>
+  </outline>
+</glyph>

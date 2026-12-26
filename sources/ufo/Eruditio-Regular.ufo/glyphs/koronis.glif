@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="koronis" format="2">
+  <advance width="409"/>
+  <unicode hex="1FBD"/>
+  <outline>
+    <contour>
+      <point x="159.0" y="464.0" type="curve" smooth="yes"/>
+      <point x="199.0" y="461.0"/>
+      <point x="274.0" y="504.0"/>
+      <point x="274.0" y="577.0" type="curve" smooth="yes"/>
+      <point x="274.0" y="645.0"/>
+      <point x="225.0" y="684.0"/>
+      <point x="182.0" y="684.0" type="curve" smooth="yes"/>
+      <point x="153.0" y="684.0"/>
+      <point x="135.0" y="667.0"/>
+      <point x="135.0" y="640.0" type="curve" smooth="yes"/>
+      <point x="135.0" y="612.0"/>
+      <point x="157.0" y="597.0"/>
+      <point x="181.0" y="593.0" type="curve" smooth="yes"/>
+      <point x="204.0" y="589.0"/>
+      <point x="226.0" y="576.0"/>
+      <point x="226.0" y="549.0" type="curve" smooth="yes"/>
+      <point x="226.0" y="516.0"/>
+      <point x="188.0" y="487.0"/>
+      <point x="145.0" y="482.0" type="curve"/>
+      <point x="142.0" y="479.0"/>
+      <point x="141.0" y="476.0"/>
+      <point x="141.0" y="473.0" type="curve" smooth="yes"/>
+      <point x="141.0" y="467.0"/>
+      <point x="147.0" y="464.0"/>
+    </contour>
+  </outline>
+</glyph>

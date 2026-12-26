@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="notelement" format="2">
+  <advance width="451"/>
+  <unicode hex="2209"/>
+  <outline>
+    <contour>
+      <point x="81.9" y="-56.5" type="curve"/>
+      <point x="421.9" y="467.5" type="line"/>
+      <point x="425.4" y="472.9"/>
+      <point x="406.2" y="485.2"/>
+      <point x="397.0" y="487.4" type="curve"/>
+      <point x="57.9" y="-35.5" type="line"/>
+      <point x="54.4" y="-40.9"/>
+      <point x="72.6" y="-53.3"/>
+    </contour>
+    <component base="element"/>
+  </outline>
+</glyph>

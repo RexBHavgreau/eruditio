@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hdotaccent" format="2">
+  <advance width="465"/>
+  <unicode hex="1E23"/>
+  <outline>
+    <component base="dotaccentcomb" xOffset="99.0" yOffset="228.0"/>
+    <component base="h"/>
+  </outline>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA71B" format="2">
+  <advance width="195"/>
+  <unicode hex="A71B"/>
+  <outline>
+    <component base="upArrow" xScale="0.62" yScale="0.62" xOffset="64.2307" yOffset="302.12"/>
+  </outline>
+</glyph>

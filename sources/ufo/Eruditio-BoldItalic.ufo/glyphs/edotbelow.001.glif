@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="edotbelow.001" format="2">
+  <advance width="393"/>
+  <outline>
+    <component base="dotbelowcomb" xOffset="42.5052" yOffset="-21.0"/>
+    <component base="e"/>
+  </outline>
+</glyph>

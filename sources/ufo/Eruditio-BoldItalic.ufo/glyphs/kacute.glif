@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kacute" format="2">
+  <advance width="462"/>
+  <unicode hex="1E31"/>
+  <outline>
+    <component base="acutecomb.case" xOffset="207.189" yOffset="224.0"/>
+    <component base="k"/>
+  </outline>
+</glyph>

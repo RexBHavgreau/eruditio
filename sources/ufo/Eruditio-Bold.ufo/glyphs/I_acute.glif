@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iacute" format="2">
+  <advance width="360"/>
+  <unicode hex="00CD"/>
+  <outline>
+    <component base="acutecomb.case" xOffset="112.0" yOffset="-15.0"/>
+    <component base="I"/>
+  </outline>
+</glyph>

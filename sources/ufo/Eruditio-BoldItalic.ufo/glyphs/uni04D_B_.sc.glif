@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni04DB.sc" format="2">
+  <advance width="378"/>
+  <outline>
+    <component base="dieresiscomb" xOffset="50.2923" yOffset="26.0"/>
+    <component base="schwa-cy.sc"/>
+  </outline>
+</glyph>

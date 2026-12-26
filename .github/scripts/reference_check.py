@@ -15,7 +15,7 @@ master SFDs and reports:
 
 COPY and ACCENT come from Unicode's own account of how a character is made up.
 LOST, WIDTH and MOVED compare with the last state that was looked over, kept in
-family/source/references.json.
+sources/references.json.
 
     python3 reference_check.py MASTER.sfd [MASTER.sfd ...] [options]
 
@@ -24,15 +24,15 @@ Options:
                        print what changed. Use it after looking at the reported
                        glyphs and deciding that they are right as they are.
     --exceptions FILE  JSON of glyphs drawn separately on purpose
-                       (default family/source/reference-exceptions.json)
-    --record FILE      the recorded state (default family/source/references.json)
+                       (default sources/reference-exceptions.json)
+    --record FILE      the recorded state (default sources/references.json)
     --moved N          report accents that moved more than N units (default 20)
     -h, --help         show this text
 
 What to do about a report:
     you did not mean it     fix the glyph: refer to the base, match its width
     you meant the new state python3 .github/scripts/reference_check.py \\
-                                family/source/masters/Eruditio*.sfd --update
+                                sources/masters/Eruditio*.sfd --update
     drawn apart on purpose  add the glyph to reference-exceptions.json:
         {"all":     {"glyphname": "why it is drawn separately"},
          "Regular": {"glyphname": "..."},    # only the Regular master
@@ -41,8 +41,8 @@ What to do about a report:
         of its base. It is still followed: once the base is redrawn, it is reported.
 
 Examples:
-    python3 .github/scripts/reference_check.py family/source/masters/EruditioBold.sfd
-    python3 .github/scripts/reference_check.py family/source/masters/Eruditio*.sfd
+    python3 .github/scripts/reference_check.py sources/masters/EruditioBold.sfd
+    python3 .github/scripts/reference_check.py sources/masters/Eruditio*.sfd
 
 Exit status is 1 if anything but MOVED is reported, else 0. Needs only Python.
 """
@@ -54,7 +54,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
-SOURCE = Path(__file__).resolve().parents[2] / "family" / "source"
+SOURCE = Path(__file__).resolve().parents[2] / "sources"
 
 # characters that look like another one, which Unicode does not record
 LOOK = dict(zip("АВЕМНОРСТХЅІЈҮԚԜаеорсухѕіјһԁԛԝӀ", "ABEMHOPCTXSIJYQWaeopcyxsijhdqwI"))

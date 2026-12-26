@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="obreve.sc" format="2">
+  <advance width="533"/>
+  <outline>
+    <component base="o.sc"/>
+    <component base="brevecomb" xOffset="119.949" yOffset="25.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcircumflexbelow" format="2">
+  <advance width="497"/>
+  <unicode hex="1E13"/>
+  <outline>
+    <component base="circumflexcomb" xOffset="143.0" yOffset="-710.0"/>
+    <component base="d"/>
+  </outline>
+</glyph>

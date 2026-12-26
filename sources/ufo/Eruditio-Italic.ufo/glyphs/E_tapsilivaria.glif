@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etapsilivaria" format="2">
+  <advance width="834"/>
+  <unicode hex="1F2A"/>
+  <outline>
+    <component base="Eta" xOffset="209.0"/>
+    <component base="psilivaria" xOffset="9.0" yOffset="-37.0"/>
+  </outline>
+</glyph>

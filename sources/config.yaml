@@ -1,0 +1,16 @@
+# Read by Google Fonts' builder: gftools builder sources/config.yaml
+# sources/build.sh writes the UFOs from the FontForge masters first, then runs it.
+familyName: Eruditio
+sources:
+  - ufo/Eruditio-Regular.ufo
+  - ufo/Eruditio-Italic.ufo
+  - ufo/Eruditio-Bold.ufo
+  - ufo/Eruditio-BoldItalic.ufo
+buildVariable: false
+buildOTF: true
+buildWebfont: true
+# Unhinted: automatic hinting would only change Latin, Greek and Cyrillic, and current systems
+# ignore most of it. The builder adds the settings Google Fonts asks of unhinted fonts.
+autohintTTF: false
+# Small capitals stay a feature of the family; no separate Eruditio SC.
+buildSmallCap: false

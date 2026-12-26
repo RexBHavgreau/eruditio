@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilonoxia" format="2">
+  <advance width="683"/>
+  <unicode hex="1FEB"/>
+  <outline>
+    <component base="Upsilon" xOffset="130.0"/>
+    <component base="tonos" xOffset="-38.0" yOffset="-29.0"/>
+  </outline>
+</glyph>

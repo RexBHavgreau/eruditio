@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="itildebelow" format="2">
+  <advance width="295"/>
+  <unicode hex="1E2D"/>
+  <outline>
+    <component base="dotaccentcomb" xOffset="109.0" yOffset="48.0"/>
+    <component base="idotless"/>
+    <component base="tildecomb" xOffset="-43.0" yOffset="-660.0"/>
+  </outline>
+</glyph>

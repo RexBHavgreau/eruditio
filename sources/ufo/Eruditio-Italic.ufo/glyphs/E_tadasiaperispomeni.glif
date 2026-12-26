@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etadasiaperispomeni" format="2">
+  <advance width="854"/>
+  <unicode hex="1F2F"/>
+  <outline>
+    <component base="Eta" xOffset="230.0"/>
+    <component base="dasiaperispomeni" xOffset="-40.0" yOffset="-47.0"/>
+  </outline>
+</glyph>

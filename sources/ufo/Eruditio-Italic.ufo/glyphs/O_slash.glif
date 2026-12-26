@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oslash" format="2">
+  <advance width="650"/>
+  <unicode hex="00D8"/>
+  <outline>
+    <contour>
+      <point x="114.0" y="-13.0" type="curve"/>
+      <point x="631.0" y="645.0" type="line" smooth="yes"/>
+      <point x="635.0" y="650.0"/>
+      <point x="617.0" y="664.0"/>
+      <point x="608.0" y="667.0" type="curve"/>
+      <point x="92.0" y="10.0" type="line" smooth="yes"/>
+      <point x="88.0" y="5.0"/>
+      <point x="105.0" y="-9.0"/>
+    </contour>
+    <component base="O"/>
+  </outline>
+</glyph>

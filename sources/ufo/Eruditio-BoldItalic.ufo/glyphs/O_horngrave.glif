@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ohorngrave" format="2">
+  <advance width="727"/>
+  <unicode hex="1EDC"/>
+  <outline>
+    <component base="gravecomb.case" xOffset="240.811" yOffset="223.0"/>
+    <component base="Ohorn"/>
+  </outline>
+</glyph>

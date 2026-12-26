@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uring.sc" format="2">
+  <advance width="561"/>
+  <outline>
+    <component base="ringcomb" xOffset="163.0"/>
+    <component base="u.sc"/>
+  </outline>
+</glyph>

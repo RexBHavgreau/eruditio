@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="scedilla.sc" format="2">
+  <advance width="427"/>
+  <outline>
+    <component base="cedillacomb" xOffset="-16.0"/>
+    <component base="s.sc"/>
+  </outline>
+</glyph>

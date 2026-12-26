@@ -1,0 +1,16 @@
+# Stylistic set 2 of the italics: the two-story g instead of the single-story one.
+# The glyphs come from masters/glyphs/italic/single_story_g.py. Compiled by fontTools.
+
+include(../common/languagesystems.fea);
+
+feature ss02 {
+	featureNames { name "Two-story g"; };
+	sub g by g.ss02;
+	sub gbreve by gbreve.ss02;
+	sub gcircumflex by gcircumflex.ss02;
+	sub gcommaaccent by gcommaaccent.ss02;
+	sub gdotaccent by gdotaccent.ss02;
+	sub gmacron by gmacron.ss02;
+	sub uni01E7 by uni01E7.ss02;
+	sub uni01F5 by uni01F5.ss02;
+} ss02;

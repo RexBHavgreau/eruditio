@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less.sc" format="2">
+  <advance width="376"/>
+  <outline>
+    <contour>
+      <point x="290.2" y="45.0" type="curve"/>
+      <point x="291.3" y="50.0"/>
+      <point x="289.1" y="51.0"/>
+      <point x="289.1" y="51.0" type="curve"/>
+      <point x="73.5" y="209.0" type="line"/>
+      <point x="354.9" y="364.0" type="line"/>
+      <point x="354.9" y="364.0"/>
+      <point x="358.7" y="367.0"/>
+      <point x="359.2" y="373.0" type="curve"/>
+      <point x="361.6" y="410.0"/>
+      <point x="360.3" y="430.0"/>
+      <point x="358.0" y="430.0" type="curve"/>
+      <point x="357.2" y="430.0"/>
+      <point x="355.4" y="429.0"/>
+      <point x="353.7" y="428.0" type="curve"/>
+      <point x="22.5" y="241.0" type="line"/>
+      <point x="13.6" y="236.0"/>
+      <point x="5.7" y="228.0"/>
+      <point x="3.3" y="217.0" type="curve"/>
+      <point x="-0.3" y="200.0"/>
+      <point x="-1.1" y="185.0"/>
+      <point x="8.9" y="177.0" type="curve"/>
+      <point x="261.5" y="-13.0" type="line"/>
+      <point x="262.8" y="-14.0"/>
+      <point x="264.2" y="-15.0"/>
+      <point x="265.0" y="-15.0" type="curve"/>
+      <point x="269.6" y="-15.0"/>
+      <point x="288.7" y="38.0"/>
+    </contour>
+  </outline>
+</glyph>

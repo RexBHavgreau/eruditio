@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kmacronbelow" format="2">
+  <advance width="687"/>
+  <unicode hex="1E34"/>
+  <outline>
+    <component base="macroncomb.case" xOffset="79.1843" yOffset="-645.0"/>
+    <component base="K"/>
+  </outline>
+</glyph>

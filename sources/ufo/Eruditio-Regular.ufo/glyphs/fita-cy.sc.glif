@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fita-cy.sc" format="2">
+  <advance width="492"/>
+  <outline>
+    <contour>
+      <point x="246.0" y="-7.5" type="curve"/>
+      <point x="372.3" y="-7.5"/>
+      <point x="473.4" y="99.3"/>
+      <point x="473.4" y="230.6" type="curve"/>
+      <point x="473.4" y="359.8"/>
+      <point x="370.2" y="466.6"/>
+      <point x="243.8" y="466.6" type="curve"/>
+      <point x="113.3" y="466.6"/>
+      <point x="15.4" y="363.0"/>
+      <point x="15.4" y="230.6" type="curve"/>
+      <point x="15.4" y="99.3"/>
+      <point x="118.6" y="-7.5"/>
+    </contour>
+    <contour>
+      <point x="255.5" y="33.4" type="curve"/>
+      <point x="177.9" y="33.4"/>
+      <point x="109.8" y="119.3"/>
+      <point x="102.4" y="227.8" type="curve"/>
+      <point x="386.4" y="227.8" type="line"/>
+      <point x="386.4" y="215.6" type="line"/>
+      <point x="386.4" y="116.0"/>
+      <point x="332.3" y="33.4"/>
+    </contour>
+    <contour>
+      <point x="103.4" y="266.6" type="line"/>
+      <point x="110.9" y="356.9"/>
+      <point x="161.8" y="425.6"/>
+      <point x="232.1" y="425.6" type="curve"/>
+      <point x="300.2" y="425.6"/>
+      <point x="364.0" y="358.1"/>
+      <point x="381.1" y="266.6" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

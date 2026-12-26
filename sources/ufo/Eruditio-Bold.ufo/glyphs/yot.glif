@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yot" format="2">
+  <advance width="286"/>
+  <unicode hex="03F3"/>
+  <outline>
+    <component base="dotaccentcomb" xOffset="11.0" yOffset="22.0"/>
+    <component base="jdotless"/>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="xdieresis" format="2">
+  <advance width="483"/>
+  <unicode hex="1E8D"/>
+  <outline>
+    <component base="dieresiscomb" xOffset="84.6783" yOffset="8.0"/>
+    <component base="x"/>
+  </outline>
+</glyph>

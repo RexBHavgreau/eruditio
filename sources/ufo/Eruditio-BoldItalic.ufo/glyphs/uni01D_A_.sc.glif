@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni01DA.sc" format="2">
+  <advance width="511"/>
+  <outline>
+    <component base="udieresis.sc"/>
+    <component base="caroncomb" xOffset="149.439" yOffset="140.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sigmaLunateDottedSymbol" format="2">
+  <advance width="373"/>
+  <unicode hex="037C"/>
+  <outline>
+    <component base="period" xScale="0.8" yScale="0.8" xOffset="138.51548" yOffset="180.8"/>
+    <component base="sigmaLunateSymbol"/>
+  </outline>
+</glyph>

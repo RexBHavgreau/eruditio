@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equal.sc" format="2">
+  <advance width="433"/>
+  <outline>
+    <contour>
+      <point x="337.1" y="134.0" type="curve"/>
+      <point x="349.2" y="141.0"/>
+      <point x="370.1" y="193.0"/>
+      <point x="359.5" y="193.0" type="curve"/>
+      <point x="54.3" y="193.0" type="line"/>
+      <point x="42.6" y="188.0"/>
+      <point x="20.5" y="134.0"/>
+      <point x="29.6" y="134.0" type="curve"/>
+      <point x="159.9" y="134.0"/>
+      <point x="215.2" y="134.0"/>
+    </contour>
+    <contour>
+      <point x="367.7" y="278.0" type="curve"/>
+      <point x="379.8" y="285.0"/>
+      <point x="400.7" y="337.0"/>
+      <point x="390.1" y="337.0" type="curve"/>
+      <point x="84.9" y="337.0" type="line"/>
+      <point x="73.2" y="332.0"/>
+      <point x="51.1" y="278.0"/>
+      <point x="60.2" y="278.0" type="curve"/>
+      <point x="190.5" y="278.0"/>
+      <point x="245.8" y="278.0"/>
+    </contour>
+  </outline>
+</glyph>

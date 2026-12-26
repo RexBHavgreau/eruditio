@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicron" format="2">
+  <advance width="487"/>
+  <unicode hex="03BF"/>
+  <outline>
+    <contour>
+      <point x="243.0" y="-8.0" type="curve" smooth="yes"/>
+      <point x="355.0" y="-8.0"/>
+      <point x="449.0" y="90.0"/>
+      <point x="449.0" y="218.0" type="curve" smooth="yes"/>
+      <point x="449.0" y="337.0"/>
+      <point x="364.0" y="439.0"/>
+      <point x="240.0" y="439.0" type="curve" smooth="yes"/>
+      <point x="128.0" y="439.0"/>
+      <point x="37.0" y="346.0"/>
+      <point x="37.0" y="215.0" type="curve" smooth="yes"/>
+      <point x="37.0" y="95.0"/>
+      <point x="119.0" y="-8.0"/>
+    </contour>
+    <contour>
+      <point x="225.0" y="31.0" type="curve" smooth="yes"/>
+      <point x="157.0" y="31.0"/>
+      <point x="119.0" y="104.0"/>
+      <point x="119.0" y="191.0" type="curve" smooth="yes"/>
+      <point x="119.0" y="306.0"/>
+      <point x="173.0" y="400.0"/>
+      <point x="257.0" y="400.0" type="curve" smooth="yes"/>
+      <point x="325.0" y="400.0"/>
+      <point x="367.0" y="325.0"/>
+      <point x="367.0" y="240.0" type="curve" smooth="yes"/>
+      <point x="367.0" y="125.0"/>
+      <point x="312.0" y="31.0"/>
+    </contour>
+  </outline>
+</glyph>

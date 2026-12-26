@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etapsili" format="2">
+  <advance width="801"/>
+  <unicode hex="1F28"/>
+  <outline>
+    <component base="Eta" xOffset="89.0"/>
+    <component base="psili" xOffset="-78.0" yOffset="-13.0"/>
+  </outline>
+</glyph>

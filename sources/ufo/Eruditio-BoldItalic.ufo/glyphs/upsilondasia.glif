@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilondasia" format="2">
+  <advance width="397"/>
+  <unicode hex="1F51"/>
+  <outline>
+    <component base="upsilon"/>
+    <component base="commareversedabovecomb" xOffset="-23.9951" yOffset="5.0"/>
+  </outline>
+</glyph>

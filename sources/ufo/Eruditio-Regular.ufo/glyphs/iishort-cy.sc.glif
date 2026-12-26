@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iishort-cy.sc" format="2">
+  <advance width="547"/>
+  <outline>
+    <contour>
+      <point x="272.5" y="509.0" type="curve"/>
+      <point x="343.5" y="509.0"/>
+      <point x="390.5" y="544.0"/>
+      <point x="390.5" y="593.0" type="curve"/>
+      <point x="390.5" y="620.0"/>
+      <point x="374.5" y="640.0"/>
+      <point x="351.5" y="640.0" type="curve"/>
+      <point x="327.5" y="640.0"/>
+      <point x="313.5" y="617.0"/>
+      <point x="320.5" y="596.0" type="curve"/>
+      <point x="322.5" y="586.0"/>
+      <point x="323.5" y="580.0"/>
+      <point x="323.5" y="578.0" type="curve"/>
+      <point x="327.5" y="561.0"/>
+      <point x="309.5" y="544.0"/>
+      <point x="273.5" y="544.0" type="curve"/>
+      <point x="272.5" y="544.0" type="line"/>
+      <point x="235.5" y="544.0"/>
+      <point x="217.5" y="558.0"/>
+      <point x="220.5" y="577.0" type="curve"/>
+      <point x="221.5" y="586.0"/>
+      <point x="223.5" y="593.0"/>
+      <point x="224.5" y="596.0" type="curve"/>
+      <point x="229.5" y="617.0"/>
+      <point x="218.5" y="640.0"/>
+      <point x="193.5" y="640.0" type="curve"/>
+      <point x="172.5" y="640.0"/>
+      <point x="155.5" y="618.0"/>
+      <point x="155.5" y="593.0" type="curve"/>
+      <point x="155.5" y="542.0"/>
+      <point x="197.5" y="509.0"/>
+    </contour>
+    <component base="ii-cy.sc"/>
+  </outline>
+</glyph>

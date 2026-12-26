@@ -2,10 +2,10 @@
 r"""Render a multi-page PDF specimen of a built font.
 
 Usage:
-    python .github/scripts/font_specimen.py --font family/build/EruditioRegular.otf \
+    python .github/scripts/font_specimen.py --font fonts/otf/Eruditio-Regular.otf \
         --out preview/specimen.pdf [--label "PR #14 abc1234"] \
         [--collisions "MAM=qa/hebrew-bible" --collisions "UXLC=qa/hebrew-uxlc"] \
-        [--bold-font family/build/EruditioBold.otf]
+        [--bold-font fonts/otf/Eruditio-Bold.otf]
 
 --bold-font appends the Latin, Greek and polytonic Greek pages of a second
 (boldface) font to the same PDF, after the regular font's pages. Its Hebrew

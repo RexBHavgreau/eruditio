@@ -6,8 +6,8 @@
   accent_clearance.py -h                            this help
 
 Example, after adding letters:
-  python3 .github/scripts/accent_clearance.py family/build/EruditioItalic.otf \\
-      --fix family/source/masters/EruditioItalic.sfd
+  python3 .github/scripts/accent_clearance.py fonts/otf/Eruditio-Italic.otf \\
+      --fix sources/masters/EruditioItalic.sfd
 
 Every Latin, Greek and Cyrillic letter is shaped with common accents above and below, as capitals and
 small letters and as small capitals, and with two accents above or two below on a few letters.  Where the accent overlaps the letter, --fix raises (or lowers) the
@@ -147,7 +147,7 @@ def clashes(path):
 
 
 def fix(found, master):
-    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "family/source/masters/glyphs/smallcaps"))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "sources/masters/glyphs/smallcaps"))
     import cyrillic_smallcaps as sc
     m = sc.Master(master)
     angle = re.search(r"^ItalicAngle: (\S+)", m.text, re.M)

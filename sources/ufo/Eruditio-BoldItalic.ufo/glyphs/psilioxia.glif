@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="psilioxia" format="2">
+  <advance width="455"/>
+  <unicode hex="1FCE"/>
+  <outline>
+    <contour>
+      <point x="203.4" y="493.0" type="curve" smooth="yes"/>
+      <point x="215.6" y="493.0" type="line"/>
+      <point x="228.7" y="498.0"/>
+      <point x="335.5" y="637.0"/>
+      <point x="343.9" y="681.0" type="curve" smooth="yes"/>
+      <point x="346.7" y="696.0"/>
+      <point x="339.8" y="704.0"/>
+      <point x="323.9" y="704.0" type="curve" smooth="yes"/>
+      <point x="314.6" y="704.0" type="line" smooth="yes"/>
+      <point x="298.7" y="704.0"/>
+      <point x="272.6" y="690.0"/>
+      <point x="266.8" y="679.0" type="curve" smooth="yes"/>
+      <point x="241.2" y="628.0"/>
+      <point x="196.4" y="515.0"/>
+      <point x="193.9" y="502.0" type="curve" smooth="yes"/>
+      <point x="193.2" y="498.0"/>
+      <point x="199.7" y="493.0"/>
+    </contour>
+    <contour>
+      <point x="81.9" y="493.0" type="curve" smooth="yes"/>
+      <point x="91.2" y="493.0" type="line" smooth="yes"/>
+      <point x="126.8" y="493.0"/>
+      <point x="185.4" y="531.0"/>
+      <point x="198.9" y="602.0" type="curve" smooth="yes"/>
+      <point x="206.3" y="641.0"/>
+      <point x="183.8" y="680.0"/>
+      <point x="154.8" y="680.0" type="curve" smooth="yes"/>
+      <point x="145.5" y="680.0" type="line" smooth="yes"/>
+      <point x="129.6" y="680.0"/>
+      <point x="97.7" y="660.0"/>
+      <point x="95.4" y="648.0" type="curve" smooth="yes"/>
+      <point x="94.9" y="645.0"/>
+      <point x="95.6" y="644.0"/>
+      <point x="97.3" y="643.0" type="curve"/>
+      <point x="102.5" y="636.0"/>
+      <point x="143.6" y="611.0"/>
+      <point x="134.3" y="562.0" type="curve" smooth="yes"/>
+      <point x="129.7" y="538.0"/>
+      <point x="104.6" y="514.0"/>
+      <point x="73.1" y="506.0" type="curve"/>
+      <point x="71.8" y="499.0"/>
+      <point x="77.2" y="493.0"/>
+    </contour>
+  </outline>
+</glyph>

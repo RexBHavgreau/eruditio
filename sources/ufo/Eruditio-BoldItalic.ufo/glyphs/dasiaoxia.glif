@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dasiaoxia" format="2">
+  <advance width="455"/>
+  <unicode hex="1FDE"/>
+  <outline>
+    <contour>
+      <point x="203.4" y="493.0" type="curve" smooth="yes"/>
+      <point x="215.6" y="493.0" type="line"/>
+      <point x="228.7" y="498.0"/>
+      <point x="335.5" y="637.0"/>
+      <point x="343.9" y="681.0" type="curve" smooth="yes"/>
+      <point x="346.7" y="696.0"/>
+      <point x="339.8" y="704.0"/>
+      <point x="323.9" y="704.0" type="curve" smooth="yes"/>
+      <point x="314.6" y="704.0" type="line" smooth="yes"/>
+      <point x="298.7" y="704.0"/>
+      <point x="272.6" y="690.0"/>
+      <point x="266.8" y="679.0" type="curve" smooth="yes"/>
+      <point x="241.2" y="628.0"/>
+      <point x="196.4" y="515.0"/>
+      <point x="193.9" y="502.0" type="curve" smooth="yes"/>
+      <point x="193.2" y="498.0"/>
+      <point x="199.7" y="493.0"/>
+    </contour>
+    <contour>
+      <point x="147.3" y="493.0" type="curve" smooth="yes"/>
+      <point x="156.7" y="493.0" type="line" smooth="yes"/>
+      <point x="161.3" y="493.0"/>
+      <point x="169.0" y="499.0"/>
+      <point x="170.4" y="506.0" type="curve"/>
+      <point x="142.0" y="514.0"/>
+      <point x="126.0" y="538.0"/>
+      <point x="130.5" y="562.0" type="curve" smooth="yes"/>
+      <point x="138.1" y="602.0"/>
+      <point x="173.9" y="628.0"/>
+      <point x="198.3" y="643.0" type="curve"/>
+      <point x="200.3" y="644.0"/>
+      <point x="201.4" y="645.0"/>
+      <point x="202.0" y="648.0" type="curve" smooth="yes"/>
+      <point x="204.3" y="660.0"/>
+      <point x="180.0" y="680.0"/>
+      <point x="164.1" y="680.0" type="curve" smooth="yes"/>
+      <point x="154.8" y="680.0" type="line" smooth="yes"/>
+      <point x="125.8" y="680.0"/>
+      <point x="88.5" y="641.0"/>
+      <point x="80.3" y="598.0" type="curve" smooth="yes"/>
+      <point x="68.0" y="533.0"/>
+      <point x="115.5" y="493.0"/>
+    </contour>
+  </outline>
+</glyph>

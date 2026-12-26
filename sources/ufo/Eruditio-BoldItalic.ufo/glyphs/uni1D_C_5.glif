@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DC5" format="2">
+  <unicode hex="1DC5"/>
+  <outline>
+    <contour>
+      <point x="262.2" y="505.2" type="line"/>
+      <point x="82.3" y="505.2" type="line"/>
+      <point x="37.8" y="525.5"/>
+      <point x="-19.3" y="587.9"/>
+      <point x="-32.0" y="624.8" type="curve"/>
+      <point x="-28.3" y="642.0"/>
+      <point x="-9.2" y="654.4"/>
+      <point x="13.3" y="659.2" type="curve"/>
+      <point x="27.8" y="645.7"/>
+      <point x="77.3" y="585.2"/>
+      <point x="120.9" y="560.8" type="curve"/>
+      <point x="274.0" y="560.8" type="line"/>
+    </contour>
+  </outline>
+</glyph>

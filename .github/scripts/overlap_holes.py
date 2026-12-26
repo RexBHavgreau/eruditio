@@ -18,7 +18,7 @@ Options:
     --threshold N      smallest hole area to report, in square font units
                        (default 8; a hairline slit is a few units)
     --exceptions FILE  JSON of glyphs allowed to have a clear overlap
-                       (default family/source/overlap-exceptions.json)
+                       (default sources/overlap-exceptions.json)
     --list             print every flagged glyph, including the excepted ones
     --help             show this text
 
@@ -38,7 +38,7 @@ import sys
 import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_EXCEPTIONS = os.path.join(HERE, "..", "..", "family", "source", "overlap-exceptions.json")
+DEFAULT_EXCEPTIONS = os.path.join(HERE, "..", "..", "sources", "overlap-exceptions.json")
 
 
 # ---- stage 1: runs inside FontForge's Python, dumps contours to JSON ----

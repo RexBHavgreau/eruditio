@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="UpsilonacutehookSymbol" format="2">
+  <advance width="758"/>
+  <unicode hex="03D3"/>
+  <outline>
+    <component base="UpsilonhookSymbol" xOffset="139.0"/>
+    <component base="tonos" xOffset="-28.0" yOffset="-38.0"/>
+  </outline>
+</glyph>

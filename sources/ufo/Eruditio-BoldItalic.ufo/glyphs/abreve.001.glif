@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abreve.001" format="2">
+  <advance width="462"/>
+  <outline>
+    <component base="brevecomb" xOffset="177.498" yOffset="-19.0"/>
+    <component base="a"/>
+  </outline>
+</glyph>

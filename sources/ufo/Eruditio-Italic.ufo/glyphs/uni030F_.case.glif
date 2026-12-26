@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni030F.case" format="2">
+  <outline>
+    <component base="hungarumlautcomb.case" xScale="-1.0" yxScale="0.38876" xOffset="184.32841" yOffset="-18.0"/>
+  </outline>
+</glyph>

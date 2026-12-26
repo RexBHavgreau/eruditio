@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ldotbelow" format="2">
+  <advance width="579"/>
+  <unicode hex="1E36"/>
+  <outline>
+    <component base="dotbelowcomb" xOffset="140.0" yOffset="-8.0"/>
+    <component base="L"/>
+  </outline>
+</glyph>

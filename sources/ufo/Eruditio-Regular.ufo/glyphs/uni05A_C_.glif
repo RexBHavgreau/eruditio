@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni05AC" format="2">
+  <unicode hex="05AC"/>
+  <outline>
+    <component base="uni05A3" yOffset="938.0"/>
+  </outline>
+</glyph>

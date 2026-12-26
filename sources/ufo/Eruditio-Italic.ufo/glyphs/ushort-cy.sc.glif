@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ushort-cy.sc" format="2">
+  <advance width="429"/>
+  <outline>
+    <contour>
+      <point x="230.4" y="632.0" type="curve"/>
+      <point x="222.4" y="635.0"/>
+      <point x="196.4" y="618.0"/>
+      <point x="193.4" y="607.0" type="curve"/>
+      <point x="193.4" y="561.0"/>
+      <point x="229.4" y="514.0"/>
+      <point x="282.4" y="514.0" type="curve"/>
+      <point x="338.4" y="514.0"/>
+      <point x="380.4" y="561.0"/>
+      <point x="399.4" y="614.0" type="curve"/>
+      <point x="400.4" y="619.0"/>
+      <point x="388.4" y="631.0"/>
+      <point x="385.4" y="631.0" type="curve"/>
+      <point x="371.4" y="593.0"/>
+      <point x="340.4" y="559.0"/>
+      <point x="301.4" y="559.0" type="curve"/>
+      <point x="262.4" y="559.0"/>
+      <point x="231.4" y="589.0"/>
+    </contour>
+    <component base="u-cy.sc"/>
+  </outline>
+</glyph>

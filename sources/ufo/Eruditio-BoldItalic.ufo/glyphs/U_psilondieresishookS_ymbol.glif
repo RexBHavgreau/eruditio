@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="UpsilondieresishookSymbol" format="2">
+  <advance width="496"/>
+  <unicode hex="03D4"/>
+  <outline>
+    <component base="dieresiscomb.case" xOffset="49.9002" yOffset="227.0"/>
+    <component base="UpsilonhookSymbol"/>
+  </outline>
+</glyph>

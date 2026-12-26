@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1FED" format="2">
+  <advance width="299"/>
+  <unicode hex="1FED"/>
+  <outline>
+    <component base="dieresis" xOffset="-10.0" yOffset="39.0"/>
+    <component base="varia" xOffset="-130.0" yOffset="184.0"/>
+  </outline>
+</glyph>

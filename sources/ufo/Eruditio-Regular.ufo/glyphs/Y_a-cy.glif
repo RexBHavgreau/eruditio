@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ya-cy" format="2">
+  <advance width="595"/>
+  <unicode hex="042F"/>
+  <outline>
+    <component base="R" xScale="-1.0" xOffset="595.0"/>
+  </outline>
+</glyph>

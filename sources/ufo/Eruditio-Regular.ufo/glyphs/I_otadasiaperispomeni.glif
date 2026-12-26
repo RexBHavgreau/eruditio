@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iotadasiaperispomeni" format="2">
+  <advance width="568"/>
+  <unicode hex="1F3F"/>
+  <outline>
+    <component base="Iota" xOffset="250.0"/>
+    <component base="dasiaperispomeni" xOffset="-107.0" yOffset="-46.0"/>
+  </outline>
+</glyph>

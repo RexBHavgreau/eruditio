@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="heta" format="2">
+  <advance width="347"/>
+  <unicode hex="0371"/>
+  <outline>
+    <contour>
+      <point x="69.8" y="-6.6" type="line"/>
+      <point x="97.0" y="-2.9"/>
+      <point x="127.0" y="-2.6"/>
+      <point x="159.7" y="-6.2" type="curve"/>
+      <point x="243.4" y="307.5" type="line" smooth="yes"/>
+      <point x="267.5" y="397.9"/>
+      <point x="238.1" y="443.0"/>
+      <point x="170.3" y="444.3" type="curve" smooth="yes"/>
+      <point x="125.9" y="444.3"/>
+      <point x="79.6" y="406.9"/>
+      <point x="56.1" y="358.4" type="curve"/>
+      <point x="55.1" y="354.4"/>
+      <point x="55.0" y="349.0"/>
+      <point x="56.4" y="343.6" type="curve"/>
+      <point x="60.5" y="331.0"/>
+      <point x="70.4" y="329.7"/>
+      <point x="75.8" y="329.7" type="curve"/>
+      <point x="83.3" y="339.6"/>
+      <point x="98.5" y="359.0"/>
+      <point x="106.4" y="359.0" type="curve" smooth="yes"/>
+      <point x="120.6" y="359.0"/>
+      <point x="128.7" y="351.9"/>
+      <point x="131.4" y="338.3" type="curve" smooth="yes"/>
+      <point x="133.7" y="326.2"/>
+      <point x="117.3" y="299.8"/>
+      <point x="111.2" y="260.5" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="168.3" y="199.7" type="line"/>
+      <point x="356.1" y="199.7" type="line"/>
+      <point x="367.2" y="252.3" type="line"/>
+      <point x="179.5" y="252.3" type="line"/>
+    </contour>
+  </outline>
+</glyph>

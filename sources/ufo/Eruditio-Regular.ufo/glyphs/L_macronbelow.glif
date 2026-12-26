@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lmacronbelow" format="2">
+  <advance width="564"/>
+  <unicode hex="1E3A"/>
+  <outline>
+    <component base="macroncomb.case" xOffset="147.0" yOffset="-859.0"/>
+    <component base="L"/>
+  </outline>
+</glyph>

@@ -1,12 +1,12 @@
 name: Release font files
 
-# When a release is published, builds the Regular, Italic, Bold, and Bold Italic SFD sources at
-# the release's tag, stamps the tag on each style as the font version, tests all eight
-# files, and attaches each style's TrueType (.ttf) and OpenType CFF (.otf) files.
+# When a release is published, builds all four styles at the release's tag with the tag as
+# their version, tests them, and attaches the fonts (.ttf for Word and most programs, .otf
+# for page layout), the license, and a .zip of everything, web fonts included.
 #
-# Tag releases with the font version: v0.001, v0.002 ... (in development, below 1.000),
-# then v1.000 when the font is ready, optionally with a label: v0.004-beta.
-# Mark releases below v1.000 as pre-releases. See .github/scripts/release_font.py -h.
+# Tag releases with the font version: v0.030, v0.031 ... (in development, below 1.000),
+# then v1.000 when the font is ready. Mark releases below v1.000 as pre-releases.
+# "version" in sources/family.json should hold the same number; the run warns if it does not.
 #
 # To rebuild the files of an existing release, run this workflow by hand (Actions >
 # Release font files > Run workflow) and give the release's tag.
@@ -17,7 +17,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Tag of an existing release to (re)build, e.g. v0.001"
+        description: "Tag of an existing release to (re)build, e.g. v0.030"
         required: true
 
 permissions:
@@ -38,8 +38,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if ! [[ "$TAG" =~ ^v?[0-9]+\.[0-9]{3}(-[0-9A-Za-z.]+)?$ ]]; then
-            echo "::error::Release tag '$TAG' is not a font version. Use v0.001, v0.002 ... v1.000, optionally with a label such as v0.004-beta."
+          if ! [[ "$TAG" =~ ^v?[0-9]+\.[0-9]{3}$ ]]; then
+            echo "::error::Release tag '$TAG' is not a font version. Use v0.030, v0.031 ... v1.000."
             exit 1
           fi
 
@@ -55,11 +55,20 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends fontforge
 
-      - name: Install Python libraries
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            .github/qa/requirements.txt
+
+      - name: Install the build tools and the libraries of the checks
         shell: bash
         run: |
           set -euo pipefail
-          python3 -m pip install --user fonttools uharfbuzz numpy scipy pillow skia-pathops
+          python3 -m pip install -r requirements.txt -r .github/qa/requirements.txt
 
       - name: Check the master SFDs for FontForge's Compacted flag
         shell: bash
@@ -67,7 +76,7 @@ jobs:
           set -euo pipefail
           # Re-saving a master in FontForge can add "Compacted: 1" to the header. With it,
           # FontForge cannot find glyphs by their uniXXXX names and the build fails.
-          if grep -a -l '^Compacted' family/source/masters/*.sfd; then
+          if grep -a -l '^Compacted' sources/masters/*.sfd; then
             echo "::error::The SFD files listed above have a 'Compacted' header line. Delete that line."
             exit 1
           fi
@@ -77,66 +86,37 @@ jobs:
         run: |
           set -euo pipefail
           python3 .github/scripts/overlap_holes.py \
-            family/source/masters/EruditioRegular.sfd \
-            family/source/masters/EruditioItalic.sfd \
-            family/source/masters/EruditioBold.sfd \
-            family/source/masters/EruditioBoldItalic.sfd
+            sources/masters/EruditioRegular.sfd \
+            sources/masters/EruditioItalic.sfd \
+            sources/masters/EruditioBold.sfd \
+            sources/masters/EruditioBoldItalic.sfd
 
       - name: Check that built letters follow their base letters
         shell: bash
         run: |
           set -euo pipefail
           python3 .github/scripts/reference_check.py \
-            family/source/masters/EruditioRegular.sfd \
-            family/source/masters/EruditioItalic.sfd \
-            family/source/masters/EruditioBold.sfd \
-            family/source/masters/EruditioBoldItalic.sfd
+            sources/masters/EruditioRegular.sfd \
+            sources/masters/EruditioItalic.sfd \
+            sources/masters/EruditioBold.sfd \
+            sources/masters/EruditioBoldItalic.sfd
 
-      - name: Build and stamp Regular, Italic, Bold, and Bold Italic
+      - name: Build the fonts
         shell: bash
         run: |
           set -euo pipefail
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
+          version="${TAG#v}"
+          if ! grep -q "\"version\": \"$version\"" sources/family.json; then
+            echo "::warning::sources/family.json does not hold version $version. The attached fonts do, but Google Fonts builds from the sources: set it there, run sources/make_ufos.py, and commit."
+          fi
+          sources/build.sh --version "$version"
+          ls -l fonts/*
 
-          root = Path("family/source")
-          base = json.loads((root / "build-config.json").read_text(encoding="utf-8"))
-          for style in ("Regular", "Italic", "Bold", "BoldItalic"):
-              config = dict(base)
-              config["source_sfd"] = f"masters/Eruditio{style}.sfd"
-              config["output_font"] = f"../build/Eruditio{style}.otf"
-              if style == "Bold":
-                  # Bold takes its own feature lists from build-config-bold.json: its own
-                  # generated kerning (kern-bold.fea), and no kaf-dagesh.fea, which is tuned
-                  # to Regular's final kaf (Bold's has other clearances).
-                  bold = json.loads((root / "build-config-bold.json").read_text(encoding="utf-8"))
-                  config["feature_files"] = bold["feature_files"]
-                  config["compiled_feature_files"] = bold["compiled_feature_files"]
-              if style in ("Italic", "BoldItalic"):
-                  # The italics take their own Latin substitutions, generated kerning and
-                  # Hebrew mark rules, as their build-config files list them.
-                  italic = json.loads((root / f"build-config-{style}.json").read_text(encoding="utf-8"))
-                  config["feature_files"] = italic["feature_files"]
-                  config["compiled_feature_files"] = italic["compiled_feature_files"]
-              (root / f"build-config-{style}.json").write_text(
-                  json.dumps(config, indent=2) + "\n", encoding="utf-8"
-              )
-          PY
-          for style in Regular Italic Bold BoldItalic; do
-            config="family/source/build-config-${style}.json"
-            fontforge -lang=py -script family/source/build.py --config "$config"
-            font="family/build/Eruditio${style}.otf"
-            test -f "$font"
-            python3 .github/scripts/release_font.py "$font" "$TAG" release "$style"
-          done
-          ls -l release
-
-      - name: Structural tests on both files
+      - name: Structural tests on every file
         shell: bash
         run: |
           set -euo pipefail
-          for f in release/*.ttf release/*.otf; do
+          for f in fonts/ttf/*.ttf fonts/otf/*.otf; do
             echo "== $f"; python3 .github/scripts/font_tests.py "$f"
             python3 .github/scripts/accent_clearance.py "$f"
           done
@@ -157,8 +137,7 @@ jobs:
           set -euo pipefail
           python3 .github/scripts/extract_hebrew_corpus.py mam-basics qa/hebrew-corpus
           for style in Regular Italic Bold BoldItalic; do
-            ttf="$(find release -maxdepth 1 -type f -name "Eruditio-$style-*.ttf" -print -quit)"
-            test -n "$ttf"
+            ttf="fonts/ttf/Eruditio-$style.ttf"
             python3 .github/scripts/collision_check.py "$ttf" --script hebrew \
               --corpus qa/hebrew-corpus/taamey_d_problem_words.txt \
               --corpus qa/hebrew-corpus/taamey_d_qa_cases.txt \
@@ -171,8 +150,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          cp OFL.txt release/OFL.txt
-          gh release upload "$TAG" release/*.ttf release/*.otf release/OFL.txt --clobber --repo "$GITHUB_REPOSITORY"
+          mkdir release "Eruditio-$TAG"
+          cp fonts/ttf/*.ttf fonts/otf/*.otf OFL.txt release/
+          cp -r fonts/ttf fonts/otf fonts/webfonts OFL.txt "Eruditio-$TAG/"
+          zip -qr "release/Eruditio-$TAG.zip" "Eruditio-$TAG"
+          gh release upload "$TAG" release/* --clobber --repo "$GITHUB_REPOSITORY"
 
       - name: Summarize
         if: always()

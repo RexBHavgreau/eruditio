@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni25CC" format="2">
+  <advance width="766"/>
+  <unicode hex="25CC"/>
+  <outline>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="600.206" yOffset="140.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="494.4" yOffset="49.2936"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="355.1" yOffset="15.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="215.8" yOffset="49.2936"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="109.994" yOffset="140.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="62.2" yOffset="265.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="102.844" yOffset="390.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="208.65" yOffset="482.306"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="347.95" yOffset="515.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="487.25" yOffset="482.306"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="593.056" yOffset="390.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="640.85" yOffset="265.8"/>
+  </outline>
+</glyph>

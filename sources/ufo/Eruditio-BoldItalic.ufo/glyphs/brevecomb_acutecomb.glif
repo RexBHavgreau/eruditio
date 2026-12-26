@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb_acutecomb" format="2">
+  <outline>
+    <contour>
+      <point x="146.0" y="511.0" type="curve" smooth="yes"/>
+      <point x="199.0" y="511.0"/>
+      <point x="251.0" y="550.0"/>
+      <point x="277.0" y="603.0" type="curve"/>
+      <point x="282.0" y="610.0"/>
+      <point x="274.0" y="632.0"/>
+      <point x="254.0" y="632.0" type="curve" smooth="yes"/>
+      <point x="253.0" y="632.0"/>
+      <point x="251.0" y="631.0"/>
+      <point x="250.0" y="629.0" type="curve" smooth="yes"/>
+      <point x="231.0" y="593.0"/>
+      <point x="191.0" y="571.0"/>
+      <point x="158.0" y="571.0" type="curve" smooth="yes"/>
+      <point x="125.0" y="571.0"/>
+      <point x="95.0" y="593.0"/>
+      <point x="92.0" y="629.0" type="curve"/>
+      <point x="91.0" y="631.0"/>
+      <point x="89.0" y="632.0"/>
+      <point x="88.0" y="632.0" type="curve" smooth="yes"/>
+      <point x="68.0" y="632.0"/>
+      <point x="52.0" y="610.0"/>
+      <point x="53.0" y="603.0" type="curve" smooth="yes"/>
+      <point x="58.0" y="550.0"/>
+      <point x="93.0" y="511.0"/>
+    </contour>
+    <contour>
+      <point x="156.0" y="622.0" type="curve" smooth="yes"/>
+      <point x="173.0" y="622.0"/>
+      <point x="334.0" y="725.0"/>
+      <point x="341.0" y="758.0" type="curve" smooth="yes"/>
+      <point x="344.0" y="770.0"/>
+      <point x="332.0" y="787.0"/>
+      <point x="301.0" y="787.0" type="curve" smooth="yes"/>
+      <point x="284.0" y="787.0"/>
+      <point x="273.0" y="784.0"/>
+      <point x="265.0" y="778.0" type="curve"/>
+      <point x="194.0" y="711.0"/>
+      <point x="145.0" y="650.0"/>
+      <point x="143.0" y="640.0" type="curve"/>
+      <point x="142.0" y="633.0"/>
+      <point x="149.0" y="622.0"/>
+    </contour>
+  </outline>
+</glyph>

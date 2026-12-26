@@ -1,0 +1,7 @@
+# What the scripts in .github/scripts need besides ../../requirements.txt
+numpy
+pillow
+reportlab
+scipy
+skia-pathops
+uharfbuzz

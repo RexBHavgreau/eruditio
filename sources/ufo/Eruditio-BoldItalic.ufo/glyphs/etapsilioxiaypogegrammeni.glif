@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etapsilioxiaypogegrammeni" format="2">
+  <advance width="449"/>
+  <unicode hex="1F94"/>
+  <outline>
+    <component base="eta"/>
+    <component base="ypogegrammeni" xOffset="-24.0" yOffset="13.0"/>
+    <component base="psilioxia" xOffset="38.0" yOffset="8.0"/>
+  </outline>
+</glyph>

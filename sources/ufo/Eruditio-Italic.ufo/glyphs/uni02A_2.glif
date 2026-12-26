@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni02A2" format="2">
+  <advance width="363"/>
+  <unicode hex="02A2"/>
+  <outline>
+    <contour>
+      <point x="134.7" y="124.7" type="line"/>
+      <point x="144.4" y="170.3" type="line"/>
+      <point x="345.0" y="170.3" type="line"/>
+      <point x="335.3" y="124.7" type="line"/>
+    </contour>
+    <component base="uni0295"/>
+  </outline>
+</glyph>

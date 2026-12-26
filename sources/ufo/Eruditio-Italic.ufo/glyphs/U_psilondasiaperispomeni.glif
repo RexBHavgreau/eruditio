@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilondasiaperispomeni" format="2">
+  <advance width="775"/>
+  <unicode hex="1F5F"/>
+  <outline>
+    <component base="Upsilon" xOffset="252.0"/>
+    <component base="dasiaperispomeni" xOffset="-67.0" yOffset="-46.0"/>
+  </outline>
+</glyph>

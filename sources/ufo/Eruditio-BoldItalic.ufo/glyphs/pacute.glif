@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pacute" format="2">
+  <advance width="444"/>
+  <unicode hex="1E55"/>
+  <outline>
+    <component base="acutecomb" xOffset="195.908" yOffset="-3.0"/>
+    <component base="p"/>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Epsilondasia" format="2">
+  <advance width="638"/>
+  <unicode hex="1F19"/>
+  <outline>
+    <component base="Epsilon" xOffset="97.0"/>
+    <component base="commareversedabovecomb" xOffset="-43.6173" yOffset="-13.0"/>
+  </outline>
+</glyph>

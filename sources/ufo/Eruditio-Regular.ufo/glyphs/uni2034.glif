@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2034" format="2">
+  <advance width="459"/>
+  <unicode hex="2034"/>
+  <outline>
+    <component base="minute"/>
+    <component base="minute" xOffset="153.0"/>
+    <component base="minute" xOffset="306.0"/>
+  </outline>
+</glyph>

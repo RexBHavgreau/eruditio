@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omicrontonos" format="2">
+  <advance width="707"/>
+  <unicode hex="038C"/>
+  <outline>
+    <component base="tonos" xOffset="-40.0" yOffset="-29.0"/>
+    <component base="Omicron" xOffset="57.0"/>
+  </outline>
+</glyph>

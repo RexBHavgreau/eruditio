@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Bdotaccent" format="2">
+  <advance width="551"/>
+  <unicode hex="1E02"/>
+  <outline>
+    <component base="dotaccentcomb" xOffset="272.0" yOffset="228.0"/>
+    <component base="B"/>
+  </outline>
+</glyph>

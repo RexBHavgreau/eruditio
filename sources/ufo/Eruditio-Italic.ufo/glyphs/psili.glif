@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="psili" format="2">
+  <advance width="455"/>
+  <unicode hex="1FBF"/>
+  <outline>
+    <contour>
+      <point x="154.275390625" y="493.0" type="curve" smooth="yes"/>
+      <point x="189.8046875" y="493.0"/>
+      <point x="248.450195312" y="531.0"/>
+      <point x="261.940429688" y="602.0" type="curve" smooth="yes"/>
+      <point x="269.349609375" y="641.0"/>
+      <point x="246.83984375" y="680.0"/>
+      <point x="217.85546875" y="680.0" type="curve" smooth="yes"/>
+      <point x="201.959960938" y="680.0"/>
+      <point x="170.110351562" y="660.0"/>
+      <point x="167.830078125" y="648.0" type="curve" smooth="yes"/>
+      <point x="167.259765625" y="645.0"/>
+      <point x="168.004882812" y="644.0"/>
+      <point x="169.684570312" y="643.0" type="curve" smooth="yes"/>
+      <point x="174.900390625" y="636.0"/>
+      <point x="215.96484375" y="611.0"/>
+      <point x="206.655273438" y="562.0" type="curve" smooth="yes"/>
+      <point x="202.094726562" y="538.0"/>
+      <point x="176.96484375" y="514.0"/>
+      <point x="145.525390625" y="506.0" type="curve"/>
+      <point x="144.1953125" y="499.0"/>
+      <point x="149.599609375" y="493.0"/>
+    </contour>
+  </outline>
+</glyph>

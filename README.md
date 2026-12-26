@@ -7,6 +7,8 @@ A classic, scholarly old-style typeface for Latin, Greek, Hebrew and Cyrillic, m
 - **Hebrew:** letters with niqqud and taamim, arranged for real biblical text.
 - **Cyrillic:** with small capitals.
 
+![Eruditio in four scripts and four styles](documentation/specimen.png)
+
 Eruditio is in development: shapes, spacing and line breaks can still change between releases.
 
 ## Install
@@ -15,29 +17,30 @@ Download the fonts from this repository's Releases page. Use the `.ttf` files fo
 
 ## Build
 
-You need FontForge, and Python 3 with fontTools. From the repository's top folder:
+You need Python 3.10 or later, on Linux, macOS or Windows with WSL. From the repository's top folder:
 
 ```bash
-fontforge -lang=py -script family/source/build.py --config family/source/build-config-Regular.json
+make build
 ```
 
-Use `build-config-Italic.json`, `build-config-bold.json` or `build-config-BoldItalic.json` for the other styles. The fonts are written to `family/build/`. See `family/source/README.md` for how the sources are organized.
+This installs the build tools in a `venv` folder the first time, then writes the fonts to `fonts/ttf`, `fonts/otf` and `fonts/webfonts`. Without `make`, or to build one style quickly while drawing, see `sources/build.sh -h`.
 
-Every pull request that changes the sources is built and tested, and gets a PDF specimen (`.github/workflows/font-preview.yml`).
+The masters are the FontForge files in `sources/masters`, and the OpenType rules are in `sources/features`. The build turns them into UFO (`sources/ufo`) and gives those to [gftools](https://github.com/googlefonts/gftools), Google Fonts' build tool. See `sources/README.md` for how the sources are organized.
+
+`make test` checks the fonts with [Fontspector](https://github.com/fonttools/fontspector), as Google Fonts does. Every pull request that changes the sources is built and tested, and gets a PDF specimen (`.github/workflows/font-preview.yml`).
 
 ## Releases and version numbers
 
-Publishing a GitHub release builds all four styles at the release's tag and attaches the `.ttf` and `.otf` files and the license (`.github/workflows/release-font.yml`).
+Publishing a GitHub release builds all four styles at the release's tag and attaches the fonts and the license (`.github/workflows/release-font.yml`).
 
-Tag each release with the font's version number, which has three decimals:
+First set `"version"` in `sources/family.json` and run `python3 sources/make_ufos.py`, so that the sources carry the number too. Then tag the release with the same number, which has three decimals:
 
 | Tag | Meaning |
 |---|---|
 | `v0.030`, `v0.031`, … | in development; mark the release as a pre-release |
-| `v0.031-beta` | a label after a hyphen is shown in the version string, not the number |
 | `v1.000` | first release ready for general use; then `v1.001`, `v1.002`, … |
 
-Raise the number with every release: Word and Windows tell installed versions apart by it. For the details, or to make the files by hand, run `python3 .github/scripts/release_font.py -h`.
+Raise the number with every release: Word and Windows tell installed versions apart by it.
 
 ## Typing pointed Hebrew
 
@@ -66,6 +69,18 @@ Regular and Bold also have a shorter lamed, for lines set close together, and a 
 
 The Italic and Bold Italic have a single-story g. For the two-story g, select the text and turn on stylistic set 2 (in Word: Font > Advanced > Stylistic sets > 2).
 
+## Changelog
+
+**0.030** (not yet released)
+
+- Built with Google Fonts' tools from UFO sources; the repository follows their layout.
+- i, j and their relatives lose the dot under an accent that has no ready-made letter (i̋, ɨ́, ị̀).
+- Latin accents also sit on the dotted circle.
+- Small capitals no longer stop at fi, fl and the like.
+- The stylistic sets have names.
+
+Earlier versions are described on the [Releases](https://github.com/RexBHavgreau/eruditio/releases) page.
+
 ## License and credits
 
-Eruditio is licensed under the [SIL Open Font License 1.1](OFL.txt). It is built on [Crimson](https://github.com/googlefonts/Crimson), and the Hebrew of its italics on [Noto Rashi Hebrew](https://github.com/notofonts/hebrew). The Hebrew of the upright styles follows the types of Guillaume Le Bé and the Venice Rabbinic Bible of 1548. See `meta/sources-and-licenses.md`.
+Eruditio is licensed under the [SIL Open Font License 1.1](OFL.txt). It is built on [Crimson](https://github.com/googlefonts/Crimson), and the Hebrew of its italics on [Noto Rashi Hebrew](https://github.com/notofonts/hebrew). The Hebrew of the upright styles follows the types of Guillaume Le Bé and the Venice Rabbinic Bible of 1548. See `documentation/sources-and-licenses.md`.

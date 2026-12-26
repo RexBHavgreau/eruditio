@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphadasiaoxiaypogegrammeni" format="2">
+  <advance width="477"/>
+  <unicode hex="1F85"/>
+  <outline>
+    <component base="alpha"/>
+    <component base="ypogegrammeni" xOffset="139.0" yOffset="4.0"/>
+    <component base="dasiaoxia" xOffset="26.0" yOffset="5.0"/>
+  </outline>
+</glyph>

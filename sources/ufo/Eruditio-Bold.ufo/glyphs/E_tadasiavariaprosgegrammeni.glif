@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etadasiavariaprosgegrammeni" format="2">
+  <advance width="939"/>
+  <unicode hex="1F9B"/>
+  <outline>
+    <component base="ypogegrammeni" xOffset="497.0" yOffset="4.0"/>
+    <component base="Eta" xOffset="202.0"/>
+    <component base="dasiavaria" xOffset="-83.0" yOffset="-37.0"/>
+  </outline>
+</glyph>
