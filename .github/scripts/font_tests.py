@@ -4,7 +4,8 @@
   font_tests.py FONT.otf
 
 Checks:
-  * the font carries its copyright and OFL notice and allows installable embedding;
+  * the font carries its copyright and OFL notice and allows installable embedding,
+    and OFL.txt gives the same copyright lines, notice and address;
   * precomposed letters (Unicode Lu/Ll/Lt) are never GDEF mark glyphs
     (a mark class makes HarfBuzz zero their advance and collapse the word);
   * combining marks (category Mn) are GDEF marks;
@@ -25,6 +26,7 @@ Checks:
 import itertools
 import sys
 import unicodedata
+from pathlib import Path
 
 import uharfbuzz as hb
 from fontTools.pens.boundsPen import BoundsPen
@@ -40,6 +42,7 @@ BLOCKS = {
                                    if unicodedata.category(chr(c)) in ("Lu", "Ll", "Lt")],
 }
 
+LICENSE = Path(__file__).resolve().parents[2] / "OFL.txt"
 LINE_SPACING = 1.35      # times the type size, the same in every style and program
 
 
@@ -61,6 +64,11 @@ def main(path):
     for i, want in ((0, "Copyright"), (13, "SIL Open Font License"), (14, "OFL")):
         if want not in (tt["name"].getDebugName(i) or ""):
             fails.append(f"name {i} does not hold {want!r}; the OFL asks for its notice in the font")
+    said = [(tt["name"].getDebugName(i) or "") for i in (0, 13, 14)]
+    file = LICENSE.read_text(encoding="utf-8").splitlines()
+    for line in [*said[0].split("; "), said[1].split(". This license")[0] + ".", said[2]]:
+        if line not in file:
+            fails.append(f"OFL.txt lacks a line that is in the font: {line!r}")
     wide = [f"U+{c:04X}" for c, g in cmap.items() if gclass.get(g) == 3 and tt["hmtx"][g][0] > 0
             and not unicodedata.category(chr(c)).startswith("M")]
     if wide:

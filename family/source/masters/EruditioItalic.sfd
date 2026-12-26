@@ -4,7 +4,7 @@ FullName: Eruditio Italic
 FamilyName: Eruditio
 Weight: Regular
 Copyright: Copyright (c) 2026, Beaux Hargrove; Copyright 2010 The Crimson Text Project Authors (https://github.com/googlefonts/Crimson); Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)
-UComments: "This source includes modified material from Crimson Text, licensed under the SIL Open Font License 1.1. The license is retained at donor-fonts/crimson/OFL.txt. The Hebrew letters are modified from Noto Rashi Hebrew, licensed under the SIL Open Font License 1.1. The license is retained at donor-fonts/noto-rashi-hebrew/OFL.txt."
+UComments: "This source includes modified material from Crimson Text, licensed under the SIL Open Font License 1.1. The Hebrew letters are modified from Noto Rashi Hebrew, licensed under the SIL Open Font License 1.1. See OFL.txt."
 FontLog: "Imported italic 400-weight outlines from /home/runner/work/master-font/master-font/donor-fonts/crimson/sources/CrimsonText-Italic.glyphs."
 Version: 001.000
 ItalicAngle: -11

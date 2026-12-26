@@ -86,7 +86,7 @@ SHOULDER_X = 285        # and the roof here (in ף; where both roofs are as thic
 MARKER = 'rashi_hebrew'
 CREDIT = 'Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)'
 NOTE = ('The Hebrew letters are modified from Noto Rashi Hebrew, licensed under the SIL Open Font '
-        'License 1.1. The license is retained at donor-fonts/noto-rashi-hebrew/OFL.txt.')
+        'License 1.1. See OFL.txt.')
 
 
 class SplineSetPen(BasePen):
