@@ -2,6 +2,10 @@
 # A holam moves right where the next letter would touch it: final tsadi's arm rises higher than
 # any other letter's top (not after lamed, whose stem leaves no room), and two shins in a row bring the holam of one next to the shin dot of the other.
 # Zarqa and zinor, the widest accents, move right on a lamed, clear of its stem.
+# A holam also moves right before a tall accent on the next letter (zaqef on lamed, zinor on final nun).
+# A wide vowel under zayin moves right where the next letter has a wide vowel too: zayin's foot, and so
+# its vowel, stands far to the left. In Jerusalem with a final he (two vowels and an accent under the
+# lamed, and a vowel under the mem) the lamed's three marks move right together.
 languagesystem hebr dflt;
 
 @HebItHolam = [uni05B9 uni05BA];
@@ -25,8 +29,30 @@ lookup HebItLamedZarqa {
   pos uni05DC @HebItZarqa' lookup HebItZarqaRight;
 } HebItLamedZarqa;
 
+@HebItTall = [uni0594 uni0595 uni05AE];
+@HebItHolamTall = [uni05B9 uni05BA @HebItTall];
+lookup HebItHolamRightMore { pos @HebItHolam <40 0 0 0>; } HebItHolamRightMore;
+lookup HebItHolamTallClear {
+  lookupflag UseMarkFilteringSet @HebItHolamTall;
+  pos [uni05E9 uni05E8] @HebItHolam' lookup HebItHolamRightMore [uni05DC uni05DF] @HebItTall;
+} HebItHolamTallClear;
+
+@HebItWide = [uni05B1 uni05B2 uni05B3 uni05B5 uni05B6 uni05B7 uni05B8 uni05C7];
+@HebItLow = [@HebItWide uni05B0 uni0591 uni0596 uni059B uni05A3 uni05A4 uni05A5 uni05A6 uni05A7 uni05AA];
+@HebItLowAll = [@HebItLow uni059A uni05AD];       # with yetiv and dehi, which stand to the right of a vowel: it stays
+lookup HebItWideRight { pos @HebItLow <45 0 0 0>; } HebItWideRight;
+lookup HebItLamedRight { pos @HebItLow <75 0 0 0>; } HebItLamedRight;
+lookup HebItWideClear {
+  lookupflag UseMarkFilteringSet @HebItLowAll;
+  pos [uni05D6 uniFB36] @HebItWide' lookup HebItWideRight [uni05D9 uniFB39 uni05D4 uni05D6 uniFB36 uni05E8] @HebItWide;
+  pos uni05DC [uni05B7 uni05B8]' lookup HebItLamedRight @HebItLow' lookup HebItLamedRight uni05B0' lookup HebItLamedRight uni05DE @HebItWide;
+  pos uni05DC [uni05B7 uni05B8]' lookup HebItLamedRight uni05B0' lookup HebItLamedRight uni05DE @HebItWide;
+} HebItWideClear;
+
 feature mkmk {
   script hebr;
   lookup HebItHolamClear;
+  lookup HebItHolamTallClear;
+  lookup HebItWideClear;
   lookup HebItLamedZarqa;
 } mkmk;

@@ -43031,6 +43031,7 @@ StartChar: uni200D
 Encoding: 8205 8205 1718
 Width: 0
 VWidth: 0
+GlyphClass: 4
 Flags: W
 LayerCount: 2
 Fore

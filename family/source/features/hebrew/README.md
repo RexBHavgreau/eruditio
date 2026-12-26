@@ -75,7 +75,7 @@ The Italic has its own copies of these files (`*-italic.fea`), generated from it
 - Qof and lamed are narrow in the Italic, so a second mark goes under the first, as under gimel, vav, zayin, yod and nun. Two vowels on a lamed (Jerusalem) still stand side by side.
 - The accent makes room for the holam on gimel, zayin, yod and nun as well as vav.
 - The Italic's ayin has no tail below the line and no short form: `ayin-clear-italic.fea` only moves a holam on ayin.
-- `holam-clear-italic.fea` is written by hand: a holam before a final tsadi, two shins in a row, and zarqa or zinor on a lamed.
+- `holam-clear-italic.fea` is written by hand: a holam before a final tsadi or before a zaqef or zinor on the next letter, two shins in a row, zarqa or zinor on a lamed, wide vowels under a zayin and the next letter, and the lamed's marks in יְרוּשָׁלַ֛͏ְמָה.
 - `punctuation-italic.fea` is written by hand: room between a letter and a following !, ?, comma or sof pasuq.
 
 To regenerate, after changing an Italic letter, its anchors or a mark (from the repository root, building the Italic between the steps):
