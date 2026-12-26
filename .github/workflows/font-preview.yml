@@ -172,10 +172,19 @@ jobs:
             --corpus qa/hebrew-corpus/taamey_d_problem_words.txt \
             --corpus qa/hebrew-corpus/taamey_d_qa_cases.txt \
             --out qa/hebrew-problem-bold-italic --summary qa/hebrew-problem-bold-italic.json --fail-over 0
+          python3 .github/scripts/collision_check.py "$BOLD_FONT" --script hebrew \
+            --corpus qa/hebrew-corpus/taamey_d_problem_words.txt \
+            --corpus qa/hebrew-corpus/taamey_d_qa_cases.txt \
+            --out qa/hebrew-problem-bold --summary qa/hebrew-problem-bold.json --fail-over 0
           # Every MAM/UXLC word: reported, ranked by frequency, not yet gating.
           python3 .github/scripts/collision_check.py "$FONT" --script hebrew \
             --corpus qa/hebrew-corpus/mam_bible_words.txt \
             --out qa/hebrew-bible --summary qa/hebrew-bible.json
+          for style in bold:"$BOLD_FONT" italic:"$ITALIC_FONT" bold-italic:"$BOLD_ITALIC_FONT"; do
+            python3 .github/scripts/collision_check.py "${style#*:}" --script hebrew \
+              --corpus qa/hebrew-corpus/mam_bible_words.txt \
+              --out "qa/hebrew-bible-${style%%:*}" --summary "qa/hebrew-bible-${style%%:*}.json"
+          done
           # Every word of the Leningrad Codex as tanach.us publishes it (UXLC): the text most
           # students copy. Reported, not yet gating.
           python3 .github/scripts/collision_check.py "$FONT" --script hebrew \

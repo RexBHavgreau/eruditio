@@ -16,7 +16,9 @@ Checks:
   * letters and signs with a width of their own (the accent ´, the letter ḏ) are not GDEF marks
     and do not attach to the letter before them;
   * no character is taller or deeper than the clipping limits for Windows;
-  * every letter has a positive advance when shaped on its own;
+  * every letter of every script has a width, and Latin and Greek letters keep it when shaped;
+  * every Hebrew letter has a place for every vowel and accent (shin and sin dots: shin only),
+    and letters with a point built in are taken apart so that more points can attach;
   * Greek (basic + polytonic) and Latin coverage in the cmap;
   * a shaped Greek sample is as wide as the sum of its letters, +/- kerning;
   * a Hebrew vowel or accent with no letter (alone, after a space or punctuation) is shown on
@@ -53,6 +55,10 @@ LICENSE = Path(__file__).resolve().parents[2] / "OFL.txt"
 LINE_SPACING = 1.35      # times the type size, the same in every style and program
 
 
+def label(c):
+    return unicodedata.name(chr(c), {"Cc": "control character", "Co": "private use"}.get(unicodedata.category(chr(c)), "no name"))
+
+
 def write_coverage(path):
     """every character of the font as ranges, one a line, with the name of the first"""
     runs = []
@@ -62,7 +68,7 @@ def write_coverage(path):
         else:
             runs.append([c, c])
     lines = ["# The characters every style must have; font_tests.py compares each font with this list."]
-    lines += [f"U+{a:04X}" + (f"-{b:04X}" if b > a else "") + f"  {unicodedata.name(chr(a), 'control')}" + (" ..." if b > a else "") for a, b in runs]
+    lines += [f"U+{a:04X}" + (f"-{b:04X}" if b > a else "") + f"  {label(a)}" + (" ..." if b > a else "") for a, b in runs]
     COVERAGE.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"{COVERAGE.name}: {sum(b - a + 1 for a, b in runs)} characters")
 
@@ -130,12 +136,20 @@ def main(path):
     if moved:
         fails.append("letters or signs that jump onto the letter before them (a leftover mark anchor in the SFD): " + " ".join(moved))
 
-    attached = set()
+    split = set()
+    for lookup in tt["GSUB"].table.LookupList.Lookup:
+        for sub in lookup.SubTable:
+            sub = getattr(sub, "ExtSubTable", sub)
+            if sub.LookupType == 2:
+                split.update(sub.mapping)
+    attached = {}                    # each mark: the letters with a place for it
     for lookup in tt["GPOS"].table.LookupList.Lookup:
         for sub in lookup.SubTable:
             sub = getattr(sub, "ExtSubTable", sub)
             if sub.LookupType == 4:
-                attached.update(sub.MarkCoverage.glyphs)
+                for mark, rec in zip(sub.MarkCoverage.glyphs, sub.MarkArray.MarkRecord):
+                    attached.setdefault(mark, set()).update(
+                        g for g, b in zip(sub.BaseCoverage.glyphs, sub.BaseArray.BaseRecord) if b.BaseAnchor[rec.Class])
     for cp, name in sorted(cmap.items()):
         cat = unicodedata.category(chr(cp))
         if cat in ("Lu", "Ll", "Lt") and gclass.get(name) == 3:
@@ -146,6 +160,15 @@ def main(path):
             fails.append(f"U+{cp:04X} {name}: combining mark has a width")
         if cat == "Mn" and name not in attached and cp not in LOOSE:
             fails.append(f"U+{cp:04X} {name}: combining mark attaches to no letter")
+        if cat in ("Lu", "Ll", "Lt", "Lo") and tt["hmtx"][name][0] <= 0:
+            fails.append(f"U+{cp:04X} {name}: letter has no width")
+        if cat == "Mn" and 0x590 < cp < 0x5C8:
+            homes = [0x5E9] if cp in (0x5C1, 0x5C2) else [*range(0x5D0, 0x5EB), *range(0x5F0, 0x5F3)]
+            lost = [chr(c) for c in homes if c in cmap and cmap[c] not in attached.get(name, ())]
+            if lost:
+                fails.append(f"U+{cp:04X} {name}: has no place on {' '.join(lost)}")
+        if 0xFB1D <= cp < 0xFB4F and unicodedata.decomposition(chr(cp)) and name not in split:
+            fails.append(f"U+{cp:04X} {name}: is not taken apart into letter and point")
         if cat == "Cn":
             fails.append(f"U+{cp:04X} {name}: not a character in Unicode")
     listed = {c for a, b in re.findall(r"^U\+(\w+)(?:-(\w+))?", COVERAGE.read_text(encoding="utf-8"), re.M)
@@ -181,7 +204,7 @@ def main(path):
         for text, want in (("\u05B8", 1), ("\u05B8\u0591", 1), ("\u05D1 \u05B8 \u05D1", 1),
                            ("\u05D1\u05C3\u05B4", 1), ("\u25CC\u05B8", 1),
                            ("\u05D1\u05B8\u0591\u05D3", 0), ("\u05E9\u05C1\u05B8", 0),
-                           ("\u05D1\u05B8\u034F\u05B7", 0), ("[\u05AF]", 0)):
+                           ("\u05D1\u05B8\u034F\u05B7", 0), ("[\u05AF]", 0), ("\u05D0\u05AF\u0592\u05D1", 0)):
             got = names(text).count(dc)
             if got != want:
                 fails.append(f"dotted circle: {text!r} shows {got}, expected {want}")

@@ -45,6 +45,8 @@ Lookup: 260 0 0 "HebrewMark" { "HebrewMark-1"  } ['mark' ('hebr' <'dflt' > ) ]
 Lookup: 262 256 0 "HebrewMkmkBelow" { "HebrewMkmkBelow-1"  } []
 Lookup: 262 512 0 "HebrewMkmkAbove" { "HebrewMkmkAbove-1"  } ['mkmk' ('hebr' <'dflt' > ) ]
 Lookup: 260 0 0 "CrimsonTextMark" { "CrimsonTextMark-1"  } ['mark' ('DFLT' <'dflt' > 'cyrl' <'dflt' > 'grek' <'dflt' > 'latn' <'dflt' > ) ]
+Lookup: 262 0 0 "MarkStackAbove" { "MarkStackAbove-1"  } ['mkmk' ('grek' <'dflt' > 'latn' <'dflt' > 'DFLT' <'dflt' > 'cyrl' <'dflt' > ) ]
+Lookup: 262 0 0 "MarkStackBelow" { "MarkStackBelow-1"  } ['mkmk' ('grek' <'dflt' > 'latn' <'dflt' > 'DFLT' <'dflt' > 'cyrl' <'dflt' > ) ]
 MarkAttachClasses: 3
 "HebrewBelow" 167 uni05B0 uni05B1 uni05B2 uni05B3 uni05B4 uni05B5 uni05B6 uni05B7 uni05B8 uni05BB uni05C7 uni05C5 uni0591 uni0596 uni059B uni05A3 uni05A4 uni05A5 uni05A7 uni05BD uni059A
 "HebrewAbove" 127 uni0594 uni0595 uni0597 uni0599 uni059C uni059E uni05A1 uni05A8 uni05A9 uni05AF uni05BF uni05C4 uni0592 uni0598 uni05A0 uni05AE
@@ -59,7 +61,7 @@ FitToEm: 0
 WinInfo: 874 19 9
 BeginPrivate: 0
 EndPrivate
-AnchorClass2: "bottom_mk"""  "top_mk"""  "hb_above_mk" "HebrewMkmkAbove-1" "hb_below_mk" "HebrewMkmkBelow-1" "hb_sindot" "HebrewMark-1" "hb_shindot" "HebrewMark-1" "hb_holam" "HebrewMark-1" "hb_dagesh" "HebrewMark-1" "hb_above" "HebrewMark-1" "hb_below" "HebrewMark-1" "top_3" "CrimsonTextMark-1" "caret_2" "CrimsonTextMark-1" "bottom_3" "CrimsonTextMark-1" "top_2" "CrimsonTextMark-1" "top_1" "CrimsonTextMark-1" "caret_1" "CrimsonTextMark-1" "bottom_2" "CrimsonTextMark-1" "bottom_1" "CrimsonTextMark-1" "topright" "CrimsonTextMark-1" "topleft" "CrimsonTextMark-1" "center" "CrimsonTextMark-1" "top_viet" "CrimsonTextMark-1" "top" "CrimsonTextMark-1" "ogonek" "CrimsonTextMark-1" "bottom" "CrimsonTextMark-1"
+AnchorClass2: "bottom_mk" "MarkStackBelow-1" "top_mk" "MarkStackAbove-1" "hb_above_mk" "HebrewMkmkAbove-1" "hb_below_mk" "HebrewMkmkBelow-1" "hb_sindot" "HebrewMark-1" "hb_shindot" "HebrewMark-1" "hb_holam" "HebrewMark-1" "hb_dagesh" "HebrewMark-1" "hb_above" "HebrewMark-1" "hb_below" "HebrewMark-1" "top_3" "CrimsonTextMark-1" "caret_2" "CrimsonTextMark-1" "bottom_3" "CrimsonTextMark-1" "top_2" "CrimsonTextMark-1" "top_1" "CrimsonTextMark-1" "caret_1" "CrimsonTextMark-1" "bottom_2" "CrimsonTextMark-1" "bottom_1" "CrimsonTextMark-1" "topright" "CrimsonTextMark-1" "topleft" "CrimsonTextMark-1" "center" "CrimsonTextMark-1" "top_viet" "CrimsonTextMark-1" "top" "CrimsonTextMark-1" "ogonek" "CrimsonTextMark-1" "bottom" "CrimsonTextMark-1"
 BeginChars: 1114521 2323
 
 StartChar: .notdef
@@ -8751,6 +8753,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "top" 94 430 mark 0
 AnchorPoint: "top" 172 652 basechar 0
+AnchorPoint: "top_mk" 94 430 mark 0
+AnchorPoint: "top_mk" 174 637 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -9879,6 +9883,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "top" 153 430 mark 0
 AnchorPoint: "top" 191 623 basechar 0
+AnchorPoint: "top_mk" 153 430 mark 0
+AnchorPoint: "top_mk" 189 617 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -10531,6 +10537,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "top" 144 430 mark 0
 AnchorPoint: "top" 185 641 basechar 0
+AnchorPoint: "top_mk" 144 430 mark 0
+AnchorPoint: "top_mk" 185 633 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -10759,6 +10767,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "bottom" 12 0 mark 0
 AnchorPoint: "bottom" 2 -152 basechar 0
+AnchorPoint: "bottom_mk" 12 0 mark 0
+AnchorPoint: "bottom_mk" -4 -174 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -10861,6 +10871,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "top" 159 430 mark 0
 AnchorPoint: "top" 271 601 basechar 0
+AnchorPoint: "top_mk" 159 430 mark 0
+AnchorPoint: "top_mk" 197 627 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -11306,6 +11318,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "bottom" 27 0 mark 0
 AnchorPoint: "bottom" -8 -233 basechar 0
+AnchorPoint: "bottom_mk" 27 0 mark 0
+AnchorPoint: "bottom_mk" -6 -233 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -11961,6 +11975,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "top" 178 430 mark 0
 AnchorPoint: "top" 204 563 basechar 0
+AnchorPoint: "top_mk" 178 430 mark 0
+AnchorPoint: "top_mk" 215 607 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -12267,6 +12283,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 129 595 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 144 646 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -12326,6 +12344,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "bottom" 132 0 mark 0
 AnchorPoint: "bottom" 107 -132 basechar 0
+AnchorPoint: "bottom_mk" 132 0 mark 0
+AnchorPoint: "bottom_mk" 107 -167 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -15379,6 +15399,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "top" 234 430 mark 0
 AnchorPoint: "top" 190 639 basechar 0
+AnchorPoint: "top_mk" 234 430 mark 0
+AnchorPoint: "top_mk" 189 626 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -15983,6 +16005,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "top" 110 430 mark 0
 AnchorPoint: "top" 164 655 basechar 0
+AnchorPoint: "top_mk" 110 430 mark 0
+AnchorPoint: "top_mk" 167 655 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -16168,6 +16192,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "top" 136 430 mark 0
 AnchorPoint: "top" 236 641 basechar 0
+AnchorPoint: "top_mk" 136 430 mark 0
+AnchorPoint: "top_mk" 238 641 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -17806,6 +17832,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "top" 157 430 mark 0
 AnchorPoint: "top" 179 542 basechar 0
+AnchorPoint: "top_mk" 157 430 mark 0
+AnchorPoint: "top_mk" 179 580 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -19944,6 +19972,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "top" 392 659 mark 0
 AnchorPoint: "top" 422 802 basechar 0
+AnchorPoint: "top_mk" 392 659 mark 0
+AnchorPoint: "top_mk" 421 802 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -21275,6 +21305,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "top" 141 430 mark 0
 AnchorPoint: "top" 187 671 basechar 0
+AnchorPoint: "top_mk" 141 430 mark 0
+AnchorPoint: "top_mk" 187 679 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -22635,6 +22667,8 @@ VWidth: 0
 GlyphClass: 4
 AnchorPoint: "top" 160 430 mark 0
 AnchorPoint: "top" 223 579 basechar 0
+AnchorPoint: "top_mk" 160 430 mark 0
+AnchorPoint: "top_mk" 223 608 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -28274,6 +28308,7 @@ Width: 270
 VWidth: 0
 Flags: W
 AnchorPoint: "top" 190 570 basechar 0
+AnchorPoint: "bottom" 83 -3 basechar 0
 LayerCount: 2
 Fore
 Refer: 401 775 N 1 0 0 1 61.0218 -25 2
@@ -34941,6 +34976,8 @@ GlyphClass: 4
 Flags: W
 AnchorPoint: "bottom" 237 27 mark 0
 AnchorPoint: "bottom" 202 -142 basechar 0
+AnchorPoint: "bottom_mk" 237 27 mark 0
+AnchorPoint: "bottom_mk" 202 -142 basemark 0
 LayerCount: 2
 Fore
 Refer: 706 771 N 1 0 0 1 0 -646 2
@@ -35625,6 +35662,8 @@ GlyphClass: 4
 Flags: W
 AnchorPoint: "bottom" 212 4 mark 0
 AnchorPoint: "bottom" 171 -192 basechar 0
+AnchorPoint: "bottom_mk" 212 4 mark 0
+AnchorPoint: "bottom_mk" 171 -192 basemark 0
 LayerCount: 2
 Fore
 Refer: 364 770 N 1 0 0 1 0 -688 2
@@ -35637,6 +35676,8 @@ GlyphClass: 4
 Flags: W
 AnchorPoint: "bottom" 193 49 mark 0
 AnchorPoint: "bottom" 170 -62 basechar 0
+AnchorPoint: "bottom_mk" 193 49 mark 0
+AnchorPoint: "bottom_mk" 170 -62 basemark 0
 LayerCount: 2
 Fore
 Refer: 550 772 N 1 0 0 1 0 -596 2
@@ -35649,6 +35690,8 @@ GlyphClass: 4
 Flags: W
 AnchorPoint: "bottom" 203 4 mark 0
 AnchorPoint: "bottom" 164 -181 basechar 0
+AnchorPoint: "bottom_mk" 203 4 mark 0
+AnchorPoint: "bottom_mk" 166 -181 basemark 0
 LayerCount: 2
 Fore
 Refer: 333 774 N 1 0 0 1 0 -678 2
@@ -35661,6 +35704,8 @@ GlyphClass: 4
 Flags: W
 AnchorPoint: "bottom" 226 0 mark 0
 AnchorPoint: "bottom" 195 -146 basechar 0
+AnchorPoint: "bottom_mk" 226 0 mark 0
+AnchorPoint: "bottom_mk" 196 -146 basemark 0
 LayerCount: 2
 Fore
 Refer: 393 776 N 1 0 0 1 0 -653 2
@@ -35673,6 +35718,8 @@ GlyphClass: 4
 Flags: W
 AnchorPoint: "bottom" 200 0 mark 0
 AnchorPoint: "bottom" 151 -229 basechar 0
+AnchorPoint: "bottom_mk" 200 0 mark 0
+AnchorPoint: "bottom_mk" 153 -229 basemark 0
 LayerCount: 2
 Fore
 Refer: 664 778 N 1 0 0 1 0 -733 2
@@ -39522,6 +39569,8 @@ AnchorPoint: "top" 178 430 mark 0
 AnchorPoint: "top" 225 680 basechar 0
 AnchorPoint: "top_mk" 178 430 mark 0
 AnchorPoint: "top_mk" 225 680 basemark 0
+AnchorPoint: "top_mk" 178 430 mark 0
+AnchorPoint: "top_mk" 225 680 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -39546,6 +39595,8 @@ AnchorPoint: "bottom" 120 0 mark 0
 AnchorPoint: "bottom" 75 -238 basechar 0
 AnchorPoint: "bottom_mk" 120 0 mark 0
 AnchorPoint: "bottom_mk" 75 -238 basemark 0
+AnchorPoint: "bottom_mk" 120 0 mark 0
+AnchorPoint: "bottom_mk" 74 -238 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -42098,6 +42149,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 234 430 mark 0
 AnchorPoint: "top" 190 639 basechar 0
+AnchorPoint: "top_mk" 234 430 mark 0
+AnchorPoint: "top_mk" 188 625 basemark 0
 LayerCount: 2
 Fore
 Refer: 500 779 N -1 0 0.38876 1 177.13806 -16 2
@@ -42111,6 +42164,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 153 430 mark 0
 AnchorPoint: "top" 191 623 basechar 0
+AnchorPoint: "top_mk" 153 430 mark 0
+AnchorPoint: "top_mk" 189 617 basemark 0
 LayerCount: 2
 Fore
 Refer: 333 774 N -1 0 0 -1 355.31145 1114 2
@@ -42150,6 +42205,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 153 430 mark 0
 AnchorPoint: "top" 217 755 basechar 0
+AnchorPoint: "top_mk" 153 430 mark 0
+AnchorPoint: "top_mk" 212 735 basemark 0
 LayerCount: 2
 Fore
 Refer: 333 774 N 1 0 0 1 0 0 2
@@ -42164,6 +42221,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 145 398 mark 0
 AnchorPoint: "top" 186 638 basechar 0
+AnchorPoint: "top_mk" 145 398 mark 0
+AnchorPoint: "top_mk" 187 638 basemark 0
 LayerCount: 2
 Fore
 Refer: 377 786 N -1 0 0 -1 336.53062 1096 2
@@ -42177,6 +42236,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 145 398 mark 0
 AnchorPoint: "top" 186 638 basechar 0
+AnchorPoint: "top_mk" 145 398 mark 0
+AnchorPoint: "top_mk" 187 638 basemark 0
 LayerCount: 2
 Fore
 Refer: 1727 787 N 1 0 0 1 0 0 2
@@ -42190,6 +42251,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 160 430 mark 0
 AnchorPoint: "top" 223 579 basechar 0
+AnchorPoint: "top_mk" 160 430 mark 0
+AnchorPoint: "top_mk" 221 597 basemark 0
 LayerCount: 2
 Fore
 Refer: 1504 8128 N 1 0 0 1 20.97901 -26 2
@@ -42203,6 +42266,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 129 595 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 283 586 basemark 0
 LayerCount: 2
 Fore
 Refer: 401 775 N 1 0 0 1 138.33718 -60 2
@@ -42216,6 +42281,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "bottom" 132 0 mark 0
 AnchorPoint: "bottom" 107 -132 basechar 0
+AnchorPoint: "bottom_mk" 132 0 mark 0
+AnchorPoint: "bottom_mk" 97 -211 basemark 0
 LayerCount: 2
 Fore
 Refer: 476 768 N 1 0 0 1 -64.17924 -693 2
@@ -42229,6 +42296,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "bottom" 132 0 mark 0
 AnchorPoint: "bottom" 107 -132 basechar 0
+AnchorPoint: "bottom_mk" 132 0 mark 0
+AnchorPoint: "bottom_mk" 100 -210 basemark 0
 LayerCount: 2
 Fore
 Refer: 297 769 N 1 0 0 1 -45.90792 -704 2
@@ -42242,6 +42311,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "bottom" 132 0 mark 0
 AnchorPoint: "bottom" 107 -132 basechar 0
+AnchorPoint: "bottom_mk" 132 0 mark 0
+AnchorPoint: "bottom_mk" 97 -215 basemark 0
 LayerCount: 2
 Fore
 Refer: 352 780 N 1 0 0 1 -58.25134 -700 2
@@ -42255,6 +42326,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "bottom" 132 0 mark 0
 AnchorPoint: "bottom" 107 -132 basechar 0
+AnchorPoint: "bottom_mk" 132 0 mark 0
+AnchorPoint: "bottom_mk" 103 -187 basemark 0
 LayerCount: 2
 Fore
 Refer: 333 774 N -1 0 0 -1 292.21332 430 2
@@ -42268,6 +42341,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "bottom" 132 0 mark 0
 AnchorPoint: "bottom" 107 -132 basechar 0
+AnchorPoint: "bottom_mk" 132 0 mark 0
+AnchorPoint: "bottom_mk" 117 -113 basemark 0
 LayerCount: 2
 Fore
 Refer: 550 772 N 1 0 0 1 -52.98178 -647 2
@@ -42281,6 +42356,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "bottom" 132 0 mark 0
 AnchorPoint: "bottom" 107 -132 basechar 0
+AnchorPoint: "bottom_mk" 132 0 mark 0
+AnchorPoint: "bottom_mk" 97 -217 basemark 0
 LayerCount: 2
 Fore
 Refer: 324 124 N 1 0 -0.16184 0.16741 60.83675 -196.40848 2
@@ -42294,6 +42371,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "bottom" 132 0 mark 0
 AnchorPoint: "bottom" 107 -132 basechar 0
+AnchorPoint: "bottom_mk" 132 0 mark 0
+AnchorPoint: "bottom_mk" 97 -217 basemark 0
 LayerCount: 2
 Fore
 Refer: 324 124 N 1 0 -0.16184 0.16741 20.83675 -196.40848 2
@@ -42308,6 +42387,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "bottom" 132 0 mark 0
 AnchorPoint: "bottom" 107 -132 basechar 0
+AnchorPoint: "bottom_mk" 132 0 mark 0
+AnchorPoint: "bottom_mk" 103 -190 basemark 0
 LayerCount: 2
 Fore
 Refer: 664 778 N 0.7 0 0 0.7 -69.06978 -542.3 2
@@ -42322,6 +42403,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "bottom" 156 78 mark 0
 AnchorPoint: "bottom" 130 -43 basechar 0
+AnchorPoint: "bottom_mk" 156 78 mark 0
+AnchorPoint: "bottom_mk" 131 -43 basemark 0
 LayerCount: 2
 Fore
 Refer: 744 95 N 1 0 0 1 -94.46487 0 2
@@ -42335,6 +42418,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "bottom" 157 78 mark 0
 AnchorPoint: "bottom" 111 -138 basechar 0
+AnchorPoint: "bottom_mk" 157 78 mark 0
+AnchorPoint: "bottom_mk" 112 -138 basemark 0
 LayerCount: 2
 Fore
 Refer: 744 95 N 1 0 0 1 -94.46487 0 2
@@ -42349,6 +42434,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 144 670 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 145 650 basemark 0
 LayerCount: 2
 Fore
 Refer: 324 124 N 1 0 -0.16184 0.16741 79.61427 520.59152 2
@@ -42362,6 +42449,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 144 670 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 145 650 basemark 0
 LayerCount: 2
 Fore
 Refer: 324 124 N 1 0 -0.16184 0.16741 39.61427 520.59152 2
@@ -42376,6 +42465,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 391 659 mark 0
 AnchorPoint: "top" 442 902 basechar 0
+AnchorPoint: "top_mk" 391 659 mark 0
+AnchorPoint: "top_mk" 441 902 basemark 0
 LayerCount: 2
 Fore
 Refer: 624 773 N 1 0 0 1 0 0 2
@@ -42450,6 +42541,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 165 780 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 159 760 basemark 0
 LayerCount: 2
 Fore
 Refer: 1420 7491 N 1 0 0 1 -27.15332 127.67188 2
@@ -42463,6 +42556,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 165 780 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 161 760 basemark 0
 LayerCount: 2
 Fore
 Refer: 1423 7497 N 1 0 0 1 10.55953 127.67188 2
@@ -42476,6 +42571,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 190 909 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 191 889 basemark 0
 LayerCount: 2
 Fore
 Refer: 1439 8305 N 1 0 0 1 31.36209 127.67188 2
@@ -42489,6 +42586,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 165 779 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 166 759 basemark 0
 LayerCount: 2
 Fore
 Refer: 1428 7506 N 1 0 0 1 -6.99406 127.05957 2
@@ -42502,6 +42601,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 165 780 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 166 760 basemark 0
 LayerCount: 2
 Fore
 Refer: 1431 7512 N 1 0 0 1 -30.75657 127.67188 2
@@ -42515,6 +42616,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 165 780 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 161 760 basemark 0
 LayerCount: 2
 Fore
 Refer: 1436 7580 N 1 0 0 1 9.91765 127.67188 2
@@ -42528,6 +42631,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 195 933 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 189 913 basemark 0
 LayerCount: 2
 Fore
 Refer: 1422 7496 N 1 0 0 1 -27.22758 127.67188 2
@@ -42541,6 +42646,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 195 933 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 196 913 basemark 0
 LayerCount: 2
 Fore
 Refer: 1411 688 N 1 0 0 1 -24.77051 127.67188 2
@@ -42554,6 +42661,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 165 780 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 166 760 basemark 0
 LayerCount: 2
 Fore
 Refer: 1426 7504 N 1 0 0 1 -108.17405 127.67188 2
@@ -42567,6 +42676,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 165 778 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 168 758 basemark 0
 LayerCount: 2
 Fore
 Refer: 1413 691 N 1 0 0 1 7.36417 125.83594 2
@@ -42580,6 +42691,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 179 851 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 180 831 basemark 0
 LayerCount: 2
 Fore
 Refer: 1430 7511 N 1 0 0 1 31.57565 127.67188 2
@@ -42593,6 +42706,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 164 776 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 167 756 basemark 0
 LayerCount: 2
 Fore
 Refer: 1432 7515 N 1 0 0 1 -2.68237 124 2
@@ -42606,6 +42721,8 @@ Flags: W
 GlyphClass: 4
 AnchorPoint: "top" 98 430 mark 0
 AnchorPoint: "top" 165 780 basechar 0
+AnchorPoint: "top_mk" 98 430 mark 0
+AnchorPoint: "top_mk" 166 760 basemark 0
 LayerCount: 2
 Fore
 Refer: 1418 739 N 1 0 0 1 -31.17256 127.67188 2
@@ -44900,6 +45017,10 @@ Encoding: 1520 1520 1900
 Width: 512
 VWidth: 0
 Flags: W
+AnchorPoint: "hb_below" 220 -17 basechar 0
+AnchorPoint: "hb_above" 298 584 basechar 0
+AnchorPoint: "hb_holam" 162 653 basechar 0
+AnchorPoint: "hb_dagesh" 100 270 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -44929,6 +45050,10 @@ Encoding: 1521 1521 1901
 Width: 501
 VWidth: 0
 Flags: W
+AnchorPoint: "hb_below" 217 -17 basechar 0
+AnchorPoint: "hb_above" 286 584 basechar 0
+AnchorPoint: "hb_holam" 66 653 basechar 0
+AnchorPoint: "hb_dagesh" 106 335 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -44959,6 +45084,10 @@ Encoding: 1522 1522 1902
 Width: 490
 VWidth: 0
 Flags: W
+AnchorPoint: "hb_below" 245 -17 basechar 0
+AnchorPoint: "hb_above" 277 584 basechar 0
+AnchorPoint: "hb_holam" 66 653 basechar 0
+AnchorPoint: "hb_dagesh" 106 335 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -50607,6 +50736,8 @@ VWidth: 0
 GlyphClass: 4
 Flags: W
 AnchorPoint: "bottom" 130 0 mark 0
+AnchorPoint: "bottom_mk" 130 0 mark 0
+AnchorPoint: "bottom_mk" 81 -238 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -50647,6 +50778,8 @@ VWidth: 0
 GlyphClass: 4
 Flags: W
 AnchorPoint: "top" 114 430 mark 0
+AnchorPoint: "top_mk" 114 430 mark 0
+AnchorPoint: "top_mk" 155 634 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -50685,6 +50818,8 @@ VWidth: 0
 GlyphClass: 4
 Flags: W
 AnchorPoint: "top" 66 430 mark 0
+AnchorPoint: "top_mk" 66 430 mark 0
+AnchorPoint: "top_mk" 126 723 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -50712,6 +50847,8 @@ GlyphClass: 4
 Flags: W
 AnchorPoint: "bottom" -242 -10 mark 0
 AnchorPoint: "bottom" -285 -211 basechar 0
+AnchorPoint: "bottom_mk" -242 -10 mark 0
+AnchorPoint: "bottom_mk" -284 -211 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -50741,6 +50878,8 @@ VWidth: 0
 GlyphClass: 4
 Flags: W
 AnchorPoint: "top" 161 430 mark 0
+AnchorPoint: "top_mk" 161 430 mark 0
+AnchorPoint: "top_mk" 215 692 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -50780,6 +50919,8 @@ VWidth: 0
 GlyphClass: 4
 Flags: W
 AnchorPoint: "bottom" 82 0 mark 0
+AnchorPoint: "bottom_mk" 82 0 mark 0
+AnchorPoint: "bottom_mk" 43 -189 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -54469,6 +54610,8 @@ GlyphClass: 4
 Flags: HW
 AnchorPoint: "bottom" 0 0 mark 0
 AnchorPoint: "bottom" -40 -186 basechar 0
+AnchorPoint: "bottom_mk" 0 0 mark 0
+AnchorPoint: "bottom_mk" 0 -186 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -54490,6 +54633,8 @@ GlyphClass: 4
 Flags: HW
 AnchorPoint: "bottom" 0 0 mark 0
 AnchorPoint: "bottom" -40 -186 basechar 0
+AnchorPoint: "bottom_mk" 0 0 mark 0
+AnchorPoint: "bottom_mk" -76 -186 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -54511,6 +54656,8 @@ GlyphClass: 4
 Flags: HW
 AnchorPoint: "bottom" 0 0 mark 0
 AnchorPoint: "bottom" -43 -204 basechar 0
+AnchorPoint: "bottom_mk" 0 0 mark 0
+AnchorPoint: "bottom_mk" -43 -204 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -54535,6 +54682,8 @@ GlyphClass: 4
 Flags: HW
 AnchorPoint: "bottom" 0 0 mark 0
 AnchorPoint: "bottom" -43 -204 basechar 0
+AnchorPoint: "bottom_mk" 0 0 mark 0
+AnchorPoint: "bottom_mk" -41 -204 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -54559,6 +54708,8 @@ GlyphClass: 4
 Flags: HW
 AnchorPoint: "bottom" 0 0 mark 0
 AnchorPoint: "bottom" -45 -212 basechar 0
+AnchorPoint: "bottom_mk" 0 0 mark 0
+AnchorPoint: "bottom_mk" -43 -212 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -54583,6 +54734,8 @@ GlyphClass: 4
 Flags: HW
 AnchorPoint: "bottom" 0 0 mark 0
 AnchorPoint: "bottom" -45 -212 basechar 0
+AnchorPoint: "bottom_mk" 0 0 mark 0
+AnchorPoint: "bottom_mk" -44 -212 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -54607,6 +54760,8 @@ GlyphClass: 4
 Flags: HW
 AnchorPoint: "bottom" 0 0 mark 0
 AnchorPoint: "bottom" -35 -164 basechar 0
+AnchorPoint: "bottom_mk" 0 0 mark 0
+AnchorPoint: "bottom_mk" -34 -164 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -54630,6 +54785,8 @@ GlyphClass: 4
 Flags: HW
 AnchorPoint: "bottom" 0 0 mark 0
 AnchorPoint: "bottom" -35 -164 basechar 0
+AnchorPoint: "bottom_mk" 0 0 mark 0
+AnchorPoint: "bottom_mk" -34 -164 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -54653,6 +54810,8 @@ GlyphClass: 4
 Flags: HW
 AnchorPoint: "bottom" 0 0 mark 0
 AnchorPoint: "bottom" -43 -200 basechar 0
+AnchorPoint: "bottom_mk" 0 0 mark 0
+AnchorPoint: "bottom_mk" -41 -200 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -54677,6 +54836,8 @@ GlyphClass: 4
 Flags: HW
 AnchorPoint: "bottom" 0 0 mark 0
 AnchorPoint: "bottom" -30 -140 basechar 0
+AnchorPoint: "bottom_mk" 0 0 mark 0
+AnchorPoint: "bottom_mk" -29 -140 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -54751,6 +54912,8 @@ GlyphClass: 4
 Flags: HW
 AnchorPoint: "top" 91 430 mark 0
 AnchorPoint: "top" 126 594 basechar 0
+AnchorPoint: "top_mk" 91 430 mark 0
+AnchorPoint: "top_mk" 143 654 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -54772,6 +54935,8 @@ GlyphClass: 4
 Flags: HW
 AnchorPoint: "top" 91 430 mark 0
 AnchorPoint: "top" 126 594 basechar 0
+AnchorPoint: "top_mk" 91 430 mark 0
+AnchorPoint: "top_mk" 133 654 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -54793,6 +54958,8 @@ GlyphClass: 4
 Flags: HW
 AnchorPoint: "top" 91 430 mark 0
 AnchorPoint: "top" 125 590 basechar 0
+AnchorPoint: "top_mk" 91 430 mark 0
+AnchorPoint: "top_mk" 112 650 basemark 0
 LayerCount: 2
 Fore
 SplineSet
