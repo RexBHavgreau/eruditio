@@ -53041,6 +53041,7 @@ EndChar
 StartChar: uni200D
 Encoding: 8205 8205 1468
 Width: 0
+GlyphClass: 4
 Flags: HW
 LayerCount: 2
 EndChar

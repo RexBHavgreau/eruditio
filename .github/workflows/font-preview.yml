@@ -176,20 +176,19 @@ jobs:
             --corpus qa/hebrew-corpus/taamey_d_problem_words.txt \
             --corpus qa/hebrew-corpus/taamey_d_qa_cases.txt \
             --out qa/hebrew-problem-bold --summary qa/hebrew-problem-bold.json --fail-over 0
-          # Every MAM/UXLC word: reported, ranked by frequency, not yet gating.
-          python3 .github/scripts/collision_check.py "$FONT" --script hebrew \
-            --corpus qa/hebrew-corpus/mam_bible_words.txt \
-            --out qa/hebrew-bible --summary qa/hebrew-bible.json
-          for style in bold:"$BOLD_FONT" italic:"$ITALIC_FONT" bold-italic:"$BOLD_ITALIC_FONT"; do
-            python3 .github/scripts/collision_check.py "${style#*:}" --script hebrew \
-              --corpus qa/hebrew-corpus/mam_bible_words.txt \
-              --out "qa/hebrew-bible-${style%%:*}" --summary "qa/hebrew-bible-${style%%:*}.json"
+          # Every distinct word of the two Bible texts (MAM, and the Leningrad Codex as tanach.us
+          # publishes it, UXLC: the text most students copy), in every style. No word may overlap;
+          # near-touches are reported. The lists hold each word once, so counts are not frequencies.
+          fail=0
+          for style in :"$FONT" -bold:"$BOLD_FONT" -italic:"$ITALIC_FONT" -bold-italic:"$BOLD_ITALIC_FONT"; do
+            for text in bible:mam_bible_words uxlc:uxlc_words; do
+              out="qa/hebrew-${text%%:*}${style%%:*}"
+              python3 .github/scripts/collision_check.py "${style#*:}" --script hebrew \
+                --corpus "qa/hebrew-corpus/${text#*:}.txt" \
+                --out "$out" --summary "$out.json" --fail-over 0 || fail=1
+            done
           done
-          # Every word of the Leningrad Codex as tanach.us publishes it (UXLC): the text most
-          # students copy. Reported, not yet gating.
-          python3 .github/scripts/collision_check.py "$FONT" --script hebrew \
-            --corpus qa/hebrew-corpus/uxlc_words.txt \
-            --out qa/hebrew-uxlc --summary qa/hebrew-uxlc.json
+          exit "$fail"
 
       - name: Render the specimen
         if: always()
