@@ -8,6 +8,10 @@ Checks:
   * precomposed letters (Unicode Lu/Ll/Lt) are never GDEF mark glyphs
     (a mark class makes HarfBuzz zero their advance and collapse the word);
   * combining marks (category Mn) are GDEF marks;
+  * single line spacing is 1.35 and the same in the hhea and OS/2 typo values;
+  * letters and signs with a width of their own (the accent ´, the letter ḏ) are not GDEF marks
+    and do not attach to the letter before them;
+  * no character is taller or deeper than the clipping limits for Windows;
   * every letter has a positive advance when shaped on its own;
   * Greek (basic + polytonic) and Latin coverage in the cmap;
   * a shaped Greek sample is as wide as the sum of its letters, +/- kerning;
@@ -23,6 +27,7 @@ import sys
 import unicodedata
 
 import uharfbuzz as hb
+from fontTools.pens.boundsPen import BoundsPen
 from fontTools.ttLib import TTFont
 
 BLOCKS = {
@@ -34,6 +39,8 @@ BLOCKS = {
     "Greek Extended (polytonic)": [c for c in range(0x1F00, 0x2000)
                                    if unicodedata.category(chr(c)) in ("Lu", "Ll", "Lt")],
 }
+
+LINE_SPACING = 1.35      # times the type size, the same in every style and program
 
 
 def main(path):
@@ -54,6 +61,26 @@ def main(path):
     for i, want in ((0, "Copyright"), (13, "SIL Open Font License"), (14, "OFL")):
         if want not in (tt["name"].getDebugName(i) or ""):
             fails.append(f"name {i} does not hold {want!r}; the OFL asks for its notice in the font")
+    wide = [f"U+{c:04X}" for c, g in cmap.items() if gclass.get(g) == 3 and tt["hmtx"][g][0] > 0
+            and not unicodedata.category(chr(c)).startswith("M")]
+    if wide:
+        fails.append("spacing characters classed as marks, so they are drawn with no width: " + " ".join(wide))
+    glyphs = tt.getGlyphSet()
+    hhea = (tt["hhea"].ascent, tt["hhea"].descent, tt["hhea"].lineGap)
+    typo = (os2.sTypoAscender, os2.sTypoDescender, os2.sTypoLineGap)
+    if hhea != typo or not os2.fsSelection & 1 << 7:
+        fails.append(f"line spacing differs between programs: hhea {hhea}, OS/2 typo {typo}, USE_TYPO_METRICS {bool(os2.fsSelection & 1 << 7)}")
+    spacing = (typo[0] - typo[1] + typo[2]) / tt["head"].unitsPerEm
+    if abs(spacing - LINE_SPACING) > .002:
+        fails.append(f"single line spacing is {spacing:.3f}, not {LINE_SPACING}")
+    clipped = []
+    for c, g in cmap.items():
+        pen = BoundsPen(glyphs)
+        glyphs[g].draw(pen)
+        if pen.bounds and (pen.bounds[3] > os2.usWinAscent or -pen.bounds[1] > os2.usWinDescent):
+            clipped.append(f"U+{c:04X}")
+    if clipped:
+        fails.append("taller or deeper than OS/2 usWinAscent/usWinDescent, so Windows may clip: " + " ".join(clipped))
     for tag in ("GSUB", "GPOS"):
         if tag in tt and not face.get_table_script_tags(tag):
             n = sum(lk.SubTableCount for lk in tt[tag].table.LookupList.Lookup)
@@ -63,6 +90,16 @@ def main(path):
         buf = hb.Buffer(); buf.add_str(s); buf.guess_segment_properties()
         hb.shape(font, buf, {})
         return buf.glyph_infos, buf.glyph_positions
+
+    moved = []
+    for c, g in cmap.items():
+        if tt["hmtx"][g][0] > 0 and unicodedata.category(chr(c))[0] in "LSNP" \
+                and unicodedata.bidirectional(chr(c)) != "R":
+            pos = shape("x" + chr(c) + "x")[1]
+            if len(pos) == 3 and (pos[1].x_offset or pos[1].y_offset):
+                moved.append(f"U+{c:04X}")
+    if moved:
+        fails.append("letters or signs that jump onto the letter before them (a leftover mark anchor in the SFD): " + " ".join(moved))
 
     for cp, name in sorted(cmap.items()):
         cat = unicodedata.category(chr(cp))

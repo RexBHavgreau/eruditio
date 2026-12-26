@@ -58,6 +58,10 @@ Meteg to the right of its vowel (MAM: about 650 words, e.g. הֽ͏ָאָדָם):
 
 The font has two ayins: one with a long tail and one with a shorter foot, as in the Bomberg and Plantin Bibles. In pointed text the short ayin is used before another letter, so the vowels and accents under the next letter keep their place; the long tail is kept at the end of a word (before a space, maqaf or sof pasuq). The font chooses by itself: if neither the ayin nor the letter after it carries a point or accent, as in unpointed text, the ayin keeps its long tail. Both are the same width, so the letters never move. To use the short ayin everywhere, select the text and turn on stylistic set 1. In Word: Font > Advanced > Stylistic sets > 1. Other programs may call it "stylistic alternates".
 
+### Short and tall lamed
+
+Regular and Bold also have a shorter lamed, for lines set close together, and a taller one, for lines with room to spare. A font cannot see how far apart the lines are, so it does not choose by itself: select the text, or change the paragraph style, and turn on stylistic set 3 for the short lamed or 4 for the tall one. In Word: Font > Advanced > Stylistic sets. Letters and marks keep their places. The lamed of the italics is already as low as the short one.
+
 ## The two-story g
 
 The Italic and Bold Italic have a single-story g. For the two-story g, select the text and turn on stylistic set 2 (in Word: Font > Advanced > Stylistic sets > 2).

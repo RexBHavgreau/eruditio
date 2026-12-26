@@ -15,7 +15,7 @@ USAGE
     --punct F        how far punctuation tucks under T V W Y P F, 0 to 1 (default 0.5)
     --separate N     the closest a letter may come to a bracket, quote, ? ! or * (default 30)
     --letters-like FONT  kern apart letters that touch here but not in FONT, the lighter weight (Bold Italic)
-    --letters N      with it: the closest two letters may come (default 15)
+    --letters N      the closest two phonetic letters may come, and with --letters-like any two (default 15)
     --report         also print the pairs the clearance and separation changed most, and a summary
 
 CHEAT SHEET (from the repository root)
@@ -80,6 +80,9 @@ WHAT IT DOES, IN ORDER
        With --letters-like FONT (the Bold Italic, against the Italic), letters of one script
        (and small capitals, and oldstyle figures) that come closer than --letters units
        (default 15) are kerned apart too, unless FONT sets the pair as close itself.
+       Phonetic letters and signs (IPA) next to each other, a lowercase letter, a bracket or a
+       slash are kerned apart to --letters units (default 15) in every style: their hooks and
+       tails reach over the letter beside them.
     8. Joins dashes: an em, two-em or three-em dash next to another is kerned until their
        ends overlap in one unbroken line. The liga feature already turns two or three em
        dashes into the long dashes; this closes longer runs, and programs with ligatures off.
@@ -305,6 +308,8 @@ def twins(font):
     gs = font.getGlyphSet(); latin = defaultdict(list); other = []
     for u, g in sorted(font.getBestCmap().items()):
         script = unicodedata.name(chr(u), "").split(" ")[0]
+        if u in PHONETIC:                      # ʋ is drawn as υ, but has no kerning of its own to give it
+            continue
         if script not in ("LATIN", "GREEK", "CYRILLIC") or not unicodedata.category(chr(u)).startswith("L"):
             continue
         pen = DecomposingRecordingPen(gs); gs[g].draw(pen)
@@ -510,6 +515,32 @@ def separate_letters(final, outl, font, like, c, minimum, bases):
     return out, changed
 
 
+# the letters and signs only phonetic writing uses, and those it shares with other writing
+PHONETIC = [*range(0x250, 0x2B0), *range(0x2B0, 0x2B9), *range(0x2C8, 0x2CD), 0x2D0, 0x2D1, 0x2DE, *range(0x2E0, 0x2E5),
+            *range(0x1C0, 0x1C4), 0x2C71]
+SHARED = [*map(ord, "ðħŋβθχ")]
+BESIDE = [*range(0x61, 0x7B), *map(ord, "æçøœ()[]/")]
+
+
+def separate_phonetic(final, outl, font, c, minimum=4):
+    """phonetic letters closer than c units to each other, a lowercase letter, a bracket or a slash: kerned apart"""
+    cmap = font.getBestCmap()
+    own = {cmap[u] for u in PHONETIC if u in cmap}
+    own |= {cmap[u] for u in SHARED if u in cmap}
+    greek = {cmap[u] for u in SHARED if u > 0x370 and u in cmap}
+    gs = sorted(own | {cmap[u] for u in BESIDE if u in cmap})
+    R = np.array([outl.profile(g)[0] for g in gs])
+    out = dict(final); n = 0
+    for l in gs:
+        d = outl.grown_right(l, c)[None, :] - R
+        k = np.ceil(np.where(np.isfinite(d), d, -np.inf).max(axis=1) - outl.width(l))
+        for i in np.nonzero(k > 0)[0]:
+            r = gs[i]
+            if (l in own or r in own) and not (l in greek and r in greek) and k[i] - out.get((l, r), 0) >= minimum:
+                out[(l, r)] = int(k[i]); n += 1
+    return out, n
+
+
 def join_dashes(final, outl, font):
     """dashes next to each other: overlap the slanted ends, so the line has no gap or notch"""
     names = set(font.getGlyphOrder())
@@ -581,7 +612,7 @@ def main():
     ap.add_argument("--separate", type=int, default=30,
                     help="the closest a letter may come to a bracket, quote, ? ! or *, font units (default 30)")
     ap.add_argument("--letters-like", metavar="FONT", help="also kern apart letters that touch here but not in this lighter font")
-    ap.add_argument("--letters", type=int, default=15, help="with --letters-like: the closest two letters may come (default 15)")
+    ap.add_argument("--letters", type=int, default=15, help="the closest two phonetic letters may come, and with --letters-like any two letters (default 15)")
     ap.add_argument("--report", action="store_true", help="print the pairs the clearance and separation changed most")
     a = ap.parse_args()
     font = TTFont(a.font); outl = Outlines(font)
@@ -617,6 +648,8 @@ def main():
     print("clearance %d: %d of %d pairs kerned less" % (a.clearance, len(changed), len(final)))
     final, sep = separate(final, outl, font, a.separate, a.min)
     print("separation %d: %d letter-punctuation pairs kerned apart" % (a.separate, len(sep)))
+    final, n = separate_phonetic(final, outl, font, a.letters)
+    print("phonetic letters %d: %d pairs kerned apart" % (a.letters, n))
     final, n = join_dashes(final, outl, font); print("dashes: %d pairs joined" % n)
     nl, nr, nc, ne = write(a.out, pairs, final, a.clearance, os.path.basename(a.font), a.separate)
     print("wrote %s: %d left and %d right classes, %d class pairs, %d single pairs" % (a.out, nl, nr, nc, ne))

@@ -13,6 +13,7 @@
     "features/hebrew/lone-marks.fea",
     "features/hebrew/double-vowels.fea",
     "features/hebrew/ayin-clear.fea",
-    "features/hebrew/vav-holam.fea"
+    "features/hebrew/vav-holam.fea",
+    "features/hebrew/lamed-heights.fea"
   ]
 }

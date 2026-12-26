@@ -2732,6 +2732,7 @@ lookup italic_fitted_kerning {
     pos Alpha o-cy.sc -31;
     pos Alpha es-cy.sc -31;
     pos Alpha asterisk -30;
+    pos Alpha gamma -30;
     pos Alpha nu -30;
     pos Alpha ie-cy -30;
     pos Alpha o-cy -30;
@@ -2820,11 +2821,13 @@ lookup italic_fitted_kerning {
     pos Delta theta -12;
     pos Delta chi -11;
     pos Epsilon chi -23;
+    pos Epsilon gamma -22;
     pos Epsilon nu -20;
     pos Epsilon tau -20;
     pos Epsilon u-cy -18;
     pos Epsilon eta -13;
     pos Epsilon pi -11;
+    pos Zeta gamma -36;
     pos Zeta chi -29;
     pos Zeta u-cy -29;
     pos Zeta tau -26;
@@ -2841,6 +2844,7 @@ lookup italic_fitted_kerning {
     pos Eta guillemetleft -13;
     pos Eta eta -13;
     pos Eta guilsinglleft -13;
+    pos Eta gamma -12;
     pos Eta nu -12;
     pos Eta u-cy -12;
     pos Eta pi -10;
@@ -2873,6 +2877,8 @@ lookup italic_fitted_kerning {
     pos Iota delta -13;
     pos Iota eta -13;
     pos Iota guilsinglleft -13;
+    pos Iota gamma -12;
+    pos Iota iota -12;
     pos Iota kappa -12;
     pos Iota nu -12;
     pos Iota upsilon -12;
@@ -2887,6 +2893,7 @@ lookup italic_fitted_kerning {
     pos Kappa O-cy -58;
     pos Kappa o-cy.sc -47;
     pos Kappa es-cy.sc -47;
+    pos Kappa gamma -45;
     pos Kappa Phi -44;
     pos Kappa tau -44;
     pos Kappa nu -41;
@@ -2936,6 +2943,7 @@ lookup italic_fitted_kerning {
     pos Lambda eta -11;
     pos Mu tau -17;
     pos Mu guillemetleft -14;
+    pos Mu gamma -14;
     pos Mu theta -14;
     pos Mu chi -14;
     pos Mu psi -14;
@@ -2970,11 +2978,13 @@ lookup italic_fitted_kerning {
     pos Nu theta -14;
     pos Nu nu -14;
     pos Nu guilsinglleft -14;
+    pos Nu gamma -13;
     pos Nu mu -13;
     pos Nu upsilon -13;
     pos Nu u-cy -13;
     pos Nu zeta -12;
     pos Nu omega -12;
+    pos Nu epsilon -11;
     pos Nu phi -10;
     pos Nu er-cy -10;
     pos Xi tau -15;
@@ -3055,6 +3065,7 @@ lookup italic_fitted_kerning {
     pos Rho Chi -16;
     pos Rho delta -16;
     pos Rho Ha-cy -16;
+    pos Rho epsilon -14;
     pos Rho zeta -14;
     pos Rho a-cy -14;
     pos Rho bracketright -13;
@@ -3087,15 +3098,18 @@ lookup italic_fitted_kerning {
     pos Tau sigmafinal -66;
     pos Tau a-cy.sc -66;
     pos Tau eta -64;
+    pos Tau epsilon -63;
     pos Tau kappa -63;
     pos Tau pi -62;
     pos Tau chi -62;
+    pos Tau gamma -60;
     pos Tau Alpha -59;
     pos Tau A-cy -59;
     pos Tau nu -58;
     pos Tau upsilon -58;
     pos Tau psi -56;
     pos Tau tau -55;
+    pos Tau iota -54;
     pos Tau mu -54;
     pos Tau lambda -48;
     pos Tau guillemetleft -46;
@@ -3188,6 +3202,7 @@ lookup italic_fitted_kerning {
     pos Phi Nu -12;
     pos Phi Tau -11;
     pos Chi u-cy -43;
+    pos Chi gamma -40;
     pos Chi tau -37;
     pos Chi nu -35;
     pos Chi Phi -31;
