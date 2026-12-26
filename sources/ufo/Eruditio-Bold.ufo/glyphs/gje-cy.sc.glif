@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gje-cy.sc" format="2">
+  <advance width="432"/>
+  <outline>
+    <contour>
+      <point x="151.5" y="492.0" type="curve"/>
+      <point x="126.5" y="492.0"/>
+      <point x="114.0" y="498.0"/>
+      <point x="114.0" y="510.0" type="curve"/>
+      <point x="114.0" y="514.9"/>
+      <point x="125.3" y="534.3"/>
+      <point x="147.9" y="568.2" type="curve"/>
+      <point x="171.1" y="603.0"/>
+      <point x="190.9" y="629.8"/>
+      <point x="207.2" y="648.5" type="curve"/>
+      <point x="215.5" y="656.8"/>
+      <point x="235.3" y="661.0"/>
+      <point x="266.5" y="661.0" type="curve"/>
+      <point x="291.6" y="661.0"/>
+      <point x="309.5" y="657.4"/>
+      <point x="320.3" y="650.3" type="curve"/>
+      <point x="328.1" y="645.1"/>
+      <point x="332.0" y="639.0"/>
+      <point x="332.0" y="632.0" type="curve"/>
+      <point x="332.0" y="616.9"/>
+      <point x="308.0" y="589.9"/>
+      <point x="260.0" y="550.9" type="curve"/>
+      <point x="241.6" y="535.9"/>
+      <point x="224.1" y="522.9"/>
+      <point x="207.3" y="511.7" type="curve"/>
+      <point x="199.4" y="506.4"/>
+      <point x="192.7" y="502.3"/>
+      <point x="187.2" y="499.4" type="curve"/>
+      <point x="184.3" y="497.8"/>
+      <point x="181.8" y="496.6"/>
+      <point x="179.6" y="495.7" type="curve"/>
+      <point x="173.5" y="493.2"/>
+      <point x="164.1" y="492.0"/>
+    </contour>
+    <component base="ge-cy.sc"/>
+  </outline>
+</glyph>

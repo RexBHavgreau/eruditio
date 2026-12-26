@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphaoxia" format="2">
+  <advance width="675"/>
+  <unicode hex="1FBB"/>
+  <outline>
+    <component base="Alpha"/>
+    <component base="tonos" xOffset="54.0" yOffset="-38.0"/>
+  </outline>
+</glyph>

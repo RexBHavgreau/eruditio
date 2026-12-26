@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etadasiaprosgegrammeni" format="2">
+  <advance width="837"/>
+  <unicode hex="1F99"/>
+  <outline>
+    <component base="ypogegrammeni" xOffset="390.0" yOffset="4.0"/>
+    <component base="Eta" xOffset="99.0"/>
+    <component base="commareversedabovecomb" xOffset="-176.0" yOffset="-13.0"/>
+  </outline>
+</glyph>

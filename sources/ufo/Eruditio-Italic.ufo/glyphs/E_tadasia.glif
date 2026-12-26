@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etadasia" format="2">
+  <advance width="716"/>
+  <unicode hex="1F29"/>
+  <outline>
+    <component base="Eta" xOffset="93.0"/>
+    <component base="commareversedabovecomb" xOffset="-87.0" yOffset="-13.0"/>
+  </outline>
+</glyph>

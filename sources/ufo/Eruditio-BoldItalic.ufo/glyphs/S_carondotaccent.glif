@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Scarondotaccent" format="2">
+  <advance width="449"/>
+  <unicode hex="1E66"/>
+  <outline>
+    <component base="dotaccentcomb" xOffset="261.39" yOffset="390.0"/>
+    <component base="caroncomb.case" xOffset="175.22" yOffset="228.0"/>
+    <component base="S"/>
+  </outline>
+</glyph>

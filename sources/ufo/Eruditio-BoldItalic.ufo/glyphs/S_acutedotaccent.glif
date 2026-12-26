@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Sacutedotaccent" format="2">
+  <advance width="449"/>
+  <unicode hex="1E64"/>
+  <outline>
+    <component base="dotaccentcomb" xOffset="204.39" yOffset="315.0"/>
+    <component base="acutecomb.case" xOffset="240.144" yOffset="224.0"/>
+    <component base="S"/>
+  </outline>
+</glyph>

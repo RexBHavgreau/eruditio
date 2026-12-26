@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphavaria" format="2">
+  <advance width="619"/>
+  <unicode hex="1FBA"/>
+  <outline>
+    <component base="Alpha"/>
+    <component base="varia" xOffset="-92.0" yOffset="-37.0"/>
+  </outline>
+</glyph>

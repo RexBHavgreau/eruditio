@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E7A" format="2">
+  <advance width="651"/>
+  <unicode hex="1E7A"/>
+  <outline>
+    <component base="Umacron"/>
+    <component base="dieresiscomb.case" xOffset="263.1" yOffset="386.0"/>
+  </outline>
+</glyph>

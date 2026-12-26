@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresismacron" format="2">
+  <advance width="566"/>
+  <unicode hex="01D6"/>
+  <outline>
+    <component base="macroncomb" xOffset="79.0" yOffset="90.0"/>
+    <component base="dieresiscomb" xOffset="95.0" yOffset="39.0"/>
+    <component base="u"/>
+  </outline>
+</glyph>

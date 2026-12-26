@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omegadasiaperispomeni" format="2">
+  <advance width="888"/>
+  <unicode hex="1F6F"/>
+  <outline>
+    <component base="dasiaperispomeni" xOffset="-149.0" yOffset="-46.0"/>
+    <component base="Omega" xOffset="129.0"/>
+  </outline>
+</glyph>

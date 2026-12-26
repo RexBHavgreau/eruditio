@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tbar" format="2">
+  <advance width="542"/>
+  <unicode hex="0166"/>
+  <outline>
+    <contour>
+      <point x="142.0" y="296.0" type="line"/>
+      <point x="453.0" y="296.0" type="line" smooth="yes"/>
+      <point x="456.0" y="296.0"/>
+      <point x="459.0" y="298.0"/>
+      <point x="460.0" y="302.0" type="curve"/>
+      <point x="465.0" y="313.0"/>
+      <point x="470.0" y="331.0"/>
+      <point x="476.0" y="357.0" type="curve" smooth="yes"/>
+      <point x="477.0" y="362.0"/>
+      <point x="475.0" y="364.0"/>
+      <point x="470.0" y="364.0" type="curve" smooth="yes"/>
+      <point x="159.0" y="364.0" type="line" smooth="yes"/>
+      <point x="158.0" y="364.0"/>
+      <point x="154.0" y="363.0"/>
+      <point x="153.0" y="359.0" type="curve"/>
+      <point x="145.0" y="344.0"/>
+      <point x="139.0" y="312.0"/>
+      <point x="139.0" y="306.0" type="curve"/>
+    </contour>
+    <component base="T"/>
+  </outline>
+</glyph>

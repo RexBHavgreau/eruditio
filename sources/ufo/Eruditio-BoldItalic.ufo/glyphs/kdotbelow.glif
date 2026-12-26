@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kdotbelow" format="2">
+  <advance width="462"/>
+  <unicode hex="1E33"/>
+  <outline>
+    <component base="dotbelowcomb" xOffset="150.829" yOffset="-21.0"/>
+    <component base="k"/>
+  </outline>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2C65" format="2">
+  <advance width="457"/>
+  <unicode hex="2C65"/>
+  <outline>
+    <contour>
+      <point x="56.2" y="-58.8" type="curve"/>
+      <point x="456.2" y="471.2" type="line"/>
+      <point x="460.1" y="476.3"/>
+      <point x="441.8" y="489.9"/>
+      <point x="432.8" y="492.8" type="curve"/>
+      <point x="33.8" y="-36.2" type="line"/>
+      <point x="29.9" y="-41.3"/>
+      <point x="47.1" y="-55.0"/>
+    </contour>
+    <component base="a"/>
+  </outline>
+</glyph>

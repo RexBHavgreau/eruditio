@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotaoxia" format="2">
+  <advance width="268"/>
+  <unicode hex="1F77"/>
+  <outline>
+    <component base="iota" xOffset="2.0"/>
+    <component base="tonos" xOffset="23.0" yOffset="-29.0"/>
+  </outline>
+</glyph>

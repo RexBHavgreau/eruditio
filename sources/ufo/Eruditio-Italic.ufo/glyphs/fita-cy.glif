@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fita-cy" format="2">
+  <advance width="412"/>
+  <unicode hex="0473"/>
+  <outline>
+    <contour>
+      <point x="92.6" y="217.7" type="line"/>
+      <point x="88.6" y="199.0" type="line"/>
+      <point x="331.6" y="199.0" type="line"/>
+      <point x="339.9" y="214.3" type="line"/>
+      <point x="341.8" y="233.0" type="line"/>
+      <point x="100.8" y="233.0" type="line"/>
+    </contour>
+    <component base="o"/>
+  </outline>
+</glyph>

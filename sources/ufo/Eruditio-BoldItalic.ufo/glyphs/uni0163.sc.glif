@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0163.sc" format="2">
+  <advance width="422"/>
+  <outline>
+    <component base="t.sc"/>
+    <component base="cedillacomb" xOffset="109.862" yOffset="2.0"/>
+  </outline>
+</glyph>

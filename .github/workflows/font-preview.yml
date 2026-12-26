@@ -1,7 +1,7 @@
 name: Font preview and QA
 
-# Builds the font from the SFD and FEA sources, runs structural tests and
-# mark/accent collision checks (Greek always; Hebrew once the font has Hebrew
+# Builds the fonts as sources/build.sh does, runs structural tests, Google Fonts'
+# Fontspector and mark/accent collision checks (Greek always; Hebrew once the font has Hebrew
 # letters, using Ben Denckla's Taamey D problem words and the MAM word list),
 # and renders a PDF/PNG specimen so a pull request can be reviewed visually.
 # The built font binary is NOT published: only specimen and report files are
@@ -11,7 +11,9 @@ name: Font preview and QA
 on:
   pull_request:
     paths:
-      - "family/source/**"
+      - "sources/**"
+      - "requirements.txt"
+      - "OFL.txt"
       - ".github/scripts/**"
       - ".github/qa/**"
       - ".github/workflows/font-preview.yml"
@@ -39,11 +41,20 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends fontforge poppler-utils
 
-      - name: Install Python libraries for the specimen
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            .github/qa/requirements.txt
+
+      - name: Install the build tools and the libraries of the checks
         shell: bash
         run: |
           set -euo pipefail
-          python3 -m pip install --user fonttools uharfbuzz reportlab skia-pathops scipy pillow numpy
+          python3 -m pip install -r requirements.txt -r .github/qa/requirements.txt
 
       - name: Check the master SFDs for FontForge's Compacted flag
         shell: bash
@@ -51,7 +62,7 @@ jobs:
           set -euo pipefail
           # Re-saving a master in FontForge can add "Compacted: 1" to the header. With it,
           # FontForge cannot find glyphs by their uniXXXX names and the build fails.
-          if grep -a -l '^Compacted' family/source/masters/*.sfd; then
+          if grep -a -l '^Compacted' sources/masters/*.sfd; then
             echo "::error::The SFD files listed above have a 'Compacted' header line. Delete that line."
             exit 1
           fi
@@ -61,55 +72,72 @@ jobs:
         run: |
           set -euo pipefail
           python3 .github/scripts/overlap_holes.py \
-            family/source/masters/EruditioRegular.sfd \
-            family/source/masters/EruditioItalic.sfd \
-            family/source/masters/EruditioBold.sfd \
-            family/source/masters/EruditioBoldItalic.sfd
+            sources/masters/EruditioRegular.sfd \
+            sources/masters/EruditioItalic.sfd \
+            sources/masters/EruditioBold.sfd \
+            sources/masters/EruditioBoldItalic.sfd
 
       - name: Check that built letters follow their base letters
         shell: bash
         run: |
           set -euo pipefail
           python3 .github/scripts/reference_check.py \
-            family/source/masters/EruditioRegular.sfd \
-            family/source/masters/EruditioItalic.sfd \
-            family/source/masters/EruditioBold.sfd \
-            family/source/masters/EruditioBoldItalic.sfd
+            sources/masters/EruditioRegular.sfd \
+            sources/masters/EruditioItalic.sfd \
+            sources/masters/EruditioBold.sfd \
+            sources/masters/EruditioBoldItalic.sfd
 
-      - name: Build the font
+      - name: Build the fonts
         shell: bash
         run: |
           set -euo pipefail
-          fontforge -lang=py -script family/source/build.py \
-            --config family/source/build-config.json
-          fontforge -lang=py -script family/source/build.py \
-            --config family/source/build-config-bold.json
-          fontforge -lang=py -script family/source/build.py \
-            --config family/source/build-config-Italic.json
-          fontforge -lang=py -script family/source/build.py \
-            --config family/source/build-config-BoldItalic.json
-          ls -l family/build
+          sources/build.sh
+          ls -l fonts/*
+
+      - name: Check that the UFOs in the repository match the masters
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -n "$(git status --porcelain -- sources/ufo)" ]; then
+            git status --short -- sources/ufo | head -20
+            echo "::error::sources/ufo is out of date. Run: python3 sources/make_ufos.py, and commit the result."
+            exit 1
+          fi
 
       - name: Structural font tests
         shell: bash
         run: |
           set -euo pipefail
-          font="$(realpath "family/source/$(python3 -c "import json;print(json.load(open('family/source/build-config.json'))['output_font'])")")"
-          echo "FONT=$font" >> "$GITHUB_ENV"
-          python3 .github/scripts/font_tests.py "$font"
-          python3 .github/scripts/accent_clearance.py "$font"
-          bold="$(realpath "family/source/$(python3 -c "import json;print(json.load(open('family/source/build-config-bold.json'))['output_font'])")")"
-          echo "BOLD_FONT=$bold" >> "$GITHUB_ENV"
-          python3 .github/scripts/font_tests.py "$bold"
-          python3 .github/scripts/accent_clearance.py "$bold"
-          italic="$(realpath "family/source/$(python3 -c "import json;print(json.load(open('family/source/build-config-Italic.json'))['output_font'])")")"
-          echo "ITALIC_FONT=$italic" >> "$GITHUB_ENV"
-          python3 .github/scripts/font_tests.py "$italic"
-          python3 .github/scripts/accent_clearance.py "$italic"
-          bold_italic="$(realpath "family/source/$(python3 -c "import json;print(json.load(open('family/source/build-config-BoldItalic.json'))['output_font'])")")"
-          echo "BOLD_ITALIC_FONT=$bold_italic" >> "$GITHUB_ENV"
-          python3 .github/scripts/font_tests.py "$bold_italic"
-          python3 .github/scripts/accent_clearance.py "$bold_italic"
+          for f in fonts/ttf/*.ttf fonts/otf/*.otf; do
+            echo "== $f"
+            python3 .github/scripts/font_tests.py "$f"
+            python3 .github/scripts/accent_clearance.py "$f"
+          done
+          {
+            echo "FONT=$PWD/fonts/ttf/Eruditio-Regular.ttf"
+            echo "BOLD_FONT=$PWD/fonts/ttf/Eruditio-Bold.ttf"
+            echo "ITALIC_FONT=$PWD/fonts/ttf/Eruditio-Italic.ttf"
+            echo "BOLD_ITALIC_FONT=$PWD/fonts/ttf/Eruditio-BoldItalic.ttf"
+          } >> "$GITHUB_ENV"
+
+      - name: Set up Fontspector
+        uses: fonttools/setup-fontspector@d53404291dc78a5a41cf76ea48e1d13a731fb812
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      # Reported, not required: some findings ask for letters the font does not have.
+      - name: Google Fonts' checks (Fontspector)
+        continue-on-error: true
+        run: make test
+
+      - uses: cargo-bins/cargo-binstall@90e4ee1101c5c9818ad29c4904d3cec4122bac0e
+        name: Set up cargo binstall
+
+      - name: Google Fonts' proof pages (diff3proof)
+        continue-on-error: true
+        run: |
+          cargo binstall --no-confirm diffenator3
+          make proof
 
       - name: Greek collision check
         id: greek
@@ -196,9 +224,6 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          font="$(python3 -c "import json;print(json.load(open('family/source/build-config.json'))['output_font'])")"
-          font="family/source/${font}"
-          font="$(realpath "$font")"
           if [ -n "${{ github.event.pull_request.number }}" ]; then
             label="PR #${{ github.event.pull_request.number }} @ ${GITHUB_SHA::7}"
           else
@@ -207,7 +232,7 @@ jobs:
           mkdir -p preview
           # The words the collision checks above recorded get a page of their own (at most 20).
           python3 .github/scripts/font_specimen.py \
-            --font "$font" --bold-font "$(realpath family/build/EruditioBold.otf)" \
+            --font "$FONT" --bold-font "$BOLD_FONT" \
             --out preview/specimen.pdf --label "$label" \
             --collisions "Hebrew problem words=qa/hebrew-problem" \
             --collisions "Hebrew Bible (MAM)=qa/hebrew-bible" \
@@ -224,6 +249,7 @@ jobs:
           name: font-specimen
           path: |
             preview/
+            out/
             qa/greek-*
             qa/hebrew-*
             !qa/hebrew-corpus/**

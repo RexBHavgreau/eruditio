@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="perispomeni" format="2">
+  <advance width="382"/>
+  <unicode hex="1FC0"/>
+  <outline>
+    <contour>
+      <point x="244.6" y="530.0" type="curve" smooth="yes"/>
+      <point x="253.9" y="530.0" type="line" smooth="yes"/>
+      <point x="287.6" y="530.0"/>
+      <point x="344.1" y="562.0"/>
+      <point x="351.5" y="601.0" type="curve" smooth="yes"/>
+      <point x="353.2" y="610.0"/>
+      <point x="349.7" y="616.0"/>
+      <point x="344.1" y="616.0" type="curve" smooth="yes"/>
+      <point x="334.8" y="616.0" type="line" smooth="yes"/>
+      <point x="333.8" y="616.0"/>
+      <point x="331.9" y="616.0"/>
+      <point x="329.9" y="615.0" type="curve"/>
+      <point x="314.5" y="593.0"/>
+      <point x="295.6" y="582.0"/>
+      <point x="272.9" y="581.0" type="curve"/>
+      <point x="253.5" y="582.0"/>
+      <point x="231.5" y="589.0"/>
+      <point x="206.8" y="602.0" type="curve" smooth="yes"/>
+      <point x="180.5" y="616.0"/>
+      <point x="156.6" y="623.0"/>
+      <point x="136.9" y="623.0" type="curve" smooth="yes"/>
+      <point x="127.6" y="623.0" type="line" smooth="yes"/>
+      <point x="93.9" y="623.0"/>
+      <point x="37.4" y="591.0"/>
+      <point x="30.3" y="554.0" type="curve" smooth="yes"/>
+      <point x="28.8" y="546.0"/>
+      <point x="31.8" y="537.0"/>
+      <point x="36.4" y="537.0" type="curve" smooth="yes"/>
+      <point x="45.8" y="537.0" type="line" smooth="yes"/>
+      <point x="48.6" y="537.0"/>
+      <point x="50.5" y="537.0"/>
+      <point x="51.6" y="538.0" type="curve"/>
+      <point x="67.0" y="560.0"/>
+      <point x="85.2" y="572.0"/>
+      <point x="106.9" y="573.0" type="curve"/>
+      <point x="125.4" y="572.0"/>
+      <point x="147.4" y="565.0"/>
+      <point x="173.0" y="552.0" type="curve" smooth="yes"/>
+      <point x="200.1" y="537.0"/>
+      <point x="224.0" y="530.0"/>
+    </contour>
+  </outline>
+</glyph>

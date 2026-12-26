@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="udieresisgrave" format="2">
+  <advance width="513"/>
+  <unicode hex="01DC"/>
+  <outline>
+    <component base="gravecomb" xOffset="130.618" yOffset="118.0"/>
+    <component base="dieresiscomb" xOffset="103.802" yOffset="8.0"/>
+    <component base="u"/>
+  </outline>
+</glyph>

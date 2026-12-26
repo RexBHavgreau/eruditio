@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbrevebelow" format="2">
+  <advance width="465"/>
+  <unicode hex="1E2B"/>
+  <outline>
+    <component base="brevecomb" xOffset="40.0" yOffset="-673.0"/>
+    <component base="h"/>
+  </outline>
+</glyph>

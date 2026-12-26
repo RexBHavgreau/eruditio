@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omicrondasia" format="2">
+  <advance width="722"/>
+  <unicode hex="1F49"/>
+  <outline>
+    <component base="Omicron" xOffset="73.0"/>
+    <component base="commareversedabovecomb" xOffset="-91.586" yOffset="-13.0"/>
+  </outline>
+</glyph>

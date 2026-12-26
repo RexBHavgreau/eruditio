@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rhoStrokeSymbol.sc" format="2">
+  <advance width="404"/>
+  <outline>
+    <contour>
+      <point x="-71.1" y="-51.8" type="curve"/>
+      <point x="-45.3" y="-51.8"/>
+      <point x="152.4" y="-51.8"/>
+      <point x="164.8" y="-51.8" type="curve"/>
+      <point x="167.9" y="-51.8"/>
+      <point x="168.9" y="-56.0"/>
+      <point x="167.9" y="-60.1" type="curve"/>
+      <point x="166.9" y="-65.3"/>
+      <point x="161.7" y="-78.8"/>
+      <point x="156.6" y="-87.1" type="curve"/>
+      <point x="130.8" y="-87.1"/>
+      <point x="-68.0" y="-87.1"/>
+      <point x="-80.3" y="-87.1" type="curve"/>
+      <point x="-83.4" y="-87.1"/>
+      <point x="-83.4" y="-79.8"/>
+      <point x="-82.4" y="-75.7" type="curve"/>
+      <point x="-81.4" y="-70.5"/>
+      <point x="-78.3" y="-60.1"/>
+    </contour>
+    <contour>
+      <point x="321.4" y="340.1" type="curve"/>
+      <point x="321.4" y="364.9"/>
+      <point x="309.0" y="388.8"/>
+      <point x="266.8" y="388.8" type="curve"/>
+      <point x="200.8" y="388.8"/>
+      <point x="133.9" y="298.6"/>
+      <point x="86.5" y="113.0" type="curve"/>
+      <point x="85.5" y="108.9"/>
+      <point x="85.5" y="104.7"/>
+      <point x="85.5" y="100.6" type="curve"/>
+      <point x="85.5" y="78.8"/>
+      <point x="97.9" y="56.0"/>
+      <point x="122.6" y="56.0" type="curve"/>
+      <point x="192.6" y="56.0"/>
+      <point x="321.4" y="199.1"/>
+    </contour>
+    <contour>
+      <point x="361.5" y="334.9" type="curve"/>
+      <point x="361.5" y="212.5"/>
+      <point x="270.9" y="-4.1"/>
+      <point x="136.0" y="-4.1" type="curve"/>
+      <point x="98.9" y="-4.1"/>
+      <point x="76.2" y="25.9"/>
+      <point x="72.1" y="51.8" type="curve"/>
+      <point x="42.2" y="-66.4"/>
+      <point x="-10.3" y="-204.2"/>
+      <point x="-84.5" y="-204.2" type="curve"/>
+      <point x="-112.3" y="-204.2"/>
+      <point x="-138.0" y="-165.9"/>
+      <point x="-143.2" y="-128.6" type="curve"/>
+      <point x="-143.2" y="-121.3"/>
+      <point x="-139.1" y="-107.8"/>
+      <point x="-133.9" y="-103.7" type="curve"/>
+      <point x="-120.5" y="-120.3"/>
+      <point x="-103.0" y="-125.5"/>
+      <point x="-82.4" y="-125.5" type="curve"/>
+      <point x="-9.3" y="-125.5"/>
+      <point x="19.6" y="-20.7"/>
+      <point x="47.4" y="134.8" type="curve"/>
+      <point x="91.7" y="380.5"/>
+      <point x="182.3" y="451.0"/>
+      <point x="260.6" y="451.0" type="curve"/>
+      <point x="333.7" y="451.0"/>
+      <point x="361.5" y="377.4"/>
+    </contour>
+  </outline>
+</glyph>

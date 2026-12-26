@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dei-coptic" format="2">
+  <advance width="553"/>
+  <unicode hex="03EE"/>
+  <outline>
+    <contour>
+      <point x="366.1" y="660.9" type="curve" smooth="yes"/>
+      <point x="330.1" y="660.9"/>
+      <point x="293.3" y="664.1"/>
+      <point x="257.2" y="666.0" type="curve"/>
+      <point x="248.6" y="658.7"/>
+      <point x="243.8" y="631.5"/>
+      <point x="248.0" y="624.4" type="curve"/>
+      <point x="257.2" y="624.4"/>
+      <point x="298.1" y="620.4"/>
+      <point x="298.9" y="611.2" type="curve" smooth="yes"/>
+      <point x="300.6" y="597.0"/>
+      <point x="268.8" y="566.4"/>
+      <point x="276.9" y="541.5" type="curve" smooth="yes"/>
+      <point x="286.4" y="512.7" type="line"/>
+      <point x="172.6" y="512.7" type="line" smooth="yes"/>
+      <point x="158.9" y="512.7"/>
+      <point x="137.0" y="520.2"/>
+      <point x="127.8" y="525.8" type="curve" smooth="yes"/>
+      <point x="121.2" y="529.8"/>
+      <point x="106.7" y="531.6"/>
+      <point x="97.7" y="527.0" type="curve"/>
+      <point x="79.4" y="464.7"/>
+      <point x="61.1" y="408.2"/>
+      <point x="38.7" y="351.4" type="curve"/>
+      <point x="41.6" y="347.0"/>
+      <point x="49.4" y="338.5"/>
+      <point x="61.6" y="339.9" type="curve"/>
+      <point x="68.8" y="339.9"/>
+      <point x="79.0" y="344.6"/>
+      <point x="82.1" y="349.4" type="curve"/>
+      <point x="107.6" y="415.7"/>
+      <point x="143.9" y="465.3"/>
+      <point x="185.4" y="465.3" type="curve" smooth="yes"/>
+      <point x="277.9" y="465.3" type="line"/>
+      <point x="194.9" y="119.8" type="line" smooth="yes"/>
+      <point x="188.1" y="91.5"/>
+      <point x="196.4" y="64.5"/>
+      <point x="189.3" y="50.2" type="curve" smooth="yes"/>
+      <point x="185.3" y="41.3"/>
+      <point x="143.1" y="37.6"/>
+      <point x="134.0" y="37.6" type="curve"/>
+      <point x="127.0" y="30.5"/>
+      <point x="120.2" y="3.3"/>
+      <point x="125.9" y="-4.0" type="curve"/>
+      <point x="162.9" y="-2.1"/>
+      <point x="200.8" y="1.1"/>
+      <point x="236.8" y="1.1" type="curve" smooth="yes"/>
+      <point x="272.7" y="1.1"/>
+      <point x="306.7" y="-2.0"/>
+      <point x="344.7" y="-4.0" type="curve"/>
+      <point x="353.3" y="3.3"/>
+      <point x="358.1" y="30.5"/>
+      <point x="353.9" y="37.6" type="curve"/>
+      <point x="344.7" y="37.6"/>
+      <point x="303.8" y="41.6"/>
+      <point x="303.0" y="50.8" type="curve" smooth="yes"/>
+      <point x="301.3" y="65.0"/>
+      <point x="319.7" y="92.3"/>
+      <point x="324.0" y="120.5" type="curve" smooth="yes"/>
+      <point x="376.8" y="465.3" type="line"/>
+      <point x="469.1" y="465.3" type="line" smooth="yes"/>
+      <point x="510.8" y="465.3"/>
+      <point x="528.0" y="415.5"/>
+      <point x="526.9" y="349.1" type="curve"/>
+      <point x="528.4" y="344.3"/>
+      <point x="536.4" y="339.9"/>
+      <point x="543.5" y="339.9" type="curve"/>
+      <point x="554.5" y="338.5"/>
+      <point x="565.9" y="347.1"/>
+      <point x="570.4" y="351.6" type="curve"/>
+      <point x="570.6" y="405.7"/>
+      <point x="575.4" y="461.8"/>
+      <point x="580.9" y="527.2" type="curve"/>
+      <point x="573.1" y="531.9"/>
+      <point x="567.4" y="533.8"/>
+      <point x="553.4" y="526.7" type="curve" smooth="yes"/>
+      <point x="542.4" y="521.1"/>
+      <point x="514.0" y="512.7"/>
+      <point x="500.2" y="512.7" type="curve" smooth="yes"/>
+      <point x="385.3" y="512.7" type="line"/>
+      <point x="406.1" y="542.3" type="line" smooth="yes"/>
+      <point x="423.9" y="567.7"/>
+      <point x="404.5" y="597.5"/>
+      <point x="411.6" y="611.8" type="curve" smooth="yes"/>
+      <point x="415.7" y="620.7"/>
+      <point x="458.8" y="624.4"/>
+      <point x="467.9" y="624.4" type="curve"/>
+      <point x="475.0" y="631.5"/>
+      <point x="480.6" y="658.8"/>
+      <point x="475.0" y="666.0" type="curve"/>
+      <point x="438.0" y="664.1"/>
+      <point x="402.0" y="660.9"/>
+    </contour>
+  </outline>
+</glyph>

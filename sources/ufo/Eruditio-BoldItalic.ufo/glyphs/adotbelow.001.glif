@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="adotbelow.001" format="2">
+  <advance width="462"/>
+  <outline>
+    <component base="dotbelowcomb" xOffset="48.367" yOffset="-21.0"/>
+    <component base="a"/>
+  </outline>
+</glyph>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcroat" format="2">
+  <advance width="551"/>
+  <unicode hex="0111"/>
+  <outline>
+    <contour>
+      <point x="230.482421875" y="529.0" type="line" smooth="yes"/>
+      <point x="227.173828125" y="529.0"/>
+      <point x="224.96875" y="533.0"/>
+      <point x="224.96875" y="542.0" type="curve" smooth="yes"/>
+      <point x="224.96875" y="554.0"/>
+      <point x="227.173828125" y="563.0"/>
+      <point x="231.584960938" y="569.0" type="curve"/>
+      <point x="523.794921875" y="569.0" type="line" smooth="yes"/>
+      <point x="528.205078125" y="569.0"/>
+      <point x="530.411132812" y="566.0"/>
+      <point x="530.411132812" y="559.0" type="curve" smooth="yes"/>
+      <point x="530.411132812" y="548.0"/>
+      <point x="528.205078125" y="538.0"/>
+      <point x="523.794921875" y="529.0" type="curve"/>
+    </contour>
+    <component base="d"/>
+  </outline>
+</glyph>

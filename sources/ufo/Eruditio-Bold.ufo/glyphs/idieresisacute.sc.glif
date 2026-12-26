@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idieresisacute.sc" format="2">
+  <advance width="326"/>
+  <outline>
+    <component base="acutecomb" xOffset="81.0" yOffset="176.0"/>
+    <component base="dieresiscomb" xOffset="-15.0" yOffset="68.0"/>
+    <component base="i.sc"/>
+  </outline>
+</glyph>

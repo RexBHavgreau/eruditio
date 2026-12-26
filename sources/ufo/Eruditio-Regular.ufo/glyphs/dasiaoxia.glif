@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dasiaoxia" format="2">
+  <advance width="487"/>
+  <unicode hex="1FDE"/>
+  <outline>
+    <contour>
+      <point x="244.0" y="493.0" type="curve" smooth="yes"/>
+      <point x="247.0" y="493.0" type="line"/>
+      <point x="260.0" y="498.0"/>
+      <point x="346.0" y="637.0"/>
+      <point x="346.0" y="681.0" type="curve" smooth="yes"/>
+      <point x="346.0" y="696.0"/>
+      <point x="337.0" y="704.0"/>
+      <point x="320.0" y="704.0" type="curve" smooth="yes"/>
+      <point x="303.0" y="704.0"/>
+      <point x="278.0" y="690.0"/>
+      <point x="274.0" y="679.0" type="curve" smooth="yes"/>
+      <point x="257.0" y="628.0"/>
+      <point x="232.0" y="515.0"/>
+      <point x="232.0" y="502.0" type="curve" smooth="yes"/>
+      <point x="232.0" y="498.0"/>
+      <point x="240.0" y="493.0"/>
+    </contour>
+    <contour>
+      <point x="184.0" y="493.0" type="curve" smooth="yes"/>
+      <point x="189.0" y="493.0"/>
+      <point x="196.0" y="499.0"/>
+      <point x="196.0" y="506.0" type="curve"/>
+      <point x="164.0" y="514.0"/>
+      <point x="142.0" y="538.0"/>
+      <point x="142.0" y="562.0" type="curve" smooth="yes"/>
+      <point x="142.0" y="602.0"/>
+      <point x="175.0" y="628.0"/>
+      <point x="198.0" y="643.0" type="curve" smooth="yes"/>
+      <point x="200.0" y="644.0"/>
+      <point x="201.0" y="645.0"/>
+      <point x="201.0" y="648.0" type="curve" smooth="yes"/>
+      <point x="201.0" y="660.0"/>
+      <point x="171.0" y="680.0"/>
+      <point x="154.0" y="680.0" type="curve" smooth="yes"/>
+      <point x="123.0" y="680.0"/>
+      <point x="91.0" y="641.0"/>
+      <point x="91.0" y="598.0" type="curve" smooth="yes"/>
+      <point x="91.0" y="533.0"/>
+      <point x="150.0" y="493.0"/>
+    </contour>
+  </outline>
+</glyph>

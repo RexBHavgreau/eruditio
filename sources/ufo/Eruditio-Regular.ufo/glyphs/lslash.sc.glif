@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lslash.sc" format="2">
+  <advance width="443"/>
+  <outline>
+    <contour>
+      <point x="60.0" y="110.0" type="curve"/>
+      <point x="302.0" y="278.0" type="line" smooth="yes"/>
+      <point x="305.0" y="280.0"/>
+      <point x="299.0" y="289.0"/>
+      <point x="284.0" y="304.0" type="curve"/>
+      <point x="43.0" y="137.0" type="line" smooth="yes"/>
+      <point x="39.0" y="134.0"/>
+      <point x="45.0" y="125.0"/>
+    </contour>
+    <component base="l.sc"/>
+  </outline>
+</glyph>

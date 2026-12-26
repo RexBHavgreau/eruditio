@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="i" format="2">
+  <advance width="315"/>
+  <unicode hex="0069"/>
+  <outline>
+    <component base="dotaccentcomb" xOffset="2.0" yOffset="22.0"/>
+    <component base="idotless" xOffset="3.0"/>
+  </outline>
+</glyph>

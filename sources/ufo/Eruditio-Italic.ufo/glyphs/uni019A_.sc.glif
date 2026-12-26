@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni019A.sc" format="2">
+  <advance width="396"/>
+  <outline>
+    <contour>
+      <point x="45.5" y="191.4" type="curve"/>
+      <point x="209.5" y="191.4" type="line"/>
+      <point x="214.3" y="199.8"/>
+      <point x="217.2" y="206.8"/>
+      <point x="217.8" y="212.4" type="curve"/>
+      <point x="218.6" y="217.8"/>
+      <point x="217.6" y="219.9"/>
+      <point x="214.5" y="219.9" type="curve"/>
+      <point x="50.7" y="219.9" type="line"/>
+      <point x="47.2" y="215.0"/>
+      <point x="44.3" y="208.7"/>
+      <point x="42.9" y="201.0" type="curve"/>
+      <point x="41.4" y="194.3"/>
+      <point x="42.6" y="191.4"/>
+    </contour>
+    <component base="l.sc"/>
+  </outline>
+</glyph>

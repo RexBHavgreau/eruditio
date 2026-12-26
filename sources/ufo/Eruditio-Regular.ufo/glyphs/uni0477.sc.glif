@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0477.sc" format="2">
+  <advance width="545"/>
+  <outline>
+    <component base="uni030F" xOffset="116.0"/>
+    <component base="izhitsa-cy.sc"/>
+  </outline>
+</glyph>

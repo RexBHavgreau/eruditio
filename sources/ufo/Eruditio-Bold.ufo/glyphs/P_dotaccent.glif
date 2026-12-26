@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Pdotaccent" format="2">
+  <advance width="585"/>
+  <unicode hex="1E56"/>
+  <outline>
+    <component base="dotaccentcomb" xOffset="145.0" yOffset="248.0"/>
+    <component base="P"/>
+  </outline>
+</glyph>

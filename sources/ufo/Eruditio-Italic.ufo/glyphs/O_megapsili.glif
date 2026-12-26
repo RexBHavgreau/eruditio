@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omegapsili" format="2">
+  <advance width="727"/>
+  <unicode hex="1F68"/>
+  <outline>
+    <component base="Omega" xOffset="36.0"/>
+    <component base="psili" xOffset="-103.0" yOffset="-13.0"/>
+  </outline>
+</glyph>

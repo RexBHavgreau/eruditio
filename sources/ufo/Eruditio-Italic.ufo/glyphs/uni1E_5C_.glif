@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E5C" format="2">
+  <advance width="624"/>
+  <unicode hex="1E5C"/>
+  <outline>
+    <component base="Rdotbelow"/>
+    <component base="macroncomb.case" xOffset="155.0" yOffset="228.0"/>
+  </outline>
+</glyph>

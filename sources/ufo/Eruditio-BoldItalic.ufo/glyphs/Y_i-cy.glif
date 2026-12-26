@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yi-cy" format="2">
+  <advance width="360"/>
+  <unicode hex="0407"/>
+  <outline>
+    <component base="dieresiscomb.case" xOffset="46.9492" yOffset="233.0"/>
+    <component base="I-cy"/>
+  </outline>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphapsilivariaypogegrammeni" format="2">
+  <advance width="506"/>
+  <unicode hex="1F82"/>
+  <outline>
+    <component base="alpha"/>
+    <component base="psilivaria" xOffset="11.0" yOffset="5.0"/>
+    <component base="ypogegrammeni" xOffset="155.0" yOffset="4.0"/>
+  </outline>
+</glyph>

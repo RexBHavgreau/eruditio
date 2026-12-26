@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aringacute.sc" format="2">
+  <advance width="428"/>
+  <outline>
+    <component base="aring.sc"/>
+    <component base="acutecomb" xOffset="194.962" yOffset="195.0"/>
+  </outline>
+</glyph>

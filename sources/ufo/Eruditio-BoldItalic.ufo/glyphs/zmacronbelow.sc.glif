@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zmacronbelow.sc" format="2">
+  <advance width="423"/>
+  <outline>
+    <component base="uni0331" xOffset="-64.0" yOffset="-68.0"/>
+    <component base="z.sc"/>
+  </outline>
+</glyph>

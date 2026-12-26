@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0254.sc" format="2">
+  <advance width="516"/>
+  <outline>
+    <contour>
+      <point x="230.6" y="-4.1" type="curve"/>
+      <point x="147.3" y="-4.1"/>
+      <point x="88.1" y="6.5"/>
+      <point x="51.2" y="26.7" type="curve"/>
+      <point x="44.8" y="29.6"/>
+      <point x="23.6" y="119.9"/>
+      <point x="23.6" y="130.6" type="curve"/>
+      <point x="29.8" y="134.0" type="line"/>
+      <point x="35.9" y="137.3"/>
+      <point x="47.4" y="139.1"/>
+      <point x="54.5" y="139.1" type="curve"/>
+      <point x="62.9" y="139.1"/>
+      <point x="70.3" y="96.5"/>
+      <point x="95.9" y="71.3" type="curve"/>
+      <point x="121.0" y="46.2"/>
+      <point x="156.7" y="33.9"/>
+      <point x="202.7" y="33.9" type="curve"/>
+      <point x="281.2" y="33.9"/>
+      <point x="340.4" y="77.5"/>
+      <point x="366.7" y="137.3" type="curve"/>
+      <point x="380.5" y="167.4"/>
+      <point x="387.0" y="201.0"/>
+      <point x="387.0" y="237.1" type="curve"/>
+      <point x="387.0" y="333.3"/>
+      <point x="312.8" y="424.1"/>
+      <point x="220.4" y="424.1" type="curve"/>
+      <point x="159.4" y="424.1"/>
+      <point x="118.0" y="406.1"/>
+      <point x="95.6" y="375.7" type="curve"/>
+      <point x="81.9" y="356.3"/>
+      <point x="79.9" y="345.5"/>
+      <point x="77.0" y="334.2" type="curve"/>
+      <point x="74.5" y="330.7"/>
+      <point x="69.8" y="327.7"/>
+      <point x="61.1" y="327.7" type="curve"/>
+      <point x="46.4" y="327.7"/>
+      <point x="39.1" y="332.6"/>
+      <point x="39.1" y="342.3" type="curve"/>
+      <point x="37.5" y="443.3" type="line"/>
+      <point x="101.0" y="455.4"/>
+      <point x="162.4" y="461.4"/>
+      <point x="222.6" y="461.4" type="curve"/>
+      <point x="361.3" y="461.4"/>
+      <point x="469.9" y="353.5"/>
+      <point x="469.9" y="222.9" type="curve"/>
+      <point x="469.9" y="99.0"/>
+      <point x="363.5" y="-4.1"/>
+    </contour>
+  </outline>
+</glyph>

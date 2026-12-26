@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedabovecomb" format="2">
+  <unicode hex="0312"/>
+  <outline>
+    <contour>
+      <point x="124.0" y="458.0" type="curve"/>
+      <point x="165.0" y="458.0"/>
+      <point x="210.0" y="482.0"/>
+      <point x="210.0" y="513.0" type="curve" smooth="yes"/>
+      <point x="210.0" y="521.0"/>
+      <point x="205.0" y="530.0"/>
+      <point x="194.0" y="540.0" type="curve" smooth="yes"/>
+      <point x="183.0" y="549.0"/>
+      <point x="178.0" y="559.0"/>
+      <point x="180.0" y="570.0" type="curve" smooth="yes"/>
+      <point x="189.0" y="608.0"/>
+      <point x="231.0" y="623.0"/>
+      <point x="231.0" y="631.0" type="curve" smooth="yes"/>
+      <point x="231.0" y="636.0"/>
+      <point x="225.0" y="638.0"/>
+      <point x="213.0" y="638.0" type="curve" smooth="yes"/>
+      <point x="209.0" y="638.0"/>
+      <point x="206.0" y="637.0"/>
+      <point x="205.0" y="636.0" type="curve"/>
+      <point x="165.0" y="615.0"/>
+      <point x="111.0" y="548.0"/>
+      <point x="111.0" y="499.0" type="curve" smooth="yes"/>
+      <point x="111.0" y="478.0"/>
+      <point x="115.0" y="465.0"/>
+    </contour>
+  </outline>
+</glyph>

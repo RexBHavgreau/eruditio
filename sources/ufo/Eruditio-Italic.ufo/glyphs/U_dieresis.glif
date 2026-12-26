@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Udieresis" format="2">
+  <advance width="651"/>
+  <unicode hex="00DC"/>
+  <outline>
+    <component base="dieresiscomb.case" xOffset="235.0" yOffset="228.0"/>
+    <component base="U"/>
+  </outline>
+</glyph>

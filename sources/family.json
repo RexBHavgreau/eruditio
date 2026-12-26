@@ -1,0 +1,74 @@
+{
+  "family": "Eruditio",
+  "designer": "Beaux Hargrove",
+  "version": "0.030",
+  "styles": {
+    "Regular": {
+      "master": "masters/EruditioRegular.sfd",
+      "features": [
+        "features/cyrillic/smallcaps.fea",
+        "features/latin/smallcaps-more.fea",
+        "features/latin/substitutions.fea",
+        "features/common/kern-regular.fea",
+        "features/hebrew/below-pairs.fea",
+        "features/hebrew/kaf-dagesh.fea",
+        "features/hebrew/lone-marks.fea",
+        "features/hebrew/double-vowels.fea",
+        "features/hebrew/ayin-clear.fea",
+        "features/hebrew/vav-holam.fea",
+        "features/hebrew/lamed-heights.fea"
+      ]
+    },
+    "Italic": {
+      "master": "masters/EruditioItalic.sfd",
+      "features": [
+        "features/cyrillic/smallcaps-italic.fea",
+        "features/latin/smallcaps-more-italic.fea",
+        "features/latin/substitutions-italic.fea",
+        "features/latin/two-story-g.fea",
+        "features/common/kern-italic.fea",
+        "features/hebrew/below-pairs-italic.fea",
+        "features/hebrew/kaf-dagesh-italic.fea",
+        "features/hebrew/lone-marks-italic.fea",
+        "features/hebrew/double-vowels-italic.fea",
+        "features/hebrew/ayin-clear-italic.fea",
+        "features/hebrew/vav-holam-italic.fea",
+        "features/hebrew/holam-clear-italic.fea",
+        "features/hebrew/punctuation-italic.fea"
+      ]
+    },
+    "Bold": {
+      "master": "masters/EruditioBold.sfd",
+      "features": [
+        "features/cyrillic/smallcaps.fea",
+        "features/latin/smallcaps-more.fea",
+        "features/latin/substitutions.fea",
+        "features/common/kern-bold.fea",
+        "features/hebrew/below-pairs.fea",
+        "features/hebrew/lone-marks.fea",
+        "features/hebrew/double-vowels.fea",
+        "features/hebrew/ayin-clear.fea",
+        "features/hebrew/vav-holam.fea",
+        "features/hebrew/lamed-heights.fea"
+      ]
+    },
+    "BoldItalic": {
+      "master": "masters/EruditioBoldItalic.sfd",
+      "features": [
+        "features/cyrillic/smallcaps-italic.fea",
+        "features/latin/smallcaps-more-italic.fea",
+        "features/latin/substitutions-italic.fea",
+        "features/latin/two-story-g.fea",
+        "features/common/kern-bolditalic.fea",
+        "features/hebrew/below-pairs-bolditalic.fea",
+        "features/hebrew/kaf-dagesh-bolditalic.fea",
+        "features/hebrew/lone-marks-italic.fea",
+        "features/hebrew/double-vowels-italic.fea",
+        "features/hebrew/ayin-clear-bolditalic.fea",
+        "features/hebrew/vav-holam-bolditalic.fea",
+        "features/hebrew/holam-clear-italic.fea",
+        "features/hebrew/punctuation-italic.fea"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciicircum.sc" format="2">
+  <advance width="576"/>
+  <outline>
+    <component base="asciicircum" xOffset="155.0"/>
+  </outline>
+</glyph>

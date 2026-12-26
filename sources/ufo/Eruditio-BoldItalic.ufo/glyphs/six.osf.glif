@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.osf" format="2">
+  <advance width="421"/>
+  <outline>
+    <contour>
+      <point x="268.326" y="344.0" type="curve" smooth="yes"/>
+      <point x="268.326" y="330.0"/>
+      <point x="268.326" y="321.0"/>
+      <point x="269.326" y="318.0" type="curve"/>
+      <point x="283.326" y="314.0"/>
+      <point x="294.326" y="308.0"/>
+      <point x="302.326" y="300.0" type="curve" smooth="yes"/>
+      <point x="314.326" y="288.0"/>
+      <point x="320.326" y="263.0"/>
+      <point x="320.326" y="224.0" type="curve" smooth="yes"/>
+      <point x="320.326" y="137.0"/>
+      <point x="281.326" y="46.0"/>
+      <point x="230.326" y="46.0" type="curve" smooth="yes"/>
+      <point x="197.326" y="46.0"/>
+      <point x="181.326" y="71.0"/>
+      <point x="181.326" y="120.0" type="curve" smooth="yes"/>
+      <point x="181.326" y="197.0"/>
+      <point x="195.326" y="268.0"/>
+      <point x="223.326" y="334.0" type="curve" smooth="yes"/>
+      <point x="278.326" y="463.0"/>
+      <point x="371.326" y="555.0"/>
+      <point x="502.326" y="611.0" type="curve"/>
+      <point x="503.326" y="623.0"/>
+      <point x="499.326" y="642.0"/>
+      <point x="492.326" y="645.0" type="curve"/>
+      <point x="332.326" y="581.0"/>
+      <point x="197.326" y="480.0"/>
+      <point x="119.326" y="355.0" type="curve" smooth="yes"/>
+      <point x="74.326" y="282.0"/>
+      <point x="55.326" y="218.0"/>
+      <point x="55.326" y="161.0" type="curve" smooth="yes"/>
+      <point x="55.326" y="57.0"/>
+      <point x="122.326" y="-6.0"/>
+      <point x="218.326" y="-6.0" type="curve" smooth="yes"/>
+      <point x="329.326" y="-6.0"/>
+      <point x="446.326" y="103.0"/>
+      <point x="446.326" y="218.0" type="curve" smooth="yes"/>
+      <point x="446.326" y="299.0"/>
+      <point x="391.326" y="367.0"/>
+      <point x="324.326" y="367.0" type="curve" smooth="yes"/>
+      <point x="296.326" y="367.0"/>
+      <point x="268.326" y="355.0"/>
+    </contour>
+  </outline>
+</glyph>

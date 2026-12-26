@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="delta.sc" format="2">
+  <advance width="461"/>
+  <outline>
+    <contour>
+      <point x="289.1" y="44.3" type="curve"/>
+      <point x="269.7" y="124.8"/>
+      <point x="242.0" y="251.0"/>
+      <point x="222.6" y="362.2" type="curve"/>
+      <point x="220.6" y="364.2"/>
+      <point x="39.7" y="44.3"/>
+      <point x="39.7" y="44.3" type="curve"/>
+      <point x="52.2" y="44.3"/>
+      <point x="279.2" y="44.3"/>
+    </contour>
+    <contour>
+      <point x="260.0" y="448.4" type="curve"/>
+      <point x="295.4" y="277.5"/>
+      <point x="319.0" y="196.8"/>
+      <point x="357.8" y="23.2" type="curve"/>
+      <point x="349.2" y="3.8"/>
+      <point x="320.3" y="-2.4"/>
+      <point x="311.9" y="-4.1" type="curve"/>
+      <point x="308.6" y="-2.2"/>
+      <point x="289.4" y="2.1"/>
+      <point x="275.3" y="2.1" type="curve"/>
+      <point x="113.2" y="2.1"/>
+      <point x="-17.8" y="0.0"/>
+      <point x="-17.8" y="0.0" type="curve"/>
+      <point x="-21.2" y="0.0"/>
+      <point x="-29.1" y="3.0"/>
+      <point x="-27.9" y="7.5" type="curve"/>
+      <point x="-27.9" y="7.5"/>
+      <point x="112.9" y="230.3"/>
+      <point x="202.5" y="375.2" type="curve"/>
+      <point x="213.6" y="393.7"/>
+      <point x="217.7" y="406.0"/>
+      <point x="224.7" y="423.1" type="curve"/>
+      <point x="230.5" y="432.9"/>
+      <point x="259.2" y="452.1"/>
+    </contour>
+  </outline>
+</glyph>

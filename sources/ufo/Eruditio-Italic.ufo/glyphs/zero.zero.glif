@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zero.zero" format="2">
+  <advance width="484"/>
+  <outline>
+    <contour>
+      <point x="150.4" y="65.0" type="line"/>
+      <point x="446.4" y="533.0" type="line"/>
+      <point x="430.4" y="575.0" type="line"/>
+      <point x="135.4" y="108.0" type="line"/>
+    </contour>
+    <component base="zero"/>
+  </outline>
+</glyph>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar.sc" format="2">
+  <advance width="543"/>
+  <outline>
+    <contour>
+      <point x="547.9" y="308.0" type="curve"/>
+      <point x="554.3" y="319.2"/>
+      <point x="555.0" y="361.0"/>
+      <point x="550.2" y="361.0" type="curve" smooth="yes"/>
+      <point x="540.1" y="361.0"/>
+      <point x="86.9" y="361.0"/>
+      <point x="66.5" y="361.0" type="curve"/>
+      <point x="56.9" y="349.8"/>
+      <point x="57.3" y="308.0"/>
+      <point x="62.1" y="308.0" type="curve" smooth="yes"/>
+      <point x="72.3" y="308.0"/>
+      <point x="527.4" y="308.0"/>
+    </contour>
+    <component base="h.sc"/>
+  </outline>
+</glyph>

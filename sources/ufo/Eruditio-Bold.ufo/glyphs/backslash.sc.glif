@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="backslash.sc" format="2">
+  <advance width="328"/>
+  <outline>
+    <contour>
+      <point x="39.4404296875" y="507.950195312" type="curve"/>
+      <point x="42.3203125" y="511.400390625"/>
+      <point x="47.3603515625" y="512.08984375"/>
+      <point x="53.1201171875" y="512.08984375" type="curve" smooth="yes"/>
+      <point x="70.400390625" y="512.08984375"/>
+      <point x="78.3203125" y="506.5703125"/>
+      <point x="80.48046875" y="501.049804688" type="curve" smooth="yes"/>
+      <point x="80.48046875" y="501.049804688"/>
+      <point x="300.799804688" y="-26.7998046875"/>
+      <point x="300.799804688" y="-30.9404296875" type="curve" smooth="yes"/>
+      <point x="300.080078125" y="-33.7001953125"/>
+      <point x="290.719726562" y="-37.83984375"/>
+      <point x="280.639648438" y="-37.83984375" type="curve" smooth="yes"/>
+      <point x="274.879882812" y="-37.83984375"/>
+      <point x="263.360351562" y="-35.080078125"/>
+      <point x="259.040039062" y="-25.419921875" type="curve" smooth="yes"/>
+      <point x="174.799804688" y="178.129882812"/>
+      <point x="104.959960938" y="349.940429688"/>
+    </contour>
+  </outline>
+</glyph>

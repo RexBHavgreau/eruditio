@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etapsiliperispomeniprosgegrammeni" format="2">
+  <advance width="970"/>
+  <unicode hex="1F9E"/>
+  <outline>
+    <component base="ypogegrammeni" xOffset="512.0" yOffset="4.0"/>
+    <component base="Eta" xOffset="242.0"/>
+    <component base="psiliperispomeni" xOffset="-107.0" yOffset="-47.0"/>
+  </outline>
+</glyph>

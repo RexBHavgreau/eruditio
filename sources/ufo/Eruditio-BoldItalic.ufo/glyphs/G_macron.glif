@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gmacron" format="2">
+  <advance width="655"/>
+  <unicode hex="1E20"/>
+  <outline>
+    <component base="macroncomb.case" xOffset="261.076" yOffset="228.0"/>
+    <component base="G"/>
+  </outline>
+</glyph>

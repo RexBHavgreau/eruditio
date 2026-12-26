@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilonvrachy" format="2">
+  <advance width="397"/>
+  <unicode hex="1FE0"/>
+  <outline>
+    <component base="upsilon"/>
+    <component base="brevecomb" xOffset="44.5088" yOffset="-22.0"/>
+  </outline>
+</glyph>

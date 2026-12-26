@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sigmaLunateDottedSymbol.sc" format="2">
+  <advance width="491"/>
+  <outline>
+    <contour>
+      <point x="263.0" y="220.8" type="curve"/>
+      <point x="258.7" y="199.2"/>
+      <point x="271.8" y="183.2"/>
+      <point x="293.7" y="183.2" type="curve"/>
+      <point x="314.7" y="183.2"/>
+      <point x="335.0" y="200.5"/>
+      <point x="339.3" y="221.3" type="curve"/>
+      <point x="344.4" y="245.0"/>
+      <point x="329.1" y="261.0"/>
+      <point x="308.0" y="261.0" type="curve"/>
+      <point x="285.5" y="261.0"/>
+      <point x="268.1" y="245.1"/>
+    </contour>
+    <component base="sigmaLunateSymbol.sc"/>
+  </outline>
+</glyph>

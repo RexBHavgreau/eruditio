@@ -26,7 +26,7 @@ Checks:
   * two vowels on one letter are drawn alike in any typed order, as MAM orders them with a CGJ;
   * HarfBuzz accepts the GSUB and GPOS tables: a table whose 16-bit offsets wrap past 64 KB
     (as FontForge writes thousands of contextual rules) is dropped whole without a word; this is
-    why the generated Hebrew files are compiled by fontTools (compile_features.py).
+    why the feature files are compiled by fontTools.
 """
 import itertools
 import re
@@ -88,7 +88,7 @@ def main(path):
         fails.append(f"OS/2 usWeightClass is {os2.usWeightClass}; it must be 1-1000 (400 = regular)")
     if os2.fsType != 0:
         fails.append(f"OS/2 fsType is {os2.fsType}; it must be 0 (installable embedding), as the OFL allows")
-    for i, want in ((0, "Copyright"), (13, "SIL Open Font License"), (14, "OFL")):
+    for i, want in ((0, "Copyright"), (13, "SIL Open Font License"), (14, "openfontlicense.org")):
         if want not in (tt["name"].getDebugName(i) or ""):
             fails.append(f"name {i} does not hold {want!r}; the OFL asks for its notice in the font")
     said = [(tt["name"].getDebugName(i) or "") for i in (0, 13, 14)]
@@ -119,7 +119,7 @@ def main(path):
     for tag in ("GSUB", "GPOS"):
         if tag in tt and not face.get_table_script_tags(tag):
             n = sum(lk.SubTableCount for lk in tt[tag].table.LookupList.Lookup)
-            fails.append(f"{tag}: HarfBuzz rejects the table ({n} subtables); move large generated files to compiled_feature_files")
+            fails.append(f"{tag}: HarfBuzz rejects the table ({n} subtables)")
 
     def shape(s):
         buf = hb.Buffer(); buf.add_str(s); buf.guess_segment_properties()

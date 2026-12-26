@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphadasiavaria" format="2">
+  <advance width="675"/>
+  <unicode hex="1F0B"/>
+  <outline>
+    <component base="Alpha"/>
+    <component base="dasiavaria" xOffset="-112.0" yOffset="-37.0"/>
+  </outline>
+</glyph>

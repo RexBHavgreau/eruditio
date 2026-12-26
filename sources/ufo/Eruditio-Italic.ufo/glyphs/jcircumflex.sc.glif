@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcircumflex.sc" format="2">
+  <advance width="260"/>
+  <outline>
+    <component base="j.sc"/>
+    <component base="circumflexcomb" xOffset="-4.32768" yOffset="21.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="stigma.sc" format="2">
+  <advance width="418"/>
+  <outline>
+    <contour>
+      <point x="320.7" y="458.1" type="curve"/>
+      <point x="375.4" y="458.1"/>
+      <point x="439.6" y="446.7"/>
+      <point x="481.3" y="446.7" type="curve"/>
+      <point x="513.1" y="446.7"/>
+      <point x="531.4" y="455.3"/>
+      <point x="539.7" y="462.1" type="curve"/>
+      <point x="549.2" y="462.1"/>
+      <point x="571.9" y="458.6"/>
+      <point x="571.8" y="449.2" type="curve"/>
+      <point x="571.0" y="443.9"/>
+      <point x="517.2" y="379.7"/>
+      <point x="478.5" y="379.7" type="curve"/>
+      <point x="440.9" y="379.7"/>
+      <point x="384.2" y="393.1"/>
+      <point x="318.6" y="393.1" type="curve"/>
+      <point x="250.1" y="393.1"/>
+      <point x="134.9" y="340.9"/>
+      <point x="96.6" y="151.7" type="curve"/>
+      <point x="81.5" y="77.5"/>
+      <point x="122.2" y="57.9"/>
+      <point x="146.4" y="57.9" type="curve"/>
+      <point x="193.5" y="57.9"/>
+      <point x="259.3" y="91.4"/>
+      <point x="300.3" y="91.4" type="curve"/>
+      <point x="359.6" y="91.4"/>
+      <point x="377.1" y="61.0"/>
+      <point x="370.7" y="28.5" type="curve"/>
+      <point x="355.3" y="-47.9"/>
+      <point x="264.6" y="-98.1"/>
+      <point x="194.4" y="-113.5" type="curve"/>
+      <point x="178.8" y="-113.5"/>
+      <point x="160.6" y="-105.2"/>
+      <point x="165.0" y="-87.0" type="curve"/>
+      <point x="203.1" y="-82.1"/>
+      <point x="267.2" y="-42.0"/>
+      <point x="275.7" y="-1.1" type="curve"/>
+      <point x="277.6" y="8.8"/>
+      <point x="276.8" y="25.1"/>
+      <point x="270.2" y="25.1" type="curve"/>
+      <point x="238.8" y="25.1"/>
+      <point x="183.9" y="-6.4"/>
+      <point x="136.8" y="-6.4" type="curve"/>
+      <point x="41.6" y="-6.4"/>
+      <point x="27.2" y="77.2"/>
+      <point x="44.2" y="161.2" type="curve"/>
+      <point x="94.3" y="408.2"/>
+      <point x="243.4" y="458.1"/>
+    </contour>
+  </outline>
+</glyph>

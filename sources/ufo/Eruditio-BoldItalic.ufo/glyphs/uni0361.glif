@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0361" format="2">
+  <unicode hex="0361"/>
+  <outline>
+    <contour>
+      <point x="-71.2" y="713.5" type="line"/>
+      <point x="23.2" y="837.3"/>
+      <point x="332.8" y="837.3"/>
+      <point x="374.5" y="713.5" type="curve"/>
+      <point x="337.4" y="700.3" type="line"/>
+      <point x="285.7" y="783.6"/>
+      <point x="47.5" y="783.6"/>
+      <point x="-39.6" y="700.3" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

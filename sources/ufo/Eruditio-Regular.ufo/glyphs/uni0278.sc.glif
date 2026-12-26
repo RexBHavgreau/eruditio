@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0278.sc" format="2">
+  <advance width="626"/>
+  <outline>
+    <contour>
+      <point x="339.1" y="63.8" type="line"/>
+      <point x="437.8" y="84.5"/>
+      <point x="529.4" y="142.3"/>
+      <point x="529.4" y="262.7" type="curve"/>
+      <point x="529.4" y="341.0"/>
+      <point x="491.3" y="404.3"/>
+      <point x="440.1" y="404.3" type="curve"/>
+      <point x="331.5" y="404.3"/>
+      <point x="333.7" y="262.9"/>
+      <point x="335.8" y="175.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="340.2" y="-243.8" type="curve"/>
+      <point x="328.9" y="-243.8"/>
+      <point x="278.6" y="-219.5"/>
+      <point x="278.6" y="-205.7" type="curve"/>
+      <point x="278.6" y="-13.0" type="line"/>
+      <point x="151.0" y="0.9"/>
+      <point x="40.5" y="96.0"/>
+      <point x="40.5" y="219.9" type="curve"/>
+      <point x="40.5" y="334.2"/>
+      <point x="153.9" y="461.2"/>
+      <point x="216.9" y="461.2" type="curve"/>
+      <point x="251.1" y="461.2"/>
+      <point x="306.1" y="441.2"/>
+      <point x="306.1" y="416.9" type="curve"/>
+      <point x="221.0" y="409.5"/>
+      <point x="93.5" y="307.7"/>
+      <point x="93.5" y="196.4" type="curve"/>
+      <point x="93.5" y="107.4"/>
+      <point x="160.2" y="57.0"/>
+      <point x="267.9" y="57.0" type="curve"/>
+      <point x="278.6" y="57.0" type="line"/>
+      <point x="278.6" y="150.4" type="line"/>
+      <point x="278.6" y="276.4"/>
+      <point x="285.9" y="461.2"/>
+      <point x="411.4" y="461.2" type="curve"/>
+      <point x="502.7" y="461.2"/>
+      <point x="584.6" y="349.1"/>
+      <point x="584.6" y="222.0" type="curve"/>
+      <point x="584.6" y="96.0"/>
+      <point x="459.1" y="6.2"/>
+      <point x="341.1" y="-12.0" type="curve"/>
+      <point x="344.3" y="-88.0"/>
+      <point x="356.0" y="-204.6"/>
+      <point x="364.5" y="-226.0" type="curve"/>
+      <point x="356.4" y="-237.3"/>
+      <point x="348.9" y="-243.8"/>
+    </contour>
+  </outline>
+</glyph>

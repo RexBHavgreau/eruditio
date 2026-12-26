@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Zcircumflex" format="2">
+  <advance width="615"/>
+  <unicode hex="1E90"/>
+  <outline>
+    <component base="circumflexcomb.case" xOffset="214.815" yOffset="229.0"/>
+    <component base="Z"/>
+  </outline>
+</glyph>

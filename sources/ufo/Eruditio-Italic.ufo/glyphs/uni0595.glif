@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0595" format="2">
+  <unicode hex="0595"/>
+  <outline>
+    <contour>
+      <point x="-48.9" y="632.0" type="line" smooth="yes"/>
+      <point x="-49.2" y="630.0" type="line" smooth="yes"/>
+      <point x="-50.6" y="623.0"/>
+      <point x="-60.6" y="618.0"/>
+      <point x="-71.6" y="618.0" type="curve" smooth="yes"/>
+      <point x="-82.6" y="618.0"/>
+      <point x="-90.6" y="623.0"/>
+      <point x="-89.2" y="630.0" type="curve" smooth="yes"/>
+      <point x="-88.9" y="632.0" type="line" smooth="yes"/>
+      <point x="-46.4" y="830.0" type="line" smooth="yes"/>
+      <point x="-45.4" y="835.0"/>
+      <point x="-37.4" y="840.0"/>
+      <point x="-28.4" y="840.0" type="curve" smooth="yes"/>
+      <point x="-19.4" y="840.0"/>
+      <point x="-13.4" y="835.0"/>
+      <point x="-14.4" y="830.0" type="curve" smooth="yes"/>
+    </contour>
+    <component base="uni05B4" xOffset="52.48133" yOffset="935.0"/>
+    <component base="uni05B4" xOffset="27.40627" yOffset="806.0"/>
+  </outline>
+</glyph>

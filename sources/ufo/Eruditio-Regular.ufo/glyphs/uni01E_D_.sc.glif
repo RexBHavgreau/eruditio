@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni01ED.sc" format="2">
+  <advance width="533"/>
+  <outline>
+    <component base="macroncomb" xOffset="74.0"/>
+    <component base="ogonekcomb" xOffset="161.5" yOffset="-6.0"/>
+    <component base="o.sc"/>
+  </outline>
+</glyph>

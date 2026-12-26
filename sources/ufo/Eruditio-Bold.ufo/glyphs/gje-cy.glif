@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gje-cy" format="2">
+  <advance width="454"/>
+  <unicode hex="0453"/>
+  <outline>
+    <contour>
+      <point x="186.5" y="492.0" type="curve" smooth="yes"/>
+      <point x="161.5" y="492.0"/>
+      <point x="149.0" y="498.0"/>
+      <point x="149.0" y="510.0" type="curve" smooth="yes"/>
+      <point x="149.0" y="514.889"/>
+      <point x="160.296" y="534.278"/>
+      <point x="182.888" y="568.166" type="curve" smooth="yes"/>
+      <point x="206.125" y="603.021"/>
+      <point x="225.907" y="629.813"/>
+      <point x="242.235" y="648.542" type="curve" smooth="yes"/>
+      <point x="250.537" y="656.847"/>
+      <point x="270.292" y="661.0"/>
+      <point x="301.5" y="661.0" type="curve" smooth="yes"/>
+      <point x="326.576" y="661.0"/>
+      <point x="344.513" y="657.433"/>
+      <point x="355.31" y="650.299" type="curve" smooth="yes"/>
+      <point x="363.103" y="645.15"/>
+      <point x="367.0" y="639.05"/>
+      <point x="367.0" y="632.0" type="curve" smooth="yes"/>
+      <point x="367.0" y="616.911"/>
+      <point x="343.013" y="589.867"/>
+      <point x="295.038" y="550.867" type="curve" smooth="yes"/>
+      <point x="276.647" y="535.916"/>
+      <point x="259.064" y="522.858"/>
+      <point x="242.289" y="511.692" type="curve" smooth="yes"/>
+      <point x="234.385" y="506.431"/>
+      <point x="227.703" y="502.325"/>
+      <point x="222.243" y="499.375" type="curve" smooth="yes"/>
+      <point x="219.325" y="497.798"/>
+      <point x="216.788" y="496.577"/>
+      <point x="214.632" y="495.711" type="curve" smooth="yes"/>
+      <point x="208.478" y="493.237"/>
+      <point x="199.1" y="492.0"/>
+    </contour>
+    <component base="ge-cy"/>
+  </outline>
+</glyph>

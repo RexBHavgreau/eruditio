@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="imacron.sc" format="2">
+  <advance width="326"/>
+  <outline>
+    <component base="macroncomb" xOffset="-30.0" yOffset="-50.0"/>
+    <component base="i.sc"/>
+  </outline>
+</glyph>

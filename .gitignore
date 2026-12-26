@@ -1,3 +1,9 @@
+# Built by sources/build.sh, and test reports
+/fonts/
+/out/
+build.ninja
+.ninja_log
+
 # Font build artifacts
 *.otf
 *.ttf

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ocaron" format="2">
+  <advance width="649"/>
+  <unicode hex="01D1"/>
+  <outline>
+    <component base="caroncomb.case" xOffset="268.465" yOffset="228.0"/>
+    <component base="O"/>
+  </outline>
+</glyph>

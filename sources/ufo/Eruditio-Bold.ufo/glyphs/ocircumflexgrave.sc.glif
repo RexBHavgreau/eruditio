@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ocircumflexgrave.sc" format="2">
+  <advance width="609"/>
+  <outline>
+    <component base="circumflexcomb_gravecomb" xOffset="187.109" yOffset="0.971"/>
+    <component base="o.sc"/>
+  </outline>
+</glyph>

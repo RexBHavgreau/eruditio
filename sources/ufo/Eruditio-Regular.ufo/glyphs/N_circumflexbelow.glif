@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ncircumflexbelow" format="2">
+  <advance width="721"/>
+  <unicode hex="1E4A"/>
+  <outline>
+    <component base="circumflexcomb.case" xOffset="235.0" yOffset="-910.0"/>
+    <component base="N"/>
+  </outline>
+</glyph>

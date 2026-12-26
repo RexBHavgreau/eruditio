@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etaoxia" format="2">
+  <advance width="828"/>
+  <unicode hex="1FCB"/>
+  <outline>
+    <component base="tonos" xOffset="-40.0" yOffset="-29.0"/>
+    <component base="Eta" xOffset="115.0"/>
+  </outline>
+</glyph>

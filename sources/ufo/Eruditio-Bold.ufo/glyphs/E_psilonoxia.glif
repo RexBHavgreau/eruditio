@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Epsilonoxia" format="2">
+  <advance width="727"/>
+  <unicode hex="1FC9"/>
+  <outline>
+    <component base="Epsilon" xOffset="125.0"/>
+    <component base="tonos" xOffset="-36.0" yOffset="-38.0"/>
+  </outline>
+</glyph>

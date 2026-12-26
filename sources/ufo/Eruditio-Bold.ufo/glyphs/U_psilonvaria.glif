@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilonvaria" format="2">
+  <advance width="746"/>
+  <unicode hex="1FEA"/>
+  <outline>
+    <component base="varia" xOffset="-227.0" yOffset="-37.0"/>
+    <component base="Upsilon" xOffset="102.0"/>
+  </outline>
+</glyph>

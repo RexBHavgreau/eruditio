@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ibreve" format="2">
+  <advance width="315"/>
+  <unicode hex="012D"/>
+  <outline>
+    <component base="brevecomb" xOffset="28.0" yOffset="-24.0"/>
+    <component base="idotless"/>
+  </outline>
+</glyph>

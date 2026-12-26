@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni035A" format="2">
+  <unicode hex="035A"/>
+  <outline>
+    <component base="ringcomb" xScale="0.7" yScale="0.7" xOffset="60.2537" yOffset="-542.3"/>
+    <component base="ringcomb" xScale="0.7" yScale="0.7" xOffset="-69.0698" yOffset="-542.3"/>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abrevetilde" format="2">
+  <advance width="619"/>
+  <unicode hex="1EB4"/>
+  <outline>
+    <component base="brevecomb_tildecomb.case" xOffset="265.0" yOffset="2.0"/>
+    <component base="A"/>
+  </outline>
+</glyph>

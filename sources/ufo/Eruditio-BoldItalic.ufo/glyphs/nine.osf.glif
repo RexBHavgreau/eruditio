@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nine.osf" format="2">
+  <advance width="421"/>
+  <outline>
+    <contour>
+      <point x="238.611" y="97.0" type="curve" smooth="yes"/>
+      <point x="238.611" y="111.0"/>
+      <point x="238.611" y="120.0"/>
+      <point x="237.611" y="123.0" type="curve"/>
+      <point x="223.611" y="127.0"/>
+      <point x="212.611" y="133.0"/>
+      <point x="204.611" y="141.0" type="curve" smooth="yes"/>
+      <point x="192.611" y="153.0"/>
+      <point x="186.611" y="178.0"/>
+      <point x="186.611" y="217.0" type="curve" smooth="yes"/>
+      <point x="186.611" y="304.0"/>
+      <point x="225.611" y="395.0"/>
+      <point x="276.611" y="395.0" type="curve" smooth="yes"/>
+      <point x="309.611" y="395.0"/>
+      <point x="325.611" y="370.0"/>
+      <point x="325.611" y="321.0" type="curve" smooth="yes"/>
+      <point x="325.611" y="244.0"/>
+      <point x="311.611" y="173.0"/>
+      <point x="283.611" y="107.0" type="curve" smooth="yes"/>
+      <point x="228.611" y="-22.0"/>
+      <point x="135.611" y="-114.0"/>
+      <point x="4.611" y="-170.0" type="curve"/>
+      <point x="3.611" y="-182.0"/>
+      <point x="7.611" y="-201.0"/>
+      <point x="14.611" y="-204.0" type="curve"/>
+      <point x="174.611" y="-140.0"/>
+      <point x="309.611" y="-39.0"/>
+      <point x="387.611" y="87.0" type="curve" smooth="yes"/>
+      <point x="432.611" y="159.0"/>
+      <point x="451.611" y="223.0"/>
+      <point x="451.611" y="280.0" type="curve" smooth="yes"/>
+      <point x="451.611" y="384.0"/>
+      <point x="384.611" y="447.0"/>
+      <point x="288.611" y="447.0" type="curve" smooth="yes"/>
+      <point x="177.611" y="447.0"/>
+      <point x="60.611" y="338.0"/>
+      <point x="60.611" y="223.0" type="curve" smooth="yes"/>
+      <point x="60.611" y="142.0"/>
+      <point x="115.611" y="74.0"/>
+      <point x="182.611" y="74.0" type="curve" smooth="yes"/>
+      <point x="210.611" y="74.0"/>
+      <point x="238.611" y="86.0"/>
+    </contour>
+  </outline>
+</glyph>

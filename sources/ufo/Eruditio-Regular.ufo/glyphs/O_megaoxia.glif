@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omegaoxia" format="2">
+  <advance width="789"/>
+  <unicode hex="1FFB"/>
+  <outline>
+    <component base="tonos" xOffset="-63.0" yOffset="-38.0"/>
+    <component base="Omega" xOffset="14.0"/>
+  </outline>
+</glyph>

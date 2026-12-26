@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Otildedieresis" format="2">
+  <advance width="649"/>
+  <unicode hex="1E4E"/>
+  <outline>
+    <component base="dieresiscomb" xOffset="238.709" yOffset="393.0"/>
+    <component base="tildecomb.case" xOffset="227.814" yOffset="227.0"/>
+    <component base="O"/>
+  </outline>
+</glyph>

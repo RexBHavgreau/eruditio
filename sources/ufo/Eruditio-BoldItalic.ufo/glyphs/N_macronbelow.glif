@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Nmacronbelow" format="2">
+  <advance width="713"/>
+  <unicode hex="1E48"/>
+  <outline>
+    <component base="macroncomb.case" xOffset="128.642" yOffset="-640.0"/>
+    <component base="N"/>
+  </outline>
+</glyph>

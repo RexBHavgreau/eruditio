@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eth.sc" format="2">
+  <advance width="529"/>
+  <outline>
+    <contour>
+      <point x="301.4" y="200.0" type="curve"/>
+      <point x="309.4" y="211.2"/>
+      <point x="309.7" y="253.0"/>
+      <point x="304.9" y="253.0" type="curve" smooth="yes"/>
+      <point x="293.6" y="253.0"/>
+      <point x="38.6" y="253.0"/>
+      <point x="14.9" y="253.0" type="curve"/>
+      <point x="3.7" y="241.8"/>
+      <point x="3.9" y="200.0"/>
+      <point x="8.7" y="200.0" type="curve" smooth="yes"/>
+      <point x="20.1" y="200.0"/>
+      <point x="277.5" y="200.0"/>
+    </contour>
+    <component base="d.sc"/>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="utildeacute.sc" format="2">
+  <advance width="511"/>
+  <outline>
+    <component base="acutecomb" xOffset="267.0" yOffset="214.0"/>
+    <component base="tildecomb" xOffset="119.0" yOffset="17.0"/>
+    <component base="u.sc"/>
+  </outline>
+</glyph>

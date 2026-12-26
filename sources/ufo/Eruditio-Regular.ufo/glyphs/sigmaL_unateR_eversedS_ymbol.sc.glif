@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sigmaLunateReversedSymbol.sc" format="2">
+  <advance width="511"/>
+  <outline>
+    <contour>
+      <point x="232.8" y="-6.8" type="curve"/>
+      <point x="156.8" y="-6.8"/>
+      <point x="83.9" y="27.3"/>
+      <point x="29.0" y="83.7" type="curve"/>
+      <point x="32.3" y="92.7"/>
+      <point x="41.4" y="99.4"/>
+      <point x="53.5" y="104.4" type="curve"/>
+      <point x="111.7" y="60.2"/>
+      <point x="153.3" y="35.3"/>
+      <point x="209.3" y="35.3" type="curve"/>
+      <point x="316.0" y="35.3"/>
+      <point x="378.2" y="121.5"/>
+      <point x="378.2" y="227.0" type="curve"/>
+      <point x="378.2" y="326.5"/>
+      <point x="326.0" y="422.7"/>
+      <point x="220.4" y="422.7" type="curve"/>
+      <point x="143.8" y="422.7"/>
+      <point x="102.0" y="378.2"/>
+      <point x="70.9" y="298.0" type="curve"/>
+      <point x="57.7" y="295.8"/>
+      <point x="48.1" y="297.0"/>
+      <point x="39.7" y="302.5" type="curve"/>
+      <point x="42.0" y="397.9"/>
+      <point x="122.0" y="460.7"/>
+      <point x="224.0" y="460.7" type="curve"/>
+      <point x="368.2" y="460.7"/>
+      <point x="465.5" y="358.4"/>
+      <point x="465.5" y="223.6" type="curve"/>
+      <point x="465.5" y="93.5"/>
+      <point x="368.1" y="-6.8"/>
+    </contour>
+  </outline>
+</glyph>

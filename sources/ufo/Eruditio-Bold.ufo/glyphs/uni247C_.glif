@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni247C" format="2">
+  <advance width="1137"/>
+  <unicode hex="247C"/>
+  <outline>
+    <component base="parenleft"/>
+    <component base="nine.tab" xOffset="323.5"/>
+    <component base="parenright" xOffset="846.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Itilde.001" format="2">
+  <advance width="360"/>
+  <outline>
+    <component base="tildecomb.case" xOffset="62.2438" yOffset="227.0"/>
+    <component base="I"/>
+  </outline>
+</glyph>

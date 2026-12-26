@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1E15" format="2">
+  <advance width="412"/>
+  <unicode hex="1E15"/>
+  <outline>
+    <component base="emacron"/>
+    <component base="gravecomb" xOffset="86.0" yOffset="125.0"/>
+  </outline>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omegapsilivariaprosgegrammeni" format="2">
+  <advance width="863"/>
+  <unicode hex="1FAA"/>
+  <outline>
+    <component base="Omega" xOffset="173.0"/>
+    <component base="ypogegrammeni" xOffset="407.0" yOffset="4.0"/>
+    <component base="psilivaria" xOffset="-16.0" yOffset="-37.0"/>
+  </outline>
+</glyph>

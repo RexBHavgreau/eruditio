@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iotavaria" format="2">
+  <advance width="440"/>
+  <unicode hex="1FDA"/>
+  <outline>
+    <component base="Iota" xOffset="86.0"/>
+    <component base="varia" xOffset="-239.0" yOffset="-37.0"/>
+  </outline>
+</glyph>

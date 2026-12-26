@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.osf" format="2">
+  <advance width="417"/>
+  <outline>
+    <contour>
+      <point x="149.815" y="457.0" type="line" smooth="yes"/>
+      <point x="138.815" y="457.0"/>
+      <point x="132.815" y="453.0"/>
+      <point x="129.815" y="445.0" type="curve" smooth="yes"/>
+      <point x="111.815" y="400.0"/>
+      <point x="89.815" y="369.0"/>
+      <point x="59.815" y="282.0" type="curve"/>
+      <point x="63.815" y="278.0"/>
+      <point x="70.815" y="275.0"/>
+      <point x="81.815" y="275.0" type="curve" smooth="yes"/>
+      <point x="84.815" y="275.0"/>
+      <point x="89.815" y="276.0"/>
+      <point x="93.815" y="276.0" type="curve"/>
+      <point x="120.815" y="329.0"/>
+      <point x="149.815" y="355.0"/>
+      <point x="180.815" y="355.0" type="curve" smooth="yes"/>
+      <point x="383.815" y="355.0" type="line"/>
+      <point x="34.815" y="-144.0" type="line"/>
+      <point x="33.815" y="-145.0"/>
+      <point x="31.815" y="-149.0"/>
+      <point x="30.815" y="-154.0" type="curve" smooth="yes"/>
+      <point x="27.815" y="-167.0"/>
+      <point x="41.815" y="-183.0"/>
+      <point x="57.815" y="-183.0" type="curve" smooth="yes"/>
+      <point x="59.815" y="-183.0"/>
+      <point x="61.815" y="-183.0"/>
+      <point x="63.815" y="-182.0" type="curve"/>
+      <point x="462.815" y="384.0" type="line" smooth="yes"/>
+      <point x="483.815" y="414.0"/>
+      <point x="497.815" y="436.0"/>
+      <point x="500.815" y="451.0" type="curve" smooth="yes"/>
+      <point x="501.815" y="457.0"/>
+      <point x="500.815" y="460.0"/>
+      <point x="495.815" y="460.0" type="curve" smooth="yes"/>
+      <point x="494.815" y="460.0"/>
+      <point x="441.815" y="457.0"/>
+      <point x="432.815" y="457.0" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>
