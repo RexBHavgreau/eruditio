@@ -24,6 +24,8 @@ import argparse
 import json
 import os
 import re
+import shlex
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -208,8 +210,10 @@ def main():
         font.generate(str(output_path))
         if compiled_paths:
             python = os.environ.get("FONTTOOLS_PYTHON", "python3")
+            # a program ("C:\\Program Files\\Python\\python.exe") or a program with options ("py -3")
+            python = [python] if shutil.which(python) else [part.strip('"') for part in shlex.split(python, posix=False)]
             script = Path(__file__).resolve().with_name("compile_features.py")
-            command = [python, str(script), str(output_path)]
+            command = [*python, str(script), str(output_path)]
             command += [str(path) for path in compiled_paths]
             if subprocess.call(command) != 0:
                 output_path.unlink()

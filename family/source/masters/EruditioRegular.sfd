@@ -6961,9 +6961,9 @@ GlifName: I_dotaccent.sc
 Width: 271
 VWidth: 0
 Flags: W
-AnchorPoint: "top" 136 430 basechar 0
 AnchorPoint: "bottom" 136 0 basechar 0
 AnchorPoint: "ogonek" 244 10 basechar 0
+AnchorPoint: "top" 136 650 basechar 0
 LayerCount: 2
 Fore
 Refer: 640 775 N 1 0 0 1 11 40 2
@@ -17647,7 +17647,7 @@ VWidth: 0
 AnchorPoint: "top" 100 430 mark 0
 AnchorPoint: "top" 19 538 basechar 0
 AnchorPoint: "top_mk" 100 430 mark 0
-AnchorPoint: "top_mk" 19 538 basemark 0
+AnchorPoint: "top_mk" 19 607 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -52905,6 +52905,10 @@ Encoding: 1520 1520 1461
 Width: 593
 GlyphClass: 2
 Flags: HW
+AnchorPoint: "hb_below" 300 -17 basechar 0
+AnchorPoint: "hb_above" 327 584 basechar 0
+AnchorPoint: "hb_holam" 119 653 basechar 0
+AnchorPoint: "hb_dagesh" 112 330 basechar 0
 LayerCount: 2
 Fore
 Refer: 1368 1493 N 1 0 0 1 300 0 2
@@ -52916,6 +52920,10 @@ Encoding: 1521 1521 1462
 Width: 588
 GlyphClass: 2
 Flags: HW
+AnchorPoint: "hb_below" 295 -17 basechar 0
+AnchorPoint: "hb_above" 308 584 basechar 0
+AnchorPoint: "hb_holam" 19 653 basechar 0
+AnchorPoint: "hb_dagesh" 95 350 basechar 0
 LayerCount: 2
 Fore
 Refer: 1368 1493 N 1 0 0 1 295 0 2
@@ -52927,6 +52935,10 @@ Encoding: 1522 1522 1463
 Width: 541
 GlyphClass: 2
 Flags: HW
+AnchorPoint: "hb_below" 286 -17 basechar 0
+AnchorPoint: "hb_above" 286 584 basechar 0
+AnchorPoint: "hb_holam" 19 653 basechar 0
+AnchorPoint: "hb_dagesh" 95 350 basechar 0
 LayerCount: 2
 Fore
 Refer: 1372 1497 N 1 0 0 1 283 0 2

@@ -47,9 +47,10 @@ def with_twins(path, glyphs):
             lines = []
             for line in text.split("\n"):
                 code, mark, note = line.partition("#")
+                code, by = re.match(r"(.*?)((?: by (?!\[).*)?)$", code, re.S).groups()     # what a letter turns into is one glyph
                 parts = re.split(r"(\[[^\]]*\])", code)
                 parts = [name.sub(letter + " " + twin if p.startswith("[") else "[" + letter + " " + twin + "]", p) for p in parts]
-                lines.append("".join(parts) + mark + note)
+                lines.append("".join(parts) + by + mark + note)
             text = "\n".join(lines)
     out = io.StringIO(text)
     out.name = os.path.abspath(path)

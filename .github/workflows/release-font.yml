@@ -151,17 +151,19 @@ jobs:
             Taamey-D/qa-in
             gh-pages/taamey-d/Taamey_D.html
 
-      - name: Hebrew collision check on the TrueType file
+      - name: Hebrew collision check on the TrueType files
         shell: bash
         run: |
           set -euo pipefail
           python3 .github/scripts/extract_hebrew_corpus.py mam-basics qa/hebrew-corpus
-          ttf="$(find release -maxdepth 1 -type f -name "Eruditio-Regular-*.ttf" -print -quit)"
-          test -n "$ttf"
-          python3 .github/scripts/collision_check.py "$ttf" --script hebrew \
-            --corpus qa/hebrew-corpus/taamey_d_problem_words.txt \
-            --corpus qa/hebrew-corpus/taamey_d_qa_cases.txt \
-            --out qa/hebrew-problem --summary qa/hebrew-problem.json --fail-over 0
+          for style in Regular Italic Bold BoldItalic; do
+            ttf="$(find release -maxdepth 1 -type f -name "Eruditio-$style-*.ttf" -print -quit)"
+            test -n "$ttf"
+            python3 .github/scripts/collision_check.py "$ttf" --script hebrew \
+              --corpus qa/hebrew-corpus/taamey_d_problem_words.txt \
+              --corpus qa/hebrew-corpus/taamey_d_qa_cases.txt \
+              --out "qa/hebrew-problem-$style" --summary "qa/hebrew-problem-$style.json" --fail-over 0
+          done
 
       - name: Attach the files to the release
         shell: bash

@@ -4,7 +4,7 @@ languagesystem DFLT dflt;
 languagesystem hebr dflt;
 
 @HebLoneMark = [uni0591 uni0592 uni0593 uni0594 uni0595 uni0596 uni0597 uni0598 uni0599 uni059A uni059B uni059C uni059D uni059E uni059F uni05A0 uni05A1 uni05A2 uni05A3 uni05A4 uni05A5 uni05A6 uni05A7 uni05A8 uni05A9 uni05AA uni05AB uni05AC uni05AD uni05AE uni05B0 uni05B1 uni05B2 uni05B3 uni05B4 uni05B5 uni05B6 uni05B7 uni05B8 uni05B9 uni05BA uni05BB uni05BC uni05BD uni05BF uni05C1 uni05C2 uni05C4 uni05C5 uni05C7];
-@HebCarrier = [uni05D0 uni05D1 uni05D2 uni05D3 uni05D4 uni05D5 uni05D6 uni05D7 uni05D8 uni05D9 uni05DA uni05DB uni05DC uni05DD uni05DE uni05DF uni05E0 uni05E1 uni05E2 uni05E3 uni05E4 uni05E5 uni05E6 uni05E7 uni05E8 uni05E9 uni05EA uni05F0 uni05F1 uni05F2 uniFB1D uniFB1F uniFB2A uniFB2B uniFB2C uniFB2D uniFB2E uniFB2F uniFB30 uniFB31 uniFB32 uniFB33 uniFB34 uniFB35 uniFB36 uniFB38 uniFB39 uniFB3A uniFB3B uniFB3C uniFB3E uniFB40 uniFB41 uniFB43 uniFB44 uniFB46 uniFB47 uniFB48 uniFB49 uniFB4A uniFB4B uniFB4C uniFB4D uniFB4E uni0591 uni0592 uni0593 uni0594 uni0595 uni0596 uni0597 uni0598 uni0599 uni059A uni059B uni059C uni059D uni059E uni059F uni05A0 uni05A1 uni05A2 uni05A3 uni05A4 uni05A5 uni05A6 uni05A7 uni05A8 uni05A9 uni05AA uni05AB uni05AC uni05AD uni05AE uni05B0 uni05B1 uni05B2 uni05B3 uni05B4 uni05B5 uni05B6 uni05B7 uni05B8 uni05B9 uni05BA uni05BB uni05BC uni05BD uni05BF uni05C1 uni05C2 uni05C4 uni05C5 uni05C7 .notdef uni25CC uni034F uni200D uni200C];
+@HebCarrier = [uni05D0 uni05D1 uni05D2 uni05D3 uni05D4 uni05D5 uni05D6 uni05D7 uni05D8 uni05D9 uni05DA uni05DB uni05DC uni05DD uni05DE uni05DF uni05E0 uni05E1 uni05E2 uni05E3 uni05E4 uni05E5 uni05E6 uni05E7 uni05E8 uni05E9 uni05EA uni05F0 uni05F1 uni05F2 uniFB1D uniFB1F uniFB2A uniFB2B uniFB2C uniFB2D uniFB2E uniFB2F uniFB30 uniFB31 uniFB32 uniFB33 uniFB34 uniFB35 uniFB36 uniFB38 uniFB39 uniFB3A uniFB3B uniFB3C uniFB3E uniFB40 uniFB41 uniFB43 uniFB44 uniFB46 uniFB47 uniFB48 uniFB49 uniFB4A uniFB4B uniFB4C uniFB4D uniFB4E uniFB4F uni0591 uni0592 uni0593 uni0594 uni0595 uni0596 uni0597 uni0598 uni0599 uni059A uni059B uni059C uni059D uni059E uni059F uni05A0 uni05A1 uni05A2 uni05A3 uni05A4 uni05A5 uni05A6 uni05A7 uni05A8 uni05A9 uni05AA uni05AB uni05AC uni05AD uni05AE uni05B0 uni05B1 uni05B2 uni05B3 uni05B4 uni05B5 uni05B6 uni05B7 uni05B8 uni05B9 uni05BA uni05BB uni05BC uni05BD uni05BF uni05C1 uni05C2 uni05C4 uni05C5 uni05C7 uni05AF .notdef uni25CC uni034F uni200D uni200C];
 
 lookup HebAddCircle {
   sub uni0591 by uni25CC uni0591;
@@ -64,9 +64,48 @@ lookup HebLoneMarks {
   sub @HebLoneMark' lookup HebAddCircle;
 } HebLoneMarks;
 
+lookup HebSplitPoints {
+  sub uniFB1D by uni05D9 uni05B4;
+  sub uniFB1F by uni05F2 uni05B7;
+  sub uniFB2A by uni05E9 uni05C1;
+  sub uniFB2B by uni05E9 uni05C2;
+  sub uniFB2C by uni05E9 uni05BC uni05C1;
+  sub uniFB2D by uni05E9 uni05BC uni05C2;
+  sub uniFB2E by uni05D0 uni05B7;
+  sub uniFB2F by uni05D0 uni05B8;
+  sub uniFB30 by uni05D0 uni05BC;
+  sub uniFB31 by uni05D1 uni05BC;
+  sub uniFB32 by uni05D2 uni05BC;
+  sub uniFB33 by uni05D3 uni05BC;
+  sub uniFB34 by uni05D4 uni05BC;
+  sub uniFB35 by uni05D5 uni05BC;
+  sub uniFB36 by uni05D6 uni05BC;
+  sub uniFB38 by uni05D8 uni05BC;
+  sub uniFB39 by uni05D9 uni05BC;
+  sub uniFB3A by uni05DA uni05BC;
+  sub uniFB3B by uni05DB uni05BC;
+  sub uniFB3C by uni05DC uni05BC;
+  sub uniFB3E by uni05DE uni05BC;
+  sub uniFB40 by uni05E0 uni05BC;
+  sub uniFB41 by uni05E1 uni05BC;
+  sub uniFB43 by uni05E3 uni05BC;
+  sub uniFB44 by uni05E4 uni05BC;
+  sub uniFB46 by uni05E6 uni05BC;
+  sub uniFB47 by uni05E7 uni05BC;
+  sub uniFB48 by uni05E8 uni05BC;
+  sub uniFB49 by uni05E9 uni05BC;
+  sub uniFB4A by uni05EA uni05BC;
+  sub uniFB4B by uni05D5 uni05B9;
+  sub uniFB4C by uni05D1 uni05BF;
+  sub uniFB4D by uni05DB uni05BF;
+  sub uniFB4E by uni05E4 uni05BF;
+} HebSplitPoints;
+
 feature ccmp {
   script DFLT;
   lookup HebLoneMarks;
+  lookup HebSplitPoints;
   script hebr;
   lookup HebLoneMarks;
+  lookup HebSplitPoints;
 } ccmp;
