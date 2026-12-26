@@ -42,6 +42,7 @@ class Edge(BasePen):
         self.lo[c] = min(self.lo.get(c, 9999), y)
 
     def _moveTo(self, p):
+        self.start = p
         self._put(*p)
 
     def _lineTo(self, p):
@@ -51,7 +52,7 @@ class Edge(BasePen):
             self._put(a[0] + (p[0] - a[0]) * i / n, a[1] + (p[1] - a[1]) * i / n)
 
     def _closePath(self):
-        pass
+        self._lineTo(self.start)
 
     def _curveToOne(self, b, c, d):
         a = self._getCurrentPoint()

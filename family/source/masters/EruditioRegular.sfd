@@ -2278,9 +2278,9 @@ GlifName: B_macronbelow
 Width: 588
 VWidth: 0
 Flags: W
-AnchorPoint: "bottom" 292 -56 basechar 0
 AnchorPoint: "center" 292 328 basechar 0
 AnchorPoint: "top" 290 625 basechar 0
+AnchorPoint: "bottom" 292 -90 basechar 0
 LayerCount: 2
 Fore
 Refer: 54 66 N 1 0 0 1 0 0 2
@@ -6065,8 +6065,8 @@ Width: 523
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 282 328 basechar 0
-AnchorPoint: "top" 282 656 basechar 0
 AnchorPoint: "bottom" 282 0 basechar 0
+AnchorPoint: "top" 282 699 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -31916,7 +31916,7 @@ Flags: HW
 AnchorPoint: "center" 132 215 basechar 0
 AnchorPoint: "bottom" 141 0 basechar 0
 AnchorPoint: "ogonek" 254 10 basechar 0
-AnchorPoint: "top" 51 712 basechar 0
+AnchorPoint: "top" 51 747 basechar 0
 LayerCount: 2
 Fore
 Refer: 837 239 N 1 0 0 1 0 0 2
@@ -46706,7 +46706,7 @@ VWidth: 0
 Flags: HW
 AnchorPoint: "center" 291 215 basechar 0
 AnchorPoint: "bottom" 282 0 basechar 0
-AnchorPoint: "top" 282 430 basechar 0
+AnchorPoint: "top" 282 480 basechar 0
 LayerCount: 2
 Fore
 Refer: 1225 117 N 1 0 0 1 0 0 2
@@ -46760,7 +46760,7 @@ VWidth: 0
 Flags: HW
 AnchorPoint: "center" 291 215 basechar 0
 AnchorPoint: "bottom" 282 -131 basechar 0
-AnchorPoint: "top" 282 430 basechar 0
+AnchorPoint: "top" 282 480 basechar 0
 LayerCount: 2
 Fore
 Refer: 1252 432 N 1 0 0 1 0 0 2
@@ -65821,7 +65821,7 @@ Width: 453
 VWidth: 0
 Flags: W
 AnchorPoint: "top" 225 430 basechar 0
-AnchorPoint: "bottom" 225 0 basechar 0
+AnchorPoint: "bottom" 225 -97 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -67469,8 +67469,8 @@ Encoding: 1114402 -1 2131
 Width: 363
 VWidth: 0
 Flags: W
-AnchorPoint: "top" 196 430 basechar 0
 AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "top" 196 486 basechar 0
 LayerCount: 2
 Fore
 SplineSet

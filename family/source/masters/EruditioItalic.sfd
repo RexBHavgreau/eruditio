@@ -22143,8 +22143,8 @@ VWidth: 0
 Flags: W
 AnchorPoint: "bottom" 136 3 basechar 0
 AnchorPoint: "center" 131 215 basechar 0
-AnchorPoint: "top" 202 581 basechar 0
 AnchorPoint: "topright" 345 658 basechar 0
+AnchorPoint: "top" 214 644 basechar 0
 LayerCount: 2
 Fore
 Refer: 688 116 N 1 0 0 1 0 0 2
@@ -23504,8 +23504,8 @@ VWidth: 0
 Flags: W
 AnchorPoint: "bottom" 282 0 basechar 0
 AnchorPoint: "ogonek" 385 10 basechar 0
-AnchorPoint: "top" 282 430 basechar 0
 AnchorPoint: "topright" 494 430 basechar 0
+AnchorPoint: "top" 291 477 basechar 0
 LayerCount: 2
 Fore
 Refer: 717 117 N 1 0 0 1 0 0 2
@@ -23560,8 +23560,8 @@ VWidth: 0
 Flags: W
 AnchorPoint: "bottom" 257 -132 basechar 0
 AnchorPoint: "ogonek" 385 10 basechar 0
-AnchorPoint: "top" 282 430 basechar 0
 AnchorPoint: "topright" 494 430 basechar 0
+AnchorPoint: "top" 291 477 basechar 0
 LayerCount: 2
 Fore
 Refer: 735 432 N 1 0 0 1 0 0 2
@@ -52749,8 +52749,8 @@ Encoding: 1168 1168 2234
 Width: 503
 VWidth: 0
 Flags: W
-AnchorPoint: "top" 337 656 basechar 0
 AnchorPoint: "bottom" 199 0 basechar 0
+AnchorPoint: "top" 346 703 basechar 0
 LayerCount: 2
 Fore
 SplineSet

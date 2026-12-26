@@ -8431,7 +8431,7 @@ VWidth: 0
 Flags: W
 AnchorPoint: "bottom" 175 0 basechar 0
 AnchorPoint: "ogonek" 382 10 basechar 0
-AnchorPoint: "top" 328 710 basechar 0
+AnchorPoint: "top" 334 743 basechar 0
 LayerCount: 2
 Fore
 Refer: 278 97 N 1 0 0 1 0 0 2
@@ -55083,8 +55083,8 @@ Encoding: 1168 1168 2234
 Width: 475
 VWidth: 0
 Flags: W
-AnchorPoint: "top" 330 656 basechar 0
 AnchorPoint: "bottom" 191 0 basechar 0
+AnchorPoint: "top" 340 707 basechar 0
 LayerCount: 2
 Fore
 SplineSet
