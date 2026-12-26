@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sdotbelowdotaccent.sc" format="2">
+  <advance width="427"/>
+  <outline>
+    <component base="dotaccentcomb" xOffset="63.0" yOffset="59.0"/>
+    <component base="dotbelowcomb" xOffset="61.0" yOffset="-34.0"/>
+    <component base="s.sc"/>
+  </outline>
+</glyph>

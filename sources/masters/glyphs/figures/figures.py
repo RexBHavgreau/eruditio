@@ -7,7 +7,7 @@ USAGE
 
     FONT.otf   the built font of the same weight (outlines and widths are measured there)
     SFD        that weight's master, e.g. sources/masters/EruditioRegular.sfd
-    --width N  the tabular width (default: the width most default figures already have)
+    --width N  the tabular width (default: the width most tabular figures already have)
     --apply    write the master (default: only print what would change)
 
 CHEAT SHEET (from the repository root)
@@ -24,16 +24,16 @@ CHEAT SHEET (from the repository root)
     then rebuild, and regenerate the kerning (sources/features/common/gen_kern.py -h).
 
 THE FOUR FIGURE SETS               glyphs              feature that selects them
-    tabular lining (the default)   zero ... nine       lnum, tnum
-    proportional lining            zero.prop ...       pnum
+    proportional lining (default)  zero ... nine       lnum, pnum
+    tabular lining                 zero.tab ...        tnum
     proportional oldstyle          zero.osf ...        onum
     tabular oldstyle               zero.tosf ...       onum + tnum
-    (zero.zero, the zero feature's zero, is spaced as a tabular figure.)
+    (The zero feature's zeros, zero.zero and zero.tab.zero, are spaced like the zeros they come from.)
 
 WHAT IT DOES
-    Tabular figures (the default set, zero.zero and the .tosf set) are centred in one width.
-    Proportional figures (.prop, .osf) get the sidebearings the font's own letters would give
-    a side of that shape: for each weight, the sidebearings of the capitals (for .prop, over
+    Tabular figures (the .tab set, zero.tab.zero and the .tosf set) are centred in one width.
+    Proportional figures (the default set, .osf) get the sidebearings the font's own letters would give
+    a side of that shape: for each weight, the sidebearings of the capitals (for the default set, over
     the cap height) or of the lowercase (for .osf, over the x-height) are fitted against how
     far each side is hollowed out, and that fit is applied to each figure's sides. A round or
     open side thus gets less room than a flat one, as O does beside H.
@@ -129,11 +129,11 @@ def plan(font_path, width=None, room=0):
         outl.gs = _Upright(outl.gs, math.tan(math.radians(angle))); outl.cache = {}
     names = set(font.getGlyphOrder())
     if width is None:
-        width = Counter(outl.width(d) for d in DIGITS).most_common(1)[0][0]
+        width = Counter(outl.width(d + ".tab") for d in DIGITS).most_common(1)[0][0]
     caps = fit(outl, CAPS, cmap, CAP_BAND, bool(angle)); lower = fit(outl, LOWER, cmap, X_BAND, bool(angle))
     out = {}
     for d in DIGITS:
-        for g, kind in ((d, "tab"), (d + ".prop", "caps"), (d + ".osf", "lower"), (d + ".tosf", "tabosf")):
+        for g, kind in ((d + ".tab", "tab"), (d, "caps"), (d + ".osf", "lower"), (d + ".tosf", "tabosf")):
             src = d + ".osf" if kind == "tabosf" and g not in names else g
             if src not in names:
                 continue
@@ -145,9 +145,11 @@ def plan(font_path, width=None, room=0):
                 a_, b = caps if kind == "caps" else (lower[0] + room, lower[1])
                 nl = round(a_ + b * il); nr = round(a_ + b * ir); nw = round(ink + nl + nr)
             out[g] = (nl, nw, None if src != g else lsb)
+    if "zero.tab.zero" in names:
+        il, ir, lsb, rsb, ink = side_shape(outl, "zero.tab.zero", CAP_BAND)
+        out["zero.tab.zero"] = (round((width - ink) / 2), width, lsb)
     if "zero.zero" in names:
-        il, ir, lsb, rsb, ink = side_shape(outl, "zero.zero", CAP_BAND)
-        out["zero.zero"] = (round((width - ink) / 2), width, lsb)
+        out["zero.zero"] = out["zero"]
     return out, width, caps, lower, outl
 
 
@@ -245,7 +247,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("font", help="the built font of the same weight")
     ap.add_argument("sfd", help="that weight's master")
-    ap.add_argument("--width", type=int, help="tabular width (default: the commonest default-figure width)")
+    ap.add_argument("--width", type=int, help="tabular width (default: the commonest tabular-figure width)")
     ap.add_argument("--oldstyle-room", type=int, default=0, help="units more on each side of the proportional oldstyle figures (Bold Italic: 12)")
     ap.add_argument("--apply", action="store_true", help="write the master (default: only report)")
     a = ap.parse_args()
@@ -253,7 +255,7 @@ def main():
     print("tabular width %d; proportional lining: sb = %.1f %+.2f x hollowness (capitals); "
           "oldstyle: sb = %.1f %+.2f x hollowness (lowercase)" % ((width,) + tuple(caps) + tuple(lower)))
     font = TTFont(a.font); hm = font["hmtx"]; names = set(font.getGlyphOrder())
-    for suf in ("", ".prop", ".osf", ".tosf"):
+    for suf in ("", ".tab", ".osf", ".tosf"):
         row = []
         for d in DIGITS:
             g = d + suf

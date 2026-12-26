@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcircumflexbelow.sc" format="2">
+  <advance width="528"/>
+  <outline>
+    <component base="uni032D" xOffset="143.907" yOffset="-10.1913"/>
+    <component base="t.sc"/>
+  </outline>
+</glyph>

@@ -1,9 +1,9 @@
 # Italic variant of substitutions.fea (generated): entries for glyphs the italic lacks are removed.
 # Latin substitution features: liga, dlig, c2sc, smcp, zero, onum, lnum, pnum, tnum.
 #
-# Figures: the default figures are tabular lining. onum gives oldstyle, pnum
-# proportional; together they give proportional oldstyle (.osf), and onum with
-# tnum tabular oldstyle (.tosf). Spacing: masters/glyphs/figures/figures.py.
+# Figures: the default figures are proportional lining. tnum gives tabular
+# (.tab), for columns; onum gives oldstyle (.osf), and onum with tnum tabular
+# oldstyle (.tosf). Spacing: masters/glyphs/figures/figures.py.
 #
 # Glyph classes are defined here because FontForge does not share classes
 # between separately merged FEA files.
@@ -95,9 +95,9 @@ include(../common/languagesystems.fea);
 	eight.osf nine.osf
 ];
 
-@digits.pnum = [
-	zero.prop one.prop two.prop three.prop four.prop five.prop six.prop
-	seven.prop eight.prop nine.prop
+@digits.tnum = [
+	zero.tab one.tab two.tab three.tab four.tab five.tab six.tab
+	seven.tab eight.tab nine.tab
 ];
 
 @digits.tosf = [
@@ -192,37 +192,30 @@ feature dlig {
 
 feature zero {
 	sub zero by zero.zero;
-
-	language TRK exclude_dflt;
+	sub zero.tab by zero.tab.zero;
 } zero;
 
 # The figure features are applied in this order, each from what the ones
 # before it left: onum, lnum, pnum, tnum.
 feature onum {
 	sub @digits by @digits.onum;
-	sub @digits.pnum by @digits.onum;
-
-	language TRK exclude_dflt;
+	sub @digits.tnum by @digits.tosf;
 } onum;
 
 feature lnum {
 	sub @digits.onum by @digits;
-	sub @digits.tosf by @digits;
-
-	language TRK exclude_dflt;
+	sub @digits.tosf by @digits.tnum;
 } lnum;
 
 feature pnum {
-	sub @digits by @digits.pnum;
+	sub @digits.tnum by @digits;
 	sub @digits.tosf by @digits.onum;
-
-	language TRK exclude_dflt;
+	sub zero.tab.zero by zero.zero;
 } pnum;
 
 feature tnum {
-	sub @digits.pnum by @digits;
+	sub @digits by @digits.tnum;
 	sub @digits.onum by @digits.tosf;
-
-	language TRK exclude_dflt;
+	sub zero.zero by zero.tab.zero;
 } tnum;
 

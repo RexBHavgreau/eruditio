@@ -56,11 +56,11 @@ WHAT IT DOES, IN ORDER
        Greek and Cyrillic letters drawn exactly like a Latin letter (found by comparing the
        outlines and widths) take the Latin pair's value whenever both letters of the pair
        have such a twin: Cyrillic To is spaced like Latin To.
-       Cyrillic small capitals take the kerning of the Latin small capital they are drawn
-       like, or else their capitals' kerning at 0.7 of its size. The capital eszett takes B's.
-    3. Tabular figures (the default figures, .tosf and zero.zero) get no kerning, so columns
-       of figures line up; the kerning the sources give the default figures goes to the
-       proportional ones (.prop), where step 5 fits it to their outlines.
+       Cyrillic and Greek small capitals, and Latin ones the sources do not kern, take the
+       kerning of the Latin small capital they are drawn like, or else their capitals'
+       kerning at 0.7 of its size. The capital eszett takes B's.
+    3. Tabular figures (.tab, .tosf and zero.tab.zero) get no kerning, so columns of figures
+       line up.
     4. A period, comma or ellipsis after T V W Y P F (and Greek Γ Τ Υ Ρ, Cyrillic Г Т Р У)
        moves toward the place where it would come as close to the letter as it comes to H with
        no kerning: --punct of the way (0.5 by default: halfway).
@@ -330,23 +330,24 @@ def twins(font):
 
 SMALL = 0.7   # a small capital's size beside its capital
 
-def small_cyrillic(pairs, font):
-    """kerning for the Cyrillic small capitals: that of the Latin small capitals they are
+def small_capitals(pairs, font):
+    """kerning for the Cyrillic and Greek small capitals, and for Latin ones without any: that of the Latin small capitals they are
     drawn like, else their capitals' kerning at the small capitals' size"""
     from fontTools.pens.recordingPen import DecomposingRecordingPen
     cmap = font.getBestCmap(); names = set(font.getGlyphOrder()); gs = font.getGlyphSet()
     def drawing(g):
         pen = DecomposingRecordingPen(gs); gs[g].draw(pen); return (gs[g].width, str(pen.value))
     latin, other = {}, {}
+    kerned = {g for pair in pairs for g in pair}
     for u, g in cmap.items():
         sc = g + ".sc"
         if sc not in names:
             continue
         kind = unicodedata.name(chr(u), "").split(" ")[0]
-        if kind == "LATIN":
+        if kind == "LATIN" and sc in kerned:
             latin.setdefault(drawing(sc), sc)
-        elif kind == "CYRILLIC":
-            other[sc] = cmap.get(ord(chr(u).upper()))
+        elif chr(u).islower():
+            other[sc] = cmap.get(ord(chr(u).upper())) if len(chr(u).upper()) == 1 else None
     twin = {sc: latin[d] for sc in other for d in [drawing(sc)] if d in latin}
     out = dict(pairs)
     caps = {g for u, g in cmap.items() if chr(u).isupper()}
@@ -389,17 +390,10 @@ DIGITS = "zero one two three four five six seven eight nine".split()
 
 
 def figures(pairs, names):
-    """tabular figures get no kerning; the default figures' kerning goes to the .prop ones."""
-    tab = {g for g in DIGITS + [d + ".tosf" for d in DIGITS] + ["zero.zero"] if g in names}
-    prop = {d: d + ".prop" for d in DIGITS if d + ".prop" in names}
+    """tabular figures get no kerning, so that columns stay in line"""
+    tab = {d + s for d in DIGITS for s in (".tab", ".tosf")} | {"zero.tab.zero"}
     out = {k: v for k, v in pairs.items() if k[0] not in tab and k[1] not in tab}
-    removed = len(pairs) - len(out); moved = 0
-    for (l, r), v in pairs.items():
-        if l in tab or r in tab:
-            l2, r2 = prop.get(l, l), prop.get(r, r)
-            if l2 not in tab and r2 not in tab and (l2, r2) not in out:
-                out[(l2, r2)] = v; moved += 1
-    return out, removed, moved
+    return out, len(pairs) - len(out)
 
 
 def punctuation(pairs, outl, font, bases, strength=0.5):
@@ -488,11 +482,13 @@ def separate_letters(final, outl, font, like, c, minimum, bases):
             script = unicodedata.name(chr(u), "").split(" ")[0]
             if script in ("LATIN", "GREEK", "CYRILLIC"):
                 group[script].add(g)
+    letters = set().union(*group.values())
+    small = {g for g in names if g.endswith(".sc") and g[:-3] in letters}
     family = defaultdict(list)
-    for g in set().union(*group.values()):
+    for g in letters | small:
         family[bases.get(g, g)].append(g)
     group = defaultdict(set, {k: {g for g in v if g not in bases} for k, v in group.items()})
-    group["small"] = {g for g in names if g.endswith(".sc") and g[:-3] in set().union(*group.values())}
+    group["small"] = {g for g in small if g not in bases}
     group["oldstyle"] = {g for g in names if g.endswith(".osf")}
     def need(o, l, rights):                    # the kern that leaves c units, for every right glyph at once
         d = (o.grown_right(l, c)[None, :] - rights); d = np.where(np.isfinite(d), d, -np.inf)
@@ -630,10 +626,10 @@ def main():
         print("stylistic set 2: %d pairs added from the default letters" % n)
     if "uni1E9E" in names:
         pairs, n = inherit(pairs, {"uni1E9E": "B"}); print("capital eszett: %d pairs added from B" % n)
-    pairs, n, t, k = small_cyrillic(pairs, font)
-    print("Cyrillic small capitals: %d pairs added; %d of the %d letters match a Latin small capital" % (n, t, k))
-    pairs, n, m = figures(pairs, set(font.getGlyphOrder()))
-    print("figures: %d tabular-figure pairs removed, %d given to the proportional figures" % (n, m))
+    pairs, n, t, k = small_capitals(pairs, font)
+    print("small capitals: %d pairs added; %d of the %d letters match a Latin small capital" % (n, t, k))
+    pairs, n = figures(pairs, names)
+    print("figures: %d tabular-figure pairs removed" % n)
     pairs, n = punctuation(pairs, outl, font, bases, a.punct); print("punctuation: %d pairs tightened" % n)
     small = sum(1 for v in pairs.values() if abs(v) < a.min)
     pairs = {k: v for k, v in pairs.items() if abs(v) >= a.min}

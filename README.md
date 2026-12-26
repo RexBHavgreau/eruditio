@@ -2,7 +2,7 @@
 
 A classic, scholarly old-style typeface for Latin, Greek, Hebrew and Cyrillic, made for academic work and biblical studies. It comes in Regular, Italic, Bold and Bold Italic, and is free under the SIL Open Font License.
 
-- **Latin:** Western and Central European languages, scholarly transliteration, small capitals, and lining and old-style figures.
+- **Latin:** Western and Central European languages, scholarly transliteration, small capitals, and lining and old-style figures, each proportional or tabular.
 - **Greek:** monotonic and polytonic.
 - **Hebrew:** letters with niqqud and taamim, arranged for real biblical text.
 - **Cyrillic:** with small capitals.
@@ -76,6 +76,9 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 - Built with Google Fonts' tools from UFO sources; the repository follows their layout.
 - i, j and their relatives lose the dot under an accent that has no ready-made letter (i̋, ɨ́, ị̀).
 - Latin accents also sit on the dotted circle.
+- Figures are proportional by default. For columns that line up, turn on tabular figures (`tnum`).
+- Every letter has a small capital, including Greek, Vietnamese and phonetic letters. Greek small capitals drop accents and breathings, as capitals do.
+- Bold П and Π no longer touch the next letter.
 - Small capitals no longer stop at fi, fl and the like.
 - The stylistic sets have names.
 

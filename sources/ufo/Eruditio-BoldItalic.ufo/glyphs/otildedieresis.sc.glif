@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="otildedieresis.sc" format="2">
+  <advance width="555"/>
+  <outline>
+    <component base="dieresiscomb" xOffset="156.0" yOffset="230.0"/>
+    <component base="tildecomb" xOffset="144.0" yOffset="22.0"/>
+    <component base="o.sc"/>
+  </outline>
+</glyph>

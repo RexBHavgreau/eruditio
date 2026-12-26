@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sigmaLunateDottedReversedSymbol.sc" format="2">
+  <advance width="467"/>
+  <outline>
+    <contour>
+      <point x="144.4" y="221.5" type="curve"/>
+      <point x="139.1" y="196.1"/>
+      <point x="155.3" y="177.3"/>
+      <point x="182.2" y="177.3" type="curve"/>
+      <point x="207.6" y="177.3"/>
+      <point x="231.3" y="197.2"/>
+      <point x="236.4" y="221.0" type="curve"/>
+      <point x="242.5" y="248.6"/>
+      <point x="224.6" y="267.2"/>
+      <point x="198.6" y="267.2" type="curve"/>
+      <point x="171.3" y="267.2"/>
+      <point x="150.3" y="249.1"/>
+    </contour>
+    <component base="sigmaLunateReversedSymbol.sc"/>
+  </outline>
+</glyph>

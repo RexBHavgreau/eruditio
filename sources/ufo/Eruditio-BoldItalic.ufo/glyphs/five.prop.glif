@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<glyph name="five.prop" format="2">
-  <advance width="419"/>
-  <outline>
-    <component base="five" xOffset="-23.0"/>
-  </outline>
-</glyph>

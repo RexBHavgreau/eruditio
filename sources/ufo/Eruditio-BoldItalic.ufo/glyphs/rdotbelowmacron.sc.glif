@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rdotbelowmacron.sc" format="2">
+  <advance width="465"/>
+  <outline>
+    <component base="macroncomb" xOffset="103.0" yOffset="26.0"/>
+    <component base="dotbelowcomb" xOffset="71.0" yOffset="-28.0"/>
+    <component base="r.sc"/>
+  </outline>
+</glyph>

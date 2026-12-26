@@ -83,7 +83,7 @@ def joined_features(base, paths, glyphs, made):
         if re.search(r"^\s*include\(", text, re.M):
             sys.exit(f"make_ufos.py: {path}: only languagesystems.fea may be included.")
         text = with_twins(SYSTEM.sub("", text), glyphs)
-        if "kern" in path.name:
+        if "kern" in path.name or "smallcaps-more" in path.name:
             text = with_twins(text, glyphs, made)
         own = set(CLASS.findall(text)) | set(LOOKUP.findall(text))
         for name in sorted(own & taken):

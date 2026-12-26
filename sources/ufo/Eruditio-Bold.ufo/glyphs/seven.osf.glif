@@ -2,6 +2,6 @@
 <glyph name="seven.osf" format="2">
   <advance width="463"/>
   <outline>
-    <component base="seven" xOffset="-15.0" yOffset="-181.0"/>
+    <component base="seven.tab" xOffset="-15.0" yOffset="-181.0"/>
   </outline>
 </glyph>

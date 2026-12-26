@@ -216,7 +216,7 @@ def kind(m, n):
     u = m.g[n]["u"]
     if ".sc" in n:
         return "small"
-    if re.search(r"\.(osf|tosf|dnom|numr|prop)$", n) or 0x30 <= u <= 0x39:
+    if re.search(r"\.(osf|tosf|dnom|numr|tab)$", n) or 0x30 <= u <= 0x39:
         return "figure"
     if u < 0:
         base = n.split(".")[0].split("_")[0]

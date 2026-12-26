@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni021F.sc" format="2">
+  <advance width="558"/>
+  <outline>
+    <component base="caroncomb" xOffset="159.0"/>
+    <component base="h.sc"/>
+  </outline>
+</glyph>

@@ -4,7 +4,7 @@
   <unicode hex="2476"/>
   <outline>
     <component base="parenleft" xOffset="6.0"/>
-    <component base="three" xOffset="323.0"/>
+    <component base="three.tab" xOffset="323.0"/>
     <component base="parenright" xOffset="868.0"/>
   </outline>
 </glyph>

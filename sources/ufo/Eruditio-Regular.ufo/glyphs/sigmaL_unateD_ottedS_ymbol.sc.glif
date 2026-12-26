@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sigmaLunateDottedSymbol.sc" format="2">
+  <advance width="511"/>
+  <outline>
+    <contour>
+      <point x="272.5" y="-6.8" type="curve"/>
+      <point x="137.2" y="-6.8"/>
+      <point x="39.8" y="93.5"/>
+      <point x="39.8" y="223.6" type="curve"/>
+      <point x="39.8" y="358.4"/>
+      <point x="137.1" y="460.7"/>
+      <point x="281.3" y="460.7" type="curve"/>
+      <point x="384.1" y="460.7"/>
+      <point x="464.8" y="396.4"/>
+      <point x="465.5" y="302.5" type="curve"/>
+      <point x="457.1" y="297.0"/>
+      <point x="447.6" y="295.8"/>
+      <point x="434.4" y="298.0" type="curve"/>
+      <point x="403.3" y="378.2"/>
+      <point x="361.4" y="422.7"/>
+      <point x="284.9" y="422.7" type="curve"/>
+      <point x="180.7" y="422.7"/>
+      <point x="127.1" y="326.5"/>
+      <point x="127.1" y="227.0" type="curve"/>
+      <point x="127.1" y="121.5"/>
+      <point x="189.3" y="35.3"/>
+      <point x="296.0" y="35.3" type="curve"/>
+      <point x="352.0" y="35.3"/>
+      <point x="393.6" y="60.2"/>
+      <point x="451.8" y="104.4" type="curve"/>
+      <point x="463.9" y="99.4"/>
+      <point x="473.0" y="92.7"/>
+      <point x="476.3" y="83.7" type="curve"/>
+      <point x="421.4" y="27.3"/>
+      <point x="348.5" y="-6.8"/>
+    </contour>
+    <contour>
+      <point x="282.7" y="179.8" type="curve"/>
+      <point x="255.7" y="179.8"/>
+      <point x="232.8" y="199.4"/>
+      <point x="232.8" y="223.6" type="curve"/>
+      <point x="232.8" y="247.7"/>
+      <point x="254.0" y="268.0"/>
+      <point x="282.7" y="268.0" type="curve"/>
+      <point x="311.6" y="268.0"/>
+      <point x="331.9" y="247.7"/>
+      <point x="331.9" y="223.6" type="curve"/>
+      <point x="331.9" y="199.4"/>
+      <point x="309.9" y="179.8"/>
+    </contour>
+  </outline>
+</glyph>

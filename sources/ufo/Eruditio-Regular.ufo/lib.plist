@@ -1970,6 +1970,7 @@
       <string>edieresis.sc</string>
       <string>edotaccent.sc</string>
       <string>egrave.sc</string>
+      <string>eight.tab</string>
       <string>eight.osf</string>
       <string>emacron.sc</string>
       <string>eng.sc</string>
@@ -1988,7 +1989,9 @@
       <string>f_h</string>
       <string>f_j</string>
       <string>f_k</string>
+      <string>five.tab</string>
       <string>five.osf</string>
+      <string>four.tab</string>
       <string>four.dnom</string>
       <string>four.numr</string>
       <string>four.osf</string>
@@ -2031,6 +2034,7 @@
       <string>nacute.sc</string>
       <string>ncaron.sc</string>
       <string>ncommaaccent.sc</string>
+      <string>nine.tab</string>
       <string>nine.osf</string>
       <string>ntilde.sc</string>
       <string>o.sc</string>
@@ -2043,6 +2047,7 @@
       <string>ograve.sc</string>
       <string>ohungarumlaut.sc</string>
       <string>omacron.sc</string>
+      <string>one.tab</string>
       <string>one.dnom</string>
       <string>one.numr</string>
       <string>one.osf</string>
@@ -2064,7 +2069,9 @@
       <string>scircumflex.sc</string>
       <string>scommaaccent.sc</string>
       <string>semicolon.sc</string>
+      <string>seven.tab</string>
       <string>seven.osf</string>
+      <string>six.tab</string>
       <string>six.osf</string>
       <string>t.sc</string>
       <string>tbar.sc</string>
@@ -2072,9 +2079,11 @@
       <string>tcedilla.sc</string>
       <string>tcommaaccent.sc</string>
       <string>thorn.sc</string>
+      <string>three.tab</string>
       <string>three.dnom</string>
       <string>three.numr</string>
       <string>three.osf</string>
+      <string>two.tab</string>
       <string>two.dnom</string>
       <string>two.numr</string>
       <string>two.osf</string>
@@ -2106,10 +2115,11 @@
       <string>z.sc</string>
       <string>zacute.sc</string>
       <string>zdotaccent.sc</string>
+      <string>zero.tab</string>
       <string>zero.dnom</string>
       <string>zero.numr</string>
       <string>zero.osf</string>
-      <string>zero.zero</string>
+      <string>zero.tab.zero</string>
       <string>uni05E2.short</string>
       <string>five.dnom</string>
       <string>five.numr</string>
@@ -2143,16 +2153,6 @@
       <string>divide.sc</string>
       <string>dotlessi.sc</string>
       <string>uni0163.sc</string>
-      <string>zero.prop</string>
-      <string>one.prop</string>
-      <string>two.prop</string>
-      <string>three.prop</string>
-      <string>four.prop</string>
-      <string>five.prop</string>
-      <string>six.prop</string>
-      <string>seven.prop</string>
-      <string>eight.prop</string>
-      <string>nine.prop</string>
       <string>zero.tosf</string>
       <string>one.tosf</string>
       <string>two.tosf</string>
@@ -2238,6 +2238,296 @@
       <string>uniFB3C.short</string>
       <string>uni05DC.tall</string>
       <string>uniFB3C.tall</string>
+      <string>zero.zero</string>
+      <string>micro.sc</string>
+      <string>uni0149.sc</string>
+      <string>uni0180.sc</string>
+      <string>uni0254.sc</string>
+      <string>uni01DD.sc</string>
+      <string>uni0268.sc</string>
+      <string>uni019A.sc</string>
+      <string>uni026F.sc</string>
+      <string>ohorn.sc</string>
+      <string>uhorn.sc</string>
+      <string>uni01B6.sc</string>
+      <string>uni01C6.sc</string>
+      <string>uni01C9.sc</string>
+      <string>uni01CC.sc</string>
+      <string>uni01DF.sc</string>
+      <string>uni01E1.sc</string>
+      <string>uni01E5.sc</string>
+      <string>uni01E7.sc</string>
+      <string>uni01E9.sc</string>
+      <string>oogonek.sc</string>
+      <string>uni01ED.sc</string>
+      <string>uni01F0.sc</string>
+      <string>uni01F3.sc</string>
+      <string>uni01F5.sc</string>
+      <string>uni01F9.sc</string>
+      <string>uni0201.sc</string>
+      <string>uni0203.sc</string>
+      <string>uni0205.sc</string>
+      <string>uni0207.sc</string>
+      <string>uni0209.sc</string>
+      <string>uni020B.sc</string>
+      <string>uni020D.sc</string>
+      <string>uni020F.sc</string>
+      <string>uni0211.sc</string>
+      <string>uni0213.sc</string>
+      <string>uni0215.sc</string>
+      <string>uni0217.sc</string>
+      <string>uni021F.sc</string>
+      <string>uni0227.sc</string>
+      <string>uni0229.sc</string>
+      <string>uni022B.sc</string>
+      <string>uni022D.sc</string>
+      <string>uni022F.sc</string>
+      <string>uni0231.sc</string>
+      <string>uni2C65.sc</string>
+      <string>uni023C.sc</string>
+      <string>uni0289.sc</string>
+      <string>uni028C.sc</string>
+      <string>uni0247.sc</string>
+      <string>uni0249.sc</string>
+      <string>uni024D.sc</string>
+      <string>uni024F.sc</string>
+      <string>uni0250.sc</string>
+      <string>uni0251.sc</string>
+      <string>uni0252.sc</string>
+      <string>uni0253.sc</string>
+      <string>uni0255.sc</string>
+      <string>uni0257.sc</string>
+      <string>uni0258.sc</string>
+      <string>uni0259.sc</string>
+      <string>uni025A.sc</string>
+      <string>uni025B.sc</string>
+      <string>uni025C.sc</string>
+      <string>uni025D.sc</string>
+      <string>uni025E.sc</string>
+      <string>uni025F.sc</string>
+      <string>uni0260.sc</string>
+      <string>uni0261.sc</string>
+      <string>uni0263.sc</string>
+      <string>uni0264.sc</string>
+      <string>uni0265.sc</string>
+      <string>uni0266.sc</string>
+      <string>uni0267.sc</string>
+      <string>uni0269.sc</string>
+      <string>uni026B.sc</string>
+      <string>uni026C.sc</string>
+      <string>uni026D.sc</string>
+      <string>uni026E.sc</string>
+      <string>uni0270.sc</string>
+      <string>uni0271.sc</string>
+      <string>uni0272.sc</string>
+      <string>uni0273.sc</string>
+      <string>uni0275.sc</string>
+      <string>uni0278.sc</string>
+      <string>uni0279.sc</string>
+      <string>uni027A.sc</string>
+      <string>uni027B.sc</string>
+      <string>uni027D.sc</string>
+      <string>uni027E.sc</string>
+      <string>uni0281.sc</string>
+      <string>uni0282.sc</string>
+      <string>uni0283.sc</string>
+      <string>uni0284.sc</string>
+      <string>uni0287.sc</string>
+      <string>uni0288.sc</string>
+      <string>uni028A.sc</string>
+      <string>uni028B.sc</string>
+      <string>uni028D.sc</string>
+      <string>uni028E.sc</string>
+      <string>uni0290.sc</string>
+      <string>uni0291.sc</string>
+      <string>uni0292.sc</string>
+      <string>uni0295.sc</string>
+      <string>uni0296.sc</string>
+      <string>uni0298.sc</string>
+      <string>uni029B.sc</string>
+      <string>uni029D.sc</string>
+      <string>uni029E.sc</string>
+      <string>uni02A1.sc</string>
+      <string>uni02A2.sc</string>
+      <string>uni02A3.sc</string>
+      <string>uni02A4.sc</string>
+      <string>uni02A5.sc</string>
+      <string>uni02A6.sc</string>
+      <string>uni02A7.sc</string>
+      <string>uni02A8.sc</string>
+      <string>heta.sc</string>
+      <string>archaicsampi.sc</string>
+      <string>pamphyliandigamma.sc</string>
+      <string>sigmaLunateReversedSymbol.sc</string>
+      <string>sigmaLunateSymbol.sc</string>
+      <string>sigmaLunateDottedSymbol.sc</string>
+      <string>sigmaLunateDottedReversedSymbol.sc</string>
+      <string>UpsilonhookSymbol.sc</string>
+      <string>omega.sc</string>
+      <string>iotadieresis.sc</string>
+      <string>gamma.sc</string>
+      <string>delta.sc</string>
+      <string>theta.sc</string>
+      <string>lambda.sc</string>
+      <string>xi.sc</string>
+      <string>sigma.sc</string>
+      <string>phi.sc</string>
+      <string>psi.sc</string>
+      <string>upsilondieresis.sc</string>
+      <string>kaiSymbol.sc</string>
+      <string>UpsilondieresishookSymbol.sc</string>
+      <string>koppaArchaic.sc</string>
+      <string>stigma.sc</string>
+      <string>digamma.sc</string>
+      <string>koppa.sc</string>
+      <string>sampi.sc</string>
+      <string>shei-coptic.sc</string>
+      <string>fei-coptic.sc</string>
+      <string>khei-coptic.sc</string>
+      <string>hori-coptic.sc</string>
+      <string>gangia-coptic.sc</string>
+      <string>shima-coptic.sc</string>
+      <string>dei-coptic.sc</string>
+      <string>sho.sc</string>
+      <string>san.sc</string>
+      <string>rhoStrokeSymbol.sc</string>
+      <string>aringbelow.sc</string>
+      <string>bdotaccent.sc</string>
+      <string>bdotbelow.sc</string>
+      <string>bmacronbelow.sc</string>
+      <string>ccedillaacute.sc</string>
+      <string>ddotaccent.sc</string>
+      <string>ddotbelow.sc</string>
+      <string>dmacronbelow.sc</string>
+      <string>dcedilla.sc</string>
+      <string>dcircumflexbelow.sc</string>
+      <string>uni1E15.sc</string>
+      <string>uni1E17.sc</string>
+      <string>ecircumflexbelow.sc</string>
+      <string>etildebelow.sc</string>
+      <string>uni1E1D.sc</string>
+      <string>fdotaccent.sc</string>
+      <string>gmacron.sc</string>
+      <string>hdotaccent.sc</string>
+      <string>hdotbelow.sc</string>
+      <string>hdieresis.sc</string>
+      <string>hcedilla.sc</string>
+      <string>hbrevebelow.sc</string>
+      <string>itildebelow.sc</string>
+      <string>idieresisacute.sc</string>
+      <string>kacute.sc</string>
+      <string>kdotbelow.sc</string>
+      <string>kmacronbelow.sc</string>
+      <string>ldotbelow.sc</string>
+      <string>ldotbelowmacron.sc</string>
+      <string>lmacronbelow.sc</string>
+      <string>lcircumflexbelow.sc</string>
+      <string>macute.sc</string>
+      <string>mdotaccent.sc</string>
+      <string>mdotbelow.sc</string>
+      <string>ndotaccent.sc</string>
+      <string>ndotbelow.sc</string>
+      <string>nmacronbelow.sc</string>
+      <string>ncircumflexbelow.sc</string>
+      <string>otildeacute.sc</string>
+      <string>otildedieresis.sc</string>
+      <string>uni1E51.sc</string>
+      <string>uni1E53.sc</string>
+      <string>pacute.sc</string>
+      <string>pdotaccent.sc</string>
+      <string>rdotaccent.sc</string>
+      <string>rdotbelow.sc</string>
+      <string>rdotbelowmacron.sc</string>
+      <string>rmacronbelow.sc</string>
+      <string>sdotaccent.sc</string>
+      <string>sdotbelow.sc</string>
+      <string>uni1E65.sc</string>
+      <string>uni1E67.sc</string>
+      <string>sdotbelowdotaccent.sc</string>
+      <string>tdotaccent.sc</string>
+      <string>tdotbelow.sc</string>
+      <string>tmacronbelow.sc</string>
+      <string>tcircumflexbelow.sc</string>
+      <string>udieresisbelow.sc</string>
+      <string>utildebelow.sc</string>
+      <string>ucircumflexbelow.sc</string>
+      <string>utildeacute.sc</string>
+      <string>umacrondieresis.sc</string>
+      <string>vtilde.sc</string>
+      <string>vdotbelow.sc</string>
+      <string>wgrave.sc</string>
+      <string>wacute.sc</string>
+      <string>wdieresis.sc</string>
+      <string>wdotaccent.sc</string>
+      <string>wdotbelow.sc</string>
+      <string>xdotaccent.sc</string>
+      <string>xdieresis.sc</string>
+      <string>ydotaccent.sc</string>
+      <string>zcircumflex.sc</string>
+      <string>zdotbelow.sc</string>
+      <string>zmacronbelow.sc</string>
+      <string>hmacronbelow.sc</string>
+      <string>tdieresis.sc</string>
+      <string>wring.sc</string>
+      <string>yring.sc</string>
+      <string>uni1E9C.sc</string>
+      <string>uni1E9D.sc</string>
+      <string>adotbelow.sc</string>
+      <string>ahookabove.sc</string>
+      <string>acircumflexacute.sc</string>
+      <string>acircumflexgrave.sc</string>
+      <string>acircumflexhookabove.sc</string>
+      <string>acircumflextilde.sc</string>
+      <string>acircumflexdotbelow.sc</string>
+      <string>abreveacute.sc</string>
+      <string>abrevegrave.sc</string>
+      <string>abrevehookabove.sc</string>
+      <string>abrevetilde.sc</string>
+      <string>abrevedotbelow.sc</string>
+      <string>edotbelow.sc</string>
+      <string>ehookabove.sc</string>
+      <string>etilde.sc</string>
+      <string>ecircumflexacute.sc</string>
+      <string>ecircumflexgrave.sc</string>
+      <string>ecircumflexhookabove.sc</string>
+      <string>ecircumflextilde.sc</string>
+      <string>ecircumflexdotbelow.sc</string>
+      <string>ihookabove.sc</string>
+      <string>idotbelow.sc</string>
+      <string>odotbelow.sc</string>
+      <string>ohookabove.sc</string>
+      <string>ocircumflexacute.sc</string>
+      <string>ocircumflexgrave.sc</string>
+      <string>ocircumflexhookabove.sc</string>
+      <string>ocircumflextilde.sc</string>
+      <string>ocircumflexdotbelow.sc</string>
+      <string>ohornacute.sc</string>
+      <string>ohorngrave.sc</string>
+      <string>ohornhookabove.sc</string>
+      <string>ohorntilde.sc</string>
+      <string>ohorndotbelow.sc</string>
+      <string>udotbelow.sc</string>
+      <string>uhookabove.sc</string>
+      <string>uhornacute.sc</string>
+      <string>uhorngrave.sc</string>
+      <string>uhornhookabove.sc</string>
+      <string>uhorntilde.sc</string>
+      <string>uhorndotbelow.sc</string>
+      <string>ygrave.sc</string>
+      <string>ydotbelow.sc</string>
+      <string>yhookabove.sc</string>
+      <string>ytilde.sc</string>
+      <string>alphaypogegrammeni.sc</string>
+      <string>etaypogegrammeni.sc</string>
+      <string>omegaypogegrammeni.sc</string>
+      <string>uni2C63.sc</string>
+      <string>uni2C71.sc</string>
+      <string>uniA793.sc</string>
+      <string>fi.sc</string>
+      <string>fl.sc</string>
+      <string>f_f.sc</string>
+      <string>f_f_i.sc</string>
+      <string>f_f_l.sc</string>
     </array>
     <key>public.openTypeCategories</key>
     <dict>
@@ -3059,7 +3349,11 @@
       <string>base</string>
       <key>UpsilondieresishookSymbol</key>
       <string>base</string>
+      <key>UpsilondieresishookSymbol.sc</key>
+      <string>base</string>
       <key>UpsilonhookSymbol</key>
+      <string>base</string>
+      <key>UpsilonhookSymbol.sc</key>
       <string>base</string>
       <key>Upsilonmacron</key>
       <string>base</string>
@@ -3177,13 +3471,23 @@
       <string>base</string>
       <key>abreveacute</key>
       <string>base</string>
+      <key>abreveacute.sc</key>
+      <string>base</string>
       <key>abrevedotbelow</key>
+      <string>base</string>
+      <key>abrevedotbelow.sc</key>
       <string>base</string>
       <key>abrevegrave</key>
       <string>base</string>
+      <key>abrevegrave.sc</key>
+      <string>base</string>
       <key>abrevehookabove</key>
       <string>base</string>
+      <key>abrevehookabove.sc</key>
+      <string>base</string>
       <key>abrevetilde</key>
+      <string>base</string>
+      <key>abrevetilde.sc</key>
       <string>base</string>
       <key>acaron</key>
       <string>base</string>
@@ -3195,13 +3499,23 @@
       <string>base</string>
       <key>acircumflexacute</key>
       <string>base</string>
+      <key>acircumflexacute.sc</key>
+      <string>base</string>
       <key>acircumflexdotbelow</key>
+      <string>base</string>
+      <key>acircumflexdotbelow.sc</key>
       <string>base</string>
       <key>acircumflexgrave</key>
       <string>base</string>
+      <key>acircumflexgrave.sc</key>
+      <string>base</string>
       <key>acircumflexhookabove</key>
       <string>base</string>
+      <key>acircumflexhookabove.sc</key>
+      <string>base</string>
       <key>acircumflextilde</key>
+      <string>base</string>
+      <key>acircumflextilde.sc</key>
       <string>base</string>
       <key>acute</key>
       <string>base</string>
@@ -3214,6 +3528,8 @@
       <key>adieresis.sc</key>
       <string>base</string>
       <key>adotbelow</key>
+      <string>base</string>
+      <key>adotbelow.sc</key>
       <string>base</string>
       <key>ae</key>
       <string>base</string>
@@ -3232,6 +3548,8 @@
       <key>agrave.sc</key>
       <string>base</string>
       <key>ahookabove</key>
+      <string>base</string>
+      <key>ahookabove.sc</key>
       <string>base</string>
       <key>alpha</key>
       <string>base</string>
@@ -3287,6 +3605,8 @@
       <string>base</string>
       <key>alphaypogegrammeni</key>
       <string>base</string>
+      <key>alphaypogegrammeni.sc</key>
+      <string>base</string>
       <key>amacron</key>
       <string>base</string>
       <key>amacron.sc</key>
@@ -3301,6 +3621,8 @@
       <string>base</string>
       <key>archaicsampi</key>
       <string>base</string>
+      <key>archaicsampi.sc</key>
+      <string>base</string>
       <key>aring</key>
       <string>base</string>
       <key>aring.sc</key>
@@ -3310,6 +3632,8 @@
       <key>aringacute.sc</key>
       <string>base</string>
       <key>aringbelow</key>
+      <string>base</string>
+      <key>aringbelow.sc</key>
       <string>base</string>
       <key>asciicircum</key>
       <string>base</string>
@@ -3341,7 +3665,11 @@
       <string>base</string>
       <key>bdotaccent</key>
       <string>base</string>
+      <key>bdotaccent.sc</key>
+      <string>base</string>
       <key>bdotbelow</key>
+      <string>base</string>
+      <key>bdotbelow.sc</key>
       <string>base</string>
       <key>be-cy</key>
       <string>base</string>
@@ -3352,6 +3680,8 @@
       <key>betaSymbol</key>
       <string>base</string>
       <key>bmacronbelow</key>
+      <string>base</string>
+      <key>bmacronbelow.sc</key>
       <string>base</string>
       <key>braceleft</key>
       <string>base</string>
@@ -3424,6 +3754,8 @@
       <key>ccedilla.sc</key>
       <string>base</string>
       <key>ccedillaacute</key>
+      <string>base</string>
+      <key>ccedillaacute.sc</key>
       <string>base</string>
       <key>ccircumflex</key>
       <string>base</string>
@@ -3505,7 +3837,11 @@
       <string>base</string>
       <key>dcedilla</key>
       <string>base</string>
+      <key>dcedilla.sc</key>
+      <string>base</string>
       <key>dcircumflexbelow</key>
+      <string>base</string>
+      <key>dcircumflexbelow.sc</key>
       <string>base</string>
       <key>dcroat</key>
       <string>base</string>
@@ -3513,7 +3849,11 @@
       <string>base</string>
       <key>ddotaccent</key>
       <string>base</string>
+      <key>ddotaccent.sc</key>
+      <string>base</string>
       <key>ddotbelow</key>
+      <string>base</string>
+      <key>ddotbelow.sc</key>
       <string>base</string>
       <key>de-cy</key>
       <string>base</string>
@@ -3523,7 +3863,11 @@
       <string>base</string>
       <key>dei-coptic</key>
       <string>base</string>
+      <key>dei-coptic.sc</key>
+      <string>base</string>
       <key>delta</key>
+      <string>base</string>
+      <key>delta.sc</key>
       <string>base</string>
       <key>dieresis</key>
       <string>base</string>
@@ -3532,6 +3876,8 @@
       <key>dieresiscomb.case</key>
       <string>mark</string>
       <key>digamma</key>
+      <string>base</string>
+      <key>digamma.sc</key>
       <string>base</string>
       <key>divide</key>
       <string>base</string>
@@ -3544,6 +3890,8 @@
       <key>dje-cy.sc</key>
       <string>base</string>
       <key>dmacronbelow</key>
+      <string>base</string>
+      <key>dmacronbelow.sc</key>
       <string>base</string>
       <key>dollar</key>
       <string>base</string>
@@ -3595,15 +3943,27 @@
       <string>base</string>
       <key>ecircumflexacute</key>
       <string>base</string>
+      <key>ecircumflexacute.sc</key>
+      <string>base</string>
       <key>ecircumflexbelow</key>
+      <string>base</string>
+      <key>ecircumflexbelow.sc</key>
       <string>base</string>
       <key>ecircumflexdotbelow</key>
       <string>base</string>
+      <key>ecircumflexdotbelow.sc</key>
+      <string>base</string>
       <key>ecircumflexgrave</key>
+      <string>base</string>
+      <key>ecircumflexgrave.sc</key>
       <string>base</string>
       <key>ecircumflexhookabove</key>
       <string>base</string>
+      <key>ecircumflexhookabove.sc</key>
+      <string>base</string>
       <key>ecircumflextilde</key>
+      <string>base</string>
+      <key>ecircumflextilde.sc</key>
       <string>base</string>
       <key>edieresis</key>
       <string>base</string>
@@ -3615,6 +3975,8 @@
       <string>base</string>
       <key>edotbelow</key>
       <string>base</string>
+      <key>edotbelow.sc</key>
+      <string>base</string>
       <key>ef-cy</key>
       <string>base</string>
       <key>ef-cy.sc</key>
@@ -3625,6 +3987,8 @@
       <string>base</string>
       <key>ehookabove</key>
       <string>base</string>
+      <key>ehookabove.sc</key>
+      <string>base</string>
       <key>eight</key>
       <string>base</string>
       <key>eight.dnom</key>
@@ -3633,7 +3997,7 @@
       <string>base</string>
       <key>eight.osf</key>
       <string>base</string>
-      <key>eight.prop</key>
+      <key>eight.tab</key>
       <string>base</string>
       <key>eight.tosf</key>
       <string>base</string>
@@ -3767,13 +4131,19 @@
       <string>base</string>
       <key>etaypogegrammeni</key>
       <string>base</string>
+      <key>etaypogegrammeni.sc</key>
+      <string>base</string>
       <key>eth</key>
       <string>base</string>
       <key>eth.sc</key>
       <string>base</string>
       <key>etilde</key>
       <string>base</string>
+      <key>etilde.sc</key>
+      <string>base</string>
       <key>etildebelow</key>
+      <string>base</string>
+      <key>etildebelow.sc</key>
       <string>base</string>
       <key>euro</key>
       <string>base</string>
@@ -3795,18 +4165,24 @@
       <string>ligature</string>
       <key>f_f</key>
       <string>ligature</string>
+      <key>f_f.sc</key>
+      <string>base</string>
       <key>f_f_b</key>
       <string>ligature</string>
       <key>f_f_h</key>
       <string>ligature</string>
       <key>f_f_i</key>
       <string>ligature</string>
+      <key>f_f_i.sc</key>
+      <string>base</string>
       <key>f_f_j</key>
       <string>ligature</string>
       <key>f_f_k</key>
       <string>ligature</string>
       <key>f_f_l</key>
       <string>ligature</string>
+      <key>f_f_l.sc</key>
+      <string>base</string>
       <key>f_h</key>
       <string>ligature</string>
       <key>f_j</key>
@@ -3815,10 +4191,16 @@
       <string>ligature</string>
       <key>fdotaccent</key>
       <string>base</string>
+      <key>fdotaccent.sc</key>
+      <string>base</string>
       <key>fei-coptic</key>
+      <string>base</string>
+      <key>fei-coptic.sc</key>
       <string>base</string>
       <key>fi</key>
       <string>ligature</string>
+      <key>fi.sc</key>
+      <string>base</string>
       <key>figuredash</key>
       <string>base</string>
       <key>figurespace</key>
@@ -3835,12 +4217,14 @@
       <string>base</string>
       <key>five.osf</key>
       <string>base</string>
-      <key>five.prop</key>
+      <key>five.tab</key>
       <string>base</string>
       <key>five.tosf</key>
       <string>base</string>
       <key>fl</key>
       <string>ligature</string>
+      <key>fl.sc</key>
+      <string>base</string>
       <key>four</key>
       <string>base</string>
       <key>four.dnom</key>
@@ -3849,7 +4233,7 @@
       <string>base</string>
       <key>four.osf</key>
       <string>base</string>
-      <key>four.prop</key>
+      <key>four.tab</key>
       <string>base</string>
       <key>four.tosf</key>
       <string>base</string>
@@ -3867,7 +4251,11 @@
       <string>base</string>
       <key>gamma</key>
       <string>base</string>
+      <key>gamma.sc</key>
+      <string>base</string>
       <key>gangia-coptic</key>
+      <string>base</string>
+      <key>gangia-coptic.sc</key>
       <string>base</string>
       <key>gbreve</key>
       <string>base</string>
@@ -3904,6 +4292,8 @@
       <key>glottalstopmod</key>
       <string>base</string>
       <key>gmacron</key>
+      <string>base</string>
+      <key>gmacron.sc</key>
       <string>base</string>
       <key>gradient</key>
       <string>base</string>
@@ -3947,7 +4337,11 @@
       <string>base</string>
       <key>hbrevebelow</key>
       <string>base</string>
+      <key>hbrevebelow.sc</key>
+      <string>base</string>
       <key>hcedilla</key>
+      <string>base</string>
+      <key>hcedilla.sc</key>
       <string>base</string>
       <key>hcircumflex</key>
       <string>base</string>
@@ -3955,19 +4349,31 @@
       <string>base</string>
       <key>hdieresis</key>
       <string>base</string>
+      <key>hdieresis.sc</key>
+      <string>base</string>
       <key>hdotaccent</key>
+      <string>base</string>
+      <key>hdotaccent.sc</key>
       <string>base</string>
       <key>hdotbelow</key>
       <string>base</string>
+      <key>hdotbelow.sc</key>
+      <string>base</string>
       <key>heta</key>
       <string>base</string>
+      <key>heta.sc</key>
+      <string>base</string>
       <key>hmacronbelow</key>
+      <string>base</string>
+      <key>hmacronbelow.sc</key>
       <string>base</string>
       <key>hookabovecomb</key>
       <string>mark</string>
       <key>hookabovecomb.case</key>
       <string>mark</string>
       <key>hori-coptic</key>
+      <string>base</string>
+      <key>hori-coptic.sc</key>
       <string>base</string>
       <key>horizontalbar</key>
       <string>base</string>
@@ -4013,9 +4419,13 @@
       <string>base</string>
       <key>idieresisacute</key>
       <string>base</string>
+      <key>idieresisacute.sc</key>
+      <string>base</string>
       <key>idotaccent</key>
       <string>base</string>
       <key>idotbelow</key>
+      <string>base</string>
+      <key>idotbelow.sc</key>
       <string>base</string>
       <key>idotless</key>
       <string>base</string>
@@ -4034,6 +4444,8 @@
       <key>igrave.sc</key>
       <string>base</string>
       <key>ihookabove</key>
+      <string>base</string>
+      <key>ihookabove.sc</key>
       <string>base</string>
       <key>ii-cy</key>
       <string>base</string>
@@ -4087,6 +4499,8 @@
       <string>base</string>
       <key>iotadieresis</key>
       <string>base</string>
+      <key>iotadieresis.sc</key>
+      <string>base</string>
       <key>iotadieresistonos</key>
       <string>base</string>
       <key>iotamacron</key>
@@ -4114,6 +4528,8 @@
       <key>itilde.sc</key>
       <string>base</string>
       <key>itildebelow</key>
+      <string>base</string>
+      <key>itildebelow.sc</key>
       <string>base</string>
       <key>izhitsa-cy</key>
       <string>base</string>
@@ -4143,7 +4559,11 @@
       <string>base</string>
       <key>kacute</key>
       <string>base</string>
+      <key>kacute.sc</key>
+      <string>base</string>
       <key>kaiSymbol</key>
+      <string>base</string>
+      <key>kaiSymbol.sc</key>
       <string>base</string>
       <key>kappa</key>
       <string>base</string>
@@ -4155,11 +4575,15 @@
       <string>base</string>
       <key>kdotbelow</key>
       <string>base</string>
+      <key>kdotbelow.sc</key>
+      <string>base</string>
       <key>kgreenlandic</key>
       <string>base</string>
       <key>kgreenlandic.sc</key>
       <string>base</string>
       <key>khei-coptic</key>
+      <string>base</string>
+      <key>khei-coptic.sc</key>
       <string>base</string>
       <key>kje-cy</key>
       <string>base</string>
@@ -4167,9 +4591,15 @@
       <string>base</string>
       <key>kmacronbelow</key>
       <string>base</string>
+      <key>kmacronbelow.sc</key>
+      <string>base</string>
       <key>koppa</key>
       <string>base</string>
+      <key>koppa.sc</key>
+      <string>base</string>
       <key>koppaArchaic</key>
+      <string>base</string>
+      <key>koppaArchaic.sc</key>
       <string>base</string>
       <key>koronis</key>
       <string>base</string>
@@ -4183,11 +4613,15 @@
       <string>base</string>
       <key>lambda</key>
       <string>base</string>
+      <key>lambda.sc</key>
+      <string>base</string>
       <key>lcaron</key>
       <string>base</string>
       <key>lcaron.sc</key>
       <string>base</string>
       <key>lcircumflexbelow</key>
+      <string>base</string>
+      <key>lcircumflexbelow.sc</key>
       <string>base</string>
       <key>lcommaaccent</key>
       <string>base</string>
@@ -4199,7 +4633,11 @@
       <string>base</string>
       <key>ldotbelow</key>
       <string>base</string>
+      <key>ldotbelow.sc</key>
+      <string>base</string>
       <key>ldotbelowmacron</key>
+      <string>base</string>
+      <key>ldotbelowmacron.sc</key>
       <string>base</string>
       <key>leftArrow</key>
       <string>base</string>
@@ -4216,6 +4654,8 @@
       <key>lje-cy.sc</key>
       <string>base</string>
       <key>lmacronbelow</key>
+      <string>base</string>
+      <key>lmacronbelow.sc</key>
       <string>base</string>
       <key>logicalnot</key>
       <string>base</string>
@@ -4239,13 +4679,21 @@
       <string>mark</string>
       <key>macute</key>
       <string>base</string>
+      <key>macute.sc</key>
+      <string>base</string>
       <key>mdotaccent</key>
       <string>base</string>
+      <key>mdotaccent.sc</key>
+      <string>base</string>
       <key>mdotbelow</key>
+      <string>base</string>
+      <key>mdotbelow.sc</key>
       <string>base</string>
       <key>mediumspace-math</key>
       <string>base</string>
       <key>micro</key>
+      <string>base</string>
+      <key>micro.sc</key>
       <string>base</string>
       <key>minus</key>
       <string>base</string>
@@ -4277,13 +4725,19 @@
       <string>base</string>
       <key>ncircumflexbelow</key>
       <string>base</string>
+      <key>ncircumflexbelow.sc</key>
+      <string>base</string>
       <key>ncommaaccent</key>
       <string>base</string>
       <key>ncommaaccent.sc</key>
       <string>base</string>
       <key>ndotaccent</key>
       <string>base</string>
+      <key>ndotaccent.sc</key>
+      <string>base</string>
       <key>ndotbelow</key>
+      <string>base</string>
+      <key>ndotbelow.sc</key>
       <string>base</string>
       <key>nine</key>
       <string>base</string>
@@ -4293,7 +4747,7 @@
       <string>base</string>
       <key>nine.osf</key>
       <string>base</string>
-      <key>nine.prop</key>
+      <key>nine.tab</key>
       <string>base</string>
       <key>nine.tosf</key>
       <string>base</string>
@@ -4302,6 +4756,8 @@
       <key>nje-cy.sc</key>
       <string>base</string>
       <key>nmacronbelow</key>
+      <string>base</string>
+      <key>nmacronbelow.sc</key>
       <string>base</string>
       <key>nonbreakinghyphen</key>
       <string>base</string>
@@ -4345,19 +4801,31 @@
       <string>base</string>
       <key>ocircumflexacute</key>
       <string>base</string>
+      <key>ocircumflexacute.sc</key>
+      <string>base</string>
       <key>ocircumflexdotbelow</key>
+      <string>base</string>
+      <key>ocircumflexdotbelow.sc</key>
       <string>base</string>
       <key>ocircumflexgrave</key>
       <string>base</string>
+      <key>ocircumflexgrave.sc</key>
+      <string>base</string>
       <key>ocircumflexhookabove</key>
       <string>base</string>
+      <key>ocircumflexhookabove.sc</key>
+      <string>base</string>
       <key>ocircumflextilde</key>
+      <string>base</string>
+      <key>ocircumflextilde.sc</key>
       <string>base</string>
       <key>odieresis</key>
       <string>base</string>
       <key>odieresis.sc</key>
       <string>base</string>
       <key>odotbelow</key>
+      <string>base</string>
+      <key>odotbelow.sc</key>
       <string>base</string>
       <key>oe</key>
       <string>base</string>
@@ -4373,17 +4841,31 @@
       <string>base</string>
       <key>ohookabove</key>
       <string>base</string>
+      <key>ohookabove.sc</key>
+      <string>base</string>
       <key>ohorn</key>
+      <string>base</string>
+      <key>ohorn.sc</key>
       <string>base</string>
       <key>ohornacute</key>
       <string>base</string>
+      <key>ohornacute.sc</key>
+      <string>base</string>
       <key>ohorndotbelow</key>
+      <string>base</string>
+      <key>ohorndotbelow.sc</key>
       <string>base</string>
       <key>ohorngrave</key>
       <string>base</string>
+      <key>ohorngrave.sc</key>
+      <string>base</string>
       <key>ohornhookabove</key>
       <string>base</string>
+      <key>ohornhookabove.sc</key>
+      <string>base</string>
       <key>ohorntilde</key>
+      <string>base</string>
+      <key>ohorntilde.sc</key>
       <string>base</string>
       <key>ohungarumlaut</key>
       <string>base</string>
@@ -4394,6 +4876,8 @@
       <key>omacron.sc</key>
       <string>base</string>
       <key>omega</key>
+      <string>base</string>
+      <key>omega.sc</key>
       <string>base</string>
       <key>omegadasia</key>
       <string>base</string>
@@ -4443,6 +4927,8 @@
       <string>base</string>
       <key>omegaypogegrammeni</key>
       <string>base</string>
+      <key>omegaypogegrammeni.sc</key>
+      <string>base</string>
       <key>omicron</key>
       <string>base</string>
       <key>omicrondasia</key>
@@ -4471,7 +4957,7 @@
       <string>base</string>
       <key>one.osf</key>
       <string>base</string>
-      <key>one.prop</key>
+      <key>one.tab</key>
       <string>base</string>
       <key>one.tosf</key>
       <string>base</string>
@@ -4486,6 +4972,8 @@
       <key>onesuperior</key>
       <string>base</string>
       <key>oogonek</key>
+      <string>base</string>
+      <key>oogonek.sc</key>
       <string>base</string>
       <key>ordfeminine</key>
       <string>base</string>
@@ -4505,7 +4993,11 @@
       <string>base</string>
       <key>otildeacute</key>
       <string>base</string>
+      <key>otildeacute.sc</key>
+      <string>base</string>
       <key>otildedieresis</key>
+      <string>base</string>
+      <key>otildedieresis.sc</key>
       <string>base</string>
       <key>overline</key>
       <string>base</string>
@@ -4517,7 +5009,11 @@
       <string>base</string>
       <key>pacute</key>
       <string>base</string>
+      <key>pacute.sc</key>
+      <string>base</string>
       <key>pamphyliandigamma</key>
+      <string>base</string>
+      <key>pamphyliandigamma.sc</key>
       <string>base</string>
       <key>paragraph</key>
       <string>base</string>
@@ -4532,6 +5028,8 @@
       <key>partialdiff</key>
       <string>base</string>
       <key>pdotaccent</key>
+      <string>base</string>
+      <key>pdotaccent.sc</key>
       <string>base</string>
       <key>pe-cy</key>
       <string>base</string>
@@ -4553,6 +5051,8 @@
       <string>base</string>
       <key>phi</key>
       <string>base</string>
+      <key>phi.sc</key>
+      <string>base</string>
       <key>phiSymbol</key>
       <string>base</string>
       <key>pi</key>
@@ -4568,6 +5068,8 @@
       <key>prosgegrammeni</key>
       <string>base</string>
       <key>psi</key>
+      <string>base</string>
+      <key>psi.sc</key>
       <string>base</string>
       <key>psili</key>
       <string>base</string>
@@ -4631,9 +5133,15 @@
       <string>base</string>
       <key>rdotaccent</key>
       <string>base</string>
+      <key>rdotaccent.sc</key>
+      <string>base</string>
       <key>rdotbelow</key>
       <string>base</string>
+      <key>rdotbelow.sc</key>
+      <string>base</string>
       <key>rdotbelowmacron</key>
+      <string>base</string>
+      <key>rdotbelowmacron.sc</key>
       <string>base</string>
       <key>registered</key>
       <string>base</string>
@@ -4642,6 +5150,8 @@
       <key>rho</key>
       <string>base</string>
       <key>rhoStrokeSymbol</key>
+      <string>base</string>
+      <key>rhoStrokeSymbol.sc</key>
       <string>base</string>
       <key>rhoSymbol</key>
       <string>base</string>
@@ -4659,6 +5169,8 @@
       <string>mark</string>
       <key>rmacronbelow</key>
       <string>base</string>
+      <key>rmacronbelow.sc</key>
+      <string>base</string>
       <key>rotatedFloralHeartBullet</key>
       <string>base</string>
       <key>s</key>
@@ -4671,7 +5183,11 @@
       <string>base</string>
       <key>sampi</key>
       <string>base</string>
+      <key>sampi.sc</key>
+      <string>base</string>
       <key>san</key>
+      <string>base</string>
+      <key>san.sc</key>
       <string>base</string>
       <key>scaron</key>
       <string>base</string>
@@ -4695,9 +5211,15 @@
       <string>base</string>
       <key>sdotaccent</key>
       <string>base</string>
+      <key>sdotaccent.sc</key>
+      <string>base</string>
       <key>sdotbelow</key>
       <string>base</string>
+      <key>sdotbelow.sc</key>
+      <string>base</string>
       <key>sdotbelowdotaccent</key>
+      <string>base</string>
+      <key>sdotbelowdotaccent.sc</key>
       <string>base</string>
       <key>second</key>
       <string>base</string>
@@ -4715,7 +5237,7 @@
       <string>base</string>
       <key>seven.osf</key>
       <string>base</string>
-      <key>seven.prop</key>
+      <key>seven.tab</key>
       <string>base</string>
       <key>seven.tosf</key>
       <string>base</string>
@@ -4729,19 +5251,35 @@
       <string>base</string>
       <key>shei-coptic</key>
       <string>base</string>
+      <key>shei-coptic.sc</key>
+      <string>base</string>
       <key>shima-coptic</key>
+      <string>base</string>
+      <key>shima-coptic.sc</key>
       <string>base</string>
       <key>sho</key>
       <string>base</string>
+      <key>sho.sc</key>
+      <string>base</string>
       <key>sigma</key>
+      <string>base</string>
+      <key>sigma.sc</key>
       <string>base</string>
       <key>sigmaLunateDottedReversedSymbol</key>
       <string>base</string>
+      <key>sigmaLunateDottedReversedSymbol.sc</key>
+      <string>base</string>
       <key>sigmaLunateDottedSymbol</key>
+      <string>base</string>
+      <key>sigmaLunateDottedSymbol.sc</key>
       <string>base</string>
       <key>sigmaLunateReversedSymbol</key>
       <string>base</string>
+      <key>sigmaLunateReversedSymbol.sc</key>
+      <string>base</string>
       <key>sigmaLunateSymbol</key>
+      <string>base</string>
+      <key>sigmaLunateSymbol.sc</key>
       <string>base</string>
       <key>sigmafinal</key>
       <string>base</string>
@@ -4753,7 +5291,7 @@
       <string>base</string>
       <key>six.osf</key>
       <string>base</string>
-      <key>six.prop</key>
+      <key>six.tab</key>
       <string>base</string>
       <key>six.tosf</key>
       <string>base</string>
@@ -4772,6 +5310,8 @@
       <key>sterling</key>
       <string>base</string>
       <key>stigma</key>
+      <string>base</string>
+      <key>stigma.sc</key>
       <string>base</string>
       <key>subset</key>
       <string>base</string>
@@ -4797,21 +5337,31 @@
       <string>base</string>
       <key>tcircumflexbelow</key>
       <string>base</string>
+      <key>tcircumflexbelow.sc</key>
+      <string>base</string>
       <key>tcommaaccent</key>
       <string>base</string>
       <key>tcommaaccent.sc</key>
       <string>base</string>
       <key>tdieresis</key>
       <string>base</string>
+      <key>tdieresis.sc</key>
+      <string>base</string>
       <key>tdotaccent</key>
       <string>base</string>
+      <key>tdotaccent.sc</key>
+      <string>base</string>
       <key>tdotbelow</key>
+      <string>base</string>
+      <key>tdotbelow.sc</key>
       <string>base</string>
       <key>te-cy</key>
       <string>base</string>
       <key>te-cy.sc</key>
       <string>base</string>
       <key>theta</key>
+      <string>base</string>
+      <key>theta.sc</key>
       <string>base</string>
       <key>thetaSymbol</key>
       <string>base</string>
@@ -4829,7 +5379,7 @@
       <string>base</string>
       <key>three.osf</key>
       <string>base</string>
-      <key>three.prop</key>
+      <key>three.tab</key>
       <string>base</string>
       <key>three.tosf</key>
       <string>base</string>
@@ -4848,6 +5398,8 @@
       <key>tildecomb.case</key>
       <string>mark</string>
       <key>tmacronbelow</key>
+      <string>base</string>
+      <key>tmacronbelow.sc</key>
       <string>base</string>
       <key>tonos</key>
       <string>base</string>
@@ -4869,7 +5421,7 @@
       <string>base</string>
       <key>two.osf</key>
       <string>base</string>
-      <key>two.prop</key>
+      <key>two.tab</key>
       <string>base</string>
       <key>two.tosf</key>
       <string>base</string>
@@ -4903,6 +5455,8 @@
       <string>base</string>
       <key>ucircumflexbelow</key>
       <string>base</string>
+      <key>ucircumflexbelow.sc</key>
+      <string>base</string>
       <key>udieresis</key>
       <string>base</string>
       <key>udieresis.sc</key>
@@ -4912,6 +5466,8 @@
       <key>udieresisacute.sc</key>
       <string>base</string>
       <key>udieresisbelow</key>
+      <string>base</string>
+      <key>udieresisbelow.sc</key>
       <string>base</string>
       <key>udieresiscaron</key>
       <string>base</string>
@@ -4927,23 +5483,39 @@
       <string>base</string>
       <key>udotbelow</key>
       <string>base</string>
+      <key>udotbelow.sc</key>
+      <string>base</string>
       <key>ugrave</key>
       <string>base</string>
       <key>ugrave.sc</key>
       <string>base</string>
       <key>uhookabove</key>
       <string>base</string>
+      <key>uhookabove.sc</key>
+      <string>base</string>
       <key>uhorn</key>
+      <string>base</string>
+      <key>uhorn.sc</key>
       <string>base</string>
       <key>uhornacute</key>
       <string>base</string>
+      <key>uhornacute.sc</key>
+      <string>base</string>
       <key>uhorndotbelow</key>
+      <string>base</string>
+      <key>uhorndotbelow.sc</key>
       <string>base</string>
       <key>uhorngrave</key>
       <string>base</string>
+      <key>uhorngrave.sc</key>
+      <string>base</string>
       <key>uhornhookabove</key>
       <string>base</string>
+      <key>uhornhookabove.sc</key>
+      <string>base</string>
       <key>uhorntilde</key>
+      <string>base</string>
+      <key>uhorntilde.sc</key>
       <string>base</string>
       <key>uhungarumlaut</key>
       <string>base</string>
@@ -4955,15 +5527,21 @@
       <string>base</string>
       <key>umacrondieresis</key>
       <string>base</string>
+      <key>umacrondieresis.sc</key>
+      <string>base</string>
       <key>underscore</key>
       <string>base</string>
       <key>uni00AD</key>
       <string>base</string>
       <key>uni0149</key>
       <string>base</string>
+      <key>uni0149.sc</key>
+      <string>base</string>
       <key>uni0163.sc</key>
       <string>base</string>
       <key>uni0180</key>
+      <string>base</string>
+      <key>uni0180.sc</key>
       <string>base</string>
       <key>uni0186</key>
       <string>base</string>
@@ -4973,11 +5551,15 @@
       <string>base</string>
       <key>uni019A</key>
       <string>base</string>
+      <key>uni019A.sc</key>
+      <string>base</string>
       <key>uni019C</key>
       <string>base</string>
       <key>uni01B5</key>
       <string>base</string>
       <key>uni01B6</key>
+      <string>base</string>
+      <key>uni01B6.sc</key>
       <string>base</string>
       <key>uni01C0</key>
       <string>base</string>
@@ -4993,11 +5575,15 @@
       <string>base</string>
       <key>uni01C6</key>
       <string>base</string>
+      <key>uni01C6.sc</key>
+      <string>base</string>
       <key>uni01C7</key>
       <string>base</string>
       <key>uni01C8</key>
       <string>base</string>
       <key>uni01C9</key>
+      <string>base</string>
+      <key>uni01C9.sc</key>
       <string>base</string>
       <key>uni01CA</key>
       <string>base</string>
@@ -5005,35 +5591,53 @@
       <string>base</string>
       <key>uni01CC</key>
       <string>base</string>
+      <key>uni01CC.sc</key>
+      <string>base</string>
       <key>uni01D5</key>
       <string>base</string>
       <key>uni01DD</key>
+      <string>base</string>
+      <key>uni01DD.sc</key>
       <string>base</string>
       <key>uni01DE</key>
       <string>base</string>
       <key>uni01DF</key>
       <string>base</string>
+      <key>uni01DF.sc</key>
+      <string>base</string>
       <key>uni01E0</key>
       <string>base</string>
       <key>uni01E1</key>
+      <string>base</string>
+      <key>uni01E1.sc</key>
       <string>base</string>
       <key>uni01E4</key>
       <string>base</string>
       <key>uni01E5</key>
       <string>base</string>
+      <key>uni01E5.sc</key>
+      <string>base</string>
       <key>uni01E6</key>
       <string>base</string>
       <key>uni01E7</key>
+      <string>base</string>
+      <key>uni01E7.sc</key>
       <string>base</string>
       <key>uni01E8</key>
       <string>base</string>
       <key>uni01E9</key>
       <string>base</string>
+      <key>uni01E9.sc</key>
+      <string>base</string>
       <key>uni01EC</key>
       <string>base</string>
       <key>uni01ED</key>
       <string>base</string>
+      <key>uni01ED.sc</key>
+      <string>base</string>
       <key>uni01F0</key>
+      <string>base</string>
+      <key>uni01F0.sc</key>
       <string>base</string>
       <key>uni01F1</key>
       <string>base</string>
@@ -5041,13 +5645,19 @@
       <string>base</string>
       <key>uni01F3</key>
       <string>base</string>
+      <key>uni01F3.sc</key>
+      <string>base</string>
       <key>uni01F4</key>
       <string>base</string>
       <key>uni01F5</key>
       <string>base</string>
+      <key>uni01F5.sc</key>
+      <string>base</string>
       <key>uni01F8</key>
       <string>base</string>
       <key>uni01F9</key>
+      <string>base</string>
+      <key>uni01F9.sc</key>
       <string>base</string>
       <key>uni01FA</key>
       <string>base</string>
@@ -5055,83 +5665,123 @@
       <string>base</string>
       <key>uni0201</key>
       <string>base</string>
+      <key>uni0201.sc</key>
+      <string>base</string>
       <key>uni0202</key>
       <string>base</string>
       <key>uni0203</key>
+      <string>base</string>
+      <key>uni0203.sc</key>
       <string>base</string>
       <key>uni0204</key>
       <string>base</string>
       <key>uni0205</key>
       <string>base</string>
+      <key>uni0205.sc</key>
+      <string>base</string>
       <key>uni0206</key>
       <string>base</string>
       <key>uni0207</key>
+      <string>base</string>
+      <key>uni0207.sc</key>
       <string>base</string>
       <key>uni0208</key>
       <string>base</string>
       <key>uni0209</key>
       <string>base</string>
+      <key>uni0209.sc</key>
+      <string>base</string>
       <key>uni020A</key>
       <string>base</string>
       <key>uni020B</key>
+      <string>base</string>
+      <key>uni020B.sc</key>
       <string>base</string>
       <key>uni020C</key>
       <string>base</string>
       <key>uni020D</key>
       <string>base</string>
+      <key>uni020D.sc</key>
+      <string>base</string>
       <key>uni020E</key>
       <string>base</string>
       <key>uni020F</key>
+      <string>base</string>
+      <key>uni020F.sc</key>
       <string>base</string>
       <key>uni0210</key>
       <string>base</string>
       <key>uni0211</key>
       <string>base</string>
+      <key>uni0211.sc</key>
+      <string>base</string>
       <key>uni0212</key>
       <string>base</string>
       <key>uni0213</key>
+      <string>base</string>
+      <key>uni0213.sc</key>
       <string>base</string>
       <key>uni0214</key>
       <string>base</string>
       <key>uni0215</key>
       <string>base</string>
+      <key>uni0215.sc</key>
+      <string>base</string>
       <key>uni0216</key>
       <string>base</string>
       <key>uni0217</key>
+      <string>base</string>
+      <key>uni0217.sc</key>
       <string>base</string>
       <key>uni021E</key>
       <string>base</string>
       <key>uni021F</key>
       <string>base</string>
+      <key>uni021F.sc</key>
+      <string>base</string>
       <key>uni0226</key>
       <string>base</string>
       <key>uni0227</key>
+      <string>base</string>
+      <key>uni0227.sc</key>
       <string>base</string>
       <key>uni0228</key>
       <string>base</string>
       <key>uni0229</key>
       <string>base</string>
+      <key>uni0229.sc</key>
+      <string>base</string>
       <key>uni022A</key>
       <string>base</string>
       <key>uni022B</key>
+      <string>base</string>
+      <key>uni022B.sc</key>
       <string>base</string>
       <key>uni022C</key>
       <string>base</string>
       <key>uni022D</key>
       <string>base</string>
+      <key>uni022D.sc</key>
+      <string>base</string>
       <key>uni022E</key>
       <string>base</string>
       <key>uni022F</key>
       <string>base</string>
+      <key>uni022F.sc</key>
+      <string>base</string>
       <key>uni0230</key>
       <string>base</string>
       <key>uni0231</key>
+      <string>base</string>
+      <key>uni0231.sc</key>
       <string>base</string>
       <key>uni023A</key>
       <string>base</string>
       <key>uni023B</key>
       <string>base</string>
       <key>uni023C</key>
+      <string>base</string>
+      <key>uni023C.sc</key>
       <string>base</string>
       <key>uni023D</key>
       <string>base</string>
@@ -5145,177 +5795,323 @@
       <string>base</string>
       <key>uni0247</key>
       <string>base</string>
+      <key>uni0247.sc</key>
+      <string>base</string>
       <key>uni0248</key>
       <string>base</string>
       <key>uni0249</key>
+      <string>base</string>
+      <key>uni0249.sc</key>
       <string>base</string>
       <key>uni024C</key>
       <string>base</string>
       <key>uni024D</key>
       <string>base</string>
+      <key>uni024D.sc</key>
+      <string>base</string>
       <key>uni024E</key>
       <string>base</string>
       <key>uni024F</key>
       <string>base</string>
+      <key>uni024F.sc</key>
+      <string>base</string>
       <key>uni0250</key>
+      <string>base</string>
+      <key>uni0250.sc</key>
       <string>base</string>
       <key>uni0251</key>
       <string>base</string>
+      <key>uni0251.sc</key>
+      <string>base</string>
       <key>uni0252</key>
+      <string>base</string>
+      <key>uni0252.sc</key>
       <string>base</string>
       <key>uni0253</key>
       <string>base</string>
+      <key>uni0253.sc</key>
+      <string>base</string>
       <key>uni0254</key>
       <string>base</string>
+      <key>uni0254.sc</key>
+      <string>base</string>
       <key>uni0255</key>
+      <string>base</string>
+      <key>uni0255.sc</key>
       <string>base</string>
       <key>uni0256</key>
       <string>base</string>
       <key>uni0257</key>
       <string>base</string>
+      <key>uni0257.sc</key>
+      <string>base</string>
       <key>uni0258</key>
+      <string>base</string>
+      <key>uni0258.sc</key>
       <string>base</string>
       <key>uni0259</key>
       <string>base</string>
+      <key>uni0259.sc</key>
+      <string>base</string>
       <key>uni025A</key>
+      <string>base</string>
+      <key>uni025A.sc</key>
       <string>base</string>
       <key>uni025B</key>
       <string>base</string>
+      <key>uni025B.sc</key>
+      <string>base</string>
       <key>uni025C</key>
+      <string>base</string>
+      <key>uni025C.sc</key>
       <string>base</string>
       <key>uni025D</key>
       <string>base</string>
+      <key>uni025D.sc</key>
+      <string>base</string>
       <key>uni025E</key>
+      <string>base</string>
+      <key>uni025E.sc</key>
       <string>base</string>
       <key>uni025F</key>
       <string>base</string>
+      <key>uni025F.sc</key>
+      <string>base</string>
       <key>uni0260</key>
       <string>base</string>
+      <key>uni0260.sc</key>
+      <string>base</string>
       <key>uni0261</key>
+      <string>base</string>
+      <key>uni0261.sc</key>
       <string>base</string>
       <key>uni0262</key>
       <string>base</string>
       <key>uni0263</key>
       <string>base</string>
+      <key>uni0263.sc</key>
+      <string>base</string>
       <key>uni0264</key>
+      <string>base</string>
+      <key>uni0264.sc</key>
       <string>base</string>
       <key>uni0265</key>
       <string>base</string>
+      <key>uni0265.sc</key>
+      <string>base</string>
       <key>uni0266</key>
+      <string>base</string>
+      <key>uni0266.sc</key>
       <string>base</string>
       <key>uni0267</key>
       <string>base</string>
+      <key>uni0267.sc</key>
+      <string>base</string>
       <key>uni0268</key>
       <string>base</string>
+      <key>uni0268.sc</key>
+      <string>base</string>
       <key>uni0269</key>
+      <string>base</string>
+      <key>uni0269.sc</key>
       <string>base</string>
       <key>uni026A</key>
       <string>base</string>
       <key>uni026B</key>
       <string>base</string>
+      <key>uni026B.sc</key>
+      <string>base</string>
       <key>uni026C</key>
+      <string>base</string>
+      <key>uni026C.sc</key>
       <string>base</string>
       <key>uni026D</key>
       <string>base</string>
+      <key>uni026D.sc</key>
+      <string>base</string>
       <key>uni026E</key>
+      <string>base</string>
+      <key>uni026E.sc</key>
       <string>base</string>
       <key>uni026F</key>
       <string>base</string>
+      <key>uni026F.sc</key>
+      <string>base</string>
       <key>uni0270</key>
+      <string>base</string>
+      <key>uni0270.sc</key>
       <string>base</string>
       <key>uni0271</key>
       <string>base</string>
+      <key>uni0271.sc</key>
+      <string>base</string>
       <key>uni0272</key>
       <string>base</string>
+      <key>uni0272.sc</key>
+      <string>base</string>
       <key>uni0273</key>
+      <string>base</string>
+      <key>uni0273.sc</key>
       <string>base</string>
       <key>uni0274</key>
       <string>base</string>
       <key>uni0275</key>
       <string>base</string>
+      <key>uni0275.sc</key>
+      <string>base</string>
       <key>uni0276</key>
       <string>base</string>
       <key>uni0278</key>
       <string>base</string>
+      <key>uni0278.sc</key>
+      <string>base</string>
       <key>uni0279</key>
+      <string>base</string>
+      <key>uni0279.sc</key>
       <string>base</string>
       <key>uni027A</key>
       <string>base</string>
+      <key>uni027A.sc</key>
+      <string>base</string>
       <key>uni027B</key>
+      <string>base</string>
+      <key>uni027B.sc</key>
       <string>base</string>
       <key>uni027D</key>
       <string>base</string>
+      <key>uni027D.sc</key>
+      <string>base</string>
       <key>uni027E</key>
+      <string>base</string>
+      <key>uni027E.sc</key>
       <string>base</string>
       <key>uni0280</key>
       <string>base</string>
       <key>uni0281</key>
       <string>base</string>
+      <key>uni0281.sc</key>
+      <string>base</string>
       <key>uni0282</key>
+      <string>base</string>
+      <key>uni0282.sc</key>
       <string>base</string>
       <key>uni0283</key>
       <string>base</string>
+      <key>uni0283.sc</key>
+      <string>base</string>
       <key>uni0284</key>
+      <string>base</string>
+      <key>uni0284.sc</key>
       <string>base</string>
       <key>uni0287</key>
       <string>base</string>
+      <key>uni0287.sc</key>
+      <string>base</string>
       <key>uni0288</key>
+      <string>base</string>
+      <key>uni0288.sc</key>
       <string>base</string>
       <key>uni0289</key>
       <string>base</string>
+      <key>uni0289.sc</key>
+      <string>base</string>
       <key>uni028A</key>
+      <string>base</string>
+      <key>uni028A.sc</key>
       <string>base</string>
       <key>uni028B</key>
       <string>base</string>
+      <key>uni028B.sc</key>
+      <string>base</string>
       <key>uni028C</key>
+      <string>base</string>
+      <key>uni028C.sc</key>
       <string>base</string>
       <key>uni028D</key>
       <string>base</string>
+      <key>uni028D.sc</key>
+      <string>base</string>
       <key>uni028E</key>
+      <string>base</string>
+      <key>uni028E.sc</key>
       <string>base</string>
       <key>uni028F</key>
       <string>base</string>
       <key>uni0290</key>
       <string>base</string>
+      <key>uni0290.sc</key>
+      <string>base</string>
       <key>uni0291</key>
       <string>base</string>
+      <key>uni0291.sc</key>
+      <string>base</string>
       <key>uni0292</key>
+      <string>base</string>
+      <key>uni0292.sc</key>
       <string>base</string>
       <key>uni0294</key>
       <string>base</string>
       <key>uni0295</key>
       <string>base</string>
+      <key>uni0295.sc</key>
+      <string>base</string>
       <key>uni0296</key>
       <string>base</string>
+      <key>uni0296.sc</key>
+      <string>base</string>
       <key>uni0298</key>
+      <string>base</string>
+      <key>uni0298.sc</key>
       <string>base</string>
       <key>uni0299</key>
       <string>base</string>
       <key>uni029B</key>
       <string>base</string>
+      <key>uni029B.sc</key>
+      <string>base</string>
       <key>uni029C</key>
       <string>base</string>
       <key>uni029D</key>
       <string>base</string>
+      <key>uni029D.sc</key>
+      <string>base</string>
       <key>uni029E</key>
+      <string>base</string>
+      <key>uni029E.sc</key>
       <string>base</string>
       <key>uni029F</key>
       <string>base</string>
       <key>uni02A1</key>
       <string>base</string>
+      <key>uni02A1.sc</key>
+      <string>base</string>
       <key>uni02A2</key>
+      <string>base</string>
+      <key>uni02A2.sc</key>
       <string>base</string>
       <key>uni02A3</key>
       <string>base</string>
+      <key>uni02A3.sc</key>
+      <string>base</string>
       <key>uni02A4</key>
+      <string>base</string>
+      <key>uni02A4.sc</key>
       <string>base</string>
       <key>uni02A5</key>
       <string>base</string>
+      <key>uni02A5.sc</key>
+      <string>base</string>
       <key>uni02A6</key>
+      <string>base</string>
+      <key>uni02A6.sc</key>
       <string>base</string>
       <key>uni02A7</key>
       <string>base</string>
+      <key>uni02A7.sc</key>
+      <string>base</string>
       <key>uni02A8</key>
+      <string>base</string>
+      <key>uni02A8.sc</key>
       <string>base</string>
       <key>uni02B0</key>
       <string>base</string>
@@ -5875,13 +6671,19 @@
       <string>base</string>
       <key>uni1E15</key>
       <string>base</string>
+      <key>uni1E15.sc</key>
+      <string>base</string>
       <key>uni1E16</key>
       <string>base</string>
       <key>uni1E17</key>
       <string>base</string>
+      <key>uni1E17.sc</key>
+      <string>base</string>
       <key>uni1E1C</key>
       <string>base</string>
       <key>uni1E1D</key>
+      <string>base</string>
+      <key>uni1E1D.sc</key>
       <string>base</string>
       <key>uni1E2C</key>
       <string>base</string>
@@ -5891,15 +6693,23 @@
       <string>base</string>
       <key>uni1E51</key>
       <string>base</string>
+      <key>uni1E51.sc</key>
+      <string>base</string>
       <key>uni1E52</key>
       <string>base</string>
       <key>uni1E53</key>
+      <string>base</string>
+      <key>uni1E53.sc</key>
       <string>base</string>
       <key>uni1E5C</key>
       <string>base</string>
       <key>uni1E65</key>
       <string>base</string>
+      <key>uni1E65.sc</key>
+      <string>base</string>
       <key>uni1E67</key>
+      <string>base</string>
+      <key>uni1E67.sc</key>
       <string>base</string>
       <key>uni1E78</key>
       <string>base</string>
@@ -5909,7 +6719,11 @@
       <string>base</string>
       <key>uni1E9C</key>
       <string>base</string>
+      <key>uni1E9C.sc</key>
+      <string>base</string>
       <key>uni1E9D</key>
+      <string>base</string>
+      <key>uni1E9D.sc</key>
       <string>base</string>
       <key>uni1E9E</key>
       <string>base</string>
@@ -6401,11 +7215,17 @@
       <string>base</string>
       <key>uni2C63</key>
       <string>base</string>
+      <key>uni2C63.sc</key>
+      <string>base</string>
       <key>uni2C65</key>
+      <string>base</string>
+      <key>uni2C65.sc</key>
       <string>base</string>
       <key>uni2C6F</key>
       <string>base</string>
       <key>uni2C71</key>
+      <string>base</string>
+      <key>uni2C71.sc</key>
       <string>base</string>
       <key>uni2E3A</key>
       <string>ligature</string>
@@ -6416,6 +7236,8 @@
       <key>uniA71C</key>
       <string>base</string>
       <key>uniA793</key>
+      <string>base</string>
+      <key>uniA793.sc</key>
       <string>base</string>
       <key>uniFB1D</key>
       <string>base</string>
@@ -6519,6 +7341,8 @@
       <string>base</string>
       <key>upsilondieresis</key>
       <string>base</string>
+      <key>upsilondieresis.sc</key>
+      <string>base</string>
       <key>upsilondieresistonos</key>
       <string>base</string>
       <key>upsilonmacron</key>
@@ -6555,7 +7379,11 @@
       <string>base</string>
       <key>utildeacute</key>
       <string>base</string>
+      <key>utildeacute.sc</key>
+      <string>base</string>
       <key>utildebelow</key>
+      <string>base</string>
+      <key>utildebelow.sc</key>
       <string>base</string>
       <key>v</key>
       <string>base</string>
@@ -6565,11 +7393,15 @@
       <string>base</string>
       <key>vdotbelow</key>
       <string>base</string>
+      <key>vdotbelow.sc</key>
+      <string>base</string>
       <key>ve-cy</key>
       <string>base</string>
       <key>ve-cy.sc</key>
       <string>base</string>
       <key>vtilde</key>
+      <string>base</string>
+      <key>vtilde.sc</key>
       <string>base</string>
       <key>w</key>
       <string>base</string>
@@ -6577,19 +7409,31 @@
       <string>base</string>
       <key>wacute</key>
       <string>base</string>
+      <key>wacute.sc</key>
+      <string>base</string>
       <key>wcircumflex</key>
       <string>base</string>
       <key>wcircumflex.sc</key>
       <string>base</string>
       <key>wdieresis</key>
       <string>base</string>
+      <key>wdieresis.sc</key>
+      <string>base</string>
       <key>wdotaccent</key>
+      <string>base</string>
+      <key>wdotaccent.sc</key>
       <string>base</string>
       <key>wdotbelow</key>
       <string>base</string>
+      <key>wdotbelow.sc</key>
+      <string>base</string>
       <key>wgrave</key>
       <string>base</string>
+      <key>wgrave.sc</key>
+      <string>base</string>
       <key>wring</key>
+      <string>base</string>
+      <key>wring.sc</key>
       <string>base</string>
       <key>x</key>
       <string>base</string>
@@ -6597,9 +7441,15 @@
       <string>base</string>
       <key>xdieresis</key>
       <string>base</string>
+      <key>xdieresis.sc</key>
+      <string>base</string>
       <key>xdotaccent</key>
       <string>base</string>
+      <key>xdotaccent.sc</key>
+      <string>base</string>
       <key>xi</key>
+      <string>base</string>
+      <key>xi.sc</key>
       <string>base</string>
       <key>y</key>
       <string>base</string>
@@ -6627,7 +7477,11 @@
       <string>base</string>
       <key>ydotaccent</key>
       <string>base</string>
+      <key>ydotaccent.sc</key>
+      <string>base</string>
       <key>ydotbelow</key>
+      <string>base</string>
+      <key>ydotbelow.sc</key>
       <string>base</string>
       <key>yen</key>
       <string>base</string>
@@ -6637,7 +7491,11 @@
       <string>base</string>
       <key>ygrave</key>
       <string>base</string>
+      <key>ygrave.sc</key>
+      <string>base</string>
       <key>yhookabove</key>
+      <string>base</string>
+      <key>yhookabove.sc</key>
       <string>base</string>
       <key>yi-cy</key>
       <string>base</string>
@@ -6653,7 +7511,11 @@
       <string>base</string>
       <key>yring</key>
       <string>base</string>
+      <key>yring.sc</key>
+      <string>base</string>
       <key>ytilde</key>
+      <string>base</string>
+      <key>ytilde.sc</key>
       <string>base</string>
       <key>yu-cy</key>
       <string>base</string>
@@ -6673,11 +7535,15 @@
       <string>base</string>
       <key>zcircumflex</key>
       <string>base</string>
+      <key>zcircumflex.sc</key>
+      <string>base</string>
       <key>zdotaccent</key>
       <string>base</string>
       <key>zdotaccent.sc</key>
       <string>base</string>
       <key>zdotbelow</key>
+      <string>base</string>
+      <key>zdotbelow.sc</key>
       <string>base</string>
       <key>ze-cy</key>
       <string>base</string>
@@ -6691,7 +7557,9 @@
       <string>base</string>
       <key>zero.osf</key>
       <string>base</string>
-      <key>zero.prop</key>
+      <key>zero.tab</key>
+      <string>base</string>
+      <key>zero.tab.zero</key>
       <string>base</string>
       <key>zero.tosf</key>
       <string>base</string>
@@ -6708,6 +7576,8 @@
       <key>zhe-cy.sc</key>
       <string>base</string>
       <key>zmacronbelow</key>
+      <string>base</string>
+      <key>zmacronbelow.sc</key>
       <string>base</string>
     </dict>
     <key>public.postscriptNames</key>
@@ -6864,6 +7734,8 @@
       <string>uni0434.sc</string>
       <key>dei-coptic</key>
       <string>uni03EF</string>
+      <key>dei-coptic.sc</key>
+      <string>uni03EF.sc</string>
       <key>dje-cy</key>
       <string>uni0452</string>
       <key>dje-cy.sc</key>
@@ -6914,12 +7786,16 @@
       <string>uni1F96</string>
       <key>fei-coptic</key>
       <string>uni03E5</string>
+      <key>fei-coptic.sc</key>
+      <string>uni03E5.sc</string>
       <key>fita-cy</key>
       <string>uni0473</string>
       <key>fita-cy.sc</key>
       <string>uni0473.sc</string>
       <key>gangia-coptic</key>
       <string>uni03EB</string>
+      <key>gangia-coptic.sc</key>
+      <string>uni03EB.sc</string>
       <key>ge-cy</key>
       <string>uni0433</string>
       <key>ge-cy.sc</key>
@@ -6942,6 +7818,8 @@
       <string>uni044A.sc</string>
       <key>hori-coptic</key>
       <string>uni03E9</string>
+      <key>hori-coptic.sc</key>
+      <string>uni03E9.sc</string>
       <key>i-cy</key>
       <string>uni0456</string>
       <key>i-cy.sc</key>
@@ -6984,6 +7862,8 @@
       <string>uni043A.sc</string>
       <key>khei-coptic</key>
       <string>uni03E7</string>
+      <key>khei-coptic.sc</key>
+      <string>uni03E7.sc</string>
       <key>kje-cy</key>
       <string>uni045C</string>
       <key>kje-cy.sc</key>
@@ -7032,8 +7912,14 @@
       <string>uni0449.sc</string>
       <key>shei-coptic</key>
       <string>uni03E3</string>
+      <key>shei-coptic.sc</key>
+      <string>uni03E3.sc</string>
       <key>shima-coptic</key>
       <string>uni03ED</string>
+      <key>shima-coptic.sc</key>
+      <string>uni03ED.sc</string>
+      <key>sigmaLunateDottedReversedSymbol.sc</key>
+      <string>uni037D.sc</string>
       <key>softsign-cy</key>
       <string>uni044C</string>
       <key>softsign-cy.sc</key>

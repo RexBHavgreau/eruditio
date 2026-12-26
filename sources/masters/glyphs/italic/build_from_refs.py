@@ -288,7 +288,7 @@ def recipes(F):
     for name, uni, w in [('enquad', 0x2000, 500), ('emquad', 0x2001, 1000), ('enspace', 0x2002, 500),
                          ('emspace', 0x2003, 1000), ('threeperemspace', 0x2004, 333),
                          ('fourperemspace', 0x2005, 250), ('sixperemspace', 0x2006, 166),
-                         ('figurespace', 0x2007, F.width('zero')),
+                         ('figurespace', 0x2007, F.width('zero.tab')),
                          ('punctuationspace', 0x2008, F.width('period')),
                          ('thinspace', 0x2009, 166), ('hairspace', 0x200A, 100),
                          ('mediumspace-math', 0x205F, 222),

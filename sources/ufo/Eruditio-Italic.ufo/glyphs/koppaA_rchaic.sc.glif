@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="koppaArchaic.sc" format="2">
+  <advance width="518"/>
+  <outline>
+    <contour>
+      <point x="316.9" y="457.2" type="curve"/>
+      <point x="429.5" y="457.2"/>
+      <point x="505.9" y="364.2"/>
+      <point x="477.2" y="218.7" type="curve"/>
+      <point x="453.6" y="98.9"/>
+      <point x="354.3" y="5.8"/>
+      <point x="252.3" y="-5.1" type="curve"/>
+      <point x="244.0" y="-54.2"/>
+      <point x="234.3" y="-129.3"/>
+      <point x="236.4" y="-143.0" type="curve"/>
+      <point x="229.2" y="-151.8"/>
+      <point x="219.8" y="-155.2"/>
+      <point x="211.4" y="-155.2" type="curve"/>
+      <point x="206.6" y="-155.2"/>
+      <point x="166.3" y="-140.7"/>
+      <point x="168.5" y="-130.0" type="curve"/>
+      <point x="168.5" y="-130.0"/>
+      <point x="181.6" y="-72.6"/>
+      <point x="196.2" y="-5.1" type="curve"/>
+      <point x="100.4" y="6.5"/>
+      <point x="40.0" y="93.5"/>
+      <point x="67.1" y="231.0" type="curve"/>
+      <point x="92.3" y="359.6"/>
+      <point x="205.9" y="457.2"/>
+    </contour>
+    <contour>
+      <point x="314.8" y="428.6" type="curve"/>
+      <point x="224.2" y="428.6"/>
+      <point x="152.9" y="314.9"/>
+      <point x="132.3" y="211.8" type="curve"/>
+      <point x="113.8" y="119.4"/>
+      <point x="141.4" y="21.0"/>
+      <point x="224.6" y="21.0" type="curve"/>
+      <point x="313.3" y="21.0"/>
+      <point x="390.7" y="129.9"/>
+      <point x="410.7" y="232.3" type="curve"/>
+      <point x="429.2" y="327.5"/>
+      <point x="400.2" y="428.6"/>
+    </contour>
+  </outline>
+</glyph>

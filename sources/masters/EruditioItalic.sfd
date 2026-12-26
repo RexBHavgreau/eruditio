@@ -62,7 +62,7 @@ WinInfo: 874 19 9
 BeginPrivate: 0
 EndPrivate
 AnchorClass2: "bottom_mk" "MarkStackBelow-1" "top_mk" "MarkStackAbove-1" "hb_above_mk" "HebrewMkmkAbove-1" "hb_below_mk" "HebrewMkmkBelow-1" "hb_sindot" "HebrewMark-1" "hb_shindot" "HebrewMark-1" "hb_holam" "HebrewMark-1" "hb_dagesh" "HebrewMark-1" "hb_above" "HebrewMark-1" "hb_below" "HebrewMark-1" "top_3" "CrimsonTextMark-1" "caret_2" "CrimsonTextMark-1" "bottom_3" "CrimsonTextMark-1" "top_2" "CrimsonTextMark-1" "top_1" "CrimsonTextMark-1" "caret_1" "CrimsonTextMark-1" "bottom_2" "CrimsonTextMark-1" "bottom_1" "CrimsonTextMark-1" "topright" "CrimsonTextMark-1" "topleft" "CrimsonTextMark-1" "center" "CrimsonTextMark-1" "top_viet" "CrimsonTextMark-1" "top" "CrimsonTextMark-1" "ogonek" "CrimsonTextMark-1" "bottom" "CrimsonTextMark-1"
-BeginChars: 1114521 2323
+BeginChars: 1114810 2612
 
 StartChar: .notdef
 Encoding: 1114112 -1 0
@@ -12939,9 +12939,9 @@ s."
 Comment: "+AAoA-uni1EBB+AAoA"
 EndChar
 
-StartChar: eight
-Encoding: 56 56 426
-GlifName: eight
+StartChar: eight.tab
+Encoding: 1114421 -1 426
+GlifName: eight.tab
 Width: 410
 VWidth: 0
 Flags: W
@@ -14795,9 +14795,9 @@ s."
 Comment: "+AAoA-figuredash+AAoA"
 EndChar
 
-StartChar: five
-Encoding: 53 53 457
-GlifName: five
+StartChar: five.tab
+Encoding: 1114418 -1 457
+GlifName: five.tab
 Width: 410
 VWidth: 0
 Flags: W
@@ -14959,9 +14959,9 @@ s."
 Comment: "+AAoA-f_l+AAoA"
 EndChar
 
-StartChar: four
-Encoding: 52 52 460
-GlifName: four
+StartChar: four.tab
+Encoding: 1114417 -1 460
+GlifName: four.tab
 Width: 410
 VWidth: 0
 Flags: W
@@ -18402,9 +18402,9 @@ s."
 Comment: "+AAoA-uni1E47+AAoA"
 EndChar
 
-StartChar: nine
-Encoding: 57 57 569
-GlifName: nine
+StartChar: nine.tab
+Encoding: 1114422 -1 569
+GlifName: nine.tab
 Width: 410
 VWidth: 0
 Flags: W
@@ -19448,9 +19448,9 @@ s."
 Comment: "+AAoA-omacron+AAoA"
 EndChar
 
-StartChar: one
-Encoding: 49 49 605
-GlifName: one
+StartChar: one.tab
+Encoding: 1114414 -1 605
+GlifName: one.tab
 Width: 410
 VWidth: 0
 Flags: W
@@ -21778,9 +21778,9 @@ s."
 Comment: "+AAoA-semicolon+AAoA"
 EndChar
 
-StartChar: seven
-Encoding: 55 55 680
-GlifName: seven
+StartChar: seven.tab
+Encoding: 1114420 -1 680
+GlifName: seven.tab
 Width: 410
 VWidth: 0
 Flags: W
@@ -21855,9 +21855,9 @@ s."
 Comment: "+AAoA-seven.onum+AAoA"
 EndChar
 
-StartChar: six
-Encoding: 54 54 682
-GlifName: six
+StartChar: six.tab
+Encoding: 1114419 -1 682
+GlifName: six.tab
 Width: 410
 VWidth: 0
 Flags: W
@@ -22449,9 +22449,9 @@ s."
 Comment: "+AAoA-thorn+AAoA"
 EndChar
 
-StartChar: three
-Encoding: 51 51 698
-GlifName: three
+StartChar: three.tab
+Encoding: 1114416 -1 698
+GlifName: three.tab
 Width: 410
 VWidth: 0
 Flags: W
@@ -22848,9 +22848,9 @@ p2
 s."
 EndChar
 
-StartChar: two
-Encoding: 50 50 711
-GlifName: two
+StartChar: two.tab
+Encoding: 1114415 -1 711
+GlifName: two.tab
 Width: 410
 VWidth: 0
 Flags: W
@@ -25198,9 +25198,9 @@ s."
 Comment: "+AAoA-uni1E93+AAoA"
 EndChar
 
-StartChar: zero
-Encoding: 48 48 794
-GlifName: zero
+StartChar: zero.tab
+Encoding: 1114413 -1 794
+GlifName: zero.tab
 Width: 410
 VWidth: 0
 Flags: W
@@ -25311,9 +25311,9 @@ s."
 Comment: "+AAoA-zero.onum+AAoA"
 EndChar
 
-StartChar: zero.zero
+StartChar: zero.tab.zero
 Encoding: 1114229 -1 798
-GlifName: zero.zero
+GlifName: zero.tab.zero
 Width: 410
 VWidth: 0
 Flags: W
@@ -25326,7 +25326,7 @@ SplineSet
  98.377 108 l 257
  113.377 65 l 257
 EndSplineSet
-Refer: 794 48 N 1 0 0 1 0 0 2
+Refer: 794 -1 N 1 0 0 1 0 0 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d
 p1
@@ -35522,104 +35522,104 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: zero.prop
-Encoding: 1114413 -1 1225
+StartChar: zero
+Encoding: 48 48 1225
 Width: 484
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 794 48 N 1 0 0 1 37 0 2
+Refer: 794 -1 N 1 0 0 1 37 0 2
 EndChar
 
-StartChar: one.prop
-Encoding: 1114414 -1 1226
+StartChar: one
+Encoding: 49 49 1226
 Width: 284
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 605 49 N 1 0 0 1 -66 0 2
+Refer: 605 -1 N 1 0 0 1 -66 0 2
 EndChar
 
-StartChar: two.prop
-Encoding: 1114415 -1 1227
+StartChar: two
+Encoding: 50 50 1227
 Width: 405
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 711 50 N 1 0 0 1 -9 0 2
+Refer: 711 -1 N 1 0 0 1 -9 0 2
 EndChar
 
-StartChar: three.prop
-Encoding: 1114416 -1 1228
+StartChar: three
+Encoding: 51 51 1228
 Width: 392
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 698 51 N 1 0 0 1 -19 0 2
+Refer: 698 -1 N 1 0 0 1 -19 0 2
 EndChar
 
-StartChar: four.prop
-Encoding: 1114417 -1 1229
+StartChar: four
+Encoding: 52 52 1229
 Width: 424
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 460 52 N 1 0 0 1 0 0 2
+Refer: 460 -1 N 1 0 0 1 0 0 2
 EndChar
 
-StartChar: five.prop
-Encoding: 1114418 -1 1230
+StartChar: five
+Encoding: 53 53 1230
 Width: 399
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 457 53 N 1 0 0 1 -8 0 2
+Refer: 457 -1 N 1 0 0 1 -8 0 2
 EndChar
 
-StartChar: six.prop
-Encoding: 1114419 -1 1231
+StartChar: six
+Encoding: 54 54 1231
 Width: 427
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 682 54 N 1 0 0 1 12 0 2
+Refer: 682 -1 N 1 0 0 1 12 0 2
 EndChar
 
-StartChar: seven.prop
-Encoding: 1114420 -1 1232
+StartChar: seven
+Encoding: 55 55 1232
 Width: 409
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 680 55 N 1 0 0 1 0 0 2
+Refer: 680 -1 N 1 0 0 1 0 0 2
 EndChar
 
-StartChar: eight.prop
-Encoding: 1114421 -1 1233
+StartChar: eight
+Encoding: 56 56 1233
 Width: 425
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 426 56 N 1 0 0 1 7 0 2
+Refer: 426 -1 N 1 0 0 1 7 0 2
 EndChar
 
-StartChar: nine.prop
-Encoding: 1114422 -1 1234
+StartChar: nine
+Encoding: 57 57 1234
 Width: 426
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 569 57 N 1 0 0 1 5 0 2
+Refer: 569 -1 N 1 0 0 1 5 0 2
 EndChar
 
 StartChar: narrownbspace
@@ -38081,7 +38081,7 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 701 0 2
-Refer: 605 49 N 1 0 0 1 276.615 0 2
+Refer: 605 -1 N 1 0 0 1 276.615 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38092,7 +38092,7 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 807 0 2
-Refer: 711 50 N 1 0 0 1 323.585 0 2
+Refer: 711 -1 N 1 0 0 1 323.585 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38103,7 +38103,7 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 782 0 2
-Refer: 698 51 N 1 0 0 1 322.503 0 2
+Refer: 698 -1 N 1 0 0 1 322.503 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38114,7 +38114,7 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 807 0 2
-Refer: 460 52 N 1 0 0 1 323.15 0 2
+Refer: 460 -1 N 1 0 0 1 323.15 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38125,7 +38125,7 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 808 0 2
-Refer: 457 53 N 1 0 0 1 323.263 0 2
+Refer: 457 -1 N 1 0 0 1 323.263 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38136,7 +38136,7 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 807 0 2
-Refer: 682 54 N 1 0 0 1 322.994 0 2
+Refer: 682 -1 N 1 0 0 1 322.994 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38147,7 +38147,7 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 806 0 2
-Refer: 680 55 N 1 0 0 1 322.447 0 2
+Refer: 680 -1 N 1 0 0 1 322.447 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38158,7 +38158,7 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 807 0 2
-Refer: 426 56 N 1 0 0 1 323.445 0 2
+Refer: 426 -1 N 1 0 0 1 323.445 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38169,7 +38169,7 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 807 0 2
-Refer: 569 57 N 1 0 0 1 321.882 0 2
+Refer: 569 -1 N 1 0 0 1 321.882 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38180,8 +38180,8 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 1217 0 2
-Refer: 794 48 N 1 0 0 1 710.623 0 2
-Refer: 605 49 N 1 0 0 1 276.615 0 2
+Refer: 794 -1 N 1 0 0 1 710.623 0 2
+Refer: 605 -1 N 1 0 0 1 276.615 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38192,8 +38192,8 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 1079 0 2
-Refer: 605 49 N 1 0 0 1 654.615 0 2
-Refer: 605 49 N 1 0 0 1 276.615 0 2
+Refer: 605 -1 N 1 0 0 1 654.615 0 2
+Refer: 605 -1 N 1 0 0 1 276.615 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38204,8 +38204,8 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 1185 0 2
-Refer: 711 50 N 1 0 0 1 701.585 0 2
-Refer: 605 49 N 1 0 0 1 276.615 0 2
+Refer: 711 -1 N 1 0 0 1 701.585 0 2
+Refer: 605 -1 N 1 0 0 1 276.615 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38216,8 +38216,8 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 1160 0 2
-Refer: 698 51 N 1 0 0 1 700.503 0 2
-Refer: 605 49 N 1 0 0 1 276.615 0 2
+Refer: 698 -1 N 1 0 0 1 700.503 0 2
+Refer: 605 -1 N 1 0 0 1 276.615 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38228,8 +38228,8 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 1185 0 2
-Refer: 460 52 N 1 0 0 1 701.15 0 2
-Refer: 605 49 N 1 0 0 1 276.615 0 2
+Refer: 460 -1 N 1 0 0 1 701.15 0 2
+Refer: 605 -1 N 1 0 0 1 276.615 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38240,8 +38240,8 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 1186 0 2
-Refer: 457 53 N 1 0 0 1 701.263 0 2
-Refer: 605 49 N 1 0 0 1 276.615 0 2
+Refer: 457 -1 N 1 0 0 1 701.263 0 2
+Refer: 605 -1 N 1 0 0 1 276.615 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38252,8 +38252,8 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 1185 0 2
-Refer: 682 54 N 1 0 0 1 700.994 0 2
-Refer: 605 49 N 1 0 0 1 276.615 0 2
+Refer: 682 -1 N 1 0 0 1 700.994 0 2
+Refer: 605 -1 N 1 0 0 1 276.615 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38264,8 +38264,8 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 1184 0 2
-Refer: 680 55 N 1 0 0 1 700.447 0 2
-Refer: 605 49 N 1 0 0 1 276.615 0 2
+Refer: 680 -1 N 1 0 0 1 700.447 0 2
+Refer: 605 -1 N 1 0 0 1 276.615 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38276,8 +38276,8 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 1185 0 2
-Refer: 426 56 N 1 0 0 1 701.445 0 2
-Refer: 605 49 N 1 0 0 1 276.615 0 2
+Refer: 426 -1 N 1 0 0 1 701.445 0 2
+Refer: 605 -1 N 1 0 0 1 276.615 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38288,8 +38288,8 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 1185 0 2
-Refer: 569 57 N 1 0 0 1 699.882 0 2
-Refer: 605 49 N 1 0 0 1 276.615 0 2
+Refer: 569 -1 N 1 0 0 1 699.882 0 2
+Refer: 605 -1 N 1 0 0 1 276.615 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -38300,8 +38300,8 @@ Flags: HW
 LayerCount: 2
 Fore
 Refer: 629 41 N 1 0 0 1 1323 0 2
-Refer: 794 48 N 1 0 0 1 816.623 0 2
-Refer: 711 50 N 1 0 0 1 323.585 0 2
+Refer: 794 -1 N 1 0 0 1 816.623 0 2
+Refer: 711 -1 N 1 0 0 1 323.585 0 2
 Refer: 628 40 N 1 0 0 1 0 0 2
 EndChar
 
@@ -51290,7 +51290,7 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 605 49 N 0.61 0 0 0.61 293.06 101.75 2
+Refer: 605 -1 N 0.61 0 0 0.61 293.06 101.75 2
 EndChar
 
 StartChar: uni2461
@@ -51312,7 +51312,7 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 711 50 N 0.61 0 0 0.61 290.602 101.75 2
+Refer: 711 -1 N 0.61 0 0 0.61 290.602 101.75 2
 EndChar
 
 StartChar: uni2462
@@ -51334,7 +51334,7 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 698 51 N 0.61 0 0 0.61 292.992 101.75 2
+Refer: 698 -1 N 0.61 0 0 0.61 292.992 101.75 2
 EndChar
 
 StartChar: uni2463
@@ -51356,7 +51356,7 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 460 52 N 0.61 0 0 0.61 288.202 101.75 2
+Refer: 460 -1 N 0.61 0 0 0.61 288.202 101.75 2
 EndChar
 
 StartChar: uni2464
@@ -51378,7 +51378,7 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 457 53 N 0.61 0 0 0.61 289.795 101.75 2
+Refer: 457 -1 N 0.61 0 0 0.61 289.795 101.75 2
 EndChar
 
 StartChar: uni2465
@@ -51400,7 +51400,7 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 682 54 N 0.61 0 0 0.61 281.701 101.75 2
+Refer: 682 -1 N 0.61 0 0 0.61 281.701 101.75 2
 EndChar
 
 StartChar: uni2466
@@ -51422,7 +51422,7 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 680 55 N 0.61 0 0 0.61 255.748 101.75 2
+Refer: 680 -1 N 0.61 0 0 0.61 255.748 101.75 2
 EndChar
 
 StartChar: uni2467
@@ -51444,7 +51444,7 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 426 56 N 0.61 0 0 0.61 282.587 101.75 2
+Refer: 426 -1 N 0.61 0 0 0.61 282.587 101.75 2
 EndChar
 
 StartChar: uni2468
@@ -51466,7 +51466,7 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 569 57 N 0.61 0 0 0.61 273.703 101.75 2
+Refer: 569 -1 N 0.61 0 0 0.61 273.703 101.75 2
 EndChar
 
 StartChar: uni2469
@@ -51488,8 +51488,8 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 605 49 N 0.5 0 0 0.5 192.56 137.5 2
-Refer: 794 48 N 0.5 0 0 0.5 397.56 137.5 2
+Refer: 605 -1 N 0.5 0 0 0.5 192.56 137.5 2
+Refer: 794 -1 N 0.5 0 0 0.5 397.56 137.5 2
 EndChar
 
 StartChar: uni246A
@@ -51511,8 +51511,8 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 605 49 N 0.5 0 0 0.5 217.058 137.5 2
-Refer: 605 49 N 0.5 0 0 0.5 422.058 137.5 2
+Refer: 605 -1 N 0.5 0 0 0.5 217.058 137.5 2
+Refer: 605 -1 N 0.5 0 0 0.5 422.058 137.5 2
 EndChar
 
 StartChar: uni246B
@@ -51534,8 +51534,8 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 605 49 N 0.5 0 0 0.5 197.55 137.5 2
-Refer: 711 50 N 0.5 0 0 0.5 402.55 137.5 2
+Refer: 605 -1 N 0.5 0 0 0.5 197.55 137.5 2
+Refer: 711 -1 N 0.5 0 0 0.5 402.55 137.5 2
 EndChar
 
 StartChar: uni246C
@@ -51557,8 +51557,8 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 605 49 N 0.5 0 0 0.5 202.53 137.5 2
-Refer: 698 51 N 0.5 0 0 0.5 407.529 137.5 2
+Refer: 605 -1 N 0.5 0 0 0.5 202.53 137.5 2
+Refer: 698 -1 N 0.5 0 0 0.5 407.529 137.5 2
 EndChar
 
 StartChar: uni246D
@@ -51580,8 +51580,8 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 605 49 N 0.5 0 0 0.5 199.941 137.5 2
-Refer: 460 52 N 0.5 0 0 0.5 404.941 137.5 2
+Refer: 605 -1 N 0.5 0 0 0.5 199.941 137.5 2
+Refer: 460 -1 N 0.5 0 0 0.5 404.941 137.5 2
 EndChar
 
 StartChar: uni246E
@@ -51603,8 +51603,8 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 605 49 N 0.5 0 0 0.5 199.47 137.5 2
-Refer: 457 53 N 0.5 0 0 0.5 404.469 137.5 2
+Refer: 605 -1 N 0.5 0 0 0.5 199.47 137.5 2
+Refer: 457 -1 N 0.5 0 0 0.5 404.469 137.5 2
 EndChar
 
 StartChar: uni246F
@@ -51626,8 +51626,8 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 605 49 N 0.5 0 0 0.5 197.402 137.5 2
-Refer: 682 54 N 0.5 0 0 0.5 402.402 137.5 2
+Refer: 605 -1 N 0.5 0 0 0.5 197.402 137.5 2
+Refer: 682 -1 N 0.5 0 0 0.5 402.402 137.5 2
 EndChar
 
 StartChar: uni2470
@@ -51649,8 +51649,8 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 605 49 N 0.5 0 0 0.5 183.016 137.5 2
-Refer: 680 55 N 0.5 0 0 0.5 388.015 137.5 2
+Refer: 605 -1 N 0.5 0 0 0.5 183.016 137.5 2
+Refer: 680 -1 N 0.5 0 0 0.5 388.015 137.5 2
 EndChar
 
 StartChar: uni2471
@@ -51672,8 +51672,8 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 605 49 N 0.5 0 0 0.5 197.515 137.5 2
-Refer: 426 56 N 0.5 0 0 0.5 402.515 137.5 2
+Refer: 605 -1 N 0.5 0 0 0.5 197.515 137.5 2
+Refer: 426 -1 N 0.5 0 0 0.5 402.515 137.5 2
 EndChar
 
 StartChar: uni2472
@@ -51695,8 +51695,8 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 605 49 N 0.5 0 0 0.5 194.124 137.5 2
-Refer: 569 57 N 0.5 0 0 0.5 399.124 137.5 2
+Refer: 605 -1 N 0.5 0 0 0.5 194.124 137.5 2
+Refer: 569 -1 N 0.5 0 0 0.5 399.124 137.5 2
 EndChar
 
 StartChar: uni2473
@@ -51718,8 +51718,8 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 711 50 N 0.5 0 0 0.5 210.052 137.5 2
-Refer: 794 48 N 0.5 0 0 0.5 415.052 137.5 2
+Refer: 711 -1 N 0.5 0 0 0.5 210.052 137.5 2
+Refer: 794 -1 N 0.5 0 0 0.5 415.052 137.5 2
 EndChar
 
 StartChar: uni24B6
@@ -52885,7 +52885,7 @@ SplineSet
  40 520.9 219.1 700 440 700 c 1
  660.9 700 840 520.9 840 300 c 1
 EndSplineSet
-Refer: 794 48 N 0.61 0 0 0.61 276.595 101.75 2
+Refer: 794 -1 N 0.61 0 0 0.61 276.595 101.75 2
 EndChar
 
 StartChar: Geupturn-cy
@@ -54978,6 +54978,6508 @@ SplineSet
  32.7 502 20.7 502 11.6 506 c 1
  -11.2 540 -37.1 578 -65 616 c 1
 EndSplineSet
+EndChar
+
+StartChar: zero.zero
+Encoding: 1114521 -1 2323
+Width: 484
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+150.4 65 m 1
+ 446.4 533 l 1
+ 430.4 575 l 1
+ 135.4 108 l 1
+ 150.4 65 l 1
+EndSplineSet
+Refer: 1225 48 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: micro.sc
+Encoding: 1114522 -1 2324
+Width: 441
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 328 451 basechar 0
+AnchorPoint: "bottom" 183 -229 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+44.3 -229.1 m 1
+ 24.7 -229.1 4.1 -190.8 4.1 -137.9 c 1
+ 4.1 -86.1 33 30.1 89.6 211.5 c 1
+ 98.9 262.3 120.5 381.5 130.8 432.3 c 1
+ 141.1 445.8 150.4 453.1 158.6 453.1 c 1
+ 171 453.1 206 427.2 202.9 414.7 c 1
+ 198.8 390.9 179.2 337 147.3 255 c 1
+ 138 231.2 l 1
+ 128.8 190.8 124.6 152.4 126.7 118.2 c 1
+ 127.7 84 137 66.4 152.4 66.4 c 1
+ 203.9 66.4 259.6 121.3 319.3 230.2 c 1
+ 374.9 440.6 l 1
+ 375.9 448.9 381.1 453.1 390.4 453.1 c 1
+ 402.7 453.1 437.8 427.2 434.7 414.7 c 1
+ 431.6 392.9 411 340.1 378 255 c 1
+ 368.7 231.2 l 1
+ 345.1 123.4 352.3 69.5 390.4 69.5 c 1
+ 409.9 69.5 430.5 79.8 451.1 100.6 c 1
+ 453.2 100.6 455.3 97.5 458.4 90.2 c 1
+ 459.4 86.1 459.4 81.9 458.4 78.8 c 1
+ 436.7 33.2 390.4 -4.1 352.3 -4.1 c 1
+ 331.7 -3.1 319.3 9.3 315.2 33.2 c 1
+ 311.1 57 311.1 90.2 314.2 132.7 c 1
+ 256.5 38.4 198.8 -9.3 142.1 -9.3 c 1
+ 124.6 -9.3 113.3 0 105.1 22.8 c 1
+ 102 33.2 95.8 60.1 95.8 78.8 c 1
+ 88.6 37.3 79.3 -7.3 74.2 -44.6 c 1
+ 67 -94.3 69 -168 89.6 -201.1 c 1
+ 88.6 -214.6 63.9 -229.1 44.3 -229.1 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0149.sc
+Encoding: 1114523 -1 2325
+Width: 687
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 383 624 basechar 0
+AnchorPoint: "bottom" 287 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 312 700 N 1 0 0 1 0 0 2
+Refer: 843 -1 N 1 0 0 1 155 0 2
+EndChar
+
+StartChar: uni0180.sc
+Encoding: 1114524 -1 2326
+Width: 447
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 266 451 basechar 0
+AnchorPoint: "bottom" 170 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+53.9 215.3 m 1
+ 361 215.3 l 1
+ 366.2 223.7 369.3 230.7 370 236.4 c 1
+ 370.9 241.7 369.8 243.9 366.5 243.9 c 1
+ 59.5 243.9 l 1
+ 55.7 239 52.7 232.7 51.1 224.9 c 1
+ 49.5 218.2 50.7 215.3 53.9 215.3 c 1
+EndSplineSet
+Refer: 831 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni0254.sc
+Encoding: 1114525 -1 2327
+Width: 477
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 268 451 basechar 0
+AnchorPoint: "bottom" 172 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 832 -1 N -1 0 0.3888 1 352.475 0 2
+EndChar
+
+StartChar: uni01DD.sc
+Encoding: 1114526 -1 2328
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 257 451 basechar 0
+AnchorPoint: "bottom" 161 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N -1 0 0.3888 1 328.252 0 2
+EndChar
+
+StartChar: uni0268.sc
+Encoding: 1114527 -1 2329
+Width: 270
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 175 451 basechar 0
+AnchorPoint: "bottom" 79 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+54.4 210.5 m 1
+ 197.4 210.5 l 1
+ 202.8 219 205.9 226 206.7 231.6 c 1
+ 207.5 236.9 206.4 239.1 203.1 239.1 c 1
+ 60.1 239.1 l 1
+ 56.3 234.2 53.1 227.9 51.6 220.2 c 1
+ 50 213.4 51.1 210.5 54.4 210.5 c 1
+EndSplineSet
+Refer: 838 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni019A.sc
+Encoding: 1114528 -1 2330
+Width: 396
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 251 451 basechar 0
+AnchorPoint: "bottom" 155 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+45.5 191.4 m 1
+ 209.5 191.4 l 1
+ 214.3 199.8 217.2 206.8 217.8 212.4 c 1
+ 218.6 217.8 217.6 219.9 214.5 219.9 c 1
+ 50.7 219.9 l 1
+ 47.2 215 44.3 208.7 42.9 201 c 1
+ 41.4 194.3 42.6 191.4 45.5 191.4 c 1
+EndSplineSet
+Refer: 841 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni026F.sc
+Encoding: 1114529 -1 2331
+Width: 621
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 355 451 basechar 0
+AnchorPoint: "bottom" 259 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 842 -1 N -1 0 0 -1 612.993 448 2
+EndChar
+
+StartChar: ohorn.sc
+Encoding: 1114530 -1 2332
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 303 455 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+467 364 m 1
+ 519 367 587 404 597 451 c 1
+ 602 472 599 489 590 501 c 1
+ 548 501 525 491 520 470 c 1
+ 518 462 521 454 526 447 c 1
+ 532 439 534 433 534 430 c 1
+ 529 410 516 400 493 400 c 1
+ 475 400 453 406 438 420 c 1
+ 435 382 l 1
+ 467 364 l 1
+EndSplineSet
+Refer: 844 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uhorn.sc
+Encoding: 1114531 -1 2333
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 296 497 basechar 0
+AnchorPoint: "bottom" 198 -4 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+472 420 m 1
+ 501 427 522 436 546 454 c 1
+ 562 466 572 480 576 497 c 1
+ 580 518 578 535 568 547 c 1
+ 526 547 503 537 499 516 c 1
+ 494 495 514 487 512 476 c 1
+ 510 464 494 455 443 450 c 1
+ 434 422 l 1
+ 472 420 l 1
+EndSplineSet
+Refer: 850 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni01B6.sc
+Encoding: 1114532 -1 2334
+Width: 433
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 260 451 basechar 0
+AnchorPoint: "bottom" 164 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+94.1 210.5 m 1
+ 307.9 210.5 l 1
+ 312.9 219 315.9 226 316.6 231.6 c 1
+ 317.4 236.9 316.3 239.1 313.2 239.1 c 1
+ 99.4 239.1 l 1
+ 95.8 234.2 92.9 227.9 91.4 220.2 c 1
+ 89.9 213.4 91 210.5 94.1 210.5 c 1
+EndSplineSet
+Refer: 855 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni01C6.sc
+Encoding: 1114533 -1 2335
+Width: 940
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 512 641 basechar 0
+AnchorPoint: "bottom" 416 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 833 -1 N 1 0 0 1 0 0 2
+Refer: 963 -1 N 1 0 0 1 507 0 2
+EndChar
+
+StartChar: uni01C9.sc
+Encoding: 1114534 -1 2336
+Width: 656
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 367 451 basechar 0
+AnchorPoint: "bottom" 238 -155 basechar 0
+LayerCount: 2
+Fore
+Refer: 841 -1 N 1 0 0 1 0 0 2
+Refer: 839 -1 N 1 0 0 1 396 0 2
+EndChar
+
+StartChar: uni01CC.sc
+Encoding: 1114535 -1 2337
+Width: 792
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 433 451 basechar 0
+AnchorPoint: "bottom" 304 -155 basechar 0
+LayerCount: 2
+Fore
+Refer: 843 -1 N 1 0 0 1 0 0 2
+Refer: 839 -1 N 1 0 0 1 532 0 2
+EndChar
+
+StartChar: uni01DF.sc
+Encoding: 1114536 -1 2338
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 316 779 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 393 776 N 1 0 0 1 79 22 2
+Refer: 550 772 N 1 0 0 1 137 199 2
+EndChar
+
+StartChar: uni01E1.sc
+Encoding: 1114537 -1 2339
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 325 818 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 159 22 2
+Refer: 550 772 N 1 0 0 1 146 238 2
+EndChar
+
+StartChar: uni01E5.sc
+Encoding: 1114538 -1 2340
+Width: 515
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 295 451 basechar 0
+AnchorPoint: "bottom" 199 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+280.3 82 m 1
+ 445.1 82 l 1
+ 450.2 90.4 453.1 97.4 453.8 103.1 c 1
+ 454.6 108.4 453.5 110.6 450.4 110.6 c 1
+ 285.6 110.6 l 1
+ 282 105.7 279 99.4 277.6 91.6 c 1
+ 276 84.9 277.2 82 280.3 82 c 1
+EndSplineSet
+Refer: 836 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni01E7.sc
+Encoding: 1114539 -1 2341
+Width: 515
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 329 658 basechar 0
+AnchorPoint: "bottom" 199 -5 basechar 0
+LayerCount: 2
+Fore
+Refer: 836 -1 N 1 0 0 1 0 0 2
+Refer: 352 780 N 1 0 0 1 144 25 2
+EndChar
+
+StartChar: uni01E9.sc
+Encoding: 1114540 -1 2342
+Width: 466
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 328 654 basechar 0
+AnchorPoint: "bottom" 198 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 840 -1 N 1 0 0 1 0 0 2
+Refer: 352 780 N 1 0 0 1 143 21 2
+EndChar
+
+StartChar: oogonek.sc
+Encoding: 1114541 -1 2343
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 303 455 basechar 0
+AnchorPoint: "bottom" 166 -229 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 593 808 N 1 0 0 1 97.5 -11 2
+EndChar
+
+StartChar: uni01ED.sc
+Encoding: 1114542 -1 2344
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 325 605 basechar 0
+AnchorPoint: "bottom" 166 -229 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 593 808 N 1 0 0 1 97.5 -11 2
+Refer: 550 772 N 1 0 0 1 146 25 2
+EndChar
+
+StartChar: uni01F0.sc
+Encoding: 1114543 -1 2345
+Width: 260
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 170 654 basechar 0
+AnchorPoint: "bottom" 11 -155 basechar 0
+LayerCount: 2
+Fore
+Refer: 839 -1 N 1 0 0 1 0 0 2
+Refer: 352 780 N 1 0 0 1 -15 21 2
+EndChar
+
+StartChar: uni01F3.sc
+Encoding: 1114544 -1 2346
+Width: 940
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 512 451 basechar 0
+AnchorPoint: "bottom" 416 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 833 -1 N 1 0 0 1 0 0 2
+Refer: 855 -1 N 1 0 0 1 507 0 2
+EndChar
+
+StartChar: uni01F5.sc
+Encoding: 1114545 -1 2347
+Width: 515
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 368 662 basechar 0
+AnchorPoint: "bottom" 199 -5 basechar 0
+LayerCount: 2
+Fore
+Refer: 836 -1 N 1 0 0 1 0 0 2
+Refer: 297 769 N 1 0 0 1 194 25 2
+EndChar
+
+StartChar: uni01F9.sc
+Encoding: 1114546 -1 2348
+Width: 532
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 261 650 basechar 0
+AnchorPoint: "bottom" 216 -5 basechar 0
+LayerCount: 2
+Fore
+Refer: 843 -1 N 1 0 0 1 0 0 2
+Refer: 476 768 N 1 0 0 1 72 24 2
+EndChar
+
+StartChar: uni0201.sc
+Encoding: 1114547 -1 2349
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 211 647 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 1722 783 N 1 0 0 1 23 22 2
+EndChar
+
+StartChar: uni0203.sc
+Encoding: 1114548 -1 2350
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 293 639 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 1723 785 N 1 0 0 1 104 22 2
+EndChar
+
+StartChar: uni0205.sc
+Encoding: 1114549 -1 2351
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 208 648 basechar 0
+AnchorPoint: "bottom" 165 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 1722 783 N 1 0 0 1 20 23 2
+EndChar
+
+StartChar: uni0207.sc
+Encoding: 1114550 -1 2352
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 290 640 basechar 0
+AnchorPoint: "bottom" 165 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 1723 785 N 1 0 0 1 101 23 2
+EndChar
+
+StartChar: uni0209.sc
+Encoding: 1114551 -1 2353
+Width: 270
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 125 646 basechar 0
+AnchorPoint: "bottom" 83 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 838 -1 N 1 0 0 1 0 0 2
+Refer: 1722 783 N 1 0 0 1 -63 21 2
+EndChar
+
+StartChar: uni020B.sc
+Encoding: 1114552 -1 2354
+Width: 270
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 207 638 basechar 0
+AnchorPoint: "bottom" 83 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 838 -1 N 1 0 0 1 0 0 2
+Refer: 1723 785 N 1 0 0 1 18 21 2
+EndChar
+
+StartChar: uni020D.sc
+Encoding: 1114553 -1 2355
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 257 650 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 1722 783 N 1 0 0 1 69 25 2
+EndChar
+
+StartChar: uni020F.sc
+Encoding: 1114554 -1 2356
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 339 642 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 1723 785 N 1 0 0 1 150 25 2
+EndChar
+
+StartChar: uni0211.sc
+Encoding: 1114555 -1 2357
+Width: 448
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 236 646 basechar 0
+AnchorPoint: "bottom" 194 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 847 -1 N 1 0 0 1 0 0 2
+Refer: 1722 783 N 1 0 0 1 48 21 2
+EndChar
+
+StartChar: uni0213.sc
+Encoding: 1114556 -1 2358
+Width: 448
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 318 638 basechar 0
+AnchorPoint: "bottom" 194 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 847 -1 N 1 0 0 1 0 0 2
+Refer: 1723 785 N 1 0 0 1 129 21 2
+EndChar
+
+StartChar: uni0215.sc
+Encoding: 1114557 -1 2359
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 240 647 basechar 0
+AnchorPoint: "bottom" 198 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 1722 783 N 1 0 0 1 52 22 2
+EndChar
+
+StartChar: uni0217.sc
+Encoding: 1114558 -1 2360
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 322 639 basechar 0
+AnchorPoint: "bottom" 198 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 1723 785 N 1 0 0 1 133 22 2
+EndChar
+
+StartChar: uni021F.sc
+Encoding: 1114559 -1 2361
+Width: 522
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 339 654 basechar 0
+AnchorPoint: "bottom" 210 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 837 -1 N 1 0 0 1 0 0 2
+Refer: 352 780 N 1 0 0 1 154 21 2
+EndChar
+
+StartChar: uni0227.sc
+Encoding: 1114560 -1 2362
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 303 668 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 159 22 2
+EndChar
+
+StartChar: uni0229.sc
+Encoding: 1114561 -1 2363
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 254 453 basechar 0
+AnchorPoint: "bottom" 149 -178 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 361 807 N 1 0 0 1 153 -4 2
+EndChar
+
+StartChar: uni022B.sc
+Encoding: 1114562 -1 2364
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 362 782 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 393 776 N 1 0 0 1 125 25 2
+Refer: 550 772 N 1 0 0 1 183 202 2
+EndChar
+
+StartChar: uni022D.sc
+Encoding: 1114563 -1 2365
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 388 783 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 706 771 N 1 0 0 1 143 25 2
+Refer: 550 772 N 1 0 0 1 209 203 2
+EndChar
+
+StartChar: uni022F.sc
+Encoding: 1114564 -1 2366
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 349 671 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 205 25 2
+EndChar
+
+StartChar: uni0231.sc
+Encoding: 1114565 -1 2367
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 371 821 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 205 25 2
+Refer: 550 772 N 1 0 0 1 192 241 2
+EndChar
+
+StartChar: uni2C65.sc
+Encoding: 1114566 -1 2368
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 265 451 basechar 0
+AnchorPoint: "bottom" 169 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+-15.5 31.9 m 1
+ 433.7 391.1 l 1
+ 437.4 394 426.8 406.9 420.7 410.3 c 1
+ -27.7 51.7 l 1
+ -31.4 48.8 -21.5 36.1 -15.5 31.9 c 1
+EndSplineSet
+Refer: 830 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni023C.sc
+Encoding: 1114567 -1 2369
+Width: 477
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 268 459 basechar 0
+AnchorPoint: "bottom" 172 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+70.1 -38.1 m 1
+ 433.4 471.5 l 1
+ 436.1 475.2 423.2 485.1 416.8 487.1 c 1
+ 54.2 -21.9 l 1
+ 51.5 -25.6 63.7 -35.5 70.1 -38.1 c 1
+EndSplineSet
+Refer: 832 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni0289.sc
+Encoding: 1114568 -1 2370
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 284 451 basechar 0
+AnchorPoint: "bottom" 188 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+20.1 210.5 m 1
+ 430.2 210.5 l 1
+ 435.4 219 438.5 226 439.2 231.6 c 1
+ 440 236.9 439 239.1 435.7 239.1 c 1
+ 25.6 239.1 l 1
+ 21.9 234.2 18.8 227.9 17.3 220.2 c 1
+ 15.7 213.4 16.9 210.5 20.1 210.5 c 1
+EndSplineSet
+Refer: 850 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni028C.sc
+Encoding: 1114569 -1 2371
+Width: 414
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 243 451 basechar 0
+AnchorPoint: "bottom" 147 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 851 -1 N -1 0 0 -1 388.818 449 2
+EndChar
+
+StartChar: uni0247.sc
+Encoding: 1114570 -1 2372
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 252 451 basechar 0
+AnchorPoint: "bottom" 156 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+-24.9 32 m 1
+ 446.6 408.2 l 1
+ 450.4 411.2 439.4 423.9 433.3 427.3 c 1
+ -37.4 51.7 l 1
+ -41.1 48.7 -30.9 36.1 -24.9 32 c 1
+EndSplineSet
+Refer: 834 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni0249.sc
+Encoding: 1114571 -1 2373
+Width: 260
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 134 451 basechar 0
+AnchorPoint: "bottom" 5 -155 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+37.7 210.5 m 1
+ 192.7 210.5 l 1
+ 198.5 219 201.9 226 202.7 231.6 c 1
+ 203.7 236.9 202.5 239.1 198.9 239.1 c 1
+ 44 239.1 l 1
+ 39.8 234.2 36.4 227.9 34.7 220.2 c 1
+ 32.9 213.4 34.2 210.5 37.7 210.5 c 1
+EndSplineSet
+Refer: 839 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni024D.sc
+Encoding: 1114572 -1 2374
+Width: 448
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 286 451 basechar 0
+AnchorPoint: "bottom" 190 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+38.9 153.8 m 1
+ 316.5 153.8 l 1
+ 321.5 162.2 324.4 169.2 325.1 174.8 c 1
+ 325.9 180.2 324.9 182.4 321.7 182.4 c 1
+ 44.2 182.4 l 1
+ 40.6 177.4 37.7 171.1 36.2 163.4 c 1
+ 34.7 156.7 35.9 153.8 38.9 153.8 c 1
+EndSplineSet
+Refer: 847 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni024F.sc
+Encoding: 1114573 -1 2375
+Width: 399
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 234 451 basechar 0
+AnchorPoint: "bottom" 138 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+99.6 157.2 m 1
+ 259.3 157.2 l 1
+ 264 165.6 266.8 172.6 267.4 178.3 c 1
+ 268.2 183.6 267.1 185.8 264.2 185.8 c 1
+ 104.5 185.8 l 1
+ 101.1 180.9 98.4 174.5 97 166.8 c 1
+ 95.6 160.1 96.7 157.2 99.6 157.2 c 1
+EndSplineSet
+Refer: 854 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni0250.sc
+Encoding: 1114574 -1 2376
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 265 451 basechar 0
+AnchorPoint: "bottom" 169 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N -1 0 0 -1 433.953 449 2
+EndChar
+
+StartChar: uni0251.sc
+Encoding: 1114575 -1 2377
+Width: 471
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 318 451 basechar 0
+AnchorPoint: "bottom" 222 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+330.6 -6.2 m 1
+ 309 -6.2 295.6 15.6 295.6 47.7 c 1
+ 295.6 59.1 297.7 77.8 302.8 102.6 c 1
+ 308 129.6 l 1
+ 280.2 79.8 218.4 -5.2 162.7 -5.2 c 1
+ 102 -5.2 64.9 57 64.9 134.8 c 1
+ 64.9 288.2 218.4 451 359.5 451 c 1
+ 385.2 451 411 446.9 434.7 437.5 c 1
+ 374.9 125.5 l 1
+ 370.8 101.6 368.7 93.3 368.7 80.9 c 1
+ 368.7 66.4 371.8 58.1 379 58.1 c 1
+ 395.5 58.1 427.4 92.3 440.8 107.8 c 1
+ 447 115.1 l 1
+ 450.1 115.1 460.4 96.4 460.4 91.2 c 1
+ 442.9 61.2 375.9 -6.2 330.6 -6.2 c 1
+193.6 54.9 m 1
+ 245.1 54.9 317.2 180.4 337.8 284.1 c 1
+ 358.4 389.8 l 1
+ 350.2 399.2 335.8 403.3 316.2 403.3 c 1
+ 234.8 403.3 141.1 273.7 141.1 156.6 c 1
+ 141.1 89.2 158.6 54.9 193.6 54.9 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0252.sc
+Encoding: 1114576 -1 2378
+Width: 471
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 336 451 basechar 0
+AnchorPoint: "bottom" 240 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+226.2 452 m 1
+ 247.8 452 261.2 430.3 261.2 398.1 c 1
+ 261.2 386.7 259.1 368.1 254 343.2 c 1
+ 248.8 316.2 l 1
+ 276.6 366 338.4 451 394.1 451 c 1
+ 454.8 451 491.9 388.8 491.9 311 c 1
+ 491.9 157.6 338.4 -5.2 197.3 -5.2 c 1
+ 171.6 -5.2 145.8 -1 122.1 8.3 c 1
+ 181.9 320.4 l 1
+ 186 344.2 188.1 352.5 188.1 364.9 c 1
+ 188.1 379.5 185 387.8 177.8 387.8 c 1
+ 161.3 387.8 129.4 353.5 116 338 c 1
+ 109.8 330.7 l 1
+ 106.7 330.7 96.4 349.4 96.4 354.6 c 1
+ 113.9 384.6 180.9 452 226.2 452 c 1
+363.2 390.9 m 1
+ 311.7 390.9 239.6 265.4 219 161.7 c 1
+ 198.4 56 l 1
+ 206.6 46.7 221 42.5 240.6 42.5 c 1
+ 322 42.5 415.7 172.1 415.7 289.3 c 1
+ 415.7 356.7 398.2 390.9 363.2 390.9 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0253.sc
+Encoding: 1114577 -1 2379
+Width: 433
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 325 697 basechar 0
+AnchorPoint: "bottom" 229 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+213.2 36.3 m 1
+ 288.4 36.3 359.5 161.7 359.5 290.3 c 1
+ 359.5 340.1 358.4 394 314.2 394 c 1
+ 274 394 178.2 260.2 159.7 161.7 c 1
+ 144.2 86.1 164.8 36.3 213.2 36.3 c 1
+220.4 481.1 m 1
+ 186.4 314.1 l 1
+ 239 402.3 302.8 451 344 451 c 1
+ 404.8 451 435.7 388.8 435.7 315.2 c 1
+ 435.7 137.9 304.9 -6.2 186.4 -6.2 c 1
+ 133.9 -6.2 84.5 34.2 84.5 107.8 c 1
+ 84.5 118.2 85.5 129.6 87.5 142 c 1
+ 153.8 481.1 l 1
+ 157.3 497.7 l 1
+ 197.8 632.5 284.5 724.7 360.1 724.7 c 1
+ 397.3 724.7 420 713.3 429.6 689.5 c 1
+ 428.1 644.9 416.6 622.1 395.9 622.1 c 1
+ 370 622.1 356.3 685.3 326.8 685.3 c 1
+ 308.7 685.3 287.8 662.5 265.4 617.9 c 1
+ 252.1 590.7 235.4 540.9 223.9 497.7 c 1
+ 220.4 481.1 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0255.sc
+Encoding: 1114578 -1 2380
+Width: 399
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 303 451 basechar 0
+AnchorPoint: "bottom" 185 -106 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+205.2 -7.2 m 1
+ 89.1 -7.2 42.8 91.3 68.9 214.5 c 1
+ 95.6 340.8 181.5 447.5 294 447.5 c 1
+ 361 447.5 402.6 430.1 420.7 395.1 c 1
+ 410.9 349 395.2 326.4 373.5 326.4 c 1
+ 351.7 326.4 348 334.6 335.8 362.4 c 1
+ 324.3 394.2 305.8 409.5 278.6 409.5 c 1
+ 229.7 409.5 165.5 371.6 138.8 245.3 c 1
+ 117.8 145.8 166.7 59.5 242.8 59.5 c 1
+ 266.4 59.5 287.6 65.7 306.1 76 c 1
+ 322.3 41.1 l 1
+ 288.1 16.4 245 -7.2 205.2 -7.2 c 1
+292 66.3 m 1
+ 333.6 95.4 380.2 114.1 367.6 137.2 c 1
+ 348.7 167.4 305.5 106.3 275.7 42.4 c 1
+ 252 -7.2 219.1 -69 175.3 -105.6 c 1
+ 164.6 -87.3 l 1
+ 204.5 -54.1 226.6 7.1 248.2 52 c 1
+ 291.6 145 371.6 206.6 399.1 162.6 c 1
+ 418.2 127.6 370.3 75.7 306.9 31.3 c 1
+ 292 66.3 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0257.sc
+Encoding: 1114579 -1 2381
+Width: 502
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 355 697 basechar 0
+AnchorPoint: "bottom" 259 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+193.6 54.9 m 1
+ 246.2 54.9 318.3 181.4 337.8 286.2 c 1
+ 350.2 353.5 l 1
+ 355.4 379.5 344 403.3 318.3 403.3 c 1
+ 234.8 403.3 141.1 274.7 141.1 155.5 c 1
+ 141.1 88.1 158.6 54.9 193.6 54.9 c 1
+443.3 481.1 m 1
+ 371.8 109.9 l 1
+ 369.8 101.6 368.7 93.3 368.7 84 c 1
+ 368.7 66.4 371.8 58.1 379 58.1 c 1
+ 395.5 58.1 426.4 91.2 439.8 106.8 c 1
+ 447 115.1 l 1
+ 450.1 115.1 460.4 96.4 460.4 91.2 c 1
+ 442.9 61.2 372.9 -6.2 330.6 -6.2 c 1
+ 309 -6.2 295.6 15.6 295.6 47.7 c 1
+ 295.6 71.5 305.9 118.2 309 130.6 c 1
+ 276 67.4 212.2 -5.2 163.8 -5.2 c 1
+ 100.9 -5.2 64.9 57 64.9 134.8 c 1
+ 64.9 284.1 220.4 451 357.4 451 c 1
+ 370.8 451 l 1
+ 376.4 481.1 l 1
+ 380 497.7 l 1
+ 420.4 632.5 507.2 724.7 582.8 724.7 c 1
+ 620 724.7 642.7 713.3 652.3 689.5 c 1
+ 650.8 644.9 639.4 622.1 618.6 622.1 c 1
+ 592.7 622.1 579.1 685.3 549.6 685.3 c 1
+ 531.5 685.3 510.6 662.5 488.3 617.9 c 1
+ 475 590.7 458.2 540.9 446.8 497.7 c 1
+ 443.3 481.1 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0258.sc
+Encoding: 1114580 -1 2382
+Width: 367
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 290 451 basechar 0
+AnchorPoint: "bottom" 194 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+186.1 -6.2 m 1
+ 129.4 -6.2 87.3 58.1 80.6 91.2 c 1
+ 82.6 96.4 100.1 115.1 103.2 115.1 c 1
+ 105 112 l 1
+ 122 84 139.8 58.1 176.9 58.1 c 1
+ 218.1 58.1 256.7 91.2 280.7 153.4 c 1
+ 289.9 177.3 293.7 189.7 290.6 189.7 c 1
+ 245.3 189.7 175.1 223.9 136.1 283 c 1
+ 116.8 313.1 113 343.2 124.6 373.2 c 1
+ 139.4 411.6 181.4 451 244.2 451 c 1
+ 348.3 451 408.4 284.1 357.2 151.4 c 1
+ 319.1 52.9 257.2 -6.2 186.1 -6.2 c 1
+297.4 226 m 1
+ 300.5 226 301.9 227.1 303.1 230.2 c 1
+ 322.8 281 303 408.5 238.1 408.5 c 1
+ 220.6 408.5 208.4 398.1 200.3 377.4 c 1
+ 173.5 307.9 248 226 297.4 226 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0259.sc
+Encoding: 1114581 -1 2383
+Width: 367
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 293 451 basechar 0
+AnchorPoint: "bottom" 198 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+274.6 452 m 1
+ 345.7 452 384.8 392.9 384.8 294.4 c 1
+ 384.8 161.7 260.2 -5.2 156.1 -5.2 c 1
+ 93.3 -5.2 66.5 34.2 66.5 72.6 c 1
+ 66.5 102.6 82 132.7 112.9 162.8 c 1
+ 174.7 221.9 258.1 256.1 303.4 256.1 c 1
+ 306.5 256.1 307.5 268.5 307.5 292.4 c 1
+ 307.5 354.6 281.8 387.8 240.6 387.8 c 1
+ 203.5 387.8 175.7 361.8 147.9 333.8 c 1
+ 144.8 330.7 l 1
+ 141.7 330.7 131.4 349.4 131.4 354.6 c 1
+ 151 387.8 217.9 452 274.6 452 c 1
+296.2 219.8 m 1
+ 246.8 219.8 140.7 137.9 140.7 68.4 c 1
+ 140.7 47.7 148.9 37.3 166.4 37.3 c 1
+ 231.3 37.3 300.3 164.8 300.3 215.7 c 1
+ 300.3 218.8 299.3 219.8 296.2 219.8 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni025A.sc
+Encoding: 1114582 -1 2384
+Width: 468
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 340 451 basechar 0
+AnchorPoint: "bottom" 245 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+355.1 239.1 m 1
+ 385.8 234.1 410.6 247.2 429.2 273.3 c 1
+ 451.2 305.5 475.7 317.8 511.2 320.3 c 1
+ 507.3 295.6 l 1
+ 483.6 293.9 472.7 273.7 457.8 252.1 c 1
+ 429.8 212.6 391.4 201 345.1 208.5 c 1
+ 355.1 239.1 l 1
+274.6 452 m 1
+ 345.7 452 384.8 392.9 384.8 294.4 c 1
+ 384.8 161.7 260.2 -5.2 156.1 -5.2 c 1
+ 93.3 -5.2 66.5 34.2 66.5 72.6 c 1
+ 66.5 102.6 82 132.7 112.9 162.8 c 1
+ 174.7 221.9 258.1 256.1 303.4 256.1 c 1
+ 306.5 256.1 307.5 268.5 307.5 292.4 c 1
+ 307.5 354.6 281.8 387.8 240.6 387.8 c 1
+ 203.5 387.8 175.7 361.8 147.9 333.8 c 1
+ 144.8 330.7 l 1
+ 141.7 330.7 131.4 349.4 131.4 354.6 c 1
+ 151 387.8 217.9 452 274.6 452 c 1
+296.2 219.8 m 1
+ 246.8 219.8 140.7 137.9 140.7 68.4 c 1
+ 140.7 47.7 148.9 37.3 166.4 37.3 c 1
+ 231.3 37.3 300.3 164.8 300.3 215.7 c 1
+ 300.3 218.8 299.3 219.8 296.2 219.8 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni025B.sc
+Encoding: 1114583 -1 2385
+Width: 330
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 213 451 basechar 0
+AnchorPoint: "bottom" 117 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+290.5 374.3 m 1
+ 268.8 385.7 262.7 389.8 239 389.8 c 1
+ 164.8 389.8 105.1 348.4 105.1 284.1 c 1
+ 105.1 258.2 122.6 236.4 130.8 234.3 c 1
+ 150.4 246.8 183.3 262.3 207 262.3 c 1
+ 212.2 262.3 219.4 261.3 223.5 259.2 c 1
+ 231.8 248.8 241 230.2 241 214.6 c 1
+ 241 211.5 231.8 203.2 226.6 202.2 c 1
+ 158.6 202.2 54.6 158.6 54.6 99.5 c 1
+ 54.6 69.5 76.2 56 117.4 56 c 1
+ 195.7 56 263.7 109.9 267.8 109.9 c 1
+ 272.9 105.8 268.8 89.2 264.7 79.8 c 1
+ 240 40.4 180.2 -5.2 122.6 -5.2 c 1
+ 63.9 -5.2 19.6 24.9 19.6 80.9 c 1
+ 19.6 142 53.6 187.7 100.9 216.7 c 1
+ 81.4 229.1 64.9 256.1 64.9 285.1 c 1
+ 64.9 380.5 142.1 451 212.2 451 c 1
+ 265.7 451 292.5 409.5 297.7 396.1 c 1
+ 298.7 390.9 294.6 378.4 290.5 374.3 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni025C.sc
+Encoding: 1114584 -1 2386
+Width: 330
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 301 451 basechar 0
+AnchorPoint: "bottom" 205 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+183.7 374.3 m 1
+ 181.2 378.4 181.9 390.9 184.9 396.1 c 1
+ 195.2 409.5 238 451 291.6 451 c 1
+ 361.6 451 411.7 380.5 374.8 285.1 c 1
+ 363.6 256.1 336.7 229.1 312.3 216.7 c 1
+ 348.5 187.7 364.9 142 341.3 80.9 c 1
+ 319.6 24.9 263.7 -5.2 205 -5.2 c 1
+ 147.3 -5.2 105.2 40.4 95.7 79.8 c 1
+ 95.2 89.2 97.5 105.8 104.2 109.9 c 1
+ 108.4 109.9 155.5 56 233.8 56 c 1
+ 275 56 301.8 69.5 313.5 99.5 c 1
+ 336.3 158.6 249.1 202.2 181.1 202.2 c 1
+ 176.3 203.2 170.3 211.5 171.5 214.6 c 1
+ 177.5 230.2 194 248.8 206.2 259.2 c 1
+ 211.1 261.3 218.7 262.3 223.9 262.3 c 1
+ 247.6 262.3 274.5 246.8 289.3 234.3 c 1
+ 298.3 236.4 324.2 258.2 334.3 284.1 c 1
+ 359.1 348.4 315.4 389.8 241.2 389.8 c 1
+ 217.5 389.8 209.7 385.7 183.7 374.3 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni025D.sc
+Encoding: 1114585 -1 2387
+Width: 472
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 357 451 basechar 0
+AnchorPoint: "bottom" 262 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+305.3 237.8 m 1
+ 358.5 225.5 399.9 237 425.2 268.5 c 1
+ 451.3 302.1 478.3 317.8 514.8 320.3 c 1
+ 510.9 295.6 l 1
+ 484.4 293.8 470.8 268.9 451.9 244.7 c 1
+ 418.1 202.3 362.8 185.1 291.5 201.4 c 1
+ 305.3 237.8 l 1
+183.7 374.3 m 1
+ 181.2 378.4 181.9 390.9 184.9 396.1 c 1
+ 195.2 409.5 238 451 291.6 451 c 1
+ 361.6 451 411.7 380.5 374.8 285.1 c 1
+ 363.6 256.1 336.7 229.1 312.3 216.7 c 1
+ 348.5 187.7 364.9 142 341.3 80.9 c 1
+ 319.6 24.9 263.7 -5.2 205 -5.2 c 1
+ 147.3 -5.2 105.2 40.4 95.7 79.8 c 1
+ 95.2 89.2 97.5 105.8 104.2 109.9 c 1
+ 108.4 109.9 155.5 56 233.8 56 c 1
+ 275 56 301.8 69.5 313.5 99.5 c 1
+ 336.3 158.6 249.1 202.2 181.1 202.2 c 1
+ 176.3 203.2 170.3 211.5 171.5 214.6 c 1
+ 177.5 230.2 194 248.8 206.2 259.2 c 1
+ 211.1 261.3 218.7 262.3 223.9 262.3 c 1
+ 247.6 262.3 274.5 246.8 289.3 234.3 c 1
+ 298.3 236.4 324.2 258.2 334.3 284.1 c 1
+ 359.1 348.4 315.4 389.8 241.2 389.8 c 1
+ 217.5 389.8 209.7 385.7 183.7 374.3 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni025E.sc
+Encoding: 1114586 -1 2388
+Width: 322
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 254 451 basechar 0
+AnchorPoint: "bottom" 158 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+154.6 -6.1 m 1
+ 76.6 -6.1 44.9 92.4 72 220.6 c 1
+ 99.1 349 178.3 449.5 258.1 449.5 c 1
+ 319.7 449.5 365.1 390 346.3 300.8 c 1
+ 339.2 266.9 315.2 239.2 274.6 218.7 c 1
+ 309.1 184.8 323.1 147.8 314.9 108.8 c 1
+ 300.1 39 234.3 -6.1 154.6 -6.1 c 1
+248.1 402.4 m 1
+ 204.7 402.4 160.2 312.1 140.9 220.6 c 1
+ 122.5 133.4 125.1 43.1 179.5 43.1 c 1
+ 215.8 43.1 256.3 71.8 265.8 117.1 c 1
+ 274.1 156 263.7 192.9 225.2 199.2 c 1
+ 207.4 201.1 194.1 206.3 197 220.6 c 1
+ 200.3 236.1 215.9 241.3 234.2 242.2 c 1
+ 258 243.2 287.1 260.8 294.5 295.6 c 1
+ 306.6 353.1 289.8 402.4 248.1 402.4 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni025F.sc
+Encoding: 1114587 -1 2389
+Width: 324
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 250 451 basechar 0
+AnchorPoint: "bottom" 103 -244 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+89.8 133.4 m 1
+ 98.9 176.6 l 1
+ 307.4 176.6 l 1
+ 298.3 133.4 l 1
+ 89.8 133.4 l 1
+240 451 m 1
+ 261.6 451 275 429.2 275 397.1 c 1
+ 275 383.6 272.9 364.9 268.8 342.1 c 1
+ 212.2 46.7 l 1
+ 197.8 -28 175.1 -86.1 144.2 -128.6 c 1
+ 106.1 -181.4 43.3 -227.1 1 -243.6 c 1
+ -5.2 -238.5 -8.2 -232.2 -8.2 -222.9 c 1
+ 60.8 -182.5 115.4 -92.3 138 22.8 c 1
+ 195.7 313.1 l 1
+ 201.9 344.2 201.9 357.7 201.9 364.9 c 1
+ 201.9 378.4 198.8 386.7 191.6 386.7 c 1
+ 186.4 386.7 176.1 379.5 165.8 370.1 c 1
+ 148.3 354.6 134.9 338 134.9 338 c 1
+ 131.8 338 121.5 356.7 121.5 361.8 c 1
+ 138 389.8 203.9 451 240 451 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0260.sc
+Encoding: 1114588 -1 2390
+Width: 517
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 396 531 basechar 0
+AnchorPoint: "bottom" 250 -233 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+309.4 -7.2 m 1
+ 314.4 16.4 l 1
+ 315.9 23.6 315.4 29.8 310.2 26.6 c 1
+ 269.6 6.1 238.4 -4.1 216.7 -4.1 c 1
+ 111.5 -4.1 55 97.5 78.5 208.4 c 1
+ 103.8 328.5 225 451.6 335.6 451.6 c 1
+ 360.1 451.6 382.3 445.5 402.4 429 c 1
+ 451.4 515.3 527.9 559.3 601.2 559.3 c 1
+ 642.9 559.3 669.2 546.1 676.2 519.3 c 1
+ 667.1 476.3 651.7 454.7 629.9 454.7 c 1
+ 603.6 454.7 603.7 519.3 567.4 519.3 c 1
+ 516.6 519.3 472.2 433.2 451.1 333.6 c 1
+ 387.2 30.8 l 1
+ 356.8 -112.9 238.1 -233 128.4 -233 c 1
+ 69.5 -233 25.1 -215.5 29.5 -195 c 1
+ 38.2 -154 56.1 -133.4 83.3 -133.4 c 1
+ 116 -133.4 120.1 -195 172 -194 c 1
+ 237.5 -192.9 288.4 -106.8 309.4 -7.2 c 1
+259 46.1 m 1
+ 287.2 46.1 324.1 62.6 333.6 107.8 c 1
+ 384 345.9 l 1
+ 391.7 382.9 365.4 408.5 311.1 408.5 c 1
+ 239.5 408.5 180.2 321.3 161.4 231.9 c 1
+ 135.5 109.8 182.9 46.1 259 46.1 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0261.sc
+Encoding: 1114589 -1 2391
+Width: 451
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 281 451 basechar 0
+AnchorPoint: "bottom" 135 -235 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+442.9 437.5 m 1
+ 368.5 31.1 l 1
+ 341.7 -114 218.9 -235.3 109.2 -235.3 c 1
+ 50.3 -235.3 6 -217.7 10.3 -197 c 1
+ 19.1 -155.5 37.1 -134.8 64.3 -134.8 c 1
+ 96.9 -134.8 100.9 -197 152.9 -196 c 1
+ 218.4 -194.9 271.9 -107.8 290.7 -7.3 c 1
+ 316.2 129.6 l 1
+ 278.1 64.3 211.2 -5.2 163.8 -5.2 c 1
+ 103 -5.2 64.9 57 64.9 134.8 c 1
+ 64.9 288.2 220.4 451 360.5 451 c 1
+ 391.4 451 419.2 446.9 442.9 437.5 c 1
+194.7 54.9 m 1
+ 248.2 54.9 326.5 185.6 346.1 284.1 c 1
+ 366.7 389.8 l 1
+ 358.4 399.2 342 403.3 316.2 403.3 c 1
+ 225.6 403.3 141.1 276.8 141.1 164.8 c 1
+ 141.1 91.2 158.6 54.9 194.7 54.9 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0263.sc
+Encoding: 1114590 -1 2392
+Width: 382
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 230 451 basechar 0
+AnchorPoint: "bottom" 84 -235 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+179.2 0 m 1
+ 174.1 -6.2 165.8 -19.7 160.7 -43.5 c 1
+ 148.3 -98.5 142.1 -140 118.5 -203.2 c 1
+ 112.3 -219.8 98.9 -235.3 86.5 -235.3 c 1
+ 62.8 -235.3 44.3 -189.7 44.3 -180.4 c 1
+ 44.3 -160.7 111.2 -17.6 146.3 47.7 c 1
+ 154.5 92.3 165.8 165.9 165.8 238.5 c 1
+ 165.8 341.1 134.9 375.3 91.7 375.3 c 1
+ 69 375.3 37.1 357.7 28.8 346.3 c 1
+ 23.7 346.3 20.6 356.7 20.6 364.9 c 1
+ 41.2 410.6 86.5 448.9 121.5 448.9 c 1
+ 178.2 447.9 198.8 368.1 198.8 273.7 c 1
+ 198.8 190.8 182.3 94.3 180.2 86.1 c 1
+ 229.7 161.7 270.9 219.8 313.1 300.7 c 1
+ 347.1 364.9 364.6 423 367.7 437.5 c 1
+ 368.7 443.7 379 452 381.1 452 c 1
+ 394.5 452 405.8 386.7 402.7 368.1 c 1
+ 398.6 345.2 384.2 302.7 344 234.3 c 1
+ 292.5 147.2 207 37.3 179.2 0 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0264.sc
+Encoding: 1114591 -1 2393
+Width: 412
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 301 462 basechar 0
+AnchorPoint: "bottom" 205 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+97.1 404.7 m 1
+ 145.6 464.2 215.1 490 234.6 389.8 c 1
+ 249.3 314.2 268.5 236.5 289.6 148.8 c 1
+ 310.3 59 256.4 -12.3 203.1 -12.3 c 1
+ 153.2 -12.3 139.5 57.7 194.4 141.9 c 1
+ 252.8 230.1 304.4 308.4 351.1 384.3 c 1
+ 408.1 476.7 462.9 459 484.4 404 c 1
+ 466.9 392.5 l 1
+ 453.1 428 417.3 426.8 380.5 367 c 1
+ 333.4 290.9 285.9 209.4 227.3 120.8 c 1
+ 195.8 72.7 183.2 28.7 211.9 28.7 c 1
+ 238.3 28.7 233 69.3 222.7 114 c 1
+ 201.3 202.8 189.1 285.1 174.3 361.5 c 1
+ 164 414.6 136.6 423.4 110.9 391.9 c 1
+ 97.1 404.7 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0265.sc
+Encoding: 1114592 -1 2394
+Width: 479
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 339 451 basechar 0
+AnchorPoint: "bottom" 187 -264 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+206.6 452 m 1
+ 228.2 452 241.6 430.3 241.6 398.1 c 1
+ 241.6 386.7 239.6 369.1 234.4 343.2 c 1
+ 198.4 172.1 l 1
+ 193.2 149.3 191.2 130.6 191.2 116.1 c 1
+ 191.2 86.1 197.3 71.5 210.7 71.5 c 1
+ 256 71.5 378.6 225 408.5 364.9 c 1
+ 426 445.8 l 1
+ 435.3 448.9 445.6 450 457.9 450 c 1
+ 470.3 450 481.6 448.9 492.9 445.8 c 1
+ 381.7 -133.7 l 1
+ 375.5 -163.8 372.4 -182.5 372.4 -188.7 c 1
+ 372.4 -202.2 393 -208.4 435.3 -208.4 c 1
+ 437.3 -208.4 438.4 -210.5 438.4 -214.6 c 1
+ 438.4 -222.9 435.3 -230.2 430.1 -235.3 c 1
+ 384.8 -239.5 341.5 -248.8 300.3 -264.4 c 1
+ 296.2 -262.3 294.2 -256.1 294.2 -244.7 c 1
+ 294.2 -239.5 298.3 -213.6 307.5 -166.9 c 1
+ 378.6 199.1 l 1
+ 371.4 186.6 357 164.8 333.3 134.8 c 1
+ 288 73.6 209.7 -5.2 168.5 -5.2 c 1
+ 134.5 -5.2 117 17.6 117 63.2 c 1
+ 117 94.3 122.1 131.7 131.4 176.3 c 1
+ 165.4 335.9 l 1
+ 167.5 344.2 168.5 352.5 168.5 361.8 c 1
+ 168.5 379.5 165.4 387.8 158.2 387.8 c 1
+ 135.5 387.8 109.8 353.5 96.4 338 c 1
+ 90.2 330.7 l 1
+ 87.1 330.7 76.8 349.4 76.8 354.6 c 1
+ 94.3 384.6 164.4 452 206.6 452 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0266.sc
+Encoding: 1114593 -1 2395
+Width: 479
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 361 697 basechar 0
+AnchorPoint: "bottom" 265 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+232 481.1 m 1
+ 186.4 246.8 l 1
+ 193.6 259.2 208.1 281 231.8 311 c 1
+ 277.1 372.2 355.4 451 396.6 451 c 1
+ 430.5 451 448.1 428.2 448.1 382.6 c 1
+ 448.1 351.5 442.9 314.1 433.6 269.6 c 1
+ 399.6 109.9 l 1
+ 397.6 101.6 396.6 93.3 396.6 84 c 1
+ 396.6 66.4 399.6 58.1 406.9 58.1 c 1
+ 429.5 58.1 455.3 92.3 468.7 107.8 c 1
+ 474.8 115.1 l 1
+ 477.9 115.1 488.2 96.4 488.2 91.2 c 1
+ 470.7 61.2 400.7 -6.2 358.4 -6.2 c 1
+ 336.8 -6.2 323.4 15.6 323.4 47.7 c 1
+ 323.4 59.1 325.5 76.7 330.6 102.6 c 1
+ 366.7 273.7 l 1
+ 371.8 296.5 373.9 315.2 373.9 329.7 c 1
+ 373.9 359.8 367.7 374.3 354.3 374.3 c 1
+ 309 374.3 186.4 220.8 156.6 80.9 c 1
+ 139.1 0 l 1
+ 129.8 -3.1 119.5 -4.1 107.1 -4.1 c 1
+ 94.8 -4.1 83.4 -3.1 72.1 0 c 1
+ 164.4 481.1 l 1
+ 167.9 497.7 l 1
+ 208.4 632.5 295.3 724.7 370.9 724.7 c 1
+ 408.1 724.7 431 713.3 440.5 689.5 c 1
+ 439 644.9 427.8 622.1 407 622.1 c 1
+ 381 622.1 367.5 685.3 338 685.3 c 1
+ 319.9 685.3 299.1 662.5 276.9 617.9 c 1
+ 263.5 590.7 246.9 540.9 235.5 497.7 c 1
+ 232 481.1 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0267.sc
+Encoding: 1114594 -1 2396
+Width: 479
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 317 697 basechar 0
+AnchorPoint: "bottom" 170 -244 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+350.5 197 m 1
+ 366.7 273.7 l 1
+ 371.8 296.5 373.9 315.2 373.9 329.7 c 1
+ 373.9 359.8 367.7 374.3 354.3 374.3 c 1
+ 309 374.3 186.4 220.8 156.6 80.9 c 1
+ 139.1 0 l 1
+ 129.8 -3.1 119.5 -4.1 107.1 -4.1 c 1
+ 94.8 -4.1 83.4 -3.1 72.1 0 c 1
+ 164.4 481.1 l 1
+ 167.9 497.7 l 1
+ 208.4 632.5 295.3 724.7 370.9 724.7 c 1
+ 408.1 724.7 431 713.3 440.5 689.5 c 1
+ 439 644.9 427.8 622.1 407 622.1 c 1
+ 381 622.1 367.5 685.3 338 685.3 c 1
+ 319.9 685.3 299.1 662.5 276.9 617.9 c 1
+ 263.5 590.7 246.9 540.9 235.5 497.7 c 1
+ 232 481.1 l 1
+ 186.4 246.8 l 1
+ 193.6 259.2 208.1 281 231.8 311 c 1
+ 277.1 372.2 355.4 451 396.6 451 c 1
+ 430.5 451 448.1 428.2 448.1 382.6 c 1
+ 448.1 351.5 442.9 314.1 433.6 269.6 c 1
+ 418.2 197 l 1
+ 389 46.7 l 1
+ 374.6 -29 350 -88.1 320.1 -128.6 c 1
+ 282 -181.4 219.2 -227.1 177 -243.6 c 1
+ 170.8 -237.4 167.7 -230.2 167.7 -222.9 c 1
+ 167.7 -221.9 170.9 -219.8 177.1 -215.7 c 1
+ 254.3 -157.6 293.4 -92.3 316.1 22.8 c 1
+ 350.5 197 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0269.sc
+Encoding: 1114595 -1 2397
+Width: 239
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 181 451 basechar 0
+AnchorPoint: "bottom" 85 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+112.3 69.5 m 1
+ 137 69.5 163.8 91.2 173 100.6 c 1
+ 176.1 100.6 181.3 91.2 181.3 86.1 c 1
+ 181.3 82.9 181.3 81.9 180.2 78.8 c 1
+ 158.6 33.2 119.5 -4.1 81.4 -4.1 c 1
+ 39.1 -3.1 22.7 40.4 33 92.3 c 1
+ 37.1 116.1 72.1 298.6 97.9 431.3 c 1
+ 106.1 441.7 115.4 448.9 124.6 448.9 c 1
+ 129.8 448.9 176.1 419.9 173 404.3 c 1
+ 138 287.2 106.1 207.4 84.5 103.7 c 1
+ 78.3 74.6 100.9 69.5 112.3 69.5 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni026B.sc
+Encoding: 1114596 -1 2398
+Width: 252
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 196 682 basechar 0
+AnchorPoint: "bottom" 100 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+120.5 -6.2 m 1
+ 99.9 -6.2 85.5 15.6 85.5 47.7 c 1
+ 85.5 59.1 87.5 77.8 92.7 102.6 c 1
+ 189.5 605.5 l 1
+ 191.6 615.8 192.6 625.2 192.6 634.5 c 1
+ 192.6 648 172 654.2 129.8 654.2 c 1
+ 127.7 654.2 126.7 656.3 126.7 660.4 c 1
+ 126.7 668.7 129.8 676 134.9 681.2 c 1
+ 181.3 685.3 225.6 694.6 266.8 710.2 c 1
+ 270.9 708.1 272.9 701.9 272.9 690.5 c 1
+ 272.9 682.2 267.8 656.3 259.6 612.7 c 1
+ 161.7 109.9 l 1
+ 159.7 101.6 158.6 93.3 158.6 84 c 1
+ 158.6 66.4 161.7 58.1 168.9 58.1 c 1
+ 177.2 58.1 189.5 66.4 201.9 77.8 c 1
+ 222.5 95.4 236.9 115.1 236.9 115.1 c 1
+ 241 115.1 250.3 96.4 250.3 91.2 c 1
+ 232.8 61.2 162.7 -6.2 120.5 -6.2 c 1
+228.7 288.2 m 1
+ 209.1 288.2 186.4 297.6 160.7 316.2 c 1
+ 133.9 333.8 111.2 343.2 91.7 343.2 c 1
+ 82.4 343.2 69 335.9 53.6 320.4 c 1
+ 38.1 304.8 29.9 297.6 28.8 297.6 c 1
+ 25.8 297.6 23.7 299.6 23.7 303.8 c 1
+ 23.7 338 70 396.1 119.5 396.1 c 1
+ 139.1 396.1 161.7 386.7 187.5 369.1 c 1
+ 213.2 350.4 235.9 341.1 255.4 341.1 c 1
+ 282.2 341.1 301.8 386.7 317.2 386.7 c 1
+ 320.3 386.7 321.4 383.6 321.4 377.4 c 1
+ 321.4 345.2 279.1 288.2 228.7 288.2 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni026C.sc
+Encoding: 1114597 -1 2399
+Width: 289
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 213 682 basechar 0
+AnchorPoint: "bottom" 117 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+335.3 382.6 m 1
+ 303.3 320 257.9 284.5 182.9 284.5 c 1
+ 94.7 284.5 47.5 315.8 57.9 364.9 c 1
+ 68.7 416.5 117.8 433.1 155.6 405.9 c 1
+ 180.6 387.5 193.8 350 196.5 304.3 c 1
+ 168.7 297 l 1
+ 166.6 334.3 152.9 363.1 132.6 377.9 c 1
+ 118.6 388.1 100 384 95.9 364.9 c 1
+ 88.8 330.9 129.6 321 190.7 321 c 1
+ 250.1 321 290.5 339.3 315.8 388.8 c 1
+ 335.3 382.6 l 1
+139.1 -6.2 m 1
+ 118.5 -6.2 104 15.6 104 47.7 c 1
+ 104 59.1 106.1 77.8 111.2 102.6 c 1
+ 208.1 605.5 l 1
+ 210.1 615.8 211.2 625.2 211.2 634.5 c 1
+ 211.2 648 190.6 654.2 148.3 654.2 c 1
+ 146.3 654.2 145.2 656.3 145.2 660.4 c 1
+ 145.2 668.7 148.3 676 153.5 681.2 c 1
+ 199.8 685.3 244.1 694.6 285.3 710.2 c 1
+ 289.4 708.1 291.5 701.9 291.5 690.5 c 1
+ 291.5 682.2 286.3 656.3 278.1 612.7 c 1
+ 180.2 109.9 l 1
+ 178.2 101.6 177.2 93.3 177.2 84 c 1
+ 177.2 66.4 180.2 58.1 187.5 58.1 c 1
+ 195.7 58.1 208.1 66.4 220.4 77.8 c 1
+ 241 95.4 255.4 115.1 255.4 115.1 c 1
+ 259.6 115.1 268.8 96.4 268.8 91.2 c 1
+ 251.3 61.2 181.3 -6.2 139.1 -6.2 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni026D.sc
+Encoding: 1114598 -1 2400
+Width: 252
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 224 682 basechar 0
+AnchorPoint: "bottom" 78 -240 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+92.7 102.6 m 1
+ 189.5 605.5 l 1
+ 191.6 615.8 192.6 625.2 192.6 634.5 c 1
+ 192.6 648 172 654.2 129.8 654.2 c 1
+ 127.7 654.2 126.7 656.3 126.7 660.4 c 1
+ 126.7 668.7 129.8 676 134.9 681.2 c 1
+ 181.3 685.3 225.6 694.6 266.8 710.2 c 1
+ 270.9 708.1 272.9 701.9 272.9 690.5 c 1
+ 272.9 682.2 267.8 656.3 259.6 612.7 c 1
+ 161.7 109.9 l 1
+ 142.1 13.5 137 -62.2 146.3 -114 c 1
+ 156.6 -165.9 185.4 -197 222.5 -210.5 c 1
+ 225.6 -213.6 225.6 -219.8 222.5 -226 c 1
+ 219.4 -232.2 216.3 -236.4 211.2 -239.5 c 1
+ 154.5 -230.2 95.8 -198 78.3 -134.8 c 1
+ 63.9 -82.9 76.2 20.7 92.7 102.6 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni026E.sc
+Encoding: 1114599 -1 2401
+Width: 484
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 313 682 basechar 0
+AnchorPoint: "bottom" 176 -193 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+120.5 -6.2 m 1
+ 99.9 -6.2 85.5 15.6 85.5 47.7 c 1
+ 85.5 59.1 87.5 77.8 92.7 102.6 c 1
+ 189.5 605.5 l 1
+ 191.6 615.8 192.6 625.2 192.6 634.5 c 1
+ 192.6 648 172 654.2 129.8 654.2 c 1
+ 127.7 654.2 126.7 656.3 126.7 660.4 c 1
+ 126.7 668.7 129.8 676 134.9 681.2 c 1
+ 181.3 685.3 225.6 694.6 266.8 710.2 c 1
+ 270.9 708.1 272.9 701.9 272.9 690.5 c 1
+ 272.9 682.2 267.8 656.3 259.6 612.7 c 1
+ 161.7 109.9 l 1
+ 159.7 101.6 158.6 93.3 158.6 84 c 1
+ 158.6 66.4 161.7 58.1 168.9 58.1 c 1
+ 177.2 58.1 189.5 66.4 201.9 77.8 c 1
+ 222.5 95.4 236.9 115.1 236.9 115.1 c 1
+ 241 115.1 250.3 96.4 250.3 91.2 c 1
+ 232.8 61.2 162.7 -6.2 120.5 -6.2 c 1
+383 241.1 m 1
+ 435.3 202.2 450.6 121.1 431.5 30.1 c 1
+ 405.1 -94.6 299.4 -193.2 196 -193.2 c 1
+ 138.9 -193.2 94.3 -155.8 77.4 -117.2 c 1
+ 75.2 -109.9 74.7 -103.7 75.8 -98.5 c 1
+ 77.8 -89 83 -84.7 87.1 -84.7 c 1
+ 92.8 -90.1 l 1
+ 106.4 -103.5 136.2 -126.2 187 -126.2 c 1
+ 271.9 -126.2 340.3 -44.4 363.7 66.4 c 1
+ 385.1 167.6 338 228.9 291.2 234.1 c 1
+ 291.2 234.1 430.7 397.8 430.7 397.8 c 1
+ 295.1 398.8 l 1
+ 244.8 398.8 227.3 336.9 220.8 323.5 c 1
+ 217.9 319 209.5 316.9 195.6 316.9 c 1
+ 188.2 316.9 184.1 318 184.6 320.4 c 1
+ 185.2 323.5 190.6 340.1 201.6 370.1 c 1
+ 212.1 399 220.4 423.4 224.6 440.1 c 1
+ 260.5 436 290.2 433.7 312.7 433.7 c 1
+ 425.4 433.7 l 1
+ 460 433.7 499 437 541.3 442.2 c 1
+ 542.5 439.1 541.9 430.6 539 416.8 c 1
+ 383 241.1 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0270.sc
+Encoding: 1114600 -1 2402
+Width: 748
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 463 451 basechar 0
+AnchorPoint: "bottom" 311 -264 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+616.6 199.1 m 1
+ 565.1 112 475.4 -5.2 427 -5.2 c 1
+ 408.5 -5.2 394.1 0 383.8 11.4 c 1
+ 364.2 33.2 363.2 54.9 363.2 93.3 c 1
+ 363.2 104.7 368.3 135.8 377.6 185.6 c 1
+ 332.3 106.8 233.4 -5.2 185 -5.2 c 1
+ 139.7 -5.2 126.3 17.6 126.3 63.2 c 1
+ 126.3 94.3 131.4 131.7 140.7 176.3 c 1
+ 174.7 335.9 l 1
+ 176.7 344.2 177.8 352.5 177.8 361.8 c 1
+ 177.8 379.5 174.7 387.8 167.5 387.8 c 1
+ 144.8 387.8 120.1 352.5 105.7 338 c 1
+ 99.5 330.7 l 1
+ 96.4 330.7 86.1 349.4 86.1 354.6 c 1
+ 103.6 384.6 173.7 452 215.9 452 c 1
+ 237.5 452 250.9 430.3 250.9 398.1 c 1
+ 250.9 386.7 248.8 369.1 243.7 343.2 c 1
+ 207.6 172.1 l 1
+ 202.5 149.3 200.4 130.6 200.4 116.1 c 1
+ 200.4 94.3 200.4 71.5 220 71.5 c 1
+ 266.4 71.5 385.8 219.8 409.5 347.3 c 1
+ 428.1 445.8 l 1
+ 497.1 445.8 l 1
+ 439.4 151.4 l 1
+ 436.3 136.9 435.3 123.4 435.3 112 c 1
+ 435.3 85 442.5 71.5 455.9 71.5 c 1
+ 504.3 71.5 619.6 239.5 643.3 354.6 c 1
+ 661.9 445.8 l 1
+ 679.4 448.9 691.7 450 696.9 450 c 1
+ 702 450 713.4 448.9 730.9 445.8 c 1
+ 619.6 -133.7 l 1
+ 613.5 -163.8 610.4 -182.5 610.4 -188.7 c 1
+ 610.4 -202.2 631 -208.4 673.2 -208.4 c 1
+ 675.3 -208.4 676.3 -210.5 676.3 -214.6 c 1
+ 676.3 -222.9 673.2 -230.2 668.1 -235.3 c 1
+ 622.7 -239.5 579.5 -248.8 538.3 -264.4 c 1
+ 534.2 -262.3 532.1 -256.1 532.1 -244.7 c 1
+ 532.1 -239.5 536.2 -213.6 545.5 -166.9 c 1
+ 616.6 199.1 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0271.sc
+Encoding: 1114601 -1 2403
+Width: 748
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 423 451 basechar 0
+AnchorPoint: "bottom" 275 -244 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+626.2 273.7 m 1
+ 631.4 296.5 633.5 315.2 633.5 329.7 c 1
+ 633.5 351.5 633.5 374.3 613.9 374.3 c 1
+ 567.5 374.3 448.1 226 424.4 98.5 c 1
+ 405.8 0 l 1
+ 336.8 0 l 1
+ 394.5 294.4 l 1
+ 397.6 309 398.6 322.4 398.6 333.8 c 1
+ 398.6 360.8 391.4 374.3 378 374.3 c 1
+ 329.6 374.3 214.2 206.3 190.6 91.2 c 1
+ 172 0 l 1
+ 154.5 -3.1 142.1 -4.1 137 -4.1 c 1
+ 131.8 -4.1 120.5 -3.1 103 0 c 1
+ 164.8 319.3 l 1
+ 167.9 344.2 170 357.7 170 360.8 c 1
+ 170 378.4 166.9 386.7 159.7 386.7 c 1
+ 154.5 386.7 144.2 379.5 133.9 370.1 c 1
+ 116.4 354.6 103 338 103 338 c 1
+ 99.9 338 89.6 356.7 89.6 361.8 c 1
+ 106.1 389.8 172 451 208.1 451 c 1
+ 229.7 451 243.1 429.2 243.1 397.1 c 1
+ 243.1 381.5 241 363.9 236.9 342.1 c 1
+ 218.4 245.7 l 1
+ 268.8 333.8 358.4 451 406.9 451 c 1
+ 425.4 451 439.8 445.8 450.1 434.4 c 1
+ 469.7 412.6 470.7 390.9 470.7 352.5 c 1
+ 470.7 341.1 465.6 310 456.3 260.2 c 1
+ 501.6 339 600.5 451 648.9 451 c 1
+ 694.2 451 707.6 428.2 707.6 382.6 c 1
+ 707.6 351.5 702.5 314.1 693.2 269.6 c 1
+ 649.9 46.7 l 1
+ 635.5 -29 610.8 -88.1 580.9 -128.6 c 1
+ 542.8 -181.4 480 -227.1 437.8 -243.6 c 1
+ 431.6 -237.4 428.5 -230.2 428.5 -222.9 c 1
+ 428.5 -221.9 431.6 -219.8 437.8 -215.7 c 1
+ 515 -157.6 554.1 -92.3 576.8 22.8 c 1
+ 626.2 273.7 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0272.sc
+Encoding: 1114602 -1 2404
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 333 451 basechar 0
+AnchorPoint: "bottom" 186 -244 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+148.3 319.3 m 1
+ 153.5 344.2 153.5 357.7 153.5 360.8 c 1
+ 153.5 378.4 150.4 386.7 143.2 386.7 c 1
+ 138 386.7 127.7 379.5 117.4 370.1 c 1
+ 99.9 354.6 86.5 338 86.5 338 c 1
+ 83.4 338 73.1 356.7 73.1 361.8 c 1
+ 89.6 389.8 155.5 451 191.6 451 c 1
+ 213.2 451 226.6 429.2 226.6 397.1 c 1
+ 226.6 381.5 224.5 363.9 220.4 342.1 c 1
+ 201.9 246.8 l 1
+ 209.1 259.2 223.5 281 247.2 311 c 1
+ 292.5 372.2 370.8 451 412 451 c 1
+ 446 451 463.5 428.2 463.5 382.6 c 1
+ 463.5 351.5 458.4 314.1 449.1 269.6 c 1
+ 415.1 109.9 l 1
+ 413 101.6 412 93.3 412 84 c 1
+ 412 66.4 415.1 58.1 422.3 58.1 c 1
+ 438.8 58.1 470.7 92.3 484.1 107.8 c 1
+ 490.3 115.1 l 1
+ 493.4 115.1 503.7 96.4 503.7 91.2 c 1
+ 486.2 61.2 416.1 -6.2 373.9 -6.2 c 1
+ 352.3 -6.2 338.9 15.6 338.9 47.7 c 1
+ 338.9 59.1 340.9 76.7 346.1 102.6 c 1
+ 382.1 273.7 l 1
+ 387.3 296.5 389.3 315.2 389.3 329.7 c 1
+ 389.3 359.8 383.2 374.3 369.8 374.3 c 1
+ 324.4 374.3 203.9 227.1 172 80.9 c 1
+ 164.8 46.7 l 1
+ 150.4 -29 125.7 -88.1 95.8 -128.6 c 1
+ 57.7 -181.4 -5.2 -227.1 -47.4 -243.6 c 1
+ -53.6 -237.4 -56.6 -230.2 -56.6 -222.9 c 1
+ -56.6 -221.9 -53.6 -219.8 -47.4 -215.7 c 1
+ 29.9 -157.6 69 -92.3 91.7 22.8 c 1
+ 148.3 319.3 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0273.sc
+Encoding: 1114603 -1 2405
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 357 451 basechar 0
+AnchorPoint: "bottom" 210 -240 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+346.1 102.6 m 1
+ 382.1 273.7 l 1
+ 387.3 296.5 389.3 315.2 389.3 329.7 c 1
+ 389.3 359.8 383.2 374.3 369.8 374.3 c 1
+ 324.4 374.3 203.9 227.1 172 80.9 c 1
+ 154.5 0 l 1
+ 145.2 -3.1 134.9 -4.1 122.6 -4.1 c 1
+ 110.2 -4.1 98.9 -3.1 87.5 0 c 1
+ 148.3 319.3 l 1
+ 153.5 344.2 153.5 357.7 153.5 360.8 c 1
+ 153.5 378.4 150.4 386.7 143.2 386.7 c 1
+ 138 386.7 127.7 379.5 117.4 370.1 c 1
+ 99.9 354.6 86.5 338 86.5 338 c 1
+ 83.4 338 73.1 356.7 73.1 361.8 c 1
+ 89.6 389.8 155.5 451 191.6 451 c 1
+ 213.2 451 226.6 429.2 226.6 397.1 c 1
+ 226.6 381.5 224.5 363.9 220.4 342.1 c 1
+ 201.9 246.8 l 1
+ 209.1 259.2 223.5 281 247.2 311 c 1
+ 292.5 372.2 370.8 451 412 451 c 1
+ 446 451 463.5 428.2 463.5 382.6 c 1
+ 463.5 351.5 458.4 314.1 449.1 269.6 c 1
+ 415.1 109.9 l 1
+ 395.5 13.5 390.4 -62.2 399.6 -114 c 1
+ 409.9 -165.9 438.8 -197 475.9 -210.5 c 1
+ 478.9 -213.6 478.9 -219.8 475.9 -226 c 1
+ 472.8 -232.2 469.7 -236.4 464.5 -239.5 c 1
+ 407.9 -230.2 349.2 -198 331.7 -134.8 c 1
+ 317.2 -82.9 329.6 20.7 346.1 102.6 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0275.sc
+Encoding: 1114604 -1 2406
+Width: 424
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 296 451 basechar 0
+AnchorPoint: "bottom" 200 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+33.3 202.2 m 1
+ 29.1 202.2 28.1 206.3 30.2 215.7 c 1
+ 32.2 227.1 36.4 236.4 41.5 243.6 c 1
+ 461 243.6 l 1
+ 465.1 243.6 466.2 240.5 465.1 233.3 c 1
+ 464.1 225 460 214.6 452.8 202.2 c 1
+ 33.3 202.2 l 1
+196.7 -5.2 m 1
+ 114.3 -5.2 70 50.8 70 150.3 c 1
+ 70 294.4 192.6 451 296.6 451 c 1
+ 378 451 424.4 390.9 424.4 291.3 c 1
+ 424.4 149.3 300.8 -5.2 196.7 -5.2 c 1
+215.3 37.3 m 1
+ 284.3 37.3 346.1 172.1 346.1 283 c 1
+ 346.1 364.9 322.4 408.5 284.3 408.5 c 1
+ 215.3 408.5 148.3 272.7 148.3 163.8 c 1
+ 148.3 84 177.2 37.3 215.3 37.3 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0278.sc
+Encoding: 1114605 -1 2407
+Width: 527
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 301 451 basechar 0
+AnchorPoint: "bottom" 154 -236 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+477.9 290.3 m 1
+ 477.9 132.7 366.7 9.3 229.7 -11.4 c 1
+ 218.4 -76.7 209.1 -173.1 209.1 -208.4 c 1
+ 209.1 -212.5 209.1 -216.7 209.1 -218.8 c 1
+ 200.8 -229.1 192.6 -236.4 183.3 -236.4 c 1
+ 178.2 -236.4 132.9 -214.6 136 -199.1 c 1
+ 172 -10.4 l 1
+ 74.2 1 24.7 69.5 24.7 160.7 c 1
+ 24.7 305.9 162.7 447.9 211.2 447.9 c 1
+ 235.9 447.9 279.1 433.4 274 407.5 c 1
+ 189.5 394 63.9 271.6 63.9 152.4 c 1
+ 63.9 87.1 98.9 58.1 178.2 58.1 c 1
+ 181.3 58.1 182.3 58.1 185.4 58.1 c 1
+ 201.9 146.2 l 1
+ 242.1 354.6 294.6 447.9 381.1 447.9 c 1
+ 435.7 447.9 477.9 381.5 477.9 290.3 c 1
+237.9 62.2 m 1
+ 352.3 77.8 441.9 196 441.9 315.2 c 1
+ 441.9 362.9 420.2 391.9 380.1 391.9 c 1
+ 315.2 391.9 276 275.8 255.4 168 c 1
+ 249.3 136.9 244.1 101.6 237.9 62.2 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0279.sc
+Encoding: 1114606 -1 2408
+Width: 367
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 278 451 basechar 0
+AnchorPoint: "bottom" 183 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+323 448.9 m 1
+ 336.4 448.9 348.7 447.9 361.1 445.8 c 1
+ 299.3 126.5 l 1
+ 290 76.7 295.2 59.1 304.5 59.1 c 1
+ 309.6 59.1 319.9 66.4 330.2 75.7 c 1
+ 347.7 91.2 361.1 107.8 361.1 107.8 c 1
+ 364.2 107.8 374.5 89.2 374.5 84 c 1
+ 358 56 292.1 -5.2 256 -5.2 c 1
+ 234.4 -5.2 221 16.6 221 48.7 c 1
+ 221 64.3 223.1 81.9 227.2 103.7 c 1
+ 243.7 190.8 l 1
+ 226.2 150.3 200.4 106.8 166.4 62.2 c 1
+ 132.4 15.6 103.6 -5.2 77.9 -5.2 c 1
+ 57.3 -5.2 38.7 6.2 24.3 28 c 1
+ 24.3 74.6 36.7 97.5 61.4 97.5 c 1
+ 77.9 97.5 84 71.5 105.7 71.5 c 1
+ 145.8 71.5 248.8 223.9 269.4 337 c 1
+ 289 445.8 l 1
+ 300.3 447.9 311.7 448.9 323 448.9 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni027A.sc
+Encoding: 1114607 -1 2409
+Width: 367
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 278 682 basechar 0
+AnchorPoint: "bottom" 183 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+341 342.1 m 1
+ 299.3 126.5 l 1
+ 290 76.7 295.2 59.1 304.5 59.1 c 1
+ 309.6 59.1 319.9 66.4 330.2 75.7 c 1
+ 347.7 91.2 361.1 107.8 361.1 107.8 c 1
+ 364.2 107.8 374.5 89.2 374.5 84 c 1
+ 358 56 292.1 -5.2 256.1 -5.2 c 1
+ 234.4 -5.2 221 16.6 221 48.7 c 1
+ 221 64.3 223.1 81.9 227.2 103.7 c 1
+ 243.7 190.8 l 1
+ 226.2 150.3 200.4 106.8 166.4 62.2 c 1
+ 132.5 15.6 103.6 -5.2 77.9 -5.2 c 1
+ 57.3 -5.2 38.7 6.2 24.3 28 c 1
+ 24.3 74.6 36.7 97.5 61.4 97.5 c 1
+ 77.9 97.5 84 71.5 105.7 71.5 c 1
+ 145.8 71.5 248.8 223.9 269.4 337 c 1
+ 270.4 342.1 l 1
+ 321.4 605.5 l 1
+ 323.4 615.8 324.8 625.2 324.8 634.5 c 1
+ 324.8 648 304.5 654.2 262.2 654.2 c 1
+ 260.2 654.2 259.4 656.3 259.4 660.4 c 1
+ 259.4 668.7 262.8 676 267.9 681.2 c 1
+ 314.3 685.3 358.9 694.6 400.1 710.2 c 1
+ 404.2 708.1 406.5 701.9 406.5 690.5 c 1
+ 406.5 682.2 401.6 656.3 393.4 612.7 c 1
+ 341 342.1 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni027B.sc
+Encoding: 1114608 -1 2410
+Width: 367
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 304 451 basechar 0
+AnchorPoint: "bottom" 157 -240 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+227.2 103.7 m 1
+ 243.7 190.8 l 1
+ 226.2 150.3 200.4 106.8 166.4 62.2 c 1
+ 132.5 15.6 103.6 -5.2 77.9 -5.2 c 1
+ 57.3 -5.2 38.7 6.2 24.3 28 c 1
+ 24.3 74.6 36.7 97.5 61.4 97.5 c 1
+ 77.9 97.5 84 71.5 105.7 71.5 c 1
+ 145.8 71.5 248.8 223.9 269.4 337 c 1
+ 289 445.8 l 1
+ 300.3 447.9 311.7 448.9 323 448.9 c 1
+ 336.4 448.9 348.8 447.9 361.1 445.8 c 1
+ 299.7 126.5 l 1
+ 277.1 13.5 271.9 -62.2 281.2 -114 c 1
+ 291.5 -165.9 320.3 -197 357.4 -210.5 c 1
+ 360.5 -213.6 360.5 -219.8 357.4 -226 c 1
+ 354.3 -232.2 351.2 -236.4 346.1 -239.5 c 1
+ 289.4 -230.2 230.7 -198 213.2 -134.8 c 1
+ 198.8 -82.9 211.2 20.7 227.2 103.7 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni027D.sc
+Encoding: 1114609 -1 2411
+Width: 367
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 271 451 basechar 0
+AnchorPoint: "bottom" 125 -240 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+153.5 319.3 m 1
+ 162.7 369.1 157.6 386.7 148.3 386.7 c 1
+ 143.2 386.7 132.9 379.5 122.6 370.1 c 1
+ 105.1 354.6 91.7 338 91.7 338 c 1
+ 88.6 338 78.3 356.7 78.3 361.8 c 1
+ 94.8 389.8 160.7 451 196.7 451 c 1
+ 218.4 451 231.8 429.2 231.8 397.1 c 1
+ 231.8 381.5 229.7 363.9 225.6 342.1 c 1
+ 209.1 255 l 1
+ 226.6 295.5 252.3 339 286.3 383.6 c 1
+ 320.3 430.3 349.2 451 374.9 451 c 1
+ 395.5 451 414.1 439.6 428.5 417.8 c 1
+ 428.5 371.2 416.1 348.4 391.4 348.4 c 1
+ 374.9 348.4 368.7 374.3 347.1 374.3 c 1
+ 306.9 374.3 203.9 221.9 183.3 108.9 c 1
+ 163.8 13.5 157.6 -62.2 166.9 -114 c 1
+ 177.2 -165.9 206 -197 243.1 -210.5 c 1
+ 246.2 -213.6 246.2 -219.8 243.1 -226 c 1
+ 240 -232.2 236.9 -236.4 231.8 -239.5 c 1
+ 175.1 -230.2 116.4 -198 98.9 -134.8 c 1
+ 84.5 -82.9 96.8 20.7 112.3 102.6 c 1
+ 153.5 319.3 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni027E.sc
+Encoding: 1114610 -1 2412
+Width: 358
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 289 451 basechar 0
+AnchorPoint: "bottom" 193 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+39.2 -3.1 m 1
+ 37.2 0 37.4 5.2 38.8 12.3 c 1
+ 40.8 21.6 42.8 26.6 45.5 26.6 c 1
+ 60 26.6 97.7 37.9 102.4 47.2 c 1
+ 112.9 70.8 122.1 101.6 129.9 138.6 c 1
+ 145 210.4 l 1
+ 172.1 338.7 280.8 449.5 366.9 449.5 c 1
+ 404.1 449.5 428.4 436.3 436.4 409.5 c 1
+ 427.7 368.5 412.7 349 391 349 c 1
+ 365.5 349 366 402.4 327.8 402.4 c 1
+ 279.9 402.4 241.7 333.6 222.3 241.3 c 1
+ 200.5 138.6 l 1
+ 192.1 98.5 188.6 68.7 188.5 47.2 c 1
+ 189.3 37.9 224.1 26.6 234.9 26.6 c 1
+ 238.5 26.6 235.7 4.1 231.3 -3.1 c 1
+ 135.4 2.1 l 1
+ 39.2 -3.1 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0281.sc
+Encoding: 1114611 -1 2413
+Width: 461
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 288 451 basechar 0
+AnchorPoint: "bottom" 192 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+89.3 2.1 m 1
+ 62.5 2.1 28.4 -1 -0.3 -3.1 c 1
+ -2.8 1 2 18.7 5.2 27 c 1
+ 12.4 27 52.1 31.1 54.9 38.4 c 1
+ 59.3 49.8 63.4 68.4 67.3 89.2 c 1
+ 123.2 375.3 l 1
+ 127.1 396.1 131.2 414.7 130.5 426.1 c 1
+ 130.2 433.4 91.6 437.5 84.4 437.5 c 1
+ 82.7 443.7 87.9 462.4 90.9 467.6 c 1
+ 117.9 465.5 150.1 463.4 176.8 463.4 c 1
+ 203.6 463.4 234.3 465.5 262.9 467.6 c 1
+ 265 462.4 261.1 446.9 257.5 437.5 c 1
+ 250.3 437.5 211 434.4 208.1 427.2 c 1
+ 203.1 416.8 198.6 397.1 195.1 377.4 c 1
+ 195.1 377.4 180.9 305.9 171.3 257.1 c 1
+ 176.5 257.1 190.9 257.1 190.9 257.1 c 1
+ 200.2 257.1 207.1 259.2 211.6 265.4 c 1
+ 264.4 332.8 333.8 408.5 346.2 422 c 1
+ 372.5 450 399.6 456.2 409.1 459.3 c 1
+ 422.4 464.5 448.3 467.6 490.5 467.6 c 1
+ 490.8 465.5 490 444.8 485.3 440.6 c 1
+ 457.9 436.5 431.9 425.1 407.5 399.2 c 1
+ 352.3 339 322 305.9 270.9 245.7 c 1
+ 318.7 228.1 357.4 194.9 344.5 129.6 c 1
+ 329.2 49.8 258.4 0 185.3 0 c 1
+ 145.1 0 116.1 2.1 89.3 2.1 c 1
+165.9 227.1 m 1
+ 139.4 89.2 l 1
+ 135.9 69.5 132.3 46.7 133.2 38.4 c 1
+ 134.9 32.1 154.5 32.1 161.7 32.1 c 1
+ 228.6 32.1 257.8 75.7 269.3 134.8 c 1
+ 279 186.6 250.3 227.1 198.8 227.1 c 1
+ 186.5 227.1 165.9 227.1 165.9 227.1 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0282.sc
+Encoding: 1114612 -1 2414
+Width: 325
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 263 451 basechar 0
+AnchorPoint: "bottom" 117 -237 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+156.3 -11.3 m 1
+ 130 -11.3 109.1 -7.2 90.1 2.1 c 1
+ 80.2 -53.4 76.7 -108.8 81.6 -145.8 c 1
+ 86.9 -180.6 97.3 -200.2 112.9 -216.6 c 1
+ 99.5 -237.1 l 1
+ 75.1 -219.7 46.6 -174.5 37.9 -121.1 c 1
+ 28.7 -61.6 39.3 10.3 61.5 115 c 1
+ 66.8 119 70.9 121.1 73.6 121.1 c 1
+ 82.7 121.1 86.8 119 86.8 115 c 1
+ 85.4 73.9 119.6 25.7 164.1 25.7 c 1
+ 203 25.7 235.5 50.3 244.9 95.5 c 1
+ 250 119 246.8 138.6 233.1 155 c 1
+ 202.1 188.9 187.5 187.9 157.5 213.5 c 1
+ 116.9 244.3 101 281.3 110 323.4 c 1
+ 125.6 397.2 198.1 448.5 267.9 448.5 c 1
+ 281.5 448.5 297.4 446.4 317.5 443.4 c 1
+ 336.6 439.3 349.6 436.3 357.5 435.2 c 1
+ 357.1 403.4 353.4 368.5 346.3 330.5 c 1
+ 345.6 327.4 341.5 325.3 333.4 325.3 c 1
+ 325.3 325.3 321.2 327.4 321.4 332.6 c 1
+ 323 370.5 300.1 412.6 263.9 412.6 c 1
+ 220.4 412.6 194.3 392.1 185.8 352.1 c 1
+ 181.5 331.6 181 316.1 193.5 302.8 c 1
+ 223.8 270 276.5 236.1 304 207.4 c 1
+ 323.1 186.8 331.4 157.1 325.8 130.3 c 1
+ 308.6 49.2 231.4 -11.3 156.3 -11.3 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0283.sc
+Encoding: 1114613 -1 2415
+Width: 305
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 184 682 basechar 0
+AnchorPoint: "bottom" 36 -242 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+132.9 428.2 m 1
+ 165.8 598.2 263.7 710.2 346.1 710.2 c 1
+ 375.9 710.2 394.5 697.8 401.7 684.3 c 1
+ 401.7 681.2 401.7 678.1 401.7 674.9 c 1
+ 399.6 651.1 390.4 626.2 370.8 626.2 c 1
+ 353.3 626.2 343 637.6 331.7 650.1 c 1
+ 324.4 657.3 316.2 665.6 301.8 665.6 c 1
+ 257.5 665.6 229.7 546.4 201.9 389.8 c 1
+ 201.9 389.8 165.8 175.2 141.1 44.6 c 1
+ 108.2 -125.5 10.3 -241.6 -72.1 -241.6 c 1
+ -102 -241.6 -120.5 -229.1 -127.7 -215.7 c 1
+ -127.7 -210.5 -127.7 -204.2 -126.7 -199.1 c 1
+ -123.6 -177.3 -114.3 -157.6 -96.8 -157.6 c 1
+ -79.3 -157.6 -69 -169 -57.7 -181.4 c 1
+ -50.5 -188.7 -42.2 -197 -27.8 -197 c 1
+ 12.4 -197 33 -124.4 64.9 40.4 c 1
+ 132.9 428.2 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0284.sc
+Encoding: 1114614 -1 2416
+Width: 305
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 184 682 basechar 0
+AnchorPoint: "bottom" 36 -242 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+-26.5 4.1 m 1
+ -16.5 51.3 l 1
+ 204.7 51.3 l 1
+ 194.8 4.1 l 1
+ -26.5 4.1 l 1
+132.9 428.2 m 1
+ 165.8 598.2 263.7 710.2 346.1 710.2 c 1
+ 375.9 710.2 394.5 697.8 401.7 684.3 c 1
+ 401.7 681.2 401.7 678.1 401.7 674.9 c 1
+ 399.6 651.1 390.4 626.2 370.8 626.2 c 1
+ 353.3 626.2 343 637.6 331.7 650.1 c 1
+ 324.4 657.3 316.2 665.6 301.8 665.6 c 1
+ 257.5 665.6 229.7 546.4 201.9 389.8 c 1
+ 201.9 389.8 165.8 175.2 141.1 44.6 c 1
+ 108.2 -125.5 10.3 -241.6 -72.1 -241.6 c 1
+ -102 -241.6 -120.5 -229.1 -127.7 -215.7 c 1
+ -127.7 -210.5 -127.7 -204.2 -126.7 -199.1 c 1
+ -123.6 -177.3 -114.3 -157.6 -96.8 -157.6 c 1
+ -79.3 -157.6 -69 -169 -57.7 -181.4 c 1
+ -50.5 -188.7 -42.2 -197 -27.8 -197 c 1
+ 12.4 -197 33 -124.4 64.9 40.4 c 1
+ 132.9 428.2 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0287.sc
+Encoding: 1114615 -1 2417
+Width: 307
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 263 451 basechar 0
+AnchorPoint: "bottom" 140 -126 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+250.9 452 m 1
+ 272.5 452 285.9 430.3 285.9 398.1 c 1
+ 285.9 386.7 283.9 369.1 278.7 343.2 c 1
+ 223.1 53.9 l 1
+ 296.2 53.9 l 1
+ 298.3 53.9 299.3 49.8 299.3 42.5 c 1
+ 299.3 33.2 295.2 22.8 286.9 10.4 c 1
+ 214.8 10.4 l 1
+ 190.1 -116.1 l 1
+ 189.1 -123.4 171.6 -126.5 139.7 -126.5 c 1
+ 131.4 -126.5 125.2 -126.5 121.1 -125.5 c 1
+ 146.9 10.4 l 1
+ 53.1 10.4 l 1
+ 50 10.4 48 14.5 48 23.8 c 1
+ 48 32.1 51.1 42.5 57.3 53.9 c 1
+ 155.1 53.9 l 1
+ 209.7 335.9 l 1
+ 211.8 344.2 212.8 352.5 212.8 361.8 c 1
+ 212.8 379.5 209.7 387.8 202.5 387.8 c 1
+ 179.8 387.8 154.1 353.5 140.7 338 c 1
+ 134.5 330.7 l 1
+ 131.4 330.7 121.1 349.4 121.1 354.6 c 1
+ 138.6 384.6 208.7 452 250.9 452 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0288.sc
+Encoding: 1114616 -1 2418
+Width: 307
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 245 544 basechar 0
+AnchorPoint: "bottom" 98 -240 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+128.4 176.3 m 1
+ 170 391.9 l 1
+ 96.8 391.9 l 1
+ 94.8 391.9 93.7 396.1 93.7 403.3 c 1
+ 93.7 412.6 97.9 423 106.1 435.4 c 1
+ 178.2 435.4 l 1
+ 202.9 561.9 l 1
+ 203.9 569.2 221.5 572.3 253.4 572.3 c 1
+ 261.6 572.3 267.8 572.3 271.9 571.3 c 1
+ 246.2 435.4 l 1
+ 339.9 435.4 l 1
+ 343 435.4 345.1 431.3 345.1 422 c 1
+ 345.1 413.7 342 403.3 335.8 391.9 c 1
+ 237.9 391.9 l 1
+ 196.2 176.3 l 1
+ 172.1 62.2 l 1
+ 160 -11.7 157.8 -71.1 165.4 -114 c 1
+ 175.7 -165.9 204.6 -197 241.6 -210.5 c 1
+ 244.7 -213.6 244.7 -219.8 241.6 -226 c 1
+ 238.5 -232.2 235.5 -236.4 230.3 -239.5 c 1
+ 173.7 -230.2 114.9 -198 97.4 -134.8 c 1
+ 85.3 -91.2 92.1 -10.9 104.4 62.2 c 1
+ 128.4 176.3 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni028A.sc
+Encoding: 1114617 -1 2419
+Width: 428
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 310 451 basechar 0
+AnchorPoint: "bottom" 214 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+367.3 398 m 1
+ 429.7 372.5 459.7 270.7 442.4 188.6 c 1
+ 420.9 86.7 338.1 -4.7 214.8 -4.7 c 1
+ 92.6 -4.7 50.2 98 69.3 188.6 c 1
+ 87.8 276 161.6 372.6 233.2 398.1 c 1
+ 230.7 394.6 l 1
+ 177.3 390.2 l 1
+ 150.8 390.2 139.7 391.6 127.1 359.3 c 1
+ 116.4 354 104.3 354.2 95.9 359.7 c 1
+ 105.9 389.4 115.8 418.3 124.7 446 c 1
+ 258.4 446 l 1
+ 269 446 276 441.3 274 431.4 c 1
+ 257.3 375.5 l 1
+ 194.6 334.5 155.5 262.5 139.8 188 c 1
+ 122.2 104.6 144.8 27.5 221.6 27.5 c 1
+ 293.4 27.5 352.3 96.9 371.6 188.6 c 1
+ 386.9 260.6 380 340.2 333.2 375.3 c 1
+ 340.4 432.1 l 1
+ 342.6 442.1 350.3 446 361.9 446 c 1
+ 492.9 446 l 1
+ 490.1 421.2 487.6 388.8 485.1 359.9 c 1
+ 475.8 354.5 463.8 353.7 453.2 359 c 1
+ 454.2 394 441.1 390.2 416.7 390.2 c 1
+ 368.4 394.5 l 1
+ 367.3 398 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni028B.sc
+Encoding: 1114618 -1 2420
+Width: 404
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 257 451 basechar 0
+AnchorPoint: "bottom" 161 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+88.6 425.1 m 1
+ 86.5 428.2 90.6 447.9 94.8 447.9 c 1
+ 112.3 447.9 171 424 171 357.7 c 1
+ 171 302.7 75.2 199.1 75.2 118.2 c 1
+ 75.2 71.5 107.1 60.1 139.1 60.1 c 1
+ 197.8 60.1 311.1 158.6 311.1 324.5 c 1
+ 311.1 395 299.7 416.8 286.3 439.6 c 1
+ 287.4 442.7 290.5 447.9 294.6 450 c 1
+ 303.9 450 340.9 415.7 345.1 405.4 c 1
+ 354.3 378.4 357.4 350.4 357.4 320.4 c 1
+ 357.4 102.6 237.9 -6.2 142.1 -6.2 c 1
+ 91.7 -6.2 36.1 37.3 36.1 133.7 c 1
+ 36.1 229.1 111.2 332.8 111.2 375.3 c 1
+ 111.2 402.3 96.8 417.8 88.6 425.1 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni028D.sc
+Encoding: 1114619 -1 2421
+Width: 627
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 417 451 basechar 0
+AnchorPoint: "bottom" 321 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+529 445.8 m 1
+ 575.3 445.8 605.2 408.5 605.2 354.6 c 1
+ 605.2 334.9 603.2 320.4 601.1 309 c 1
+ 566.1 126.5 l 1
+ 562 112 559.9 98.5 559.9 85 c 1
+ 559.9 67.4 563 59.1 570.2 59.1 c 1
+ 588.7 59.1 609.3 86.1 621.7 101.6 c 1
+ 626.8 107.8 l 1
+ 629.9 107.8 640.2 89.2 640.2 84 c 1
+ 623.8 56 557.8 -5.2 521.8 -5.2 c 1
+ 500.2 -5.2 486.8 16.6 486.8 48.7 c 1
+ 486.8 63.2 488.8 81.9 492.9 103.7 c 1
+ 523.8 262.3 l 1
+ 530 295.5 532.1 317.3 532.1 327.6 c 1
+ 532.1 366 521.8 381.5 489.9 381.5 c 1
+ 460 381.5 415.7 341.1 378.6 286.2 c 1
+ 362.1 150.3 350.8 70.5 344.6 46.7 c 1
+ 335.4 12.4 322 -5.2 303.4 -5.2 c 1
+ 277.7 -5.2 264.3 11.4 264.3 43.5 c 1
+ 264.3 88.1 278.7 149.3 306.5 227.1 c 1
+ 311.7 261.3 313.7 284.1 313.7 293.4 c 1
+ 313.7 326.6 310.6 349.4 304.5 361.8 c 1
+ 299.3 375.3 288 381.5 271.5 381.5 c 1
+ 192.2 381.5 110.8 226 110.8 125.5 c 1
+ 110.8 110.9 116 95.4 125.2 78.8 c 1
+ 135.5 62.2 140.7 49.8 140.7 41.5 c 1
+ 140.7 16.6 122.1 -5.2 98.5 -5.2 c 1
+ 85.1 -5.2 74.8 -2.1 65.5 3.1 c 1
+ 56.2 20.7 51.1 41.5 51.1 63.2 c 1
+ 51.1 150.3 93.3 253 146.9 323.5 c 1
+ 200.4 394 266.3 445.8 310.6 445.8 c 1
+ 359 445.8 386.9 409.5 386.9 351.5 c 1
+ 441.4 414.7 488.8 445.8 529 445.8 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni028E.sc
+Encoding: 1114620 -1 2422
+Width: 512
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 373 659 basechar 0
+AnchorPoint: "bottom" 278 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+564 687.4 m 1
+ 600.1 687.4 625.8 668.7 625.8 644.9 c 1
+ 625.8 623.1 617.6 607.6 602.1 599.3 c 1
+ 586.7 608.6 564 612.7 533.1 612.7 c 1
+ 476.5 612.7 427 581.6 384.8 520.5 c 1
+ 369.3 496.6 361.1 451 361.1 381.5 c 1
+ 361.1 232.2 374.5 59.1 422.9 59.1 c 1
+ 435.3 59.1 466.2 90.2 479.6 107.8 c 1
+ 482.6 107.8 492.9 89.2 492.9 84 c 1
+ 484.7 63.2 409.5 -5.2 375.5 -5.2 c 1
+ 336.4 -5.2 307.5 58.1 297.2 185.6 c 1
+ 288 299.6 285.9 351.5 285.9 416.8 c 1
+ 232.4 350.4 165.4 233.3 165.4 150.3 c 1
+ 165.4 109.9 173.6 72.6 191.2 39.4 c 1
+ 181.9 9.3 165.4 -5.2 139.7 -5.2 c 1
+ 109.8 -5.2 94.3 21.8 94.3 76.7 c 1
+ 94.3 152.4 124.2 239.5 182.9 338 c 1
+ 301.4 536 472.3 687.4 564 687.4 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0290.sc
+Encoding: 1114621 -1 2423
+Width: 437
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 324 451 basechar 0
+AnchorPoint: "bottom" 177 -237 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+44.4 0 m 1
+ 34.4 8.2 29.8 16.4 31.3 23.6 c 1
+ 31.7 25.7 31.9 26.6 33.1 27.7 c 1
+ 343.4 394.2 l 1
+ 208.6 395.1 l 1
+ 157.8 395.1 140.3 333.6 133.8 320.3 c 1
+ 131.1 316.1 123.4 314 110.7 314 c 1
+ 104.4 314 101 315.1 101.5 317.2 c 1
+ 102.1 320.3 107.3 336.6 118.1 366.4 c 1
+ 128.8 395.1 136.5 418.8 140.9 435.2 c 1
+ 175.3 431.1 203.9 429 225.7 429 c 1
+ 336.3 429 l 1
+ 369.8 429 407.6 432.1 448.6 437.2 c 1
+ 449.7 434.2 448.9 426 446.1 412.6 c 1
+ 141.9 62.6 l 1
+ 135.9 55.5 133.2 51.3 132.6 48.2 c 1
+ 131.4 43.1 134.6 41.1 141.9 41.1 c 1
+ 260.7 41.1 l 1
+ 311.4 41.1 336.7 70.8 361.4 123.2 c 1
+ 363.8 130.3 367.4 134.5 371 134.5 c 1
+ 384.6 134.5 391.9 130.3 394.7 122.1 c 1
+ 382.5 86.3 367.5 49.2 358 4.1 c 1
+ 347.6 -45.2 343.1 -100.6 350.8 -145.8 c 1
+ 357 -180.6 367.4 -200.2 383 -216.6 c 1
+ 369.6 -237.1 l 1
+ 345.2 -219.7 316.6 -174.5 304 -123.2 c 1
+ 295 -88.2 293.2 -49.2 302.7 0 c 1
+ 44.4 0 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0291.sc
+Encoding: 1114622 -1 2424
+Width: 435
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 332 451 basechar 0
+AnchorPoint: "bottom" 213 -112 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+44.4 0 m 1
+ 34.4 8.2 29.8 16.4 31.3 23.6 c 1
+ 31.7 25.7 31.9 26.6 33.1 27.7 c 1
+ 343.4 394.2 l 1
+ 208.6 395.1 l 1
+ 157.8 395.1 140.3 333.6 133.8 320.3 c 1
+ 131.1 316.1 123.4 314 110.7 314 c 1
+ 104.4 314 101 315.1 101.5 317.2 c 1
+ 102.1 320.3 107.3 336.6 118.1 366.4 c 1
+ 128.8 395.1 136.5 418.8 140.9 435.2 c 1
+ 175.3 431.1 203.9 429 225.7 429 c 1
+ 336.3 429 l 1
+ 369.8 429 407.6 432.1 448.6 437.2 c 1
+ 449.7 434.2 448.9 426 446.1 412.6 c 1
+ 141.9 62.6 l 1
+ 135.9 55.5 133.2 51.3 132.6 48.2 c 1
+ 131.4 43.1 134.6 41.1 141.9 41.1 c 1
+ 353.1 41.1 l 1
+ 344.4 0 l 1
+ 44.4 0 l 1
+345.9 41.1 m 1
+ 386.1 41.1 427.1 103.1 397.5 117.4 c 1
+ 366.5 130.5 343.3 74.5 323.3 21.3 c 1
+ 305.3 -27.1 272.3 -76.9 228 -112.1 c 1
+ 218.1 -93.2 l 1
+ 256.5 -62.6 277.1 -14 292.6 28 c 1
+ 322.3 106.6 371.8 173.3 417.5 153.7 c 1
+ 473.6 126.8 413.2 0 337.2 0 c 1
+ 345.9 41.1 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0292.sc
+Encoding: 1114623 -1 2425
+Width: 382
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 267 451 basechar 0
+AnchorPoint: "bottom" 130 -193 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+281 241.1 m 1
+ 333.3 202.2 348.7 121.1 329.5 30.1 c 1
+ 303.1 -94.6 197.5 -193.2 94 -193.2 c 1
+ 37 -193.2 -7.6 -155.8 -24.6 -117.2 c 1
+ -26.8 -109.9 -27.3 -103.7 -26.2 -98.5 c 1
+ -24.2 -89 -19 -84.7 -14.8 -84.7 c 1
+ -9.2 -90.1 l 1
+ 4.4 -103.5 34.2 -126.2 85.1 -126.2 c 1
+ 170 -126.2 238.3 -44.4 261.7 66.4 c 1
+ 283.1 167.6 236.1 228.9 189.2 234.1 c 1
+ 189.2 234.1 328.8 397.8 328.8 397.8 c 1
+ 193.1 398.8 l 1
+ 142.9 398.8 125.4 336.9 118.9 323.5 c 1
+ 116 319 107.5 316.9 93.6 316.9 c 1
+ 86.2 316.9 82.1 318 82.6 320.4 c 1
+ 83.2 323.5 88.6 340.1 99.6 370.1 c 1
+ 110.1 399 118.5 423.4 122.7 440.1 c 1
+ 158.5 436 188.2 433.7 210.7 433.7 c 1
+ 323.4 433.7 l 1
+ 358 433.7 397.1 437 439.3 442.2 c 1
+ 440.5 439.1 439.9 430.6 437 416.8 c 1
+ 281 241.1 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni0295.sc
+Encoding: 1114624 -1 2426
+Width: 374
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 262 693 basechar 0
+AnchorPoint: "bottom" 166 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+311.4 323.8 m 1
+ 321.4 323.8 320.1 323.8 312 284.1 c 1
+ 301.7 234.3 281.5 140 281.5 140 c 1
+ 273.7 102.6 269.9 71.5 270.4 47.7 c 1
+ 271.1 38.6 303.6 27.3 318 27.3 c 1
+ 320.8 27.3 322.2 22 320.2 12.4 c 1
+ 318.6 5 316.3 -0.3 312.8 -3.5 c 1
+ 215.6 1.8 l 1
+ 114.1 -3.5 l 1
+ 112.9 3.9 121.1 27.3 124.8 27.3 c 1
+ 135.7 27.3 174.6 38.6 179.3 47.7 c 1
+ 188.5 69.5 197.6 99.3 206.2 140 c 1
+ 234.3 273.4 l 1
+ 131.8 273.4 84 371 110.3 495.6 c 1
+ 137.3 623.3 222.3 720.9 338.9 720.9 c 1
+ 407.1 720.9 451.1 703.2 469.7 667.7 c 1
+ 459.8 620.8 443.3 597.9 419.1 597.9 c 1
+ 397.1 597.9 391.8 606 380 634.5 c 1
+ 367.5 666.2 349.4 681.9 323.2 681.9 c 1
+ 273.3 681.9 213.7 628.1 191.2 521.5 c 1
+ 167.8 410.8 159.4 324 311.4 323.8 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0296.sc
+Encoding: 1114625 -1 2427
+Width: 374
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 263 693 basechar 0
+AnchorPoint: "bottom" 167 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+174.5 393.7 m 1
+ 164.5 393.7 165.7 393.7 173.9 433.4 c 1
+ 184.2 483.1 204.4 577.5 204.4 577.5 c 1
+ 212.2 614.8 216 645.9 215.5 669.8 c 1
+ 214.8 678.9 182.2 690.2 167.9 690.2 c 1
+ 165 690.2 163.7 695.5 165.6 705 c 1
+ 167.3 712.5 169.5 717.8 173 721 c 1
+ 270.3 715.7 l 1
+ 371.7 721 l 1
+ 373.1 713.5 364.8 690.2 361 690.2 c 1
+ 350.2 690.2 311.3 678.9 306.5 669.8 c 1
+ 297.4 648 288.3 618.1 279.7 577.5 c 1
+ 251.5 444.1 l 1
+ 354.1 444.1 401.8 346.5 375.5 221.9 c 1
+ 348.6 94.1 263.6 -3.4 147.1 -3.4 c 1
+ 78.8 -3.4 34.7 14.2 16.2 49.8 c 1
+ 26.1 96.6 42.5 119.5 66.7 119.5 c 1
+ 88.8 119.5 94 111.5 106 82.9 c 1
+ 118.5 51.2 136.5 35.6 162.6 35.6 c 1
+ 212.6 35.6 272.1 89.4 294.7 196 c 1
+ 318.1 306.7 326.4 393.5 174.5 393.7 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni0298.sc
+Encoding: 1114626 -1 2428
+Width: 670
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 396 664 basechar 0
+AnchorPoint: "bottom" 300 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+299.7 -10.4 m 1
+ 152.4 -10.4 56.6 107.8 56.6 268.5 c 1
+ 56.6 473.8 233.8 691.5 439.8 691.5 c 1
+ 578.9 691.5 685 572.3 685 424 c 1
+ 685 190.8 501.6 -10.4 299.7 -10.4 c 1
+326.5 34.2 m 1
+ 469.7 34.2 590.2 222.9 590.2 409.5 c 1
+ 590.2 547.4 527.4 648 416.1 648 c 1
+ 267.8 648 150.4 463.4 150.4 276.8 c 1
+ 150.4 135.8 214.2 34.2 326.5 34.2 c 1
+359.2 280.4 m 1
+ 333.5 280.4 313.9 301.2 313.9 329.2 c 1
+ 313.9 366.5 348.9 400.7 382.9 400.7 c 1
+ 408.7 400.7 427.2 382.1 427.2 354.1 c 1
+ 427.2 316.7 393.2 280.4 359.2 280.4 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni029B.sc
+Encoding: 1114627 -1 2429
+Width: 530
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 376 565 basechar 0
+AnchorPoint: "bottom" 280 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+240 -5.2 m 1
+ 120.4 -5.2 46.7 100.6 73.5 227.9 c 1
+ 101.9 362.4 223.2 473.2 346.5 473.2 c 1
+ 375.4 473.2 417.3 465 456.1 451.6 c 1
+ 486.6 535.8 538.6 593.2 596.7 593.2 c 1
+ 628.4 593.2 647.5 580.9 653.4 557.4 c 1
+ 646.4 524.5 633.8 507.1 616.5 507.1 c 1
+ 596.6 507.1 602 554.3 574.8 554.3 c 1
+ 543.1 554.3 514.2 490.6 497.3 410.6 c 1
+ 484.5 350 l 1
+ 483 342.9 476.9 339.8 465.1 339.8 c 1
+ 460.6 339.8 457.2 340.8 455.8 342.9 c 1
+ 457.9 404.4 421 435.2 343.9 435.2 c 1
+ 257.8 435.2 175.3 344.8 152.5 237.1 c 1
+ 131 135.5 177.6 33.9 270.9 33.9 c 1
+ 309 33.9 337.2 39 355.6 48.2 c 1
+ 358.6 50.3 361.1 53.4 362.3 58.5 c 1
+ 374.6 117.1 l 1
+ 379.1 138.6 381.4 158.1 380.2 173.5 c 1
+ 370.3 182.7 349.5 186.8 335.2 187.9 c 1
+ 334.4 197.1 337 209.4 341.4 217.6 c 1
+ 387.9 214.5 417.7 213.5 431.3 213.5 c 1
+ 443.9 213.5 469.5 214.5 507.3 217.6 c 1
+ 507 207.4 504.4 195 500.2 187.9 c 1
+ 487.7 184.8 469.4 179.6 457.2 173.5 c 1
+ 450.7 160.1 446.8 141.6 441.3 115 c 1
+ 435.2 86.3 433.1 59.5 437.1 40 c 1
+ 403.1 20.5 364.1 7.2 332.2 2.1 c 1
+ 299.6 -2.1 279.9 -5.2 240 -5.2 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni029D.sc
+Encoding: 1114628 -1 2430
+Width: 345
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 235 642 basechar 0
+AnchorPoint: "bottom" 83 -265 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+152 93.3 m 1
+ 195.7 313.1 l 1
+ 201.9 344.2 201.9 357.7 201.9 364.9 c 1
+ 201.9 378.4 198.8 386.7 191.6 386.7 c 1
+ 186.4 386.7 176.1 379.5 165.8 370.1 c 1
+ 148.3 354.6 134.9 338 134.9 338 c 1
+ 131.8 338 121.5 356.7 121.5 361.8 c 1
+ 138 389.8 203.9 451 240 451 c 1
+ 261.6 451 275 429.2 275 397.1 c 1
+ 275 383.6 272.9 364.9 268.8 342.1 c 1
+ 221.1 93.3 l 1
+ 152 93.3 l 1
+223.3 103.7 m 1
+ 190.2 -53.1 99.7 -264.8 31.2 -264.8 c 1
+ -38.5 -264.8 -28.8 -161.6 45.2 -141 c 1
+ 99.1 -126.9 175.7 -128.2 243.4 -65.9 c 1
+ 255.5 -79.2 l 1
+ 183.4 -145.6 105.4 -159.2 47.9 -174.2 c 1
+ 17.9 -182.6 11.4 -224.6 39.7 -224.6 c 1
+ 98.5 -224.6 125.8 -30.9 154.2 103.7 c 1
+ 223.3 103.7 l 1
+243.1 669.8 m 1
+ 263.7 669.8 280.2 650.1 280.2 628.3 c 1
+ 280.2 595.1 256.5 566.1 224.5 566.1 c 1
+ 202.9 566.1 189.5 585.8 189.5 610.7 c 1
+ 189.5 642.8 213.2 669.8 243.1 669.8 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni029E.sc
+Encoding: 1114629 -1 2431
+Width: 500
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 350 451 basechar 0
+AnchorPoint: "bottom" 198 -264 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+463.1 451 m 1
+ 472.3 451 483.7 448.9 497.1 445.8 c 1
+ 384.8 -133.7 l 1
+ 379.6 -161.7 375.5 -180.4 375.5 -188.7 c 1
+ 375.5 -202.2 396.1 -208.4 438.4 -208.4 c 1
+ 440.4 -208.4 441.4 -210.5 441.4 -214.6 c 1
+ 441.4 -222.9 438.4 -230.2 433.2 -235.3 c 1
+ 388.9 -239.5 345.7 -248.8 303.4 -264.4 c 1
+ 299.3 -262.3 297.2 -256.1 297.2 -244.7 c 1
+ 297.2 -236.4 302.4 -210.5 310.6 -166.9 c 1
+ 364.2 112 l 1
+ 352.9 98.5 l 1
+ 323 63.2 261.2 -5.2 190.1 -5.2 c 1
+ 148.9 -5.2 112.9 24.9 112.9 65.3 c 1
+ 112.9 155.5 200.4 214.6 324 235.3 c 1
+ 282.8 297.6 250.9 339 229.3 358.7 c 1
+ 207.6 378.4 190.1 388.8 174.7 388.8 c 1
+ 150 388.8 125.2 362.9 113.9 343.2 c 1
+ 109.8 343.2 97.4 358.7 97.4 363.9 c 1
+ 104.6 387.8 158.2 450 198.4 450 c 1
+ 240.6 450 264.3 425.1 297.2 389.8 c 1
+ 329.2 356.7 377.6 271.6 391 247.8 c 1
+ 429.1 445.8 l 1
+ 441.4 448.9 452.8 451 463.1 451 c 1
+372.4 207.4 m 1
+ 353.9 207.4 329.2 201.1 298.3 192.8 c 1
+ 250.9 179.4 186 145.1 186 88.1 c 1
+ 186 58.1 199.4 43.5 227.2 43.5 c 1
+ 271.5 43.5 374.5 175.2 374.5 205.3 c 1
+ 374.5 206.3 373.5 207.4 372.4 207.4 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni02A1.sc
+Encoding: 1114630 -1 2432
+Width: 374
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 262 693 basechar 0
+AnchorPoint: "bottom" 166 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+43.6 129.3 m 1
+ 53.5 176.6 l 1
+ 260.2 176.6 l 1
+ 250.2 129.3 l 1
+ 43.6 129.3 l 1
+159.8 323.8 m 1
+ 311.8 324 340 410.8 363.4 521.5 c 1
+ 385.9 628.1 349.2 681.9 299.2 681.9 c 1
+ 273.1 681.9 248.3 666.2 222.5 634.5 c 1
+ 198.5 606 189.8 597.9 167.8 597.9 c 1
+ 143.6 597.9 136.8 620.8 146.7 667.7 c 1
+ 180.2 703.2 231.8 720.9 300 720.9 c 1
+ 416.5 720.9 460.3 623.3 433.3 495.6 c 1
+ 407.1 371 318.1 273.4 215.5 273.4 c 1
+ 187.3 140 l 1
+ 178.7 99.3 175.2 69.5 175.2 47.7 c 1
+ 176 38.6 210.2 27.3 220.9 27.3 c 1
+ 224.7 27.3 223.2 3.9 218.8 -3.5 c 1
+ 119.5 1.8 l 1
+ 20.1 -3.5 l 1
+ 17.9 -0.3 17.8 5 19.4 12.4 c 1
+ 21.4 22 24.9 27.3 27.9 27.3 c 1
+ 42.2 27.3 79.5 38.6 84.2 47.7 c 1
+ 94.7 71.5 104 102.6 112 140 c 1
+ 112 140 131.6 234.3 142.3 284.1 c 1
+ 151 323.8 149.8 323.8 159.8 323.8 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni02A2.sc
+Encoding: 1114631 -1 2433
+Width: 374
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 262 693 basechar 0
+AnchorPoint: "bottom" 166 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+138.7 129.3 m 1
+ 148.7 176.6 l 1
+ 355.4 176.6 l 1
+ 345.4 129.3 l 1
+ 138.7 129.3 l 1
+311.4 323.8 m 1
+ 321.4 323.8 320.1 323.8 312 284.1 c 1
+ 301.7 234.3 281.5 140 281.5 140 c 1
+ 273.7 102.6 269.9 71.5 270.4 47.7 c 1
+ 271.1 38.6 303.6 27.3 318 27.3 c 1
+ 320.8 27.3 322.2 22 320.2 12.4 c 1
+ 318.6 5 316.3 -0.3 312.8 -3.5 c 1
+ 215.6 1.8 l 1
+ 114.1 -3.5 l 1
+ 112.9 3.9 121.1 27.3 124.8 27.3 c 1
+ 135.7 27.3 174.6 38.6 179.3 47.7 c 1
+ 188.5 69.5 197.6 99.3 206.2 140 c 1
+ 234.3 273.4 l 1
+ 131.8 273.4 84 371 110.3 495.6 c 1
+ 137.3 623.3 222.3 720.9 338.9 720.9 c 1
+ 407.1 720.9 451.1 703.2 469.7 667.7 c 1
+ 459.8 620.8 443.3 597.9 419.1 597.9 c 1
+ 397.1 597.9 391.8 606 380 634.5 c 1
+ 367.5 666.2 349.4 681.9 323.2 681.9 c 1
+ 273.3 681.9 213.7 628.1 191.2 521.5 c 1
+ 167.8 410.8 159.4 324 311.4 323.8 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni02A3.sc
+Encoding: 1114632 -1 2434
+Width: 692
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 419 682 basechar 0
+AnchorPoint: "bottom" 323 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+330.6 -6.2 m 1
+ 309 -6.2 295.6 15.6 295.6 47.7 c 1
+ 295.6 71.5 305.9 118.2 309 130.6 c 1
+ 276 67.4 212.2 -5.2 163.8 -5.2 c 1
+ 100.9 -5.2 64.9 57 64.9 134.8 c 1
+ 64.9 284.1 220.4 451 357.4 451 c 1
+ 370.8 451 l 1
+ 399.6 605.5 l 1
+ 401.7 614.8 402.7 625.2 402.7 634.5 c 1
+ 402.7 648 382.1 654.2 339.9 654.2 c 1
+ 337.8 654.2 336.8 656.3 336.8 660.4 c 1
+ 336.8 668.7 339.9 676 345.1 681.2 c 1
+ 392.4 685.3 436.7 694.6 477.9 710.2 c 1
+ 482 707.1 484.1 700.9 484.1 690.5 c 1
+ 468.7 612.7 l 1
+ 371.8 109.9 l 1
+ 369.8 101.6 368.7 93.3 368.7 84 c 1
+ 368.7 66.4 371.8 58.1 379 58.1 c 1
+ 395.5 58.1 426.4 91.2 439.8 106.8 c 1
+ 447 115.1 l 1
+ 450.1 115.1 460.4 96.4 460.4 91.2 c 1
+ 442.9 61.2 372.9 -6.2 330.6 -6.2 c 1
+193.6 54.9 m 1
+ 246.2 54.9 318.3 181.4 337.8 286.2 c 1
+ 350.2 353.5 l 1
+ 355.4 379.5 344 403.3 318.3 403.3 c 1
+ 234.8 403.3 141.1 274.7 141.1 155.5 c 1
+ 141.1 88.1 158.6 54.9 193.6 54.9 c 1
+339.9 0 m 1
+ 331.7 0 327.5 9.3 327.5 27 c 1
+ 327.5 32.1 353.3 62.2 404.8 119.2 c 1
+ 455.3 176.3 506.8 231.2 634.5 370.1 c 1
+ 619 356.7 602.6 350.4 593.3 350.4 c 1
+ 546.9 350.4 489.2 387.8 463.5 387.8 c 1
+ 432.6 387.8 406.9 324.5 399.6 317.3 c 1
+ 396.6 314.1 393.5 315.2 390.4 320.4 c 1
+ 387.3 325.5 386.2 331.8 385.2 338 c 1
+ 396.6 374.3 445 451 487.2 451 c 1
+ 503.7 451 594.3 425.1 642.7 425.1 c 1
+ 667.4 425.1 686 451 710.7 451 c 1
+ 718.9 451 723.1 441.7 723.1 424 c 1
+ 723.1 419.9 543.8 219.8 492.3 164.8 c 1
+ 414.1 79.8 l 1
+ 425.4 89.2 447 100.6 457.3 100.6 c 1
+ 508.8 100.6 557.2 63.2 587.1 63.2 c 1
+ 598.4 63.2 610.8 72.6 621.1 86.1 c 1
+ 641.7 112 645.8 124.4 652 133.7 c 1
+ 654.1 137.9 658.2 135.8 661.3 130.6 c 1
+ 664.4 125.5 665.4 119.2 666.4 114 c 1
+ 653 77.8 607.7 0 563.4 0 c 1
+ 544.9 0 457.3 27 407.9 27 c 1
+ 383.2 27 364.6 0 339.9 0 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni02A4.sc
+Encoding: 1114633 -1 2435
+Width: 694
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 428 682 basechar 0
+AnchorPoint: "bottom" 291 -193 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+330.6 -6.2 m 1
+ 309 -6.2 295.6 15.6 295.6 47.7 c 1
+ 295.6 71.5 305.9 118.2 309 130.6 c 1
+ 276 67.4 212.2 -5.2 163.8 -5.2 c 1
+ 100.9 -5.2 64.9 57 64.9 134.8 c 1
+ 64.9 284.1 220.4 451 357.4 451 c 1
+ 370.8 451 l 1
+ 399.6 605.5 l 1
+ 401.7 614.8 402.7 625.2 402.7 634.5 c 1
+ 402.7 648 382.1 654.2 339.9 654.2 c 1
+ 337.8 654.2 336.8 656.3 336.8 660.4 c 1
+ 336.8 668.7 339.9 676 345.1 681.2 c 1
+ 392.4 685.3 436.7 694.6 477.9 710.2 c 1
+ 482 707.1 484.1 700.9 484.1 690.5 c 1
+ 468.7 612.7 l 1
+ 371.8 109.9 l 1
+ 369.8 101.6 368.7 93.3 368.7 84 c 1
+ 368.7 66.4 371.8 58.1 379 58.1 c 1
+ 395.5 58.1 426.4 91.2 439.8 106.8 c 1
+ 447 115.1 l 1
+ 450.1 115.1 460.4 96.4 460.4 91.2 c 1
+ 442.9 61.2 372.9 -6.2 330.6 -6.2 c 1
+193.6 54.9 m 1
+ 246.2 54.9 318.3 181.4 337.8 286.2 c 1
+ 350.2 353.5 l 1
+ 355.4 379.5 344 403.3 318.3 403.3 c 1
+ 234.8 403.3 141.1 274.7 141.1 155.5 c 1
+ 141.1 88.1 158.6 54.9 193.6 54.9 c 1
+593.1 241.1 m 1
+ 645.4 202.2 660.7 121.1 641.6 30.1 c 1
+ 615.2 -94.6 509.5 -193.2 406.1 -193.2 c 1
+ 349.1 -193.2 304.5 -155.8 287.5 -117.2 c 1
+ 285.3 -109.9 284.8 -103.7 285.9 -98.5 c 1
+ 287.9 -89 293.1 -84.7 297.3 -84.7 c 1
+ 302.9 -90.1 l 1
+ 316.5 -103.5 346.3 -126.2 397.2 -126.2 c 1
+ 482 -126.2 550.4 -44.4 573.8 66.4 c 1
+ 595.2 167.6 548.2 228.9 501.3 234.1 c 1
+ 501.3 234.1 640.9 397.8 640.9 397.8 c 1
+ 505.2 398.8 l 1
+ 455 398.8 437.4 336.9 431 323.5 c 1
+ 428.1 319 419.6 316.9 405.7 316.9 c 1
+ 398.3 316.9 394.2 318 394.7 320.4 c 1
+ 395.3 323.5 400.7 340.1 411.7 370.1 c 1
+ 422.2 399 430.5 423.4 434.8 440.1 c 1
+ 470.6 436 500.3 433.7 522.8 433.7 c 1
+ 635.5 433.7 l 1
+ 670.1 433.7 709.2 437 751.4 442.2 c 1
+ 752.6 439.1 752 430.6 749.1 416.8 c 1
+ 593.1 241.1 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni02A5.sc
+Encoding: 1114634 -1 2436
+Width: 726
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 467 682 basechar 0
+AnchorPoint: "bottom" 347 -112 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+330.6 -6.2 m 1
+ 309 -6.2 295.6 15.6 295.6 47.7 c 1
+ 295.6 71.5 305.9 118.2 309 130.6 c 1
+ 276 67.4 212.2 -5.2 163.8 -5.2 c 1
+ 100.9 -5.2 64.9 57 64.9 134.8 c 1
+ 64.9 284.1 220.4 451 357.4 451 c 1
+ 370.8 451 l 1
+ 399.6 605.5 l 1
+ 401.7 614.8 402.7 625.2 402.7 634.5 c 1
+ 402.7 648 382.1 654.2 339.9 654.2 c 1
+ 337.8 654.2 336.8 656.3 336.8 660.4 c 1
+ 336.8 668.7 339.9 676 345.1 681.2 c 1
+ 392.4 685.3 436.7 694.6 477.9 710.2 c 1
+ 482 707.1 484.1 700.9 484.1 690.5 c 1
+ 468.7 612.7 l 1
+ 371.8 109.9 l 1
+ 369.8 101.6 368.7 93.3 368.7 84 c 1
+ 368.7 66.4 371.8 58.1 379 58.1 c 1
+ 395.5 58.1 426.4 91.2 439.8 106.8 c 1
+ 447 115.1 l 1
+ 450.1 115.1 460.4 96.4 460.4 91.2 c 1
+ 442.9 61.2 372.9 -6.2 330.6 -6.2 c 1
+193.6 54.9 m 1
+ 246.2 54.9 318.3 181.4 337.8 286.2 c 1
+ 350.2 353.5 l 1
+ 355.4 379.5 344 403.3 318.3 403.3 c 1
+ 234.8 403.3 141.1 274.7 141.1 155.5 c 1
+ 141.1 88.1 158.6 54.9 193.6 54.9 c 1
+335.9 0 m 1
+ 325.9 8.2 321.3 16.4 322.8 23.6 c 1
+ 323.2 25.7 323.4 26.6 324.6 27.7 c 1
+ 634.9 394.2 l 1
+ 500.1 395.1 l 1
+ 449.3 395.1 431.8 333.6 425.3 320.3 c 1
+ 422.6 316.1 414.9 314 402.2 314 c 1
+ 395.9 314 392.5 315.1 392.9 317.2 c 1
+ 393.6 320.3 398.8 336.6 409.6 366.4 c 1
+ 420.2 395.1 428 418.8 432.4 435.2 c 1
+ 466.8 431.1 495.4 429 517.2 429 c 1
+ 627.8 429 l 1
+ 661.3 429 699.1 432.1 740.1 437.2 c 1
+ 741.2 434.2 740.4 426 737.6 412.6 c 1
+ 433.4 62.6 l 1
+ 427.3 55.5 424.7 51.3 424.1 48.2 c 1
+ 422.9 43.1 426.1 41.1 433.4 41.1 c 1
+ 644.6 41.1 l 1
+ 635.9 0 l 1
+ 335.9 0 l 1
+637.4 41.1 m 1
+ 677.6 41.1 718.6 103.1 689 117.4 c 1
+ 658 130.5 634.8 74.5 614.8 21.3 c 1
+ 596.8 -27.1 563.8 -76.9 519.5 -112.1 c 1
+ 509.5 -93.2 l 1
+ 548 -62.6 568.6 -14 584.1 28 c 1
+ 613.8 106.6 663.3 173.3 708.9 153.7 c 1
+ 765.1 126.8 704.7 0 628.7 0 c 1
+ 637.4 41.1 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni02A6.sc
+Encoding: 1114635 -1 2437
+Width: 508
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 340 544 basechar 0
+AnchorPoint: "bottom" 244 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+142.1 -6.2 m 1
+ 120.5 -6.2 107.1 15.6 107.1 47.7 c 1
+ 107.1 59.1 109.2 76.7 114.3 102.6 c 1
+ 170 391.9 l 1
+ 96.8 391.9 l 1
+ 94.8 391.9 93.7 396.1 93.7 403.3 c 1
+ 93.7 412.6 97.9 423 106.1 435.4 c 1
+ 178.2 435.4 l 1
+ 202.9 561.9 l 1
+ 203.9 569.2 221.5 572.3 253.4 572.3 c 1
+ 261.6 572.3 267.8 572.3 271.9 571.3 c 1
+ 246.2 435.4 l 1
+ 339.9 435.4 l 1
+ 343 435.4 345.1 431.3 345.1 422 c 1
+ 345.1 413.7 342 403.3 335.8 391.9 c 1
+ 237.9 391.9 l 1
+ 183.3 109.9 l 1
+ 181.3 101.6 180.2 93.3 180.2 84 c 1
+ 180.2 66.4 183.3 58.1 190.6 58.1 c 1
+ 213.2 58.1 239 92.3 252.3 107.8 c 1
+ 258.5 115.1 l 1
+ 261.6 115.1 271.9 96.4 271.9 91.2 c 1
+ 254.4 61.2 184.4 -6.2 142.1 -6.2 c 1
+345.1 -6.2 m 1
+ 305.9 -6.2 275 7.3 252.3 33.2 c 1
+ 249.3 38.4 247.2 45.6 247.2 52.9 c 1
+ 247.2 77.8 261.6 100.6 282.2 100.6 c 1
+ 291.5 100.6 300.8 95.4 308 86.1 c 1
+ 323.4 65.3 344 39.4 381.1 39.4 c 1
+ 411 39.4 431.6 63.2 431.6 87.1 c 1
+ 431.6 123.4 399.6 166.9 367.7 199.1 c 1
+ 335.8 231.2 303.9 279.9 303.9 326.6 c 1
+ 303.9 384.6 365.7 454.1 447 454.1 c 1
+ 486.2 454.1 517.1 440.6 539.7 414.7 c 1
+ 542.8 406.4 544.9 399.2 544.9 392.9 c 1
+ 544.9 368.1 530.5 347.3 509.9 347.3 c 1
+ 500.6 347.3 491.3 352.5 484.1 362.9 c 1
+ 468.7 382.6 448.1 408.5 411 408.5 c 1
+ 382.1 408.5 364.6 385.7 364.6 360.8 c 1
+ 364.6 324.5 396.6 281 428.5 248.8 c 1
+ 460.4 216.7 492.3 168 492.3 121.3 c 1
+ 492.3 45.6 431.6 -6.2 345.1 -6.2 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni02A7.sc
+Encoding: 1114636 -1 2438
+Width: 505
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 329 682 basechar 0
+AnchorPoint: "bottom" 182 -242 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+142.1 -6.2 m 1
+ 120.5 -6.2 107.1 15.6 107.1 47.7 c 1
+ 107.1 59.1 109.2 76.7 114.3 102.6 c 1
+ 170 391.9 l 1
+ 96.8 391.9 l 1
+ 94.8 391.9 93.7 396.1 93.7 403.3 c 1
+ 93.7 412.6 97.9 423 106.1 435.4 c 1
+ 178.2 435.4 l 1
+ 202.9 561.9 l 1
+ 203.9 569.2 221.5 572.3 253.4 572.3 c 1
+ 261.6 572.3 267.8 572.3 271.9 571.3 c 1
+ 246.2 435.4 l 1
+ 339.9 435.4 l 1
+ 343 435.4 345.1 431.3 345.1 422 c 1
+ 345.1 413.7 342 403.3 335.8 391.9 c 1
+ 237.9 391.9 l 1
+ 183.3 109.9 l 1
+ 181.3 101.6 180.2 93.3 180.2 84 c 1
+ 180.2 66.4 183.3 58.1 190.6 58.1 c 1
+ 213.2 58.1 239 92.3 252.3 107.8 c 1
+ 258.5 115.1 l 1
+ 261.6 115.1 271.9 96.4 271.9 91.2 c 1
+ 254.4 61.2 184.4 -6.2 142.1 -6.2 c 1
+332.7 428.2 m 1
+ 365.7 598.2 463.5 710.2 545.9 710.2 c 1
+ 575.8 710.2 594.3 697.8 601.5 684.3 c 1
+ 601.5 681.2 601.5 678.1 601.5 674.9 c 1
+ 599.5 651.1 590.2 626.2 570.6 626.2 c 1
+ 553.1 626.2 542.8 637.6 531.5 650.1 c 1
+ 524.3 657.3 516 665.6 501.6 665.6 c 1
+ 457.3 665.6 429.5 546.4 401.7 389.8 c 1
+ 401.7 389.8 365.7 175.2 340.9 44.6 c 1
+ 308 -125.5 210.1 -241.6 127.7 -241.6 c 1
+ 97.9 -241.6 79.3 -229.1 72.1 -215.7 c 1
+ 72.1 -210.5 72.1 -204.2 73.1 -199.1 c 1
+ 76.2 -177.3 85.5 -157.6 103 -157.6 c 1
+ 120.5 -157.6 130.8 -169 142.1 -181.4 c 1
+ 149.3 -188.7 157.6 -197 172 -197 c 1
+ 212.2 -197 232.8 -124.4 264.7 40.4 c 1
+ 332.7 428.2 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni02A8.sc
+Encoding: 1114637 -1 2439
+Width: 558
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 374 544 basechar 0
+AnchorPoint: "bottom" 256 -106 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+142.1 -6.2 m 1
+ 120.5 -6.2 107.1 15.6 107.1 47.7 c 1
+ 107.1 59.1 109.2 76.7 114.3 102.6 c 1
+ 170 391.9 l 1
+ 96.8 391.9 l 1
+ 94.8 391.9 93.7 396.1 93.7 403.3 c 1
+ 93.7 412.6 97.9 423 106.1 435.4 c 1
+ 178.2 435.4 l 1
+ 202.9 561.9 l 1
+ 203.9 569.2 221.5 572.3 253.4 572.3 c 1
+ 261.6 572.3 267.8 572.3 271.9 571.3 c 1
+ 246.2 435.4 l 1
+ 339.9 435.4 l 1
+ 343 435.4 345.1 431.3 345.1 422 c 1
+ 345.1 413.7 342 403.3 335.8 391.9 c 1
+ 237.9 391.9 l 1
+ 183.3 109.9 l 1
+ 181.3 101.6 180.2 93.3 180.2 84 c 1
+ 180.2 66.4 183.3 58.1 190.6 58.1 c 1
+ 213.2 58.1 239 92.3 252.3 107.8 c 1
+ 258.5 115.1 l 1
+ 261.6 115.1 271.9 96.4 271.9 91.2 c 1
+ 254.4 61.2 184.4 -6.2 142.1 -6.2 c 1
+364.8 -7.2 m 1
+ 248.7 -7.2 202.5 91.3 228.6 214.5 c 1
+ 255.2 340.8 341.1 447.5 453.6 447.5 c 1
+ 520.7 447.5 562.3 430.1 580.3 395.1 c 1
+ 570.5 349 554.9 326.4 533.1 326.4 c 1
+ 511.4 326.4 507.7 334.6 495.4 362.4 c 1
+ 484 394.2 465.5 409.5 438.3 409.5 c 1
+ 389.3 409.5 325.2 371.6 298.5 245.3 c 1
+ 277.5 145.8 326.3 59.5 402.4 59.5 c 1
+ 426 59.5 447.2 65.7 465.8 76 c 1
+ 481.9 41.1 l 1
+ 447.7 16.4 404.7 -7.2 364.8 -7.2 c 1
+451.7 66.3 m 1
+ 493.3 95.4 539.8 114.1 527.3 137.2 c 1
+ 508.3 167.4 465.1 106.3 435.4 42.4 c 1
+ 411.7 -7.2 378.7 -69 335 -105.6 c 1
+ 324.2 -87.3 l 1
+ 364.1 -54.1 386.2 7.1 407.9 52 c 1
+ 451.2 145 531.3 206.6 558.8 162.6 c 1
+ 577.8 127.6 529.9 75.7 466.6 31.3 c 1
+ 451.7 66.3 l 1
+EndSplineSet
+EndChar
+
+StartChar: heta.sc
+Encoding: 1114638 -1 2440
+Width: 389
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 241 451 basechar 0
+AnchorPoint: "bottom" 145 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+-4 -2.6 m 1
+ -5.6 -0.3 -6.9 3.4 -5.7 8.8 c 1
+ -3.8 17.6 4 19.2 6.8 19.2 c 1
+ 15.7 19.2 40.4 25.3 44.2 32.1 c 1
+ 49.9 44.4 55.5 64.9 61.7 92.9 c 1
+ 118.8 358.1 l 1
+ 124.9 386.1 127.9 406 127.7 418.9 c 1
+ 126.5 424.6 104.2 431.8 96.2 431.8 c 1
+ 93.5 431.8 86.1 433.8 87.8 442.2 c 1
+ 89.2 448.3 91.9 451.8 94.3 453.3 c 1
+ 104.7 453.3 120.5 452.6 140.2 451.8 c 1
+ 153.9 450.5 164.9 449.8 173.8 449.8 c 1
+ 183.4 449.8 195.4 450.5 209.7 451.8 c 1
+ 230.4 452.7 245.4 453.3 254.4 453.3 c 1
+ 255.7 449.5 244.8 431.8 241.8 431.8 c 1
+ 235.6 431.8 209.2 424.4 205.8 418.9 c 1
+ 199.5 404.6 193.1 383.4 187 355.4 c 1
+ 164.9 252.8 l 1
+ 165 251.5 l 1
+ 202.3 250.9 231.5 250.2 252.8 250.2 c 1
+ 278.4 250.2 311.5 251 352.1 251.7 c 1
+ 344.1 215 l 1
+ 303.3 215.7 270.6 216.5 245.8 216.5 c 1
+ 186.5 216.5 156.9 215.8 156.5 213.9 c 1
+ 131 95.6 l 1
+ 124.9 67.6 122.2 46.4 122.2 32.1 c 1
+ 123.3 26.4 146 19.2 152.5 19.2 c 1
+ 155.2 19.2 159.2 2.6 156 -2.7 c 1
+ 111.8 -0.4 86.2 1.2 78.9 1.2 c 1
+ -4 -2.6 l 1
+EndSplineSet
+EndChar
+
+StartChar: archaicsampi.sc
+Encoding: 1114639 -1 2441
+Width: 460
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 275 451 basechar 0
+AnchorPoint: "bottom" 179 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+98.7 -2.6 m 1
+ 97.1 -0.3 96.5 3.4 97.6 8.8 c 1
+ 99.5 17.6 106.8 19.2 109.6 19.2 c 1
+ 118.3 19.2 142.5 25.3 146.3 32.1 c 1
+ 152 44.4 157.6 64.9 163.7 92.9 c 1
+ 217 339.7 l 1
+ 225.5 379.3 228.8 403.2 226.7 410.7 c 1
+ 225.8 416.7 209.1 420.2 175.8 420.2 c 1
+ 156.8 420.2 141.1 401.2 122.8 360.8 c 1
+ 103.1 318.4 95.4 297.3 75.2 237.8 c 1
+ 72.4 227.9 67.3 223.3 57.4 223.3 c 1
+ 46.2 223.3 39.1 223.8 35.6 228.9 c 1
+ 98.8 462.9 l 1
+ 117 457.3 132.2 452.6 145.8 452.6 c 1
+ 201.9 452.6 244.8 449.8 275.4 449.8 c 1
+ 334.5 449.8 378.6 452.6 406.7 452.6 c 1
+ 422.1 452.6 439.5 457.6 459.1 463.2 c 1
+ 420.6 228.9 l 1
+ 415 223.8 408 223.3 397.9 223.3 c 1
+ 390.2 223.3 385.5 223.3 385.1 227.6 c 1
+ 391 298 393.1 342.4 391.8 362.2 c 1
+ 389.1 400 380.3 420.2 363.8 420.2 c 1
+ 329 420.2 310.2 416.8 306.7 410.7 c 1
+ 299.9 396.4 293 373.1 286.2 341.7 c 1
+ 233 95.6 l 1
+ 227.4 69 224.6 47.8 224.9 32.1 c 1
+ 226 26.4 248.7 19.2 255.2 19.2 c 1
+ 256.8 19.2 264 16.8 262.1 8.1 c 1
+ 261.3 4.3 259.7 0.4 258.3 -2.7 c 1
+ 214 -0.4 188.9 1.2 181.6 1.2 c 1
+ 98.7 -2.6 l 1
+EndSplineSet
+EndChar
+
+StartChar: sigmaLunateReversedSymbol.sc
+Encoding: 1114640 -1 2442
+Width: 493
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 284 451 basechar 0
+AnchorPoint: "bottom" 188 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+421 278.8 m 1
+ 421 124.7 278.3 -4.1 147.6 -4.1 c 1
+ 110.5 -4.1 63.5 -3.2 15.2 21.7 c 1
+ 9.6 25.8 -4.4 54.6 -3 62.1 c 1
+ -1.5 69.5 4.4 69.6 10.5 72.5 c 1
+ 34.1 46.5 75.8 20.3 135.8 20.3 c 1
+ 247.6 20.3 342 137 342 274.7 c 1
+ 342 363.2 301.1 433.4 226 433.4 c 1
+ 123.1 433.4 99.4 374.7 89.9 353.2 c 1
+ 84.4 351.9 80.2 352 77.5 352 c 1
+ 73.5 352 57.5 352.9 59.5 358.8 c 1
+ 62.3 365.7 90.1 442.3 90.1 442.3 c 1
+ 142.1 453.7 191.5 457.2 235.7 457.2 c 1
+ 351.3 457.2 421 382.4 421 278.8 c 1
+EndSplineSet
+EndChar
+
+StartChar: sigmaLunateSymbol.sc
+Encoding: 1114641 -1 2443
+Width: 491
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 266 451 basechar 0
+AnchorPoint: "bottom" 171 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+105.9 177 m 1
+ 105.9 92.5 145 20.3 238.5 20.3 c 1
+ 299.4 20.3 344.5 46.6 378.2 72.7 c 1
+ 382.6 69.8 389.1 69.3 387.7 62.1 c 1
+ 386.3 54.6 360.5 25.8 353.6 21.7 c 1
+ 296 -3.1 247.7 -4.1 210.7 -4.1 c 1
+ 95.8 -4.1 28.3 73.4 28.3 173.5 c 1
+ 28.3 291.4 134.1 457.2 303.7 457.2 c 1
+ 348 457.2 396.8 453.7 444.6 442.3 c 1
+ 444.6 442.3 441.8 365.6 441.8 358.8 c 1
+ 441.8 353.1 425.7 352 421.7 352 c 1
+ 419 352 414.8 351.9 409.3 353.2 c 1
+ 408.6 374.9 404.7 433.4 303 433.4 c 1
+ 210.2 433.4 105.9 321.5 105.9 177 c 1
+EndSplineSet
+EndChar
+
+StartChar: sigmaLunateDottedSymbol.sc
+Encoding: 1114642 -1 2444
+Width: 491
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 266 451 basechar 0
+AnchorPoint: "bottom" 171 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+263 220.8 m 1
+ 258.7 199.2 271.8 183.2 293.7 183.2 c 1
+ 314.7 183.2 335 200.5 339.3 221.3 c 1
+ 344.4 245 329.1 261 308 261 c 1
+ 285.5 261 268.1 245.1 263 220.8 c 1
+EndSplineSet
+Refer: 2443 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: sigmaLunateDottedReversedSymbol.sc
+Encoding: 1114643 -1 2445
+Width: 493
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 284 451 basechar 0
+AnchorPoint: "bottom" 188 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+183 220.8 m 1
+ 178.7 199.2 191.8 183.2 213.7 183.2 c 1
+ 234.7 183.2 254.2 200.5 258.6 221.3 c 1
+ 263.7 245 249.1 261 228 261 c 1
+ 205.5 261 188.1 245.1 183 220.8 c 1
+EndSplineSet
+Refer: 2442 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: upsilon.sc
+Encoding: 1114644 -1 2446
+Width: 419
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 229 451 basechar 0
+AnchorPoint: "bottom" 133 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+119.1 456.5 m 1
+ 219.8 456.5 223.9 349.9 219 284.6 c 1
+ 237.7 345 296 457.1 363 456.5 c 1
+ 392 456.5 408.1 453.4 415.4 436.1 c 1
+ 408.2 399.7 389.2 389.6 375.2 389.6 c 1
+ 358.1 389.6 354.6 396.7 348.2 404.6 c 1
+ 345.2 408.1 341.8 412.9 332.9 412.9 c 1
+ 295.1 412.9 227.1 259 198.2 111.3 c 1
+ 193.3 88.8 l 1
+ 188.5 64.2 187.1 50.5 187.8 32 c 1
+ 188.5 24.9 214.3 17.6 218.4 17.6 c 1
+ 222.2 17.6 224.3 2 222 -2.4 c 1
+ 194.3 -1 174.8 1.4 144.1 1.4 c 1
+ 112.9 1.4 94.3 -0.9 61.6 -2.4 c 1
+ 58.5 1.5 66.5 17.6 70.6 17.6 c 1
+ 77.7 17.6 105 24.5 109.5 32.1 c 1
+ 116.4 47.8 122.7 71.7 127.5 97.7 c 1
+ 137.2 145.5 l 1
+ 166.4 292 151.3 427.2 92.1 427.2 c 1
+ 79.7 427.2 67.2 423.7 50.2 413.3 c 1
+ 45.7 414.4 33.1 416.2 33.1 425.1 c 1
+ 54.2 445.9 83.2 456.5 119.1 456.5 c 1
+EndSplineSet
+EndChar
+
+StartChar: omega.sc
+Encoding: 1114645 -1 2447
+Width: 565
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 310 451 basechar 0
+AnchorPoint: "bottom" 214 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+303.5 49.1 m 1
+ 359.5 49.7 l 1
+ 388.8 49.7 402.3 45.9 417.1 84.1 c 1
+ 429.1 88.7 440.2 88.7 447 84 c 1
+ 437.7 55.8 427 24.1 419.7 0 c 1
+ 275.5 0 l 1
+ 264.7 0 257.8 1.7 259.5 10.2 c 1
+ 275.7 67.7 l 1
+ 343.8 104.6 386.7 188.6 401.3 264.5 c 1
+ 420.1 361.7 382.6 436.8 301.4 436.8 c 1
+ 212.5 436.8 152.6 353.9 135.5 265.1 c 1
+ 120.3 186.5 132.3 110.7 185 67.6 c 1
+ 179.2 10.8 l 1
+ 177.6 2.6 169.7 0 159.3 0 c 1
+ 11.6 0 l 1
+ 13.6 26.9 15.1 55.1 16.7 84.1 c 1
+ 26.7 88.8 37.9 88.8 46 84 c 1
+ 46 47.7 60.1 49.7 90.8 49.7 c 1
+ 148.6 49.7 l 1
+ 82.6 76 44.8 175.4 61.9 264.5 c 1
+ 79.9 357.4 171.5 461.9 306 461.9 c 1
+ 443.4 461.9 494.9 369.3 474.7 264.5 c 1
+ 458.5 180.4 382.5 75.8 303.5 49.1 c 1
+EndSplineSet
+EndChar
+
+StartChar: iotadieresis.sc
+Encoding: 1114646 -1 2448
+Width: 270
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 208 628 basechar 0
+AnchorPoint: "bottom" 83 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 838 -1 N 1 0 0 1 0 0 2
+Refer: 393 776 N 1 0 0 1 -7 21 2
+EndChar
+
+StartChar: gamma.sc
+Encoding: 1114647 -1 2449
+Width: 405
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 239 451 basechar 0
+AnchorPoint: "bottom" 143 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+-11.1 -2.4 m 1
+ -14.8 1.3 -11.7 15.3 -7.9 19 c 1
+ -0.4 19 34.6 21.9 38 29.3 c 1
+ 43.5 40.3 47 59.4 51.2 79.9 c 1
+ 108.8 371.8 l 1
+ 112.2 392.3 117.1 411.4 115.7 422.4 c 1
+ 115 429.8 81.3 432.7 73.7 432.7 c 1
+ 71.5 436.3 73.1 450.1 77.5 453.7 c 1
+ 104.3 453.7 126.6 451.7 159.4 451.7 c 1
+ 248.1 451.7 296.7 454.4 369 454.4 c 1
+ 367.6 424.2 376.5 377.4 381.4 340.3 c 1
+ 378.6 337.5 366.4 335.6 357.9 335.6 c 1
+ 349.9 335.6 343.3 335.8 343.3 340.3 c 1
+ 339.9 376.5 330.2 397.7 316.3 409.3 c 1
+ 302 421.5 273.2 427.2 251 427.2 c 1
+ 231.6 427.2 l 1
+ 208 427.2 199 426.9 190.5 420.9 c 1
+ 185.7 417.5 180.2 382 178.1 371.8 c 1
+ 120.5 79.9 l 1
+ 116.3 59.4 112.2 40.3 113.5 29.3 c 1
+ 114.2 21.9 147.9 19 155.5 19 c 1
+ 157.8 15.3 155.1 1.3 150.6 -2.4 c 1
+ 122.4 -0.9 97.9 1.4 71.3 1.4 c 1
+ 44.6 1.4 17.9 -0.9 -11.1 -2.4 c 1
+EndSplineSet
+EndChar
+
+StartChar: delta.sc
+Encoding: 1114648 -1 2450
+Width: 461
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 257 451 basechar 0
+AnchorPoint: "bottom" 162 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+289.1 44.3 m 1
+ 269.7 124.8 242 251 222.6 362.2 c 1
+ 220.6 364.2 39.7 44.3 39.7 44.3 c 1
+ 52.2 44.3 279.2 44.3 289.1 44.3 c 1
+260 448.4 m 1
+ 295.4 277.5 319 196.8 357.8 23.2 c 1
+ 349.2 3.8 320.3 -2.4 311.9 -4.1 c 1
+ 308.6 -2.2 289.4 2.1 275.3 2.1 c 1
+ 113.2 2.1 -17.8 0 -17.8 0 c 1
+ -21.2 0 -29.1 3 -27.9 7.5 c 1
+ -27.9 7.5 112.9 230.3 202.5 375.2 c 1
+ 213.6 393.7 217.7 406 224.7 423.1 c 1
+ 230.5 432.9 259.2 452.1 260 448.4 c 1
+EndSplineSet
+EndChar
+
+StartChar: theta.sc
+Encoding: 1114649 -1 2451
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 306 451 basechar 0
+AnchorPoint: "bottom" 210 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+236.8 242.5 m 1
+ 194.8 242.5 192 248.7 167.1 267.9 c 1
+ 162.5 266.4 154.2 260.6 154.2 255.5 c 1
+ 156.4 239.1 165.7 198.5 170 188.2 c 1
+ 171.6 186.7 174.1 184.4 176.6 186.8 c 1
+ 200 208.5 224.9 213.3 268.9 213.3 c 1
+ 310.9 213.3 313.7 207.1 338.7 187.9 c 1
+ 343.2 189.4 351.5 195.2 351.5 200.2 c 1
+ 349.4 216.7 340 257.2 335.7 267.5 c 1
+ 334.1 269.1 331.6 271.4 329.1 269 c 1
+ 305.7 247.2 280.8 242.5 236.8 242.5 c 1
+EndSplineSet
+Refer: 844 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: lambda.sc
+Encoding: 1114650 -1 2452
+Width: 414
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 243 451 basechar 0
+AnchorPoint: "bottom" 147 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 851 -1 N -1 0 0 -1 388.818 449 2
+EndChar
+
+StartChar: xi.sc
+Encoding: 1114651 -1 2453
+Width: 488
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 271 451 basechar 0
+AnchorPoint: "bottom" 175 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+297.2 176.4 m 1
+ 294.7 176.4 286.8 180.2 284.3 189.3 c 1
+ 282.1 196.8 285.1 201 282.5 201 c 1
+ 145.6 201 l 1
+ 142.9 201 140.3 196.6 137 192.6 c 1
+ 128.9 183.9 122.9 183.2 122 183.2 c 1
+ 116.2 183.2 110 183.9 111.6 192 c 1
+ 111.9 194.1 129.5 244.7 133.9 257.6 c 1
+ 137.2 267.4 145.1 272.6 150 272.6 c 1
+ 152.6 272.6 160.4 268.7 163 259.7 c 1
+ 165.1 252.1 162.1 248 164.8 248 c 1
+ 301.7 248 l 1
+ 304.4 248 307.1 252.3 310.8 256.3 c 1
+ 318.1 265.1 324.3 265.7 325.2 265.7 c 1
+ 331 265.7 337.2 265 335.7 256.9 c 1
+ 335.4 255.6 329.3 240.5 316.6 201.6 c 1
+ 314.6 195.4 306.7 176.4 297.2 176.4 c 1
+-0 -5.5 m 1
+ -6 -5.5 -10.5 0.9 -8.8 5.4 c 1
+ -4.3 18.4 -0.8 26.6 1.1 33.4 c 1
+ 25 106.6 l 1
+ 29.6 109.8 35.1 109.9 42.1 109.9 c 1
+ 51.6 109.9 58.6 110 56.5 104.5 c 1
+ 54.6 98.3 l 1
+ 42.5 58.2 69.1 55.9 103.1 55.9 c 1
+ 292.5 55.9 l 1
+ 313.1 55.9 338 66.2 351.6 104.5 c 1
+ 353.6 109.8 359.9 109.9 367.8 109.9 c 1
+ 375.1 109.9 381.3 109.2 383.8 105.9 c 1
+ 372.1 75.8 l 1
+ 366.4 62.8 361.1 49.1 356.7 36.1 c 1
+ 350.5 15.3 341.7 -5.5 332.2 -5.5 c 1
+ 327.1 -5.5 324.4 -5.6 317.2 -0.2 c 1
+ 314 2.2 309.2 4.1 302.9 4.1 c 1
+ 34.9 4.1 l 1
+ 29.8 4.1 24.6 2.2 20 -0.2 c 1
+ 10.7 -5.1 5.6 -5.5 -0 -5.5 c 1
+88.5 342.5 m 1
+ 81.2 342.5 75 343.2 72.6 346.5 c 1
+ 84.9 376.6 l 1
+ 90 389.6 95.2 403.3 99.6 416.2 c 1
+ 111 445.3 115 457.8 122.2 457.8 c 1
+ 126.1 457.8 132.3 457.7 139.1 452.5 c 1
+ 142.3 450.1 147.1 448.3 153.4 448.3 c 1
+ 402 448.3 l 1
+ 407.6 448.3 412.9 450.1 417.6 452.6 c 1
+ 426.8 457.4 432.9 457.8 437.6 457.8 c 1
+ 444.4 457.8 447.6 453.9 446.8 449.7 c 1
+ 444.1 435.3 437.7 425.8 435.7 418.9 c 1
+ 411.9 345.8 l 1
+ 408.2 342.6 401.8 342.5 394.8 342.5 c 1
+ 385.3 342.5 379.3 342.3 380.4 347.9 c 1
+ 381.3 352.7 383.3 356.1 384.5 362.2 c 1
+ 388.9 385.4 381.2 396.5 333.8 396.5 c 1
+ 163.8 396.5 l 1
+ 145 396.5 119 386.1 104.7 347.8 c 1
+ 102.7 342.6 97.5 342.5 88.5 342.5 c 1
+EndSplineSet
+EndChar
+
+StartChar: pi.sc
+Encoding: 1114652 -1 2454
+Width: 490
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 271 451 basechar 0
+AnchorPoint: "bottom" 176 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+267.7 451 m 1
+ 293.4 451 429.1 452.7 457 454.1 c 1
+ 460 450.4 456.8 436.4 453 432.7 c 1
+ 445.5 432.7 410.5 429.8 407.1 422.3 c 1
+ 401.5 411.4 398.1 392.3 393.9 371.8 c 1
+ 336.3 79.9 l 1
+ 332.1 59.4 328 40.3 329.4 29.3 c 1
+ 330.1 21.9 363.8 19 371.4 19 c 1
+ 373.6 15.3 371.6 1.3 367.1 -2.4 c 1
+ 339 -0.9 313.8 1.4 287.1 1.4 c 1
+ 260.3 1.4 233.6 -0.9 204.6 -2.4 c 1
+ 201.6 1.3 204.9 15.3 208.6 19 c 1
+ 216.1 19 251.1 21.9 254.5 29.3 c 1
+ 260.1 40.3 263.5 59.4 267.7 79.9 c 1
+ 325.3 371.8 l 1
+ 329.5 392.3 332.9 410.1 331.5 421 c 1
+ 330.9 427.9 285.8 430 263.5 430 c 1
+ 239.9 430 195.1 427.9 192 421 c 1
+ 186.4 410 183.6 392.3 179.5 371.8 c 1
+ 121.9 79.9 l 1
+ 117.7 59.4 113.5 40.3 114.9 29.3 c 1
+ 115.6 21.9 149.3 19 156.9 19 c 1
+ 159.2 15.3 156.5 1.3 152 -2.4 c 1
+ 123.8 -0.9 98.6 1.4 71.9 1.4 c 1
+ 45.2 1.4 19.2 -0.9 -9.8 -2.4 c 1
+ -12.8 1.3 -10.3 15.3 -6.5 19 c 1
+ 1 19 36.7 21.9 40.1 29.3 c 1
+ 45.6 40.3 49.1 59.4 53.3 79.9 c 1
+ 110.9 371.8 l 1
+ 115 392.3 118.5 411.4 117.1 422.4 c 1
+ 116.4 429.8 82.7 432.7 75.1 432.7 c 1
+ 72.9 436.4 75.5 450.4 80 454.1 c 1
+ 107.1 452.7 242 451 267.7 451 c 1
+EndSplineSet
+EndChar
+
+StartChar: sigma.sc
+Encoding: 1114653 -1 2455
+Width: 458
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 252 451 basechar 0
+AnchorPoint: "bottom" 157 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+198 229.7 m 1
+ 151.4 330.2 63.6 441.6 63.5 444.3 c 1
+ 64.6 450 77.2 459 80.2 459.7 c 1
+ 135.6 455.5 163.1 453.1 219.2 453.1 c 1
+ 332.2 453.1 l 1
+ 351.8 453.1 377.2 457.7 392.8 459.9 c 1
+ 387.7 412.6 386.6 373.7 391.6 341.7 c 1
+ 388.5 338.9 375.4 335.6 367.5 335.6 c 1
+ 361.5 335.6 356.4 335.2 354.7 339 c 1
+ 351.3 394.4 330.2 427.9 289.9 427.9 c 1
+ 157.6 427.9 l 1
+ 269.3 243.9 l 1
+ 174.6 136.2 63.1 25.1 63.1 25.1 c 1
+ 225.6 25.1 l 1
+ 250.9 25.1 269.1 35.7 284.5 49.2 c 1
+ 307.2 69 320.9 96.3 331.8 116.2 c 1
+ 333.3 118.4 342.2 118.8 347.5 118.8 c 1
+ 356.8 118.8 365.2 115.9 368.1 112 c 1
+ 342 57.7 329.8 35 315.2 0 c 1
+ 3.6 0 l 1
+ -6.3 0 -17.1 4.5 -12.4 10.2 c 1
+ -12.4 10.2 201.3 229.7 198 229.7 c 1
+EndSplineSet
+EndChar
+
+StartChar: phi.sc
+Encoding: 1114654 -1 2456
+Width: 456
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 252 451 basechar 0
+AnchorPoint: "bottom" 156 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+76.8 -2.3 m 1
+ 75.1 -0.1 74.6 3.6 75.6 8.8 c 1
+ 77.2 17.4 83.5 19 86.2 19 c 1
+ 95.8 19 122.4 25.1 126.1 32.1 c 1
+ 129.2 38.2 133 51.1 137.7 72.1 c 1
+ 51.6 79.6 -7 139.3 7.9 216.6 c 1
+ 23.6 298 104.8 362.4 196.9 378.8 c 1
+ 200.3 399.9 201.5 412.8 200.7 418.9 c 1
+ 199.7 426 175.6 432.7 166.2 432.7 c 1
+ 163.7 432.7 157.6 434 159.2 442.2 c 1
+ 160.3 448.2 162.3 451.8 164.8 454 c 1
+ 248.7 450.3 l 1
+ 256.2 450.3 282.7 451.9 329.4 454.1 c 1
+ 329.5 451.1 329.6 447.4 328.7 442.9 c 1
+ 327.1 434.3 320.8 432.7 318.1 432.7 c 1
+ 310.8 432.7 282.9 424.6 280 418.9 c 1
+ 274.5 407.4 270.9 395.2 267.9 383 c 1
+ 355 377.6 416.1 317.2 400.9 238.5 c 1
+ 384.9 155.7 302.9 90 208.3 74.3 c 1
+ 205.7 57.2 204.9 42.9 205.4 32 c 1
+ 206.1 26.2 231 19 238 19 c 1
+ 240.5 19 246.5 16.6 244.9 8.1 c 1
+ 244.1 4.3 242.6 0.6 241.3 -2.4 c 1
+ 195.7 -0.2 169.8 1.4 162.3 1.4 c 1
+ 76.8 -2.3 l 1
+144.1 101.7 m 1
+ 191.3 346.3 l 1
+ 58.5 310.3 23.2 127.7 144.1 101.7 c 1
+213.4 104.2 m 1
+ 270.4 117.3 316.2 173 327.5 231.7 c 1
+ 338.6 289.5 311.4 344.3 261.2 352 c 1
+ 213.4 104.2 l 1
+EndSplineSet
+EndChar
+
+StartChar: psi.sc
+Encoding: 1114655 -1 2457
+Width: 585
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 312 451 basechar 0
+AnchorPoint: "bottom" 216 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+141.1 -2.3 m 1
+ 139.4 -0.1 138.8 3.6 139.8 8.8 c 1
+ 141.5 17.4 147.7 19 150.4 19 c 1
+ 160 19 186.6 25.1 190.4 32.1 c 1
+ 196 44.4 201.2 64.9 206.6 92.9 c 1
+ 228.6 206.9 l 1
+ 198.3 211 175 221.3 159.2 237.1 c 1
+ 143.6 253.5 131 272.6 122.2 294.5 c 1
+ 104.1 338.3 99.7 382.7 93 398.4 c 1
+ 85.2 417.9 72.2 427.2 53.4 427.2 c 1
+ 52.1 430.9 51.1 433.8 51.8 437.4 c 1
+ 52.1 438.8 52.4 440.2 53.2 440.9 c 1
+ 64.1 447.2 79 449.6 98.5 449.6 c 1
+ 127.3 449.6 149.7 429.9 162.8 386.8 c 1
+ 175.8 346.5 178.1 287.7 209.1 246.7 c 1
+ 216.8 236.6 222.7 228.3 232.3 225.8 c 1
+ 257.8 358.1 l 1
+ 263.2 386.1 265.9 406.6 265 418.9 c 1
+ 263.9 426 239.8 432.7 230.5 432.7 c 1
+ 227.9 432.7 221.8 434 223.4 442.2 c 1
+ 224.6 448.2 226.5 451.8 229.1 454 c 1
+ 312.9 450.3 l 1
+ 320.5 450.3 347 451.9 393.6 454.1 c 1
+ 393.7 451.1 393.8 447.4 393 442.9 c 1
+ 391.3 434.3 385 432.7 382.3 432.7 c 1
+ 375.1 432.7 347.1 424.6 344.2 418.9 c 1
+ 337.3 403.2 331.3 382 326.1 355.4 c 1
+ 300.9 224.5 l 1
+ 312.5 226.6 322.3 235.7 335 246.8 c 1
+ 381.8 287.8 406.8 346.5 435.3 386.9 c 1
+ 465.2 430.1 495.7 449.6 523.6 449.6 c 1
+ 543.3 449.6 557.2 447.3 565.8 440.9 c 1
+ 566.3 440.2 566.1 438.8 565.8 437.4 c 1
+ 565.1 433.8 563.1 430.9 560.3 427.2 c 1
+ 541.6 427.2 524.9 417.9 509.6 398.4 c 1
+ 507 395 498.7 382 486 360.1 c 1
+ 460 316.4 425.8 269.9 381.1 237 c 1
+ 359.2 221.3 331.4 210.9 297.5 206.8 c 1
+ 276 95.6 l 1
+ 270.9 69 268.7 47.8 269.6 32.1 c 1
+ 270.3 26.2 295.2 19 302.3 19 c 1
+ 304.7 19 310.7 16.6 309.1 8.1 c 1
+ 308.4 4.3 306.9 0.6 305.6 -2.4 c 1
+ 259.9 -0.2 234.1 1.4 226.5 1.4 c 1
+ 141.1 -2.3 l 1
+EndSplineSet
+EndChar
+
+StartChar: upsilondieresis.sc
+Encoding: 1114656 -1 2458
+Width: 419
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 266 628 basechar 0
+AnchorPoint: "bottom" 133 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 2446 -1 N 1 0 0 1 0 0 2
+Refer: 393 776 N 1 0 0 1 51 21 2
+EndChar
+
+StartChar: kaiSymbol.sc
+Encoding: 1114657 -1 2459
+Width: 391
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 231 451 basechar 0
+AnchorPoint: "bottom" 107 -132 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+167 -131.9 m 1
+ 133.9 -131.9 121.9 -90.6 122.7 -73.9 c 1
+ 123.9 -66.5 135.2 -61.5 141.5 -57.8 c 1
+ 147.6 -71.5 155.8 -87.7 172.6 -87.7 c 1
+ 219.3 -87.7 243 -37.8 259.7 2 c 1
+ 250.2 -3.5 239.3 -2.7 227.4 -2.7 c 1
+ 160.7 -2.7 128.3 117.2 126.3 206.5 c 1
+ 91.6 157.4 67.9 105.6 61.5 67.6 c 1
+ 57.3 36.1 54.6 8.8 55.9 1.3 c 1
+ 48.7 -7.6 40.1 -10.9 31.7 -10.9 c 1
+ 26.8 -10.9 -14.2 3.5 -12 14.3 c 1
+ -12 14.3 17.9 142.1 38 242.6 c 1
+ 40.8 257 58.8 371.1 66.4 442.9 c 1
+ 69.2 448.3 83.6 455.1 89.3 455.1 c 1
+ 107.8 455.1 137.2 440.6 135.1 429.2 c 1
+ 134.4 424.4 115.6 364.3 107.3 320.5 c 1
+ 95.5 261 85.6 214 78.6 177.1 c 1
+ 139.2 291.1 238.2 412.8 289.3 451.9 c 1
+ 295 455.1 346.6 441 347.4 439.5 c 1
+ 350.2 435.4 350.9 430.5 348.1 425 c 1
+ 291.9 393.6 214.2 317.7 153.8 239.2 c 1
+ 159.3 126.3 216.1 40.8 260 40.8 c 1
+ 279.8 40.8 290.4 52.6 293.6 54.5 c 1
+ 296 54.5 306.7 39.9 303.7 34.8 c 1
+ 296.6 16 241.2 -131.9 167 -131.9 c 1
+EndSplineSet
+EndChar
+
+StartChar: UpsilonhookSymbol.sc
+Encoding: 1114658 -1 2460
+Width: 419
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 229 451 basechar 0
+AnchorPoint: "bottom" 133 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+119.1 456.5 m 1
+ 219.8 456.5 223.9 349.9 219 284.6 c 1
+ 237.7 345 296 457.1 363 456.5 c 1
+ 392 456.5 408.1 453.4 415.4 436.1 c 1
+ 408.2 399.7 389.2 389.6 375.2 389.6 c 1
+ 358.1 389.6 354.6 396.7 348.2 404.6 c 1
+ 345.2 408.1 341.8 412.9 332.9 412.9 c 1
+ 295.1 412.9 227.1 259 198.2 111.3 c 1
+ 193.3 88.8 l 1
+ 188.5 64.2 187.1 50.5 187.8 32 c 1
+ 188.5 24.9 214.3 17.6 218.4 17.6 c 1
+ 222.2 17.6 224.3 2 222 -2.4 c 1
+ 194.3 -1 174.8 1.4 144.1 1.4 c 1
+ 112.9 1.4 94.3 -0.9 61.6 -2.4 c 1
+ 58.5 1.5 66.5 17.6 70.6 17.6 c 1
+ 77.7 17.6 105 24.5 109.5 32.1 c 1
+ 116.4 47.8 122.7 71.7 127.5 97.7 c 1
+ 137.2 145.5 l 1
+ 166.4 292 151.3 427.2 92.1 427.2 c 1
+ 79.7 427.2 67.2 423.7 50.2 413.3 c 1
+ 45.7 414.4 33.1 416.2 33.1 425.1 c 1
+ 54.2 445.9 83.2 456.5 119.1 456.5 c 1
+EndSplineSet
+EndChar
+
+StartChar: UpsilondieresishookSymbol.sc
+Encoding: 1114659 -1 2461
+Width: 419
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 266 628 basechar 0
+AnchorPoint: "bottom" 133 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 2460 -1 N 1 0 0 1 0 0 2
+Refer: 393 776 N 1 0 0 1 51 21 2
+EndChar
+
+StartChar: koppaArchaic.sc
+Encoding: 1114660 -1 2462
+Width: 518
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 320 451 basechar 0
+AnchorPoint: "bottom" 191 -155 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+316.9 457.2 m 1
+ 429.5 457.2 505.9 364.2 477.2 218.7 c 1
+ 453.6 98.9 354.3 5.8 252.3 -5.1 c 1
+ 244 -54.2 234.3 -129.3 236.4 -143 c 1
+ 229.2 -151.8 219.8 -155.2 211.4 -155.2 c 1
+ 206.6 -155.2 166.3 -140.7 168.5 -130 c 1
+ 168.5 -130 181.6 -72.6 196.2 -5.1 c 1
+ 100.4 6.5 40 93.5 67.1 231 c 1
+ 92.3 359.6 205.9 457.2 316.9 457.2 c 1
+314.8 428.6 m 1
+ 224.2 428.6 152.9 314.9 132.3 211.8 c 1
+ 113.8 119.4 141.4 21 224.6 21 c 1
+ 313.3 21 390.7 129.9 410.7 232.3 c 1
+ 429.2 327.5 400.2 428.6 314.8 428.6 c 1
+EndSplineSet
+EndChar
+
+StartChar: stigma.sc
+Encoding: 1114661 -1 2463
+Width: 448
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 342 451 basechar 0
+AnchorPoint: "bottom" 222 -114 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+323.2 455.1 m 1
+ 378.7 455.1 443.9 443.5 486.3 443.5 c 1
+ 520 443.5 539.4 452 548.1 459.2 c 1
+ 554.4 459.2 571.6 458.7 571.6 452.4 c 1
+ 570.9 447.6 521.5 389 485.6 389 c 1
+ 447.4 389 389.8 402.6 323.2 402.6 c 1
+ 250.2 402.6 127.9 348 88.6 149.6 c 1
+ 72.2 67.9 119.3 47 147.6 47 c 1
+ 195.5 47 262.1 81.2 303.7 81.2 c 1
+ 349.4 81.2 361.5 53.4 355.7 23.8 c 1
+ 341.1 -50.3 262.4 -100.2 200.1 -114 c 1
+ 187.1 -114 171.6 -110.1 174.1 -99.7 c 1
+ 216.4 -94.2 287.1 -50.6 296.2 -6.2 c 1
+ 298.8 7.4 297.2 27.3 275.3 27.3 c 1
+ 243.4 27.3 187.8 -4.8 140 -4.8 c 1
+ 51 -4.8 37.7 77.3 53.9 159.2 c 1
+ 102.8 405.3 247.9 455.1 323.2 455.1 c 1
+EndSplineSet
+EndChar
+
+StartChar: digamma.sc
+Encoding: 1114662 -1 2464
+Width: 361
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 227 451 basechar 0
+AnchorPoint: "bottom" 132 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+-13.9 -2.3 m 1
+ -14.7 -1.5 -15.5 -0 -15.5 4 c 1
+ -15.5 13.3 -8.4 17.6 -5.8 17.6 c 1
+ 3.2 17.6 31.3 26.4 34.5 34.1 c 1
+ 40.8 47.1 47 68.3 52.6 97.7 c 1
+ 102.5 352 l 1
+ 108.8 384.1 110.9 405.3 110.2 415.5 c 1
+ 109.5 422.7 86.2 431.3 77.5 431.3 c 1
+ 75.6 431.3 69.9 429.1 69.9 434.7 c 1
+ 69.9 442.6 71.9 447.6 75.6 451.2 c 1
+ 98.6 450.5 124.7 449.6 155.2 449.6 c 1
+ 173.5 449.6 204.5 450.3 249.1 452.3 c 1
+ 298.8 454.5 337.1 455.1 363.5 455.1 c 1
+ 361.4 443.4 364.1 369.1 364.1 361.5 c 1
+ 361 358.5 354.7 357.5 345.4 357.5 c 1
+ 336.4 357.5 330.9 357.4 330.9 362.9 c 1
+ 328.1 413.4 310.6 421.1 268.3 421.1 c 1
+ 230.9 421.1 l 1
+ 202.1 421.1 186.2 418.2 184.3 412.8 c 1
+ 179.5 399.1 175.3 384.1 171.8 367 c 1
+ 149.6 247.4 l 1
+ 149.6 243.7 154.4 242.5 169.1 242.5 c 1
+ 200.3 242.5 l 1
+ 262.2 242.5 300.2 244.3 300.9 243.3 c 1
+ 284.9 160.5 l 1
+ 280.5 157.2 274.6 157.2 269 157.2 c 1
+ 259.5 157.2 254.2 158.1 253.1 163.3 c 1
+ 252.4 175.6 253.2 199.4 242.8 206.3 c 1
+ 239 208.8 218.2 211.2 181.6 211.2 c 1
+ 155.1 211.2 141.2 209.2 140.6 205.7 c 1
+ 117 88.1 l 1
+ 113.5 69.6 111.5 51.9 111.5 34.1 c 1
+ 111.5 26.8 128.1 20.1 155.1 17.5 c 1
+ 156.1 17.5 160 16.2 160 11.5 c 1
+ 160 4.9 158 0.6 155 -2.4 c 1
+ 110 -0.2 81.7 1.4 70.1 1.4 c 1
+ 70.1 1.4 42.1 -0.1 -13.9 -2.3 c 1
+EndSplineSet
+EndChar
+
+StartChar: koppa.sc
+Encoding: 1114663 -1 2465
+Width: 389
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 262 451 basechar 0
+AnchorPoint: "bottom" 166 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+330.7 262.1 m 1
+ 346.4 251.6 356.7 251.2 364.1 235.1 c 1
+ 364.1 230.3 359.9 222 358.5 220 c 1
+ 305.8 176.9 273.8 129.1 266.2 88.1 c 1
+ 257.2 40.2 272.5 15.6 274.6 1.3 c 1
+ 267.4 -7.6 257.9 -10.9 249.6 -10.9 c 1
+ 244.8 -10.9 208.9 2.7 205.2 12.2 c 1
+ 202.5 19.7 199.7 51.2 203.9 73.1 c 1
+ 212.9 119.5 240.7 154.4 269.1 183.8 c 1
+ 231.4 161.9 203.1 153.1 169.8 153.1 c 1
+ 107.5 153.1 60.7 191 72.7 254.2 c 1
+ 81.7 301.4 108.1 339.7 140 368.4 c 1
+ 181.7 406 236.7 437.7 289.4 456.2 c 1
+ 299.9 452.2 321.2 439.5 326.6 425.1 c 1
+ 325.2 419.6 323.8 415.5 322.4 413.4 c 1
+ 247.5 385.4 122.6 322.5 110.1 257.6 c 1
+ 103.3 224.3 119.5 197.4 167 197.4 c 1
+ 229 197.4 274 230.7 330.7 262.1 c 1
+EndSplineSet
+EndChar
+
+StartChar: sampi.sc
+Encoding: 1114664 -1 2466
+Width: 536
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 283 451 basechar 0
+AnchorPoint: "bottom" 187 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+323.1 311.7 m 1
+ 103.7 153.5 l 1
+ 96.4 154.5 79.9 160.2 75.5 168 c 1
+ 74.1 170.8 76.9 174.3 78.3 175.7 c 1
+ 99.1 190.7 304.4 337.6 304.4 337.6 c 1
+ 217.7 445.5 52.4 434.9 33.7 433.5 c 1
+ 32.9 435.2 31.6 438.4 32.4 440.8 c 1
+ 33.2 443 38.4 456.2 45 456.9 c 1
+ 80.8 461.2 306.9 477.1 384.9 307.6 c 1
+ 464.7 136 409.9 -43.2 407.1 -48 c 1
+ 404.1 -52.8 398 -55.4 389.1 -55.4 c 1
+ 372.5 -55.4 354 -42.2 351 -37 c 1
+ 351.6 -33 379.3 70.6 361.2 190 c 1
+ 155.1 40.7 l 1
+ 147.7 41.7 131.3 47.4 126.8 55.3 c 1
+ 125.4 58 128.2 61.5 129.6 62.9 c 1
+ 150.4 77.9 355.8 224.9 355.8 224.9 c 1
+ 352.4 243.3 346.1 262.4 339.2 280.2 c 1
+ 334.6 291.5 329.3 302.1 323.1 311.7 c 1
+EndSplineSet
+EndChar
+
+StartChar: shei-coptic.sc
+Encoding: 1114665 -1 2467
+Width: 633
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 352 451 basechar 0
+AnchorPoint: "bottom" 223 -155 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+184.4 -155.2 m 1
+ 105.7 -155.2 49 -130 22 -100.6 c 1
+ 26.8 -95.9 57.3 -95.2 64 -95.2 c 1
+ 86.3 -108.5 115.7 -123.2 172.6 -123.2 c 1
+ 262 -123.2 364.1 -95.2 419.1 27.9 c 1
+ 404.2 9.9 380.2 -6.2 350.9 -6.2 c 1
+ 303.7 -6.2 271.3 36 270 86 c 1
+ 236.9 26 193 -4.1 138.6 -4.1 c 1
+ 69 -4.1 40.1 47.4 40.1 116.8 c 1
+ 40.1 238.5 122 401.2 160.9 434.1 c 1
+ 176.3 443.5 223 460.6 246.1 460.6 c 1
+ 255.4 460.6 262.1 460.2 264.2 455.2 c 1
+ 180.2 383.4 101 248.7 101 110 c 1
+ 101 55.7 115.1 20.3 145.5 20.3 c 1
+ 214 20.3 247.7 137.4 262.1 209.8 c 1
+ 269.1 246.7 283.7 375.9 284.4 387.5 c 1
+ 301.9 410.5 346.1 426.4 353 426.4 c 1
+ 377.3 426.4 380 414.4 380 404.6 c 1
+ 380 401.9 380 399.1 380 397.1 c 1
+ 375.9 376.6 326.6 198.1 320.3 168.1 c 1
+ 316.9 151.7 314.8 131.8 314.8 112 c 1
+ 314.8 66.5 325.1 21.7 357.2 21.7 c 1
+ 408 21.7 477.3 132.2 477.3 278.1 c 1
+ 477.3 358.8 453.7 408.7 444 436.1 c 1
+ 464.2 451.6 485.3 455.8 500.8 455.8 c 1
+ 508.8 455.8 515.8 455.2 520.8 453.2 c 1
+ 536.1 439.5 543.8 380.7 543.8 318.5 c 1
+ 543.8 96 423.1 -155.2 184.4 -155.2 c 1
+EndSplineSet
+EndChar
+
+StartChar: fei-coptic.sc
+Encoding: 1114666 -1 2468
+Width: 412
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 218 451 basechar 0
+AnchorPoint: "bottom" 122 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+246.2 371.8 m 1
+ 250.3 392.3 253.8 411.4 252.4 422.4 c 1
+ 251.7 429.8 218 432.7 210.5 432.7 c 1
+ 208.2 436.4 210.9 450.4 215.4 454.1 c 1
+ 243.5 452.6 269.4 450.3 296.1 450.3 c 1
+ 322.9 450.3 348.9 452.6 377.9 454.1 c 1
+ 380.9 450.4 377.6 436.4 373.9 432.7 c 1
+ 366.4 432.7 331.4 429.8 328 422.3 c 1
+ 322.4 411.4 319 392.3 314.8 371.8 c 1
+ 257.2 79.9 l 1
+ 253 59.4 248.9 40.3 250.3 29.3 c 1
+ 250.9 21.9 284.7 19 292.2 19 c 1
+ 294.5 15.3 291.8 1.3 287.3 -2.4 c 1
+ 259.1 -0.9 234.7 1.4 208 1.4 c 1
+ 181.2 1.4 154.5 -0.9 125.5 -2.4 c 1
+ 122.5 1.3 125 15.3 128.8 19 c 1
+ 136.3 19 172 21.9 175.4 29.3 c 1
+ 181 40.3 184.4 59.4 188.6 79.9 c 1
+ 210.6 185.1 l 1
+ 196.9 175.9 173.7 173.6 151.8 173.6 c 1
+ 90.3 173.6 30.4 203.9 30.4 289.1 c 1
+ 30.4 302.8 29.7 360.2 73.4 421.1 c 1
+ 86.6 431.9 131.7 453.1 147.6 453.1 c 1
+ 153.9 453.1 158.6 452.6 158.6 447.6 c 1
+ 97.6 377.9 97.6 301.4 97.6 287.7 c 1
+ 97.6 224.5 127.3 196.7 160.8 196.7 c 1
+ 181.6 196.7 214.4 210.1 221.9 248.1 c 1
+ 221.9 249.4 246.2 371.8 246.2 371.8 c 1
+EndSplineSet
+EndChar
+
+StartChar: khei-coptic.sc
+Encoding: 1114667 -1 2469
+Width: 447
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 259 451 basechar 0
+AnchorPoint: "bottom" 135 -130 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+365.5 157.8 m 1
+ 365.5 51.1 299.5 -54.2 178.6 -101.4 c 1
+ 126.3 -121.9 59.7 -129.9 16.4 -129.9 c 1
+ 7 -129.9 36 -105.2 58.6 -99.5 c 1
+ 217 -109.6 296.2 29.5 296.2 167.4 c 1
+ 296.2 220.4 279.5 265.9 221.8 265.9 c 1
+ 190.2 265.9 148.6 230.9 137.8 202.9 c 1
+ 113.5 79.9 l 1
+ 109.4 59.4 105.2 40.3 106.6 29.3 c 1
+ 107.3 21.9 141 19 148.6 19 c 1
+ 150.8 15.3 148.2 1.3 143.7 -2.4 c 1
+ 115.5 -0.9 91 1.4 64.3 1.4 c 1
+ 37.6 1.4 10.8 -0.9 -18.2 -2.4 c 1
+ -21.2 1.3 -18.6 15.3 -14.9 19 c 1
+ -7.3 19 28.3 21.9 31.7 29.3 c 1
+ 37.3 40.3 40.8 59.4 44.9 79.9 c 1
+ 102.5 371.8 l 1
+ 106.7 392.3 110.2 411.4 108.8 422.4 c 1
+ 108.1 429.8 74.4 432.7 66.8 432.7 c 1
+ 64.5 436.4 67.2 450.4 71.7 454.1 c 1
+ 99.9 452.6 125.8 450.3 152.4 450.3 c 1
+ 179.2 450.3 205.2 452.6 234.2 454.1 c 1
+ 237.2 450.4 234 436.4 230.2 432.7 c 1
+ 222.7 432.7 187.7 429.8 184.3 422.3 c 1
+ 178.8 411.4 175.3 392.3 171.1 371.8 c 1
+ 142.8 249.5 l 1
+ 161.4 274.5 204.7 294.5 242.7 294.5 c 1
+ 317.2 294.5 365.5 237.5 365.5 157.8 c 1
+EndSplineSet
+EndChar
+
+StartChar: hori-coptic.sc
+Encoding: 1114668 -1 2470
+Width: 398
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 233 451 basechar 0
+AnchorPoint: "bottom" 138 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+288.5 376.6 m 1
+ 288.5 407.6 267.6 421.1 239.9 421.1 c 1
+ 193.8 421.1 129.7 365 91.5 321.3 c 1
+ 79.8 321.3 67.4 326.4 68.5 332.2 c 1
+ 69.2 336.3 94.2 401.2 110.9 417.7 c 1
+ 126.7 431.1 178.1 456.5 233.6 456.5 c 1
+ 295.6 456.5 339.1 407.7 339.1 347.2 c 1
+ 339.1 213.1 96.2 145.4 54.5 138.5 c 1
+ 42.9 81.4 64.2 25.8 135.8 25.8 c 1
+ 192.9 25.8 248 85.6 271.2 131.2 c 1
+ 278.7 147.3 301.3 144.9 298.8 132.5 c 1
+ 291.9 99 271.1 48.4 261.3 31.3 c 1
+ 236.2 9.4 202.9 -6.2 137.2 -6.2 c 1
+ 54.7 -6.2 -6.6 48.1 10.2 133.2 c 1
+ 15.1 159.2 31.8 183.2 35.9 186.6 c 1
+ 42.2 192.1 288.5 263.1 288.5 376.6 c 1
+EndSplineSet
+EndChar
+
+StartChar: gangia-coptic.sc
+Encoding: 1114669 -1 2471
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 263 451 basechar 0
+AnchorPoint: "bottom" 167 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+268.2 44.3 m 1
+ 196.2 264.4 l 1
+ 194.2 266.4 53.6 44.3 53.6 44.3 c 1
+ 66 44.3 258.4 44.3 268.2 44.3 c 1
+186.5 293.2 m 1
+ 164.3 362.9 l 1
+ 150.9 404.4 135.7 425.2 119.8 425.2 c 1
+ 113.1 425.2 105.3 421.5 98.5 416.6 c 1
+ 93.8 417.8 81.9 421.6 83.1 428.6 c 1
+ 92.7 440.2 123.7 453.1 139.3 453.1 c 1
+ 188 453.1 214.4 421.1 234.5 358.3 c 1
+ 260.7 398.9 303 454.4 356.5 454.4 c 1
+ 367.9 454.4 390.5 452.2 398.8 438.1 c 1
+ 400.9 414.2 381.3 387.6 361.3 387.6 c 1
+ 343.5 387.6 337.5 393.4 333.6 402.5 c 1
+ 330.6 409.7 329.9 418.4 320.4 418.4 c 1
+ 305.1 418.4 286.4 381.3 248.2 321.9 c 1
+ 270.4 255.6 342.6 37.5 348.8 10.2 c 1
+ 347.8 5.4 339.3 0 336.4 0 c 1
+ -0.2 0 l 1
+ -2.9 0 -10.1 8 -9.2 11.6 c 1
+ 186.5 293.2 l 1
+EndSplineSet
+EndChar
+
+StartChar: shima-coptic.sc
+Encoding: 1114670 -1 2472
+Width: 553
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 295 451 basechar 0
+AnchorPoint: "bottom" 199 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+202.4 -4.1 m 1
+ 101.7 -4.1 28.3 53.5 28.3 164 c 1
+ 28.3 318.8 168.1 457.8 304.4 457.8 c 1
+ 364.1 457.8 448.8 449.6 456.4 449.6 c 1
+ 481.2 449.6 499.7 455.9 515.3 464.2 c 1
+ 524.7 461.9 532.2 463.3 533.4 455.2 c 1
+ 532.7 450.3 509.3 403.3 476.5 403.3 c 1
+ 437.7 403.3 430 430.7 351.6 430.7 c 1
+ 209.4 430.7 102.4 306.5 102.4 163.3 c 1
+ 102.4 86.4 134.5 21 207.3 21 c 1
+ 314.6 21 386.4 139 386.4 233 c 1
+ 386.4 284 364.1 326.1 317.6 326.1 c 1
+ 310.7 326.1 290.6 324.6 284.3 322.5 c 1
+ 280.7 323.7 274.1 326.8 275.3 331.5 c 1
+ 277.5 340.7 330.3 357.3 344 357.3 c 1
+ 383.6 357.3 457.8 323.7 457.8 233 c 1
+ 457.8 99.4 329.7 -4.1 202.4 -4.1 c 1
+EndSplineSet
+EndChar
+
+StartChar: dei-coptic.sc
+Encoding: 1114671 -1 2473
+Width: 461
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 258 451 basechar 0
+AnchorPoint: "bottom" 163 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+255.9 450.3 m 1
+ 282.6 450.3 307.9 452.6 336.9 454.1 c 1
+ 339.9 450.4 337.4 436.4 333.7 432.7 c 1
+ 326.1 432.7 290.5 429.8 287 422.3 c 1
+ 281.5 411.4 278 392.3 273.9 371.8 c 1
+ 269.1 347.8 l 1
+ 351.6 347.8 l 1
+ 360.5 347.8 378.7 354.1 385.8 357.5 c 1
+ 399.2 364.1 404.6 362.8 411.3 358.8 c 1
+ 407.8 317.1 404.3 277.4 404.3 241.2 c 1
+ 400.8 237.7 391.1 234.8 381.6 235.9 c 1
+ 377 235.9 371.3 237.1 370.4 239.8 c 1
+ 371.1 287.3 359 322.7 331.5 322.7 c 1
+ 264.7 322.7 l 1
+ 216.2 79.9 l 1
+ 212.1 59.4 208.6 40.3 210 29.3 c 1
+ 210.7 21.9 244.4 19 252 19 c 1
+ 254.2 15.3 251.6 1.3 247.1 -2.4 c 1
+ 218.9 -0.9 193.7 1.4 167 1.4 c 1
+ 140.3 1.4 113.5 -0.9 84.5 -2.4 c 1
+ 81.6 1.3 84.8 15.3 88.5 19 c 1
+ 96.1 19 131 21.9 134.5 29.3 c 1
+ 140 40.3 143.5 59.4 147.6 79.9 c 1
+ 196.1 322.7 l 1
+ 129.5 322.7 l 1
+ 100.1 322.7 75.5 286.4 57.3 239.8 c 1
+ 55.5 237.1 49 235.9 44.5 235.9 c 1
+ 33.8 234.7 25.8 237.7 23.4 241.2 c 1
+ 38 277.5 51.2 317.1 63.7 358.9 c 1
+ 71.3 362.6 84.2 360.6 90.6 356.8 c 1
+ 96.3 353.5 109.9 347.8 118.4 347.8 c 1
+ 200.5 347.8 l 1
+ 205.2 371.8 l 1
+ 209.4 392.3 213.6 411.4 212.2 422.4 c 1
+ 211.5 429.8 177.8 432.7 170.2 432.7 c 1
+ 168 436.4 170.6 450.4 175.1 454.1 c 1
+ 203.3 452.6 229.2 450.3 255.9 450.3 c 1
+EndSplineSet
+EndChar
+
+StartChar: rhoStrokeSymbol.sc
+Encoding: 1114672 -1 2474
+Width: 404
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 195 451 basechar 0
+AnchorPoint: "bottom" 56 -204 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+-71.1 -51.8 m 1
+ -45.3 -51.8 152.4 -51.8 164.8 -51.8 c 1
+ 167.9 -51.8 168.9 -56 167.9 -60.1 c 1
+ 166.9 -65.3 161.7 -78.8 156.6 -87.1 c 1
+ 130.8 -87.1 -68 -87.1 -80.3 -87.1 c 1
+ -83.4 -87.1 -83.4 -79.8 -82.4 -75.7 c 1
+ -81.4 -70.5 -78.3 -60.1 -71.1 -51.8 c 1
+321.4 340.1 m 1
+ 321.4 364.9 309 388.8 266.8 388.8 c 1
+ 200.8 388.8 133.9 298.6 86.5 113 c 1
+ 85.5 108.9 85.5 104.7 85.5 100.6 c 1
+ 85.5 78.8 97.9 56 122.6 56 c 1
+ 192.6 56 321.4 199.1 321.4 340.1 c 1
+361.5 334.9 m 1
+ 361.5 212.5 270.9 -4.1 136 -4.1 c 1
+ 98.9 -4.1 76.2 25.9 72.1 51.8 c 1
+ 42.2 -66.4 -10.3 -204.2 -84.5 -204.2 c 1
+ -112.3 -204.2 -138 -165.9 -143.2 -128.6 c 1
+ -143.2 -121.3 -139.1 -107.8 -133.9 -103.7 c 1
+ -120.5 -120.3 -103 -125.5 -82.4 -125.5 c 1
+ -9.3 -125.5 19.6 -20.7 47.4 134.8 c 1
+ 91.7 380.5 182.3 451 260.6 451 c 1
+ 333.7 451 361.5 377.4 361.5 334.9 c 1
+EndSplineSet
+EndChar
+
+StartChar: aringbelow.sc
+Encoding: 1114673 -1 2475
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 257 452 basechar 0
+AnchorPoint: "bottom" 122 -232 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 1242 805 N 1 0 0 1 -31 -3 2
+EndChar
+
+StartChar: bdotaccent.sc
+Encoding: 1114674 -1 2476
+Width: 447
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 308 667 basechar 0
+AnchorPoint: "bottom" 173 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 831 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 164 21 2
+EndChar
+
+StartChar: bdotbelow.sc
+Encoding: 1114675 -1 2477
+Width: 447
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 262 451 basechar 0
+AnchorPoint: "bottom" 148 -170 basechar 0
+LayerCount: 2
+Fore
+Refer: 831 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 41 -3 2
+EndChar
+
+StartChar: bmacronbelow.sc
+Encoding: 1114676 -1 2478
+Width: 447
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 262 451 basechar 0
+AnchorPoint: "bottom" 150 -114 basechar 0
+LayerCount: 2
+Fore
+Refer: 831 -1 N 1 0 0 1 0 0 2
+Refer: 1239 817 N 1 0 0 1 -20 -52 2
+EndChar
+
+StartChar: ccedillaacute.sc
+Encoding: 1114677 -1 2479
+Width: 477
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 345 662 basechar 0
+AnchorPoint: "bottom" 159 -179 basechar 0
+LayerCount: 2
+Fore
+Refer: 832 -1 N 1 0 0 1 0 0 2
+Refer: 361 807 N 1 0 0 1 163 -5 2
+Refer: 297 769 N 1 0 0 1 171 25 2
+EndChar
+
+StartChar: ddotaccent.sc
+Encoding: 1114678 -1 2480
+Width: 507
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 332 664 basechar 0
+AnchorPoint: "bottom" 199 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 833 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 188 18 2
+EndChar
+
+StartChar: ddotbelow.sc
+Encoding: 1114679 -1 2481
+Width: 507
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 286 448 basechar 0
+AnchorPoint: "bottom" 174 -170 basechar 0
+LayerCount: 2
+Fore
+Refer: 833 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 67 -3 2
+EndChar
+
+StartChar: dmacronbelow.sc
+Encoding: 1114680 -1 2482
+Width: 507
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 286 448 basechar 0
+AnchorPoint: "bottom" 176 -114 basechar 0
+LayerCount: 2
+Fore
+Refer: 833 -1 N 1 0 0 1 0 0 2
+Refer: 1239 817 N 1 0 0 1 6 -52 2
+EndChar
+
+StartChar: dcedilla.sc
+Encoding: 1114681 -1 2483
+Width: 507
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 286 448 basechar 0
+AnchorPoint: "bottom" 183 -177 basechar 0
+LayerCount: 2
+Fore
+Refer: 833 -1 N 1 0 0 1 0 0 2
+Refer: 361 807 N 1 0 0 1 187 -3 2
+EndChar
+
+StartChar: dcircumflexbelow.sc
+Encoding: 1114682 -1 2484
+Width: 507
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 286 448 basechar 0
+AnchorPoint: "bottom" 158 -199 basechar 0
+LayerCount: 2
+Fore
+Refer: 833 -1 N 1 0 0 1 0 0 2
+Refer: 1238 813 N 1 0 0 1 -13 -7 2
+EndChar
+
+StartChar: uni1E15.sc
+Encoding: 1114683 -1 2485
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 231 799 basechar 0
+AnchorPoint: "bottom" 165 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 550 772 N 1 0 0 1 97 23 2
+Refer: 476 768 N 1 0 0 1 42 173 2
+EndChar
+
+StartChar: uni1E17.sc
+Encoding: 1114684 -1 2486
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 356 810 basechar 0
+AnchorPoint: "bottom" 165 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 550 772 N 1 0 0 1 97 23 2
+Refer: 297 769 N 1 0 0 1 182 173 2
+EndChar
+
+StartChar: ecircumflexbelow.sc
+Encoding: 1114685 -1 2487
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 254 453 basechar 0
+AnchorPoint: "bottom" 124 -200 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 1238 813 N 1 0 0 1 -47 -8 2
+EndChar
+
+StartChar: etildebelow.sc
+Encoding: 1114686 -1 2488
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 254 453 basechar 0
+AnchorPoint: "bottom" 130 -173 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 1199 816 N 1 0 0 1 -72 -31 2
+EndChar
+
+StartChar: uni1E1D.sc
+Encoding: 1114687 -1 2489
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 290 640 basechar 0
+AnchorPoint: "bottom" 149 -178 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 361 807 N 1 0 0 1 153 -4 2
+Refer: 333 774 N 1 0 0 1 101 23 2
+EndChar
+
+StartChar: fdotaccent.sc
+Encoding: 1114688 -1 2490
+Width: 395
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 287 669 basechar 0
+AnchorPoint: "bottom" 153 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 835 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 143 23 2
+EndChar
+
+StartChar: gmacron.sc
+Encoding: 1114689 -1 2491
+Width: 515
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 310 605 basechar 0
+AnchorPoint: "bottom" 199 -5 basechar 0
+LayerCount: 2
+Fore
+Refer: 836 -1 N 1 0 0 1 0 0 2
+Refer: 550 772 N 1 0 0 1 131 25 2
+EndChar
+
+StartChar: hdotaccent.sc
+Encoding: 1114690 -1 2492
+Width: 522
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 344 667 basechar 0
+AnchorPoint: "bottom" 210 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 837 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 200 21 2
+EndChar
+
+StartChar: hdotbelow.sc
+Encoding: 1114691 -1 2493
+Width: 522
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 298 451 basechar 0
+AnchorPoint: "bottom" 185 -170 basechar 0
+LayerCount: 2
+Fore
+Refer: 837 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 78 -3 2
+EndChar
+
+StartChar: hdieresis.sc
+Encoding: 1114692 -1 2494
+Width: 522
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 335 628 basechar 0
+AnchorPoint: "bottom" 210 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 837 -1 N 1 0 0 1 0 0 2
+Refer: 393 776 N 1 0 0 1 120 21 2
+EndChar
+
+StartChar: hcedilla.sc
+Encoding: 1114693 -1 2495
+Width: 522
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 298 451 basechar 0
+AnchorPoint: "bottom" 194 -177 basechar 0
+LayerCount: 2
+Fore
+Refer: 837 -1 N 1 0 0 1 0 0 2
+Refer: 361 807 N 1 0 0 1 198 -3 2
+EndChar
+
+StartChar: hbrevebelow.sc
+Encoding: 1114694 -1 2496
+Width: 522
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 298 451 basechar 0
+AnchorPoint: "bottom" 173 -188 basechar 0
+LayerCount: 2
+Fore
+Refer: 837 -1 N 1 0 0 1 0 0 2
+Refer: 1240 814 N 1 0 0 1 7 -7 2
+EndChar
+
+StartChar: itildebelow.sc
+Encoding: 1114695 -1 2497
+Width: 270
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 171 451 basechar 0
+AnchorPoint: "bottom" 48 -172 basechar 0
+LayerCount: 2
+Fore
+Refer: 838 -1 N 1 0 0 1 0 0 2
+Refer: 1199 816 N 1 0 0 1 -154 -30 2
+EndChar
+
+StartChar: idieresisacute.sc
+Encoding: 1114696 -1 2498
+Width: 270
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 288 835 basechar 0
+AnchorPoint: "bottom" 83 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 838 -1 N 1 0 0 1 0 0 2
+Refer: 393 776 N 1 0 0 1 -7 21 2
+Refer: 297 769 N 1 0 0 1 114 198 2
+EndChar
+
+StartChar: kacute.sc
+Encoding: 1114697 -1 2499
+Width: 466
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 367 658 basechar 0
+AnchorPoint: "bottom" 198 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 840 -1 N 1 0 0 1 0 0 2
+Refer: 297 769 N 1 0 0 1 193 21 2
+EndChar
+
+StartChar: kdotbelow.sc
+Encoding: 1114698 -1 2500
+Width: 466
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 287 451 basechar 0
+AnchorPoint: "bottom" 173 -170 basechar 0
+LayerCount: 2
+Fore
+Refer: 840 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 66 -3 2
+EndChar
+
+StartChar: kmacronbelow.sc
+Encoding: 1114699 -1 2501
+Width: 466
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 287 451 basechar 0
+AnchorPoint: "bottom" 175 -114 basechar 0
+LayerCount: 2
+Fore
+Refer: 840 -1 N 1 0 0 1 0 0 2
+Refer: 1239 817 N 1 0 0 1 5 -52 2
+EndChar
+
+StartChar: ldotbelow.sc
+Encoding: 1114700 -1 2502
+Width: 396
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 248 451 basechar 0
+AnchorPoint: "bottom" 134 -171 basechar 0
+LayerCount: 2
+Fore
+Refer: 841 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 27 -4 2
+EndChar
+
+StartChar: ldotbelowmacron.sc
+Encoding: 1114701 -1 2503
+Width: 396
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 270 601 basechar 0
+AnchorPoint: "bottom" 134 -171 basechar 0
+LayerCount: 2
+Fore
+Refer: 841 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 27 -4 2
+Refer: 550 772 N 1 0 0 1 91 21 2
+EndChar
+
+StartChar: lmacronbelow.sc
+Encoding: 1114702 -1 2504
+Width: 396
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 248 451 basechar 0
+AnchorPoint: "bottom" 136 -115 basechar 0
+LayerCount: 2
+Fore
+Refer: 841 -1 N 1 0 0 1 0 0 2
+Refer: 1239 817 N 1 0 0 1 -34 -53 2
+EndChar
+
+StartChar: lcircumflexbelow.sc
+Encoding: 1114703 -1 2505
+Width: 396
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 248 451 basechar 0
+AnchorPoint: "bottom" 118 -200 basechar 0
+LayerCount: 2
+Fore
+Refer: 841 -1 N 1 0 0 1 0 0 2
+Refer: 1238 813 N 1 0 0 1 -53 -8 2
+EndChar
+
+StartChar: macute.sc
+Encoding: 1114704 -1 2506
+Width: 621
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 427 658 basechar 0
+AnchorPoint: "bottom" 258 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 842 -1 N 1 0 0 1 0 0 2
+Refer: 297 769 N 1 0 0 1 253 21 2
+EndChar
+
+StartChar: mdotaccent.sc
+Encoding: 1114705 -1 2507
+Width: 621
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 393 667 basechar 0
+AnchorPoint: "bottom" 258 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 842 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 249 21 2
+EndChar
+
+StartChar: mdotbelow.sc
+Encoding: 1114706 -1 2508
+Width: 621
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 347 451 basechar 0
+AnchorPoint: "bottom" 233 -170 basechar 0
+LayerCount: 2
+Fore
+Refer: 842 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 126 -3 2
+EndChar
+
+StartChar: ndotaccent.sc
+Encoding: 1114707 -1 2509
+Width: 532
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 352 670 basechar 0
+AnchorPoint: "bottom" 216 -5 basechar 0
+LayerCount: 2
+Fore
+Refer: 843 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 208 24 2
+EndChar
+
+StartChar: ndotbelow.sc
+Encoding: 1114708 -1 2510
+Width: 532
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 306 454 basechar 0
+AnchorPoint: "bottom" 191 -172 basechar 0
+LayerCount: 2
+Fore
+Refer: 843 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 84 -5 2
+EndChar
+
+StartChar: nmacronbelow.sc
+Encoding: 1114709 -1 2511
+Width: 532
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 306 454 basechar 0
+AnchorPoint: "bottom" 193 -116 basechar 0
+LayerCount: 2
+Fore
+Refer: 843 -1 N 1 0 0 1 0 0 2
+Refer: 1239 817 N 1 0 0 1 23 -54 2
+EndChar
+
+StartChar: ncircumflexbelow.sc
+Encoding: 1114710 -1 2512
+Width: 532
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 306 454 basechar 0
+AnchorPoint: "bottom" 175 -201 basechar 0
+LayerCount: 2
+Fore
+Refer: 843 -1 N 1 0 0 1 0 0 2
+Refer: 1238 813 N 1 0 0 1 4 -9 2
+EndChar
+
+StartChar: otildeacute.sc
+Encoding: 1114711 -1 2513
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 446 840 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 706 771 N 1 0 0 1 143 25 2
+Refer: 297 769 N 1 0 0 1 272 203 2
+EndChar
+
+StartChar: otildedieresis.sc
+Encoding: 1114712 -1 2514
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 403 810 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 706 771 N 1 0 0 1 143 25 2
+Refer: 393 776 N 1 0 0 1 188 203 2
+EndChar
+
+StartChar: uni1E51.sc
+Encoding: 1114713 -1 2515
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 280 801 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 550 772 N 1 0 0 1 146 25 2
+Refer: 476 768 N 1 0 0 1 91 175 2
+EndChar
+
+StartChar: uni1E53.sc
+Encoding: 1114714 -1 2516
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 405 812 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 550 772 N 1 0 0 1 146 25 2
+Refer: 297 769 N 1 0 0 1 231 175 2
+EndChar
+
+StartChar: pacute.sc
+Encoding: 1114715 -1 2517
+Width: 405
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 326 658 basechar 0
+AnchorPoint: "bottom" 158 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 845 -1 N 1 0 0 1 0 0 2
+Refer: 297 769 N 1 0 0 1 152 21 2
+EndChar
+
+StartChar: pdotaccent.sc
+Encoding: 1114716 -1 2518
+Width: 405
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 292 667 basechar 0
+AnchorPoint: "bottom" 158 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 845 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 148 21 2
+EndChar
+
+StartChar: rdotaccent.sc
+Encoding: 1114717 -1 2519
+Width: 448
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 328 667 basechar 0
+AnchorPoint: "bottom" 194 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 847 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 184 21 2
+EndChar
+
+StartChar: rdotbelow.sc
+Encoding: 1114718 -1 2520
+Width: 448
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 282 451 basechar 0
+AnchorPoint: "bottom" 169 -170 basechar 0
+LayerCount: 2
+Fore
+Refer: 847 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 62 -3 2
+EndChar
+
+StartChar: rdotbelowmacron.sc
+Encoding: 1114719 -1 2521
+Width: 448
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 304 601 basechar 0
+AnchorPoint: "bottom" 169 -170 basechar 0
+LayerCount: 2
+Fore
+Refer: 847 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 62 -3 2
+Refer: 550 772 N 1 0 0 1 125 21 2
+EndChar
+
+StartChar: rmacronbelow.sc
+Encoding: 1114720 -1 2522
+Width: 448
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 282 451 basechar 0
+AnchorPoint: "bottom" 171 -114 basechar 0
+LayerCount: 2
+Fore
+Refer: 847 -1 N 1 0 0 1 0 0 2
+Refer: 1239 817 N 1 0 0 1 1 -52 2
+EndChar
+
+StartChar: sdotaccent.sc
+Encoding: 1114721 -1 2523
+Width: 355
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 260 670 basechar 0
+AnchorPoint: "bottom" 125 -7 basechar 0
+LayerCount: 2
+Fore
+Refer: 848 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 116 24 2
+EndChar
+
+StartChar: sdotbelow.sc
+Encoding: 1114722 -1 2524
+Width: 355
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 214 454 basechar 0
+AnchorPoint: "bottom" 100 -174 basechar 0
+LayerCount: 2
+Fore
+Refer: 848 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 -7 -7 2
+EndChar
+
+StartChar: uni1E65.sc
+Encoding: 1114723 -1 2525
+Width: 355
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 340 877 basechar 0
+AnchorPoint: "bottom" 125 -7 basechar 0
+LayerCount: 2
+Fore
+Refer: 848 -1 N 1 0 0 1 0 0 2
+Refer: 297 769 N 1 0 0 1 120 24 2
+Refer: 401 775 N 1 0 0 1 196 231 2
+EndChar
+
+StartChar: uni1E67.sc
+Encoding: 1114724 -1 2526
+Width: 355
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 301 873 basechar 0
+AnchorPoint: "bottom" 125 -7 basechar 0
+LayerCount: 2
+Fore
+Refer: 848 -1 N 1 0 0 1 0 0 2
+Refer: 352 780 N 1 0 0 1 70 24 2
+Refer: 401 775 N 1 0 0 1 157 227 2
+EndChar
+
+StartChar: sdotbelowdotaccent.sc
+Encoding: 1114725 -1 2527
+Width: 355
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 260 670 basechar 0
+AnchorPoint: "bottom" 100 -174 basechar 0
+LayerCount: 2
+Fore
+Refer: 848 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 -7 -7 2
+Refer: 401 775 N 1 0 0 1 116 24 2
+EndChar
+
+StartChar: tdotaccent.sc
+Encoding: 1114726 -1 2528
+Width: 437
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 303 681 basechar 0
+AnchorPoint: "bottom" 166 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 849 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 159 35 2
+EndChar
+
+StartChar: tdotbelow.sc
+Encoding: 1114727 -1 2529
+Width: 437
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 257 465 basechar 0
+AnchorPoint: "bottom" 141 -170 basechar 0
+LayerCount: 2
+Fore
+Refer: 849 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 34 -3 2
+EndChar
+
+StartChar: tmacronbelow.sc
+Encoding: 1114728 -1 2530
+Width: 437
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 257 465 basechar 0
+AnchorPoint: "bottom" 143 -114 basechar 0
+LayerCount: 2
+Fore
+Refer: 849 -1 N 1 0 0 1 0 0 2
+Refer: 1239 817 N 1 0 0 1 -27 -52 2
+EndChar
+
+StartChar: tcircumflexbelow.sc
+Encoding: 1114729 -1 2531
+Width: 437
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 257 465 basechar 0
+AnchorPoint: "bottom" 125 -199 basechar 0
+LayerCount: 2
+Fore
+Refer: 849 -1 N 1 0 0 1 0 0 2
+Refer: 1238 813 N 1 0 0 1 -46 -7 2
+EndChar
+
+StartChar: udieresisbelow.sc
+Encoding: 1114730 -1 2532
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 286 452 basechar 0
+AnchorPoint: "bottom" 168 -150 basechar 0
+LayerCount: 2
+Fore
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 1241 804 N 1 0 0 1 -28 -4 2
+EndChar
+
+StartChar: utildebelow.sc
+Encoding: 1114731 -1 2533
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 286 452 basechar 0
+AnchorPoint: "bottom" 163 -173 basechar 0
+LayerCount: 2
+Fore
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 1199 816 N 1 0 0 1 -39 -31 2
+EndChar
+
+StartChar: ucircumflexbelow.sc
+Encoding: 1114732 -1 2534
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 286 452 basechar 0
+AnchorPoint: "bottom" 157 -200 basechar 0
+LayerCount: 2
+Fore
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 1238 813 N 1 0 0 1 -14 -8 2
+EndChar
+
+StartChar: utildeacute.sc
+Encoding: 1114733 -1 2535
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 429 837 basechar 0
+AnchorPoint: "bottom" 198 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 706 771 N 1 0 0 1 126 22 2
+Refer: 297 769 N 1 0 0 1 255 200 2
+EndChar
+
+StartChar: umacrondieresis.sc
+Encoding: 1114734 -1 2536
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 345 779 basechar 0
+AnchorPoint: "bottom" 198 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 550 772 N 1 0 0 1 129 22 2
+Refer: 393 776 N 1 0 0 1 130 172 2
+EndChar
+
+StartChar: vtilde.sc
+Encoding: 1114735 -1 2537
+Width: 414
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 305 629 basechar 0
+AnchorPoint: "bottom" 154 -2 basechar 0
+LayerCount: 2
+Fore
+Refer: 851 -1 N 1 0 0 1 0 0 2
+Refer: 706 771 N 1 0 0 1 82 21 2
+EndChar
+
+StartChar: vdotbelow.sc
+Encoding: 1114736 -1 2538
+Width: 414
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 242 451 basechar 0
+AnchorPoint: "bottom" 129 -169 basechar 0
+LayerCount: 2
+Fore
+Refer: 851 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 22 -2 2
+EndChar
+
+StartChar: wgrave.sc
+Encoding: 1114737 -1 2539
+Width: 579
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 276 647 basechar 0
+AnchorPoint: "bottom" 232 -2 basechar 0
+LayerCount: 2
+Fore
+Refer: 852 -1 N 1 0 0 1 0 0 2
+Refer: 476 768 N 1 0 0 1 87 21 2
+EndChar
+
+StartChar: wacute.sc
+Encoding: 1114738 -1 2540
+Width: 579
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 401 658 basechar 0
+AnchorPoint: "bottom" 232 -2 basechar 0
+LayerCount: 2
+Fore
+Refer: 852 -1 N 1 0 0 1 0 0 2
+Refer: 297 769 N 1 0 0 1 227 21 2
+EndChar
+
+StartChar: wdieresis.sc
+Encoding: 1114739 -1 2541
+Width: 579
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 358 628 basechar 0
+AnchorPoint: "bottom" 232 -2 basechar 0
+LayerCount: 2
+Fore
+Refer: 852 -1 N 1 0 0 1 0 0 2
+Refer: 393 776 N 1 0 0 1 143 21 2
+EndChar
+
+StartChar: wdotaccent.sc
+Encoding: 1114740 -1 2542
+Width: 579
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 367 667 basechar 0
+AnchorPoint: "bottom" 232 -2 basechar 0
+LayerCount: 2
+Fore
+Refer: 852 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 223 21 2
+EndChar
+
+StartChar: wdotbelow.sc
+Encoding: 1114741 -1 2543
+Width: 579
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 321 451 basechar 0
+AnchorPoint: "bottom" 207 -169 basechar 0
+LayerCount: 2
+Fore
+Refer: 852 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 100 -2 2
+EndChar
+
+StartChar: xdotaccent.sc
+Encoding: 1114742 -1 2544
+Width: 485
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 328 667 basechar 0
+AnchorPoint: "bottom" 194 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 853 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 184 21 2
+EndChar
+
+StartChar: xdieresis.sc
+Encoding: 1114743 -1 2545
+Width: 485
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 319 628 basechar 0
+AnchorPoint: "bottom" 194 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 853 -1 N 1 0 0 1 0 0 2
+Refer: 393 776 N 1 0 0 1 104 21 2
+EndChar
+
+StartChar: ydotaccent.sc
+Encoding: 1114744 -1 2546
+Width: 399
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 280 667 basechar 0
+AnchorPoint: "bottom" 145 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 854 -1 N 1 0 0 1 0 0 2
+Refer: 401 775 N 1 0 0 1 136 21 2
+EndChar
+
+StartChar: zcircumflex.sc
+Encoding: 1114745 -1 2547
+Width: 433
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 294 656 basechar 0
+AnchorPoint: "bottom" 167 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 855 -1 N 1 0 0 1 0 0 2
+Refer: 364 770 N 1 0 0 1 97 29 2
+EndChar
+
+StartChar: zdotbelow.sc
+Encoding: 1114746 -1 2548
+Width: 433
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 256 459 basechar 0
+AnchorPoint: "bottom" 142 -167 basechar 0
+LayerCount: 2
+Fore
+Refer: 855 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 35 0 2
+EndChar
+
+StartChar: zmacronbelow.sc
+Encoding: 1114747 -1 2549
+Width: 433
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 256 459 basechar 0
+AnchorPoint: "bottom" 144 -111 basechar 0
+LayerCount: 2
+Fore
+Refer: 855 -1 N 1 0 0 1 0 0 2
+Refer: 1239 817 N 1 0 0 1 -26 -49 2
+EndChar
+
+StartChar: hmacronbelow.sc
+Encoding: 1114748 -1 2550
+Width: 522
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 298 451 basechar 0
+AnchorPoint: "bottom" 187 -114 basechar 0
+LayerCount: 2
+Fore
+Refer: 837 -1 N 1 0 0 1 0 0 2
+Refer: 1239 817 N 1 0 0 1 17 -52 2
+EndChar
+
+StartChar: tdieresis.sc
+Encoding: 1114749 -1 2551
+Width: 437
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 294 642 basechar 0
+AnchorPoint: "bottom" 166 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 849 -1 N 1 0 0 1 0 0 2
+Refer: 393 776 N 1 0 0 1 79 35 2
+EndChar
+
+StartChar: wring.sc
+Encoding: 1114750 -1 2552
+Width: 579
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 367 700 basechar 0
+AnchorPoint: "bottom" 232 -2 basechar 0
+LayerCount: 2
+Fore
+Refer: 852 -1 N 1 0 0 1 0 0 2
+Refer: 664 778 N 1 0 0 1 180 21 2
+EndChar
+
+StartChar: yring.sc
+Encoding: 1114751 -1 2553
+Width: 399
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 280 700 basechar 0
+AnchorPoint: "bottom" 145 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 854 -1 N 1 0 0 1 0 0 2
+Refer: 664 778 N 1 0 0 1 93 21 2
+EndChar
+
+StartChar: uni1E9C.sc
+Encoding: 1114752 -1 2554
+Width: 305
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 184 682 basechar 0
+AnchorPoint: "bottom" 36 -242 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+21.7 120.3 m 1
+ 14.4 127.2 2.7 146.8 8.2 150.3 c 1
+ 242.6 300 l 1
+ 250.3 293.9 263 274 257.3 270.6 c 1
+ 21.7 120.3 l 1
+132.9 428.2 m 1
+ 165.8 598.2 263.7 710.2 346.1 710.2 c 1
+ 375.9 710.2 394.5 697.8 401.7 684.3 c 1
+ 401.7 681.2 401.7 678.1 401.7 674.9 c 1
+ 399.6 651.1 390.4 626.2 370.8 626.2 c 1
+ 353.3 626.2 343 637.6 331.7 650.1 c 1
+ 324.4 657.3 316.2 665.6 301.8 665.6 c 1
+ 257.5 665.6 229.7 546.4 201.9 389.8 c 1
+ 201.9 389.8 165.8 175.2 141.1 44.6 c 1
+ 108.2 -125.5 10.3 -241.6 -72.1 -241.6 c 1
+ -102 -241.6 -120.5 -229.1 -127.7 -215.7 c 1
+ -127.7 -210.5 -127.7 -204.2 -126.7 -199.1 c 1
+ -123.6 -177.3 -114.3 -157.6 -96.8 -157.6 c 1
+ -79.3 -157.6 -69 -169 -57.7 -181.4 c 1
+ -50.5 -188.7 -42.2 -197 -27.8 -197 c 1
+ 12.4 -197 33 -124.4 64.9 40.4 c 1
+ 132.9 428.2 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni1E9D.sc
+Encoding: 1114753 -1 2555
+Width: 305
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 184 682 basechar 0
+AnchorPoint: "bottom" 36 -242 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+56.3 399.2 m 1
+ 52.2 399.2 51.2 403.3 53.3 412.6 c 1
+ 55.3 424 59.4 433.4 64.6 440.6 c 1
+ 283.4 440.6 l 1
+ 287.5 440.6 288.5 437.5 287.5 430.3 c 1
+ 286.4 422 282.3 411.6 275.1 399.2 c 1
+ 56.3 399.2 l 1
+132.9 428.2 m 1
+ 165.8 598.2 263.7 710.2 346.1 710.2 c 1
+ 375.9 710.2 394.5 697.8 401.7 684.3 c 1
+ 401.7 681.2 401.7 678.1 401.7 674.9 c 1
+ 399.6 651.1 390.4 626.2 370.8 626.2 c 1
+ 353.3 626.2 343 637.6 331.7 650.1 c 1
+ 324.4 657.3 316.2 665.6 301.8 665.6 c 1
+ 257.5 665.6 229.7 546.4 201.9 389.8 c 1
+ 201.9 389.8 165.8 175.2 141.1 44.6 c 1
+ 108.2 -125.5 10.3 -241.6 -72.1 -241.6 c 1
+ -102 -241.6 -120.5 -229.1 -127.7 -215.7 c 1
+ -127.7 -210.5 -127.7 -204.2 -126.7 -199.1 c 1
+ -123.6 -177.3 -114.3 -157.6 -96.8 -157.6 c 1
+ -79.3 -157.6 -69 -169 -57.7 -181.4 c 1
+ -50.5 -188.7 -42.2 -197 -27.8 -197 c 1
+ 12.4 -197 33 -124.4 64.9 40.4 c 1
+ 132.9 428.2 l 1
+EndSplineSet
+EndChar
+
+StartChar: adotbelow.sc
+Encoding: 1114754 -1 2556
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 257 452 basechar 0
+AnchorPoint: "bottom" 144 -170 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 37 -3 2
+EndChar
+
+StartChar: ahookabove.sc
+Encoding: 1114755 -1 2557
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 314 677 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 494 777 N 1 0 0 1 147 22 2
+EndChar
+
+StartChar: acircumflexacute.sc
+Encoding: 1114756 -1 2558
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 311 699 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 367 -1 N 1 0 0 1 130 22 2
+EndChar
+
+StartChar: acircumflexgrave.sc
+Encoding: 1114757 -1 2559
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 273 695 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 369 -1 N 1 0 0 1 137 22 2
+EndChar
+
+StartChar: acircumflexhookabove.sc
+Encoding: 1114758 -1 2560
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 393 737 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 371 -1 N 1 0 0 1 98 22 2
+EndChar
+
+StartChar: acircumflextilde.sc
+Encoding: 1114759 -1 2561
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 431 772 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 372 -1 N 1 0 0 1 97 22 2
+EndChar
+
+StartChar: acircumflexdotbelow.sc
+Encoding: 1114760 -1 2562
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 295 649 basechar 0
+AnchorPoint: "bottom" 144 -170 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 37 -3 2
+Refer: 364 770 N 1 0 0 1 98 22 2
+EndChar
+
+StartChar: abreveacute.sc
+Encoding: 1114761 -1 2563
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 267 732 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 338 -1 N 1 0 0 1 126 22 2
+EndChar
+
+StartChar: abrevegrave.sc
+Encoding: 1114762 -1 2564
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 250 732 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 340 -1 N 1 0 0 1 124 22 2
+EndChar
+
+StartChar: abrevehookabove.sc
+Encoding: 1114763 -1 2565
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 269 727 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 342 -1 N 1 0 0 1 118 22 2
+EndChar
+
+StartChar: abrevetilde.sc
+Encoding: 1114764 -1 2566
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 267 669 basechar 0
+AnchorPoint: "bottom" 169 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 344 -1 N 1 0 0 1 128 22 2
+EndChar
+
+StartChar: abrevedotbelow.sc
+Encoding: 1114765 -1 2567
+Width: 438
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 293 639 basechar 0
+AnchorPoint: "bottom" 144 -170 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 37 -3 2
+Refer: 333 774 N 1 0 0 1 104 22 2
+EndChar
+
+StartChar: edotbelow.sc
+Encoding: 1114766 -1 2568
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 254 453 basechar 0
+AnchorPoint: "bottom" 140 -171 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 33 -4 2
+EndChar
+
+StartChar: ehookabove.sc
+Encoding: 1114767 -1 2569
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 311 678 basechar 0
+AnchorPoint: "bottom" 165 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 494 777 N 1 0 0 1 144 23 2
+EndChar
+
+StartChar: etilde.sc
+Encoding: 1114768 -1 2570
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 317 631 basechar 0
+AnchorPoint: "bottom" 165 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 706 771 N 1 0 0 1 94 23 2
+EndChar
+
+StartChar: ecircumflexacute.sc
+Encoding: 1114769 -1 2571
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 308 700 basechar 0
+AnchorPoint: "bottom" 165 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 367 -1 N 1 0 0 1 127 23 2
+EndChar
+
+StartChar: ecircumflexgrave.sc
+Encoding: 1114770 -1 2572
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 270 696 basechar 0
+AnchorPoint: "bottom" 165 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 369 -1 N 1 0 0 1 134 23 2
+EndChar
+
+StartChar: ecircumflexhookabove.sc
+Encoding: 1114771 -1 2573
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 390 738 basechar 0
+AnchorPoint: "bottom" 165 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 371 -1 N 1 0 0 1 95 23 2
+EndChar
+
+StartChar: ecircumflextilde.sc
+Encoding: 1114772 -1 2574
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 428 773 basechar 0
+AnchorPoint: "bottom" 165 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 372 -1 N 1 0 0 1 94 23 2
+EndChar
+
+StartChar: ecircumflexdotbelow.sc
+Encoding: 1114773 -1 2575
+Width: 427
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 292 650 basechar 0
+AnchorPoint: "bottom" 140 -171 basechar 0
+LayerCount: 2
+Fore
+Refer: 834 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 33 -4 2
+Refer: 364 770 N 1 0 0 1 95 23 2
+EndChar
+
+StartChar: ihookabove.sc
+Encoding: 1114774 -1 2576
+Width: 270
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 228 676 basechar 0
+AnchorPoint: "bottom" 83 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 838 -1 N 1 0 0 1 0 0 2
+Refer: 494 777 N 1 0 0 1 61 21 2
+EndChar
+
+StartChar: idotbelow.sc
+Encoding: 1114775 -1 2577
+Width: 270
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 171 451 basechar 0
+AnchorPoint: "bottom" 58 -170 basechar 0
+LayerCount: 2
+Fore
+Refer: 838 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 -49 -3 2
+EndChar
+
+StartChar: odotbelow.sc
+Encoding: 1114776 -1 2578
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 303 455 basechar 0
+AnchorPoint: "bottom" 188 -176 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 81 -9 2
+EndChar
+
+StartChar: ohookabove.sc
+Encoding: 1114777 -1 2579
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 360 680 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 494 777 N 1 0 0 1 193 25 2
+EndChar
+
+StartChar: ocircumflexacute.sc
+Encoding: 1114778 -1 2580
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 357 702 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 367 -1 N 1 0 0 1 176 25 2
+EndChar
+
+StartChar: ocircumflexgrave.sc
+Encoding: 1114779 -1 2581
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 319 698 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 369 -1 N 1 0 0 1 183 25 2
+EndChar
+
+StartChar: ocircumflexhookabove.sc
+Encoding: 1114780 -1 2582
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 439 740 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 371 -1 N 1 0 0 1 144 25 2
+EndChar
+
+StartChar: ocircumflextilde.sc
+Encoding: 1114781 -1 2583
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 477 775 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 372 -1 N 1 0 0 1 143 25 2
+EndChar
+
+StartChar: ocircumflexdotbelow.sc
+Encoding: 1114782 -1 2584
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 341 652 basechar 0
+AnchorPoint: "bottom" 188 -176 basechar 0
+LayerCount: 2
+Fore
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 81 -9 2
+Refer: 364 770 N 1 0 0 1 144 25 2
+EndChar
+
+StartChar: ohornacute.sc
+Encoding: 1114783 -1 2585
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 383 662 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+467 364 m 1
+ 519 367 587 404 597 451 c 1
+ 602 472 599 489 590 501 c 1
+ 548 501 525 491 520 470 c 1
+ 518 462 521 454 526 447 c 1
+ 532 439 534 433 534 430 c 1
+ 529 410 516 400 493 400 c 1
+ 475 400 453 406 438 420 c 1
+ 435 382 l 1
+ 467 364 l 1
+EndSplineSet
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 297 769 N 1 0 0 1 209 25 2
+EndChar
+
+StartChar: ohorngrave.sc
+Encoding: 1114784 -1 2586
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 258 651 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+467 364 m 1
+ 519 367 587 404 597 451 c 1
+ 602 472 599 489 590 501 c 1
+ 548 501 525 491 520 470 c 1
+ 518 462 521 454 526 447 c 1
+ 532 439 534 433 534 430 c 1
+ 529 410 516 400 493 400 c 1
+ 475 400 453 406 438 420 c 1
+ 435 382 l 1
+ 467 364 l 1
+EndSplineSet
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 476 768 N 1 0 0 1 69 25 2
+EndChar
+
+StartChar: ohornhookabove.sc
+Encoding: 1114785 -1 2587
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 360 680 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+467 364 m 1
+ 519 367 587 404 597 451 c 1
+ 602 472 599 489 590 501 c 1
+ 548 501 525 491 520 470 c 1
+ 518 462 521 454 526 447 c 1
+ 532 439 534 433 534 430 c 1
+ 529 410 516 400 493 400 c 1
+ 475 400 453 406 438 420 c 1
+ 435 382 l 1
+ 467 364 l 1
+EndSplineSet
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 494 777 N 1 0 0 1 193 25 2
+EndChar
+
+StartChar: ohorntilde.sc
+Encoding: 1114786 -1 2588
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 366 633 basechar 0
+AnchorPoint: "bottom" 213 -9 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+467 364 m 1
+ 519 367 587 404 597 451 c 1
+ 602 472 599 489 590 501 c 1
+ 548 501 525 491 520 470 c 1
+ 518 462 521 454 526 447 c 1
+ 532 439 534 433 534 430 c 1
+ 529 410 516 400 493 400 c 1
+ 475 400 453 406 438 420 c 1
+ 435 382 l 1
+ 467 364 l 1
+EndSplineSet
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 706 771 N 1 0 0 1 143 25 2
+EndChar
+
+StartChar: ohorndotbelow.sc
+Encoding: 1114787 -1 2589
+Width: 533
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 303 455 basechar 0
+AnchorPoint: "bottom" 188 -176 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+467 364 m 1
+ 519 367 587 404 597 451 c 1
+ 602 472 599 489 590 501 c 1
+ 548 501 525 491 520 470 c 1
+ 518 462 521 454 526 447 c 1
+ 532 439 534 433 534 430 c 1
+ 529 410 516 400 493 400 c 1
+ 475 400 453 406 438 420 c 1
+ 435 382 l 1
+ 467 364 l 1
+EndSplineSet
+Refer: 844 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 81 -9 2
+EndChar
+
+StartChar: udotbelow.sc
+Encoding: 1114788 -1 2590
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 286 452 basechar 0
+AnchorPoint: "bottom" 173 -171 basechar 0
+LayerCount: 2
+Fore
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 66 -4 2
+EndChar
+
+StartChar: uhookabove.sc
+Encoding: 1114789 -1 2591
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 343 677 basechar 0
+AnchorPoint: "bottom" 198 -4 basechar 0
+LayerCount: 2
+Fore
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 494 777 N 1 0 0 1 176 22 2
+EndChar
+
+StartChar: uhornacute.sc
+Encoding: 1114790 -1 2592
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 366 659 basechar 0
+AnchorPoint: "bottom" 198 -4 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+472 420 m 1
+ 501 427 522 436 546 454 c 1
+ 562 466 572 480 576 497 c 1
+ 580 518 578 535 568 547 c 1
+ 526 547 503 537 499 516 c 1
+ 494 495 514 487 512 476 c 1
+ 510 464 494 455 443 450 c 1
+ 434 422 l 1
+ 472 420 l 1
+EndSplineSet
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 297 769 N 1 0 0 1 192 22 2
+EndChar
+
+StartChar: uhorngrave.sc
+Encoding: 1114791 -1 2593
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 241 648 basechar 0
+AnchorPoint: "bottom" 198 -4 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+472 420 m 1
+ 501 427 522 436 546 454 c 1
+ 562 466 572 480 576 497 c 1
+ 580 518 578 535 568 547 c 1
+ 526 547 503 537 499 516 c 1
+ 494 495 514 487 512 476 c 1
+ 510 464 494 455 443 450 c 1
+ 434 422 l 1
+ 472 420 l 1
+EndSplineSet
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 476 768 N 1 0 0 1 52 22 2
+EndChar
+
+StartChar: uhornhookabove.sc
+Encoding: 1114792 -1 2594
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 343 677 basechar 0
+AnchorPoint: "bottom" 198 -4 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+472 420 m 1
+ 501 427 522 436 546 454 c 1
+ 562 466 572 480 576 497 c 1
+ 580 518 578 535 568 547 c 1
+ 526 547 503 537 499 516 c 1
+ 494 495 514 487 512 476 c 1
+ 510 464 494 455 443 450 c 1
+ 434 422 l 1
+ 472 420 l 1
+EndSplineSet
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 494 777 N 1 0 0 1 176 22 2
+EndChar
+
+StartChar: uhorntilde.sc
+Encoding: 1114793 -1 2595
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 349 630 basechar 0
+AnchorPoint: "bottom" 198 -4 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+472 420 m 1
+ 501 427 522 436 546 454 c 1
+ 562 466 572 480 576 497 c 1
+ 580 518 578 535 568 547 c 1
+ 526 547 503 537 499 516 c 1
+ 494 495 514 487 512 476 c 1
+ 510 464 494 455 443 450 c 1
+ 434 422 l 1
+ 472 420 l 1
+EndSplineSet
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 706 771 N 1 0 0 1 126 22 2
+EndChar
+
+StartChar: uhorndotbelow.sc
+Encoding: 1114794 -1 2596
+Width: 504
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 296 497 basechar 0
+AnchorPoint: "bottom" 173 -171 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+472 420 m 1
+ 501 427 522 436 546 454 c 1
+ 562 466 572 480 576 497 c 1
+ 580 518 578 535 568 547 c 1
+ 526 547 503 537 499 516 c 1
+ 494 495 514 487 512 476 c 1
+ 510 464 494 455 443 450 c 1
+ 434 422 l 1
+ 472 420 l 1
+EndSplineSet
+Refer: 850 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 66 -4 2
+EndChar
+
+StartChar: ygrave.sc
+Encoding: 1114795 -1 2597
+Width: 399
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 189 647 basechar 0
+AnchorPoint: "bottom" 145 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 854 -1 N 1 0 0 1 0 0 2
+Refer: 476 768 N 1 0 0 1 0 21 2
+EndChar
+
+StartChar: ydotbelow.sc
+Encoding: 1114796 -1 2598
+Width: 399
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 234 451 basechar 0
+AnchorPoint: "bottom" 120 -170 basechar 0
+LayerCount: 2
+Fore
+Refer: 854 -1 N 1 0 0 1 0 0 2
+Refer: 403 803 N 1 0 0 1 13 -3 2
+EndChar
+
+StartChar: yhookabove.sc
+Encoding: 1114797 -1 2599
+Width: 399
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 291 676 basechar 0
+AnchorPoint: "bottom" 145 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 854 -1 N 1 0 0 1 0 0 2
+Refer: 494 777 N 1 0 0 1 124 21 2
+EndChar
+
+StartChar: ytilde.sc
+Encoding: 1114798 -1 2600
+Width: 399
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 297 629 basechar 0
+AnchorPoint: "bottom" 145 -3 basechar 0
+LayerCount: 2
+Fore
+Refer: 854 -1 N 1 0 0 1 0 0 2
+Refer: 706 771 N 1 0 0 1 74 21 2
+EndChar
+
+StartChar: alphaypogegrammeni.sc
+Encoding: 1114799 -1 2601
+Width: 708
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 378 451 basechar 0
+AnchorPoint: "bottom" 283 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 830 -1 N 1 0 0 1 0 0 2
+Refer: 838 -1 N 1 0 0 1 438 0 2
+EndChar
+
+StartChar: etaypogegrammeni.sc
+Encoding: 1114800 -1 2602
+Width: 792
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 437 451 basechar 0
+AnchorPoint: "bottom" 341 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 837 -1 N 1 0 0 1 0 0 2
+Refer: 838 -1 N 1 0 0 1 522 0 2
+EndChar
+
+StartChar: omegaypogegrammeni.sc
+Encoding: 1114801 -1 2603
+Width: 835
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 462 451 basechar 0
+AnchorPoint: "bottom" 367 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 2447 -1 N 1 0 0 1 0 0 2
+Refer: 838 -1 N 1 0 0 1 565 0 2
+EndChar
+
+StartChar: uni2C63.sc
+Encoding: 1114802 -1 2604
+Width: 405
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 248 451 basechar 0
+AnchorPoint: "bottom" 152 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+36.1 123 m 1
+ 199.6 123 l 1
+ 204.9 131.5 208 138.5 208.7 144.1 c 1
+ 209.5 149.4 208.5 151.6 205.2 151.6 c 1
+ 41.7 151.6 l 1
+ 37.9 146.7 34.8 140.4 33.3 132.7 c 1
+ 31.7 125.9 32.9 123 36.1 123 c 1
+EndSplineSet
+Refer: 845 -1 N 1 0 0 1 0 0 2
+EndChar
+
+StartChar: uni2C71.sc
+Encoding: 1114803 -1 2605
+Width: 494
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 339 451 basechar 0
+AnchorPoint: "bottom" 243 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+215.4 -6.1 m 1
+ 210.7 19.5 200.4 78 185.5 170.3 c 1
+ 174 240.2 150.5 352.1 140.8 392.1 c 1
+ 137.3 405.5 118.2 409.5 88.3 409.5 c 1
+ 85.6 409.5 85.6 413.7 87.5 422.9 c 1
+ 89.2 431.1 91.3 436.3 94.6 439.3 c 1
+ 125.9 437.2 156 434.2 187.8 434.2 c 1
+ 217.7 434.2 249.2 437.2 279.5 439.3 c 1
+ 281.2 434.2 273.3 409.5 269.6 409.5 c 1
+ 239.7 409.5 221.3 404.4 219 393.1 c 1
+ 218.8 392.1 219.7 388 220.2 385.9 c 1
+ 270.2 111.9 l 1
+ 430.5 381.8 l 1
+ 459.1 431.1 491.9 449.5 537.2 449.5 c 1
+ 564.4 449.5 582.1 438.2 577.5 416.7 c 1
+ 573.6 398.2 561.9 385.9 546.5 385.9 c 1
+ 532.9 385.9 530.2 399.3 514 399.3 c 1
+ 494 399.3 477.2 383.9 458.9 353.1 c 1
+ 250.9 12.3 l 1
+ 238.2 -9.2 217.2 -14.4 215.4 -6.1 c 1
+EndSplineSet
+EndChar
+
+StartChar: uniA793.sc
+Encoding: 1114804 -1 2606
+Width: 359
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 243 451 basechar 0
+AnchorPoint: "bottom" 147 0 basechar 0
+LayerCount: 2
+Fore
+SplineSet
+33.2 202.2 m 1
+ 29 202.2 28 206.3 30.1 215.7 c 1
+ 32.1 227.1 36.3 236.4 41.4 243.6 c 1
+ 243.8 243.6 l 1
+ 247.9 243.6 249 240.5 247.9 233.3 c 1
+ 246.9 225 242.8 214.6 235.6 202.2 c 1
+ 33.2 202.2 l 1
+180.2 -6.2 m 1
+ 109.2 -6.2 70 52.9 70 151.4 c 1
+ 70 284.1 189.5 451 298.7 451 c 1
+ 330.6 451 360.5 439.6 388.3 415.7 c 1
+ 390.4 407.5 391.4 400.2 391.4 395 c 1
+ 391.4 379.5 383.2 350.4 356.4 350.4 c 1
+ 323.4 350.4 318.3 408.5 286.3 408.5 c 1
+ 227.6 408.5 146.3 301.7 146.3 168 c 1
+ 146.3 94.3 168.9 58.1 214.2 58.1 c 1
+ 244.1 58.1 276 80.9 300.8 105.8 c 1
+ 310 115.1 l 1
+ 313.1 115.1 323.4 96.4 323.4 91.2 c 1
+ 303.9 62.2 242.1 -6.2 180.2 -6.2 c 1
+EndSplineSet
+EndChar
+
+StartChar: fi.sc
+Encoding: 1114805 -1 2607
+Width: 665
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 373 451 basechar 0
+AnchorPoint: "bottom" 277 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 835 -1 N 1 0 0 1 0 0 2
+Refer: 838 -1 N 1 0 0 1 395 0 2
+EndChar
+
+StartChar: fl.sc
+Encoding: 1114806 -1 2608
+Width: 791
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 448 451 basechar 0
+AnchorPoint: "bottom" 352 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 835 -1 N 1 0 0 1 0 0 2
+Refer: 841 -1 N 1 0 0 1 395 0 2
+EndChar
+
+StartChar: f_f.sc
+Encoding: 1114807 -1 2609
+Width: 790
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 440 451 basechar 0
+AnchorPoint: "bottom" 344 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 835 -1 N 1 0 0 1 0 0 2
+Refer: 835 -1 N 1 0 0 1 395 0 2
+EndChar
+
+StartChar: f_f_i.sc
+Encoding: 1114808 -1 2610
+Width: 1060
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 570 451 basechar 0
+AnchorPoint: "bottom" 474 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 835 -1 N 1 0 0 1 0 0 2
+Refer: 835 -1 N 1 0 0 1 395 0 2
+Refer: 838 -1 N 1 0 0 1 790 0 2
+EndChar
+
+StartChar: f_f_l.sc
+Encoding: 1114809 -1 2611
+Width: 1186
+VWidth: 0
+Flags: W
+AnchorPoint: "top" 646 451 basechar 0
+AnchorPoint: "bottom" 550 0 basechar 0
+LayerCount: 2
+Fore
+Refer: 835 -1 N 1 0 0 1 0 0 2
+Refer: 835 -1 N 1 0 0 1 395 0 2
+Refer: 841 -1 N 1 0 0 1 790 0 2
 EndChar
 
 EndChars

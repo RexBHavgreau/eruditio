@@ -13,7 +13,9 @@
     "eogonek.sc": "copy: letter and ogonek in one outline",
     "iogonek.sc": "copy: letter and ogonek in one outline",
     "uogonek.sc": "copy: letter and ogonek in one outline",
-    "u-cy.sc": "Cyrillic U has its own capital, not the Latin Y"
+    "u-cy.sc": "Cyrillic U has its own capital, not the Latin Y",
+    "sigmaLunateSymbol.sc": "drawn from the lunate sigma, not the Latin letter C",
+    "omegaypogegrammeni.sc": "omega and a full iota side by side"
   },
   "Regular": {
     "notequal": "copy: sign and slash merged into one outline",

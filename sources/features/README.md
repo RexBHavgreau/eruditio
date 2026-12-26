@@ -5,7 +5,7 @@ Store external Adobe Feature Files (`.fea`) here. `../family.json` lists the fil
 Suggested organization:
 
 - `common/` — shared definitions and language-system declarations.
-- `latin/` — Latin kerning, ligatures, small caps, localized forms, and other Latin features.
+- `latin/` — Latin kerning, ligatures, small caps, localized forms, and other Latin features. `smallcaps-more*.fea` (Greek and phonetic letters too) is written by `masters/glyphs/smallcaps/more_smallcaps.py`.
 - `cyrillic/` — Cyrillic small capitals.
 - `greek/` — Greek-specific substitutions or positioning features.
 - `hebrew/` — Hebrew features that are deliberately assigned to external FEA sources.

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tdieresis.sc" format="2">
+  <advance width="422"/>
+  <outline>
+    <component base="dieresiscomb" xOffset="23.0" yOffset="41.0"/>
+    <component base="t.sc"/>
+  </outline>
+</glyph>

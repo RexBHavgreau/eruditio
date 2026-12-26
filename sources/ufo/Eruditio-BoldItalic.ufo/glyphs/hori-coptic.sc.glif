@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hori-coptic.sc" format="2">
+  <advance width="380"/>
+  <outline>
+    <contour>
+      <point x="272.8" y="372.6" type="curve"/>
+      <point x="272.9" y="398.9"/>
+      <point x="258.0" y="411.3"/>
+      <point x="237.1" y="411.3" type="curve"/>
+      <point x="192.9" y="411.3"/>
+      <point x="131.5" y="355.8"/>
+      <point x="94.3" y="313.6" type="curve"/>
+      <point x="74.2" y="313.6"/>
+      <point x="60.4" y="324.7"/>
+      <point x="61.7" y="331.1" type="curve"/>
+      <point x="62.5" y="335.5"/>
+      <point x="83.8" y="406.2"/>
+      <point x="101.1" y="423.1" type="curve"/>
+      <point x="117.8" y="437.2"/>
+      <point x="172.7" y="459.4"/>
+      <point x="233.0" y="459.4" type="curve"/>
+      <point x="303.5" y="459.4"/>
+      <point x="355.9" y="411.6"/>
+      <point x="355.8" y="349.0" type="curve"/>
+      <point x="355.3" y="212.6"/>
+      <point x="109.1" y="143.8"/>
+      <point x="66.8" y="136.9" type="curve"/>
+      <point x="56.4" y="86.9"/>
+      <point x="74.2" y="38.0"/>
+      <point x="135.4" y="38.0" type="curve"/>
+      <point x="188.2" y="38.0"/>
+      <point x="239.5" y="93.6"/>
+      <point x="261.2" y="135.9" type="curve"/>
+      <point x="270.0" y="154.3"/>
+      <point x="304.0" y="142.6"/>
+      <point x="302.7" y="135.5" type="curve"/>
+      <point x="295.7" y="102.5"/>
+      <point x="281.0" y="52.4"/>
+      <point x="271.5" y="35.9" type="curve"/>
+      <point x="243.3" y="11.6"/>
+      <point x="207.0" y="-6.8"/>
+      <point x="134.7" y="-6.8" type="curve"/>
+      <point x="46.4" y="-6.8"/>
+      <point x="-19.6" y="48.9"/>
+      <point x="-2.0" y="136.3" type="curve"/>
+      <point x="3.3" y="163.7"/>
+      <point x="26.8" y="188.7"/>
+      <point x="31.7" y="192.6" type="curve"/>
+      <point x="37.6" y="197.8"/>
+      <point x="272.6" y="265.0"/>
+    </contour>
+  </outline>
+</glyph>

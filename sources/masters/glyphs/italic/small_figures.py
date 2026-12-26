@@ -3,7 +3,7 @@
 
 The Italic has drawn small figures (five.dnom etc., used for fractions,
 superiors and inferiors) only for 0-4.  This script makes 5-9 from the
-proportional lining figures (five.prop ...):
+proportional lining figures (five ...):
 
   1. scale them to the height of the drawn 0-4,
   2. widen them along the slant to the drawn 0-4's proportions,
@@ -69,23 +69,23 @@ def ub(layer):
 def make(f, weight, extra):
     h = lambda l: ub(l)[3] - ub(l)[1]
     w = lambda l: ub(l)[2] - ub(l)[0]
-    ratio = sum(h(flat(f, d + '.dnom')) / h(flat(f, d + '.prop')) for d in DRAWN) / len(DRAWN)
-    stretch = sum(w(flat(f, d + '.dnom')) / (w(flat(f, d + '.prop')) * ratio) for d in DRAWN) / len(DRAWN)
+    ratio = sum(h(flat(f, d + '.dnom')) / h(flat(f, d)) for d in DRAWN) / len(DRAWN)
+    stretch = sum(w(flat(f, d + '.dnom')) / (w(flat(f, d)) * ratio) for d in DRAWN) / len(DRAWN)
     lsb = sum(ub(flat(f, d + '.dnom'))[0] for d in DRAWN) / len(DRAWN)
     rsb = sum(f[d + '.dnom'].width - ub(flat(f, d + '.dnom'))[2] for d in DRAWN) / len(DRAWN)
     base = sum(ub(flat(f, d + '.dnom'))[1] for d in DRAWN) / len(DRAWN)
     out = {}
     for d in MAKE:
         g = f.createChar(-1, d + '.dnom.new'); g.clear()
-        H = h(flat(f, d + '.prop')); s = ratio
+        H = h(flat(f, d)); s = ratio
         for _ in range(5):                     # thickening shrinks the figure: resize until it fits
-            l = flat(f, d + '.prop'); l.transform(psMat.scale(s))
+            l = flat(f, d); l.transform(psMat.scale(s))
             l.transform(UPRIGHT); l.transform(psMat.scale(stretch, 1)); l.transform(SLANT)
             g.foreground = l
             if weight: g.changeWeight(-weight, 'LCG', 0, 0, 'auto')   # negative thickens these contours
             s *= H * ratio / h(g.foreground)
         g.removeOverlap(); g.correctDirection()
-        b = ub(g.foreground); bot = ub(flat(f, d + '.prop'))[1] * ratio
+        b = ub(g.foreground); bot = ub(flat(f, d))[1] * ratio
         g.transform(psMat.translate(lsb - b[0] + T * (bot - b[1]), bot - b[1]))
         g.transform(psMat.translate(extra.get(d, 0), 0))
         g.round()

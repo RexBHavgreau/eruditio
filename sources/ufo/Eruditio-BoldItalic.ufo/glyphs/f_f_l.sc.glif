@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="f_f_l.sc" format="2">
+  <advance width="1155"/>
+  <outline>
+    <component base="l.sc" xOffset="774.0"/>
+    <component base="f.sc" xOffset="387.0"/>
+    <component base="f.sc"/>
+  </outline>
+</glyph>

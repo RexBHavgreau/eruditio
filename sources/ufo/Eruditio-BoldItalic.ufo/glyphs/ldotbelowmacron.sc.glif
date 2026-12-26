@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldotbelowmacron.sc" format="2">
+  <advance width="381"/>
+  <outline>
+    <component base="macroncomb" xOffset="53.0" yOffset="28.0"/>
+    <component base="dotbelowcomb" xOffset="21.0" yOffset="-24.0"/>
+    <component base="l.sc"/>
+  </outline>
+</glyph>

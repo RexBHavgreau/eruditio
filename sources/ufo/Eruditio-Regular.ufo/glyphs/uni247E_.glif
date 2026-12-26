@@ -4,8 +4,8 @@
   <unicode hex="247E"/>
   <outline>
     <component base="parenleft"/>
-    <component base="one" xOffset="270.0"/>
-    <component base="one" xOffset="648.0"/>
+    <component base="one.tab" xOffset="270.0"/>
+    <component base="one.tab" xOffset="648.0"/>
     <component base="parenright" xOffset="1079.0"/>
   </outline>
 </glyph>

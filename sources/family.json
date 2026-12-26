@@ -7,6 +7,7 @@
       "master": "masters/EruditioRegular.sfd",
       "features": [
         "features/cyrillic/smallcaps.fea",
+        "features/latin/smallcaps-more.fea",
         "features/latin/substitutions.fea",
         "features/common/kern-regular.fea",
         "features/hebrew/below-pairs.fea",
@@ -22,6 +23,7 @@
       "master": "masters/EruditioItalic.sfd",
       "features": [
         "features/cyrillic/smallcaps-italic.fea",
+        "features/latin/smallcaps-more-italic.fea",
         "features/latin/substitutions-italic.fea",
         "features/latin/two-story-g.fea",
         "features/common/kern-italic.fea",
@@ -39,6 +41,7 @@
       "master": "masters/EruditioBold.sfd",
       "features": [
         "features/cyrillic/smallcaps.fea",
+        "features/latin/smallcaps-more.fea",
         "features/latin/substitutions.fea",
         "features/common/kern-bold.fea",
         "features/hebrew/below-pairs.fea",
@@ -53,6 +56,7 @@
       "master": "masters/EruditioBoldItalic.sfd",
       "features": [
         "features/cyrillic/smallcaps-italic.fea",
+        "features/latin/smallcaps-more-italic.fea",
         "features/latin/substitutions-italic.fea",
         "features/latin/two-story-g.fea",
         "features/common/kern-bolditalic.fea",

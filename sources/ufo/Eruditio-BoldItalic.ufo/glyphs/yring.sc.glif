@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yring.sc" format="2">
+  <advance width="388"/>
+  <outline>
+    <component base="ringcomb" xOffset="76.0" yOffset="26.0"/>
+    <component base="y.sc"/>
+  </outline>
+</glyph>

@@ -31,6 +31,6 @@
       <point x="660.92" y="700.0"/>
       <point x="840.0" y="520.92"/>
     </contour>
-    <component base="zero" xScale="0.61" yScale="0.61" xOffset="298.62" yOffset="101.75"/>
+    <component base="zero.tab" xScale="0.61" yScale="0.61" xOffset="298.62" yOffset="101.75"/>
   </outline>
 </glyph>

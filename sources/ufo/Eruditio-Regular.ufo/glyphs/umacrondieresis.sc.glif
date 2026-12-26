@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="umacrondieresis.sc" format="2">
+  <advance width="561"/>
+  <outline>
+    <component base="dieresiscomb" xOffset="112.0" yOffset="125.0"/>
+    <component base="macroncomb" xOffset="88.0"/>
+    <component base="u.sc"/>
+  </outline>
+</glyph>
