@@ -138,6 +138,7 @@ jobs:
           set -euo pipefail
           for f in release/*.ttf release/*.otf; do
             echo "== $f"; python3 .github/scripts/font_tests.py "$f"
+            python3 .github/scripts/accent_clearance.py "$f"
           done
 
       - name: Fetch Hebrew corpus (MAM-basics)

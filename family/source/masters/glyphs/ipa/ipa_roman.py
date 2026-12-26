@@ -345,11 +345,11 @@ def foot(low):
 
 
 def attach(m, k_slant=0):
-    """give every phonetic letter the points accents attach to, and the italics' ring, tilde and dots below theirs"""
+    """give every letter without them the points accents attach to, and the accents that lacked it theirs"""
     done = []
-    for u in [*range(0x250, 0x2B0), 0x2C71, *map(ord, "jħøβθχ")]:
+    for u in [*range(0x41, 0x2B0), *range(0x370, 0x530), *range(0x1E00, 0x2000), 0x2C71]:
         c = m.by.get(u)
-        if not c or unic(chr(u)) != "Ll" and chr(u) not in "ʔʕʖʡʢ":
+        if not c or unic(chr(u)) not in ("Ll", "Lu") and chr(u) not in "ʔʕʖʡʢ" or not m.segs(c):
             continue
         have = {a for a, _, _, kind in m.g[c]["anchors"] if kind == "basechar"}
         x0, y0, x1, y1 = m.box(cs=sc.move(sc.contours(m.segs(c)), lambda x, y: (x - k_slant * y, y)))
@@ -357,15 +357,36 @@ def attach(m, k_slant=0):
             if a not in have:
                 m.anchor(c, a, (x0 + x1) / 2 + k_slant * y, y)
                 done.append(chr(u))
-    for u in (0x325, 0x330, 0x324):
+        if chr(u) in "pqJ" + "f" * bool(k_slant):               # an accent below goes under the tail, not through it
+            tail = [(x, y) for a, x, y, kind in m.g[c]["anchors"] if a == "bottom" and kind == "basechar" and y > -60]
+            if tail:
+                x, y = tail[0]
+                m.block[c] = re.sub(r'^AnchorPoint: "bottom" \S+ \S+ basechar 0', f'AnchorPoint: "bottom" {round(x + k_slant * (y0 - y))} {round(y0)} basechar 0', m.block[c], flags=re.M)
+                m.read(m.block[c])
+                done.append(chr(u))
+    y1 = m.box(cs=sc.contours(m.segs("t")))[3]                    # t is taller than the x-height
+    low = [(x, y) for a, x, y, kind in m.g["t"]["anchors"] if a == "top" and kind == "basechar" and y < y1 - 30]
+    if low:
+        x, y = low[0]
+        m.read(re.sub(r'^AnchorPoint: "top" \S+ \S+ basechar 0', f'AnchorPoint: "top" {round(x + k_slant * (y1 - y))} {round(y1)} basechar 0', m.block["t"], flags=re.M))
+        done.append("t")
+    # accents that had no attachment point, or one that sets them on or far from the letter
+    for u, side, white in [(u, "bottom", 65) for u in (0x325, 0x330, 0x324, 0x331, 0x32D, 0x32E, 0x332, 0x333, 0x347)] + [(0x305, "top", 80), (0x33F, "top", 80)]:
         c = m.by[u]
-        if not any(k == "mark" for *_, k in m.g[c]["anchors"]):
-            x0, y0, x1, y1 = m.box(cs=sc.move(sc.contours(m.segs(c)), lambda x, y: (x - k_slant * y, y)))
-            b = re.sub(r'^AnchorPoint: .*\r?\n', "", m.block[c], flags=re.M)
-            i, x = b.index("LayerCount:"), (x0 + x1) / 2
-            m.read(b[:i] + f'AnchorPoint: "bottom" {round(x)} 0 mark 0{m.nl}'
-                   f'AnchorPoint: "bottom" {round(x + k_slant * y0)} {round(y0)} basechar 0{m.nl}' + b[i:])
-            done.append(chr(u))
+        x0, y0, x1, y1 = m.box(cs=sc.move(sc.contours(m.segs(c)), lambda x, y: (x - k_slant * y, y)))
+        near, far = (y1, y0) if side == "bottom" else (y0, y1)
+        sign = 1 if side == "bottom" else -1
+        old = [y for a, _, y, k in m.g[c]["anchors"] if k == "mark" and a == side]
+        if old and 40 < sign * (old[0] - near) < 150:
+            continue
+        x, at = (x0 + x1) / 2, near + sign * white
+        points = [(side, at, "mark"), (side, far, "basechar")]
+        if any(a == "bottom_mk" for a, *_ in m.g["dotbelowcomb"]["anchors"]):        # accents on accents
+            points += [(side + "_mk", at, "mark"), (side + "_mk", far, "basemark")]
+        b = re.sub(r'^AnchorPoint: .*\r?\n', "", m.block[c], flags=re.M)
+        k = b.index("LayerCount:")
+        m.read(b[:k] + "".join(f'AnchorPoint: "{a}" {round(x + k_slant * y)} {round(y)} {kind} 0{m.nl}' for a, y, kind in points) + b[k:])
+        done.append(chr(u))
     return sorted(set(done))
 
 

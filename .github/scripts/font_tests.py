@@ -2,13 +2,16 @@
 """Structural sanity tests for the built font.  Exit 1 on any failure.
 
   font_tests.py FONT.otf
+  font_tests.py --write-coverage FONT.otf   after adding characters: rewrite .github/qa/coverage.txt
 
 Checks:
   * the font carries its copyright and OFL notice and allows installable embedding,
     and OFL.txt gives the same copyright lines, notice and address;
   * precomposed letters (Unicode Lu/Ll/Lt) are never GDEF mark glyphs
     (a mark class makes HarfBuzz zero their advance and collapse the word);
-  * combining marks (category Mn) are GDEF marks;
+  * combining marks (category Mn, Hebrew included) are GDEF marks with no width, and attach to letters,
+    apart from the few in LOOSE;
+  * the font has exactly the characters listed in .github/qa/coverage.txt, all of them assigned in Unicode;
   * single line spacing is 1.35 and the same in the hhea and OS/2 typo values;
   * letters and signs with a width of their own (the accent ´, the letter ḏ) are not GDEF marks
     and do not attach to the letter before them;
@@ -24,6 +27,7 @@ Checks:
     why the generated Hebrew files are compiled by fontTools (compile_features.py).
 """
 import itertools
+import re
 import sys
 import unicodedata
 from pathlib import Path
@@ -42,8 +46,25 @@ BLOCKS = {
                                    if unicodedata.category(chr(c)) in ("Lu", "Ll", "Lt")],
 }
 
+COVERAGE = Path(__file__).resolve().parents[1] / "qa/coverage.txt"
+# marks that stand beside or between letters, or that programs replace by others
+LOOSE = {0x315, 0x31A, 0x31B, 0x340, 0x341, 0x344, 0x34F, 0x35C, 0x361}
 LICENSE = Path(__file__).resolve().parents[2] / "OFL.txt"
 LINE_SPACING = 1.35      # times the type size, the same in every style and program
+
+
+def write_coverage(path):
+    """every character of the font as ranges, one a line, with the name of the first"""
+    runs = []
+    for c in sorted(TTFont(path).getBestCmap()):
+        if runs and runs[-1][1] == c - 1:
+            runs[-1][1] = c
+        else:
+            runs.append([c, c])
+    lines = ["# The characters every style must have; font_tests.py compares each font with this list."]
+    lines += [f"U+{a:04X}" + (f"-{b:04X}" if b > a else "") + f"  {unicodedata.name(chr(a), 'control')}" + (" ..." if b > a else "") for a, b in runs]
+    COVERAGE.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"{COVERAGE.name}: {sum(b - a + 1 for a, b in runs)} characters")
 
 
 def main(path):
@@ -109,12 +130,30 @@ def main(path):
     if moved:
         fails.append("letters or signs that jump onto the letter before them (a leftover mark anchor in the SFD): " + " ".join(moved))
 
+    attached = set()
+    for lookup in tt["GPOS"].table.LookupList.Lookup:
+        for sub in lookup.SubTable:
+            sub = getattr(sub, "ExtSubTable", sub)
+            if sub.LookupType == 4:
+                attached.update(sub.MarkCoverage.glyphs)
     for cp, name in sorted(cmap.items()):
         cat = unicodedata.category(chr(cp))
         if cat in ("Lu", "Ll", "Lt") and gclass.get(name) == 3:
             fails.append(f"U+{cp:04X} {name}: letter is classed as a GDEF mark")
-        if cat == "Mn" and gclass and gclass.get(name) != 3 and 0x300 <= cp <= 0x36F:
+        if cat == "Mn" and gclass.get(name) != 3:
             fails.append(f"U+{cp:04X} {name}: combining mark is not GDEF class 3")
+        if cat == "Mn" and tt["hmtx"][name][0]:
+            fails.append(f"U+{cp:04X} {name}: combining mark has a width")
+        if cat == "Mn" and name not in attached and cp not in LOOSE:
+            fails.append(f"U+{cp:04X} {name}: combining mark attaches to no letter")
+        if cat == "Cn":
+            fails.append(f"U+{cp:04X} {name}: not a character in Unicode")
+    listed = {c for a, b in re.findall(r"^U\+(\w+)(?:-(\w+))?", COVERAGE.read_text(encoding="utf-8"), re.M)
+              for c in range(int(a, 16), int(b or a, 16) + 1)}
+    for what, cps in (("listed in coverage.txt but not in the font", listed - set(cmap)),
+                      ("in the font but not in coverage.txt (add them with --write-coverage)", set(cmap) - listed)):
+        if cps:
+            fails.append(f"{len(cps)} characters {what}: " + " ".join(f"U+{c:04X}" for c in sorted(cps)[:12]))
 
     for label, cps in BLOCKS.items():
         missing = [f"U+{c:04X}" for c in cps if c not in cmap]
@@ -178,4 +217,9 @@ def main(path):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    if len(sys.argv) < 2 or sys.argv[1] in ("-h", "--help"):
+        sys.exit(print(__doc__))
+    if sys.argv[1] == "--write-coverage":
+        write_coverage(sys.argv[2])
+    else:
+        main(sys.argv[1])
