@@ -3,14 +3,14 @@
 ## Crimson
 
 - **Source:** https://github.com/googlefonts/Crimson at commit `4f1458ae64c6c0d9c5fdfbf5095c7fabe0fa063f`: Crimson Roman, Italic and Bold, and Crimson Text Italic and Bold Italic.
-- **License:** SIL Open Font License 1.1 (`donor-fonts/crimson/OFL.txt`).
+- **License:** SIL Open Font License 1.1.
 - **Copyright:** `Copyright 2010 The Crimson Text Project Authors (https://github.com/googlefonts/Crimson)`. An older notice reserves the font name "Crimson", which Eruditio does not use.
 - **Used for:** the Latin, Greek and Cyrillic of all four styles, their widths, and the first version of the kerning and Latin features. Many glyphs have since been redrawn, respaced or added.
 
 ## Noto Rashi Hebrew
 
 - **Source:** https://github.com/notofonts/hebrew, version 1.007, commit `b61ad874a1c14b3a4a057a3a12e9963097650496`.
-- **License:** SIL Open Font License 1.1 (`donor-fonts/noto-rashi-hebrew/OFL.txt`).
+- **License:** SIL Open Font License 1.1.
 - **Copyright:** `Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)`
 - **Used for:** the Hebrew consonants of the Italic and Bold Italic, scaled, slanted and in part redrawn; several letters are drawn by hand.
 
@@ -39,4 +39,4 @@ The fonts build without them, but two drawing scripts read a source font that is
 
 ## How the license travels with the fonts
 
-`OFL.txt` (also in `family/`) holds the license and every copyright line, and is attached to each release. Each source file also carries the license text and its address (name records 13 and 14) and allows installable embedding, which `font_tests.py` checks in every build.
+Every font carries its own license information: the copyright lines of everything it is made from (name record 0), the license notice (13) and the license's address (14). It also allows installable embedding. `OFL.txt` gives the same copyright lines and notice with the full text of the license, and is attached to each release. `font_tests.py` checks in every build that the two agree.

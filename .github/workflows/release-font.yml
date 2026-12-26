@@ -168,7 +168,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          cp family/OFL.txt release/OFL.txt
+          cp OFL.txt release/OFL.txt
           gh release upload "$TAG" release/*.ttf release/*.otf release/OFL.txt --clobber --repo "$GITHUB_REPOSITORY"
 
       - name: Summarize
