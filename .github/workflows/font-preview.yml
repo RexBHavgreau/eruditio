@@ -97,15 +97,19 @@ jobs:
           font="$(realpath "family/source/$(python3 -c "import json;print(json.load(open('family/source/build-config.json'))['output_font'])")")"
           echo "FONT=$font" >> "$GITHUB_ENV"
           python3 .github/scripts/font_tests.py "$font"
+          python3 .github/scripts/accent_clearance.py "$font"
           bold="$(realpath "family/source/$(python3 -c "import json;print(json.load(open('family/source/build-config-bold.json'))['output_font'])")")"
           echo "BOLD_FONT=$bold" >> "$GITHUB_ENV"
           python3 .github/scripts/font_tests.py "$bold"
+          python3 .github/scripts/accent_clearance.py "$bold"
           italic="$(realpath "family/source/$(python3 -c "import json;print(json.load(open('family/source/build-config-Italic.json'))['output_font'])")")"
           echo "ITALIC_FONT=$italic" >> "$GITHUB_ENV"
           python3 .github/scripts/font_tests.py "$italic"
+          python3 .github/scripts/accent_clearance.py "$italic"
           bold_italic="$(realpath "family/source/$(python3 -c "import json;print(json.load(open('family/source/build-config-BoldItalic.json'))['output_font'])")")"
           echo "BOLD_ITALIC_FONT=$bold_italic" >> "$GITHUB_ENV"
           python3 .github/scripts/font_tests.py "$bold_italic"
+          python3 .github/scripts/accent_clearance.py "$bold_italic"
 
       - name: Greek collision check
         id: greek
