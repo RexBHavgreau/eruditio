@@ -14,12 +14,12 @@ Only Unicode scalar values in the SFD `Encoding` records are counted. Unencoded 
 | Source | Unicode-mapped code points |
 |---|---:|
 | Regular | 1,910 |
-| Italic | 1,911 |
+| Italic | 1,910 |
 | Bold | 1,910 |
-| Bold Italic | 1,911 |
+| Bold Italic | 1,910 |
 | **Present in all four** | **1,910** |
 
-Regular and Bold have identical Unicode mappings. Italic has one additional mapping absent from both: U+03A2, an unassigned Unicode code point. The four composite mappings U+00AD (soft hyphen), U+201B (single high-reversed-9 quotation mark), U+201F (double high-reversed-9 quotation mark), and U+2042 (asterism) are present in all three sources. Bold now uses the same reference construction as Regular: U+00AD references `hyphentwo`; U+201B is a 180° reference to `quoteleft`; U+201F uses two references to `quotereversed`; and U+2042 uses three references to `asterisk`.
+All four styles have identical Unicode mappings. The four composite mappings U+00AD (soft hyphen), U+201B (single high-reversed-9 quotation mark), U+201F (double high-reversed-9 quotation mark), and U+2042 (asterism) are present in all four sources. Bold now uses the same reference construction as Regular: U+00AD references `hyphentwo`; U+201B is a 180° reference to `quoteleft`; U+201F uses two references to `quotereversed`; and U+2042 uses three references to `asterisk`.
 
 ## Unicode ranges present in all four
 
@@ -41,13 +41,7 @@ The 1,910 shared code points fall into these 171 contiguous ranges:
 - `U+2C71`, `U+2E3A–2E3B`, `U+A71B–A71C`, `U+A793`, `U+F890–F89F`, `U+FB01–FB02`, `U+FB1D`, `U+FB1F`, `U+FB2A–FB36`, `U+FB38–FB3C`, `U+FB3E`, `U+FB40–FB41`
 - `U+FB43–FB44`, `U+FB46–FB4F`, `U+FEFF`
 
-## Mappings present in Italic or Bold but absent from Regular
-
-| Code point | Character / description | SFD glyph name | Regular | Italic | Bold |
-|---|---|---|:---:|:---:|:---:|
-| `U+03A2` | Unassigned code point (mapped in Italic) | `uni03A2` | — | Yes | — |
-
-No Bold-only additions were found. This is a character-map comparison; it does not assess whether outlines or metrics are stylistically complete or equivalent.
+All four styles map the same characters. `font_tests.py` checks this against `.github/qa/coverage.txt` in every build.
 
 ## Italic glyph construction status
 
