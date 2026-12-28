@@ -75,6 +75,7 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 
 - A single quotation mark next to a double one (‘“ ’” “‘ ”’, also „‚ and straight quotes) stands apart by about a hair space, so none needs to be typed.
 - Italic and Bold Italic: a quotation mark after a period, comma or ellipsis stands close to it (*said.”*), as in Regular.
+- After W, V, P and other capitals with a wide top, the quotation mark stands clear of the capital (W.” P,”), and the period and comma stand a little farther from W and V.
 
 **0.033**
 

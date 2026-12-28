@@ -165,6 +165,10 @@ lookup optical_86 {
     pos ellipsis quotesingle -32;
 } optical_86;
 
+# The period and comma stand 25 farther from W and V. Written as 50: gen_kern.py goes halfway
+# back to its own value (--punct).
+lookup optical_87 { pos {V W} [period comma ellipsis] 50; } optical_87;
+
 feature kern {
     lookup optical_0;
     lookup optical_1;
@@ -253,4 +257,5 @@ feature kern {
     lookup optical_84;
     lookup optical_85;
     lookup optical_86;
+    lookup optical_87;
 } kern;

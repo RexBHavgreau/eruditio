@@ -20646,7 +20646,7 @@ lookup eruditio_kern {
     pos @kL103 @kR125 -108;
     pos @kL103 @kR126 -108;
     pos @kL103 @kR131 -31;
-    pos @kL103 @kR132 -156;
+    pos @kL103 @kR132 -131;
     pos @kL103 @kR133 -107;
     pos @kL103 @kR134 -107;
     pos @kL103 @kR135 -187;
@@ -20657,7 +20657,7 @@ lookup eruditio_kern {
     pos @kL103 @kR151 -101;
     pos @kL103 @kR153 -101;
     pos @kL103 @kR154 -13;
-    pos @kL103 @kR157 -168;
+    pos @kL103 @kR157 -143;
     pos @kL103 @kR158 -46;
     pos @kL103 @kR159 -101;
     pos @kL103 @kR160 -47;
@@ -20713,7 +20713,7 @@ lookup eruditio_kern {
     pos @kL103 @kR277 80;
     pos @kL103 @kR278 -42;
     pos @kL103 @kR279 -42;
-    pos @kL103 @kR282 -167;
+    pos @kL103 @kR282 -142;
     pos @kL103 @kR290 -108;
     pos @kL103 @kR293 -65;
     pos @kL103 @kR298 -65;
@@ -20792,7 +20792,7 @@ lookup eruditio_kern {
     pos @kL104 @kR125 -108;
     pos @kL104 @kR126 -108;
     pos @kL104 @kR131 -31;
-    pos @kL104 @kR132 -142;
+    pos @kL104 @kR132 -117;
     pos @kL104 @kR133 -107;
     pos @kL104 @kR134 -107;
     pos @kL104 @kR135 -187;
@@ -20802,7 +20802,7 @@ lookup eruditio_kern {
     pos @kL104 @kR151 -101;
     pos @kL104 @kR153 -101;
     pos @kL104 @kR154 -13;
-    pos @kL104 @kR157 -168;
+    pos @kL104 @kR157 -143;
     pos @kL104 @kR158 -46;
     pos @kL104 @kR159 -101;
     pos @kL104 @kR160 -47;
@@ -20858,7 +20858,7 @@ lookup eruditio_kern {
     pos @kL104 @kR277 80;
     pos @kL104 @kR278 -42;
     pos @kL104 @kR279 -42;
-    pos @kL104 @kR282 -167;
+    pos @kL104 @kR282 -142;
     pos @kL104 @kR290 -108;
     pos @kL104 @kR293 -65;
     pos @kL104 @kR298 -65;
@@ -20962,7 +20962,7 @@ lookup eruditio_kern {
     pos @kL106 @kR125 -108;
     pos @kL106 @kR126 -108;
     pos @kL106 @kR131 -31;
-    pos @kL106 @kR132 -156;
+    pos @kL106 @kR132 -131;
     pos @kL106 @kR133 -107;
     pos @kL106 @kR134 -107;
     pos @kL106 @kR135 -187;
@@ -20972,7 +20972,7 @@ lookup eruditio_kern {
     pos @kL106 @kR151 -101;
     pos @kL106 @kR153 -101;
     pos @kL106 @kR154 -13;
-    pos @kL106 @kR157 -168;
+    pos @kL106 @kR157 -143;
     pos @kL106 @kR158 -46;
     pos @kL106 @kR159 -101;
     pos @kL106 @kR160 -47;
@@ -21028,7 +21028,7 @@ lookup eruditio_kern {
     pos @kL106 @kR277 80;
     pos @kL106 @kR278 -42;
     pos @kL106 @kR279 -42;
-    pos @kL106 @kR282 -167;
+    pos @kL106 @kR282 -142;
     pos @kL106 @kR290 -108;
     pos @kL106 @kR293 -65;
     pos @kL106 @kR298 -65;
@@ -21113,7 +21113,7 @@ lookup eruditio_kern {
     pos @kL107 @kR125 -127;
     pos @kL107 @kR126 -127;
     pos @kL107 @kR131 -25;
-    pos @kL107 @kR132 -157;
+    pos @kL107 @kR132 -132;
     pos @kL107 @kR133 -127;
     pos @kL107 @kR134 -127;
     pos @kL107 @kR135 -167;
@@ -21125,7 +21125,7 @@ lookup eruditio_kern {
     pos @kL107 @kR151 -124;
     pos @kL107 @kR153 -124;
     pos @kL107 @kR154 -12;
-    pos @kL107 @kR157 -170;
+    pos @kL107 @kR157 -145;
     pos @kL107 @kR158 -35;
     pos @kL107 @kR159 -124;
     pos @kL107 @kR160 -35;
@@ -21182,7 +21182,7 @@ lookup eruditio_kern {
     pos @kL107 @kR277 40;
     pos @kL107 @kR278 -81;
     pos @kL107 @kR279 -81;
-    pos @kL107 @kR282 -169;
+    pos @kL107 @kR282 -144;
     pos @kL107 @kR290 -127;
     pos @kL107 @kR293 -51;
     pos @kL107 @kR298 -51;
@@ -21261,7 +21261,7 @@ lookup eruditio_kern {
     pos @kL108 @kR125 -127;
     pos @kL108 @kR126 -127;
     pos @kL108 @kR131 -25;
-    pos @kL108 @kR132 -157;
+    pos @kL108 @kR132 -132;
     pos @kL108 @kR133 -127;
     pos @kL108 @kR134 -127;
     pos @kL108 @kR135 -167;
@@ -21273,7 +21273,7 @@ lookup eruditio_kern {
     pos @kL108 @kR151 -124;
     pos @kL108 @kR153 -124;
     pos @kL108 @kR154 -12;
-    pos @kL108 @kR157 -170;
+    pos @kL108 @kR157 -145;
     pos @kL108 @kR158 -35;
     pos @kL108 @kR159 -124;
     pos @kL108 @kR160 -35;
@@ -21330,7 +21330,7 @@ lookup eruditio_kern {
     pos @kL108 @kR277 40;
     pos @kL108 @kR278 -81;
     pos @kL108 @kR279 -81;
-    pos @kL108 @kR282 -169;
+    pos @kL108 @kR282 -144;
     pos @kL108 @kR290 -127;
     pos @kL108 @kR293 -51;
     pos @kL108 @kR298 -51;
@@ -21409,7 +21409,7 @@ lookup eruditio_kern {
     pos @kL109 @kR125 -127;
     pos @kL109 @kR126 -127;
     pos @kL109 @kR131 -25;
-    pos @kL109 @kR132 -157;
+    pos @kL109 @kR132 -132;
     pos @kL109 @kR133 -127;
     pos @kL109 @kR134 -127;
     pos @kL109 @kR135 -167;
@@ -21421,7 +21421,7 @@ lookup eruditio_kern {
     pos @kL109 @kR151 -124;
     pos @kL109 @kR153 -124;
     pos @kL109 @kR154 -12;
-    pos @kL109 @kR157 -170;
+    pos @kL109 @kR157 -145;
     pos @kL109 @kR158 -35;
     pos @kL109 @kR159 -124;
     pos @kL109 @kR160 -35;
@@ -21478,7 +21478,7 @@ lookup eruditio_kern {
     pos @kL109 @kR277 40;
     pos @kL109 @kR278 -81;
     pos @kL109 @kR279 -81;
-    pos @kL109 @kR282 -169;
+    pos @kL109 @kR282 -144;
     pos @kL109 @kR290 -127;
     pos @kL109 @kR293 -51;
     pos @kL109 @kR298 -51;
@@ -29392,6 +29392,34 @@ lookup eruditio_kern {
 
 feature kern {
     lookup eruditio_kern;
+} kern;
+
+
+# ---- features/common/quotes-after-capitals.fea ----
+# A quotation mark after a capital with a wide top and a period or comma (W.” P,”): the mark
+# moves right, clear of the capital. Pairs cannot do this: they do not see the capital.
+# After W and V less is needed, since the period itself stands farther out there
+# (kern-optical-*.fea). For Regular, Italic and Bold. In 1024ths of an em.
+
+@QuoteCapsWV = [
+    V W Wcircumflex Vtilde Vdotbelow Wgrave Wacute Wdieresis Wdotaccent Wdotbelow
+];
+@QuoteCaps = [
+    F P T Y Yacute Tcedilla Tcaron Ycircumflex Ydieresis Tcommaaccent Ymacron Upsilontonos
+    Gamma Rho Tau Upsilon Upsilondieresis Stigma Gje-cy Ushort-cy Ge-cy Er-cy Te-cy U-cy
+    uni04EE uni04F0 uni04F2 Fdotaccent Pacute Pdotaccent Tdotaccent Tdotbelow Tmacronbelow
+    Tcircumflexbelow Ydotaccent Ygrave Ydotbelow Yhookabove Ytilde Upsilondasia
+    Upsilondasiavaria Upsilondasiaoxia Upsilondasiaperispomeni Upsilonvrachy Upsilonmacron
+    Upsilonvaria Upsilonoxia Rhodasia
+];
+@QuotePoints = [period comma ellipsis];
+@QuoteMarks = [quotedblright quoteright quotedblleft quoteleft quotedbl quotesingle];
+
+feature kern {
+    lookup QuoteAfterCapital {
+        pos @QuoteCapsWV @QuotePoints' 36 @QuoteMarks;
+        pos @QuoteCaps @QuotePoints' 61 @QuoteMarks;
+    } QuoteAfterCapital;
 } kern;
 
 
