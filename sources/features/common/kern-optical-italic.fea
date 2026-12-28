@@ -35,6 +35,15 @@ lookup optical_7 { pos {s} {y} -25; } optical_7;
 # we, wa, ve: too close
 lookup optical_8 { pos {v w} {a c d e g o q s} 12; } optical_8;
 
+# the apostrophe stood too close to tall letters (he'll, L'Heureux)
+lookup optical_9 { pos [quoteright] {b h l} 58; } optical_9;
+lookup optical_10 { pos [quoteright] {k} 42; } optical_10;
+lookup optical_11 { pos [quoteright] {i j} 45; } optical_11;
+lookup optical_12 { pos [quoteright] {B D E F H I K L N P R} 62; } optical_12;
+lookup optical_13 { pos [quoteright] {M} 70; } optical_13;
+lookup optical_14 { pos [quoteright] {t} 30; } optical_14;
+lookup optical_15 { pos [quoteright] {O S C G Q} 35; } optical_15;
+
 feature kern {
     lookup optical_0;
     lookup optical_1;
@@ -45,4 +54,11 @@ feature kern {
     lookup optical_6;
     lookup optical_7;
     lookup optical_8;
+    lookup optical_9;
+    lookup optical_10;
+    lookup optical_11;
+    lookup optical_12;
+    lookup optical_13;
+    lookup optical_14;
+    lookup optical_15;
 } kern;

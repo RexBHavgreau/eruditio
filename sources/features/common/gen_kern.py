@@ -139,7 +139,7 @@ def source_pairs(font_path, sources=DEFAULT_SOURCES):
     names, cmap = set(font.getGlyphOrder()), font.getBestCmap()
     def family(m):                    # {c d}: c, d and their accented forms
         return "[" + " ".join(sorted(g for u, g in cmap.items() if unicodedata.normalize("NFD", chr(u))[0] in m.group(1).split())) + "]"
-    text = re.sub(r"(?<=\s)\{((?:[a-z] )*[a-z])\}(?=\s)", family, text)
+    text = re.sub(r"(?<=\s)\{((?:[A-Za-z] )*[A-Za-z])\}(?=\s)", family, text)
     def own(m):
         g = m.group(0)
         return g if g in names else cmap.get(int(m.group(1), 16), g)

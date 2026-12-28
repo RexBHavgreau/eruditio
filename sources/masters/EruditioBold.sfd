@@ -29149,7 +29149,7 @@ EndChar
 StartChar: f_f
 Encoding: 64256 -1 744
 GlifName: f_f
-Width: 800
+Width: 683
 VWidth: 0
 Flags: HW
 AnchorPoint: "caret_1" 400 0 basechar 0

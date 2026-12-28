@@ -50,6 +50,9 @@ lookup optical_12 { pos {r} {v w y} 10; } optical_12;
 # serifs of v w x y overlapped (savvy, www)
 lookup optical_13 { pos {v w y} {v w y} 18; } optical_13;
 
+# the apostrophe stood too close to tall letters (he'll, L'Heureux)
+lookup optical_14 { pos [quoteright quotedblright] {b} 18; } optical_14;
+
 feature kern {
     lookup optical_0;
     lookup optical_1;
@@ -65,4 +68,5 @@ feature kern {
     lookup optical_11;
     lookup optical_12;
     lookup optical_13;
+    lookup optical_14;
 } kern;
