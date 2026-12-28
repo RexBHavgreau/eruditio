@@ -13721,7 +13721,7 @@ lookup eruditio_kern {
     pos @kL103 @kR125 -108;
     pos @kL103 @kR126 -108;
     pos @kL103 @kR131 -31;
-    pos @kL103 @kR132 -156;
+    pos @kL103 @kR132 -131;
     pos @kL103 @kR133 -107;
     pos @kL103 @kR134 -107;
     pos @kL103 @kR135 -187;
@@ -13732,7 +13732,7 @@ lookup eruditio_kern {
     pos @kL103 @kR151 -101;
     pos @kL103 @kR153 -101;
     pos @kL103 @kR154 -13;
-    pos @kL103 @kR157 -168;
+    pos @kL103 @kR157 -143;
     pos @kL103 @kR158 -46;
     pos @kL103 @kR159 -101;
     pos @kL103 @kR160 -47;
@@ -13788,7 +13788,7 @@ lookup eruditio_kern {
     pos @kL103 @kR277 80;
     pos @kL103 @kR278 -42;
     pos @kL103 @kR279 -42;
-    pos @kL103 @kR282 -167;
+    pos @kL103 @kR282 -142;
     pos @kL103 @kR290 -108;
     pos @kL103 @kR293 -65;
     pos @kL103 @kR298 -65;
@@ -13867,7 +13867,7 @@ lookup eruditio_kern {
     pos @kL104 @kR125 -108;
     pos @kL104 @kR126 -108;
     pos @kL104 @kR131 -31;
-    pos @kL104 @kR132 -142;
+    pos @kL104 @kR132 -117;
     pos @kL104 @kR133 -107;
     pos @kL104 @kR134 -107;
     pos @kL104 @kR135 -187;
@@ -13877,7 +13877,7 @@ lookup eruditio_kern {
     pos @kL104 @kR151 -101;
     pos @kL104 @kR153 -101;
     pos @kL104 @kR154 -13;
-    pos @kL104 @kR157 -168;
+    pos @kL104 @kR157 -143;
     pos @kL104 @kR158 -46;
     pos @kL104 @kR159 -101;
     pos @kL104 @kR160 -47;
@@ -13933,7 +13933,7 @@ lookup eruditio_kern {
     pos @kL104 @kR277 80;
     pos @kL104 @kR278 -42;
     pos @kL104 @kR279 -42;
-    pos @kL104 @kR282 -167;
+    pos @kL104 @kR282 -142;
     pos @kL104 @kR290 -108;
     pos @kL104 @kR293 -65;
     pos @kL104 @kR298 -65;
@@ -14037,7 +14037,7 @@ lookup eruditio_kern {
     pos @kL106 @kR125 -108;
     pos @kL106 @kR126 -108;
     pos @kL106 @kR131 -31;
-    pos @kL106 @kR132 -156;
+    pos @kL106 @kR132 -131;
     pos @kL106 @kR133 -107;
     pos @kL106 @kR134 -107;
     pos @kL106 @kR135 -187;
@@ -14047,7 +14047,7 @@ lookup eruditio_kern {
     pos @kL106 @kR151 -101;
     pos @kL106 @kR153 -101;
     pos @kL106 @kR154 -13;
-    pos @kL106 @kR157 -168;
+    pos @kL106 @kR157 -143;
     pos @kL106 @kR158 -46;
     pos @kL106 @kR159 -101;
     pos @kL106 @kR160 -47;
@@ -14103,7 +14103,7 @@ lookup eruditio_kern {
     pos @kL106 @kR277 80;
     pos @kL106 @kR278 -42;
     pos @kL106 @kR279 -42;
-    pos @kL106 @kR282 -167;
+    pos @kL106 @kR282 -142;
     pos @kL106 @kR290 -108;
     pos @kL106 @kR293 -65;
     pos @kL106 @kR298 -65;
@@ -14188,7 +14188,7 @@ lookup eruditio_kern {
     pos @kL107 @kR125 -127;
     pos @kL107 @kR126 -127;
     pos @kL107 @kR131 -25;
-    pos @kL107 @kR132 -157;
+    pos @kL107 @kR132 -132;
     pos @kL107 @kR133 -127;
     pos @kL107 @kR134 -127;
     pos @kL107 @kR135 -167;
@@ -14200,7 +14200,7 @@ lookup eruditio_kern {
     pos @kL107 @kR151 -124;
     pos @kL107 @kR153 -124;
     pos @kL107 @kR154 -12;
-    pos @kL107 @kR157 -170;
+    pos @kL107 @kR157 -145;
     pos @kL107 @kR158 -35;
     pos @kL107 @kR159 -124;
     pos @kL107 @kR160 -35;
@@ -14257,7 +14257,7 @@ lookup eruditio_kern {
     pos @kL107 @kR277 40;
     pos @kL107 @kR278 -81;
     pos @kL107 @kR279 -81;
-    pos @kL107 @kR282 -169;
+    pos @kL107 @kR282 -144;
     pos @kL107 @kR290 -127;
     pos @kL107 @kR293 -51;
     pos @kL107 @kR298 -51;
@@ -14336,7 +14336,7 @@ lookup eruditio_kern {
     pos @kL108 @kR125 -127;
     pos @kL108 @kR126 -127;
     pos @kL108 @kR131 -25;
-    pos @kL108 @kR132 -157;
+    pos @kL108 @kR132 -132;
     pos @kL108 @kR133 -127;
     pos @kL108 @kR134 -127;
     pos @kL108 @kR135 -167;
@@ -14348,7 +14348,7 @@ lookup eruditio_kern {
     pos @kL108 @kR151 -124;
     pos @kL108 @kR153 -124;
     pos @kL108 @kR154 -12;
-    pos @kL108 @kR157 -170;
+    pos @kL108 @kR157 -145;
     pos @kL108 @kR158 -35;
     pos @kL108 @kR159 -124;
     pos @kL108 @kR160 -35;
@@ -14405,7 +14405,7 @@ lookup eruditio_kern {
     pos @kL108 @kR277 40;
     pos @kL108 @kR278 -81;
     pos @kL108 @kR279 -81;
-    pos @kL108 @kR282 -169;
+    pos @kL108 @kR282 -144;
     pos @kL108 @kR290 -127;
     pos @kL108 @kR293 -51;
     pos @kL108 @kR298 -51;
@@ -14484,7 +14484,7 @@ lookup eruditio_kern {
     pos @kL109 @kR125 -127;
     pos @kL109 @kR126 -127;
     pos @kL109 @kR131 -25;
-    pos @kL109 @kR132 -157;
+    pos @kL109 @kR132 -132;
     pos @kL109 @kR133 -127;
     pos @kL109 @kR134 -127;
     pos @kL109 @kR135 -167;
@@ -14496,7 +14496,7 @@ lookup eruditio_kern {
     pos @kL109 @kR151 -124;
     pos @kL109 @kR153 -124;
     pos @kL109 @kR154 -12;
-    pos @kL109 @kR157 -170;
+    pos @kL109 @kR157 -145;
     pos @kL109 @kR158 -35;
     pos @kL109 @kR159 -124;
     pos @kL109 @kR160 -35;
@@ -14553,7 +14553,7 @@ lookup eruditio_kern {
     pos @kL109 @kR277 40;
     pos @kL109 @kR278 -81;
     pos @kL109 @kR279 -81;
-    pos @kL109 @kR282 -169;
+    pos @kL109 @kR282 -144;
     pos @kL109 @kR290 -127;
     pos @kL109 @kR293 -51;
     pos @kL109 @kR298 -51;
@@ -19685,6 +19685,7 @@ lookup eruditio_kern {
     pos @kL289 @kR290 -20;
     pos @kL289 @kR293 -119;
     pos @kL289 @kR298 -99;
+    pos @kL289 @kR299 78;
     pos @kL289 @kR302 -14;
     pos @kL289 @kR306 -10;
     pos @kL289 @kR311 -14;
@@ -19742,6 +19743,7 @@ lookup eruditio_kern {
     pos @kL290 @kR295 -96;
     pos @kL290 @kR296 -92;
     pos @kL290 @kR297 -96;
+    pos @kL290 @kR298 93;
     pos @kL290 @kR299 -80;
     pos @kL290 @kR317 -22;
     pos @kL290 @kR318 -27;
@@ -19857,6 +19859,8 @@ lookup eruditio_kern {
     pos @kL291 @kR284 -19;
     pos @kL291 @kR290 -23;
     pos @kL291 @kR293 -92;
+    pos @kL291 @kR296 96;
+    pos @kL291 @kR297 86;
     pos @kL291 @kR298 -92;
     pos @kL291 @kR302 -16;
     pos @kL291 @kR303 -10;
@@ -19969,6 +19973,7 @@ lookup eruditio_kern {
     pos @kL292 @kR282 -104;
     pos @kL292 @kR290 -30;
     pos @kL292 @kR293 -96;
+    pos @kL292 @kR297 92;
     pos @kL292 @kR298 -96;
     pos @kL292 @kR300 -12;
     pos @kL292 @kR303 -17;
@@ -20082,6 +20087,7 @@ lookup eruditio_kern {
     pos @kL293 @kR284 -19;
     pos @kL293 @kR290 -23;
     pos @kL293 @kR293 -92;
+    pos @kL293 @kR294 103;
     pos @kL293 @kR298 -92;
     pos @kL293 @kR302 -16;
     pos @kL293 @kR303 -10;
@@ -20196,6 +20202,7 @@ lookup eruditio_kern {
     pos @kL294 @kR282 -96;
     pos @kL294 @kR290 -30;
     pos @kL294 @kR293 -96;
+    pos @kL294 @kR295 101;
     pos @kL294 @kR298 -96;
     pos @kL294 @kR300 -12;
     pos @kL294 @kR303 -17;
@@ -20259,6 +20266,7 @@ lookup eruditio_kern {
     pos @kL295 @kR198 -14;
     pos @kL295 @kR263 -35;
     pos @kL295 @kR292 -99;
+    pos @kL295 @kR293 101;
     pos @kL295 @kR294 -92;
     pos @kL295 @kR295 -96;
     pos @kL295 @kR296 -92;
@@ -20380,6 +20388,7 @@ lookup eruditio_kern {
     pos @kL296 @kR282 -80;
     pos @kL296 @kR284 -17;
     pos @kL296 @kR290 -20;
+    pos @kL296 @kR292 75;
     pos @kL296 @kR293 -80;
     pos @kL296 @kR298 -80;
     pos @kL296 @kR302 -14;

@@ -128,6 +128,47 @@ lookup optical_82 { pos {R} {A} 20; } optical_82;
 lookup optical_83 { pos {X} {W} 36; } optical_83;
 lookup optical_84 { pos {A} {x} 34; } optical_84;
 
+# Nested quotation marks: a hair space or so between single and double, so that they
+# read as two marks. The same visible gap, 160/1000 em, in every style.
+lookup optical_85 {
+    pos quoteleft quotedblleft 122;
+    pos quotedblleft quoteleft 44;
+    pos quoteright quotedblright 118;
+    pos quotedblright quoteright 38;
+    pos quotedblleft quoteright 36;
+    pos quotesinglbase quotedblbase 117;
+    pos quotedblbase quotesinglbase 247;
+    pos quotesingle quotedbl 132;
+    pos quotedbl quotesingle 132;
+} optical_85;
+
+# Period, comma and ellipsis before a quotation mark: the mark stood far to the right
+# (said.”), where Regular tucks it over the point.
+lookup optical_86 {
+    pos period quotedblright -127;
+    pos period quoteright -127;
+    pos period quotedblleft -123;
+    pos period quoteleft -123;
+    pos period quotedbl -32;
+    pos period quotesingle -32;
+    pos comma quotedblright -130;
+    pos comma quoteright -130;
+    pos comma quotedblleft -126;
+    pos comma quoteleft -126;
+    pos comma quotedbl -35;
+    pos comma quotesingle -35;
+    pos ellipsis quotedblright -127;
+    pos ellipsis quoteright -127;
+    pos ellipsis quotedblleft -123;
+    pos ellipsis quoteleft -123;
+    pos ellipsis quotedbl -32;
+    pos ellipsis quotesingle -32;
+} optical_86;
+
+# The period and comma stand 25 farther from W and V. Written as 50: gen_kern.py goes halfway
+# back to its own value (--punct).
+lookup optical_87 { pos {V W} [period comma ellipsis] 50; } optical_87;
+
 feature kern {
     lookup optical_0;
     lookup optical_1;
@@ -214,4 +255,7 @@ feature kern {
     lookup optical_82;
     lookup optical_83;
     lookup optical_84;
+    lookup optical_85;
+    lookup optical_86;
+    lookup optical_87;
 } kern;
