@@ -20,10 +20,10 @@ test:
 	fontspector --profile googlefonts -l warn --full-lists --succinct \
 		--html out/fontspector/report.html --ghmarkdown out/fontspector/report.md fonts/ttf/*.ttf
 
-# diff3proof: "cargo binstall diffenator3"
+# diff3proof takes one font at a time: "cargo binstall diffenator3"
 proof:
-	mkdir -p out/proof
-	diff3proof fonts/ttf/*.ttf --output out/proof
+	set -e; for f in fonts/ttf/*.ttf; do \
+		d=out/proof/$$(basename $$f .ttf); mkdir -p $$d; diff3proof $$f --output $$d; done
 
 clean:
 	rm -rf venv fonts out
