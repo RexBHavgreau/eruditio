@@ -134,6 +134,20 @@ lookup optical_76 { pos {R} {N} 12; } optical_76;
 lookup optical_77 { pos {R} {X} 24; } optical_77;
 lookup optical_78 { pos {X} {X} 16; } optical_78;
 
+# Nested quotation marks: a hair space or so between single and double, so that they
+# read as two marks. The same visible gap, 160/1000 em, in every style.
+lookup optical_79 {
+    pos quoteleft quotedblleft 103;
+    pos quotedblleft quoteleft 96;
+    pos quoteright quotedblright 101;
+    pos quotedblright quoteright 92;
+    pos quotedblleft quoteright 86;
+    pos quotesinglbase quotedblbase 101;
+    pos quotedblbase quotesinglbase 93;
+    pos quotesingle quotedbl 75;
+    pos quotedbl quotesingle 78;
+} optical_79;
+
 feature kern {
     lookup optical_0;
     lookup optical_1;
@@ -214,4 +228,5 @@ feature kern {
     lookup optical_76;
     lookup optical_77;
     lookup optical_78;
+    lookup optical_79;
 } kern;

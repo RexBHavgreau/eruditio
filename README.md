@@ -71,7 +71,11 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 
 ## Changelog
 
-**0.033** (not yet released)
+**0.034** (not yet released)
+
+- A single quotation mark next to a double one (‘“ ’” “‘ ”’, also „‚ and straight quotes) stands apart by about a hair space, so none needs to be typed.
+
+**0.033**
 
 - Text-critical signs: ⸀ ⸁ ⸂ ⸃ ⸄ ⸅ ⸆ ⸇ ⸈ ⸉ ⸊ ⸋ ⸌ ⸍, half brackets ⸢ ⸣ ⸤ ⸥, double brackets ⟦ ⟧, angle brackets ⟨ ⟩, ⌈ ⌉ ⌊ ⌋, and the sigla 𝔊 𝔐 𝔓 𝔖.
 - New OpenType features: superior and inferior figures (`sups`, `subs`, `sinf`), fractions (`frac`), and all-capital setting (`case`), which raises dashes and « » and takes lining figures.
