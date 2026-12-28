@@ -9,8 +9,8 @@ sources:
 buildVariable: false
 buildOTF: true
 buildWebfont: true
-# Unhinted: automatic hinting would only change Latin, Greek and Cyrillic, and current systems
-# ignore most of it. The builder adds the settings Google Fonts asks of unhinted fonts.
-autohintTTF: false
+# Automatic hinting (ttfautohint) for the TrueType fonts: steadier heights and horizontal
+# strokes in Windows programs on ordinary screens. The OpenType CFF fonts stay unhinted.
+autohintTTF: true
 # Small capitals stay a feature of the family; no separate Eruditio SC.
 buildSmallCap: false

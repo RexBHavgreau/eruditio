@@ -71,7 +71,13 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 
 ## Changelog
 
-**0.030** (not yet released)
+**0.032** (not yet released)
+
+- About 10,000 letter pairs, most in the bold and italic styles, had lost their kerning and have it again: W before a period, VÆ, f before a quotation mark.
+- The TrueType fonts (`.ttf`) are hinted, for sharper text on ordinary Windows screens.
+- Smaller files; Bold Italic most of all.
+
+**0.030**
 
 - Built with Google Fonts' tools from UFO sources; the repository follows their layout.
 - i, j and their relatives lose the dot under an accent that has no ready-made letter (i̋, ɨ́, ị̀).

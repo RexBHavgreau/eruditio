@@ -47,6 +47,9 @@ DOTLESS = {"i": "idotless", "i-cy": "idotless", "j": "jdotless", "je-cy": "jdotl
            "iogonek": None, "idotbelow": None, "itildebelow": None, "uni0268": None, "uni0249": None, "uni029D": None}
 
 
+PAIR = re.compile(r"\s*pos\s+[\w.-]+\s+[\w.-]+\s+-?\d+\s*;")          # kerning of one letter against one letter
+
+
 def with_twins(text, glyphs, twins=TWINS):
     """The feature text, with each alternate the font has named beside its letter."""
     source = text
@@ -59,7 +62,10 @@ def with_twins(text, glyphs, twins=TWINS):
                 code, by = re.match(r"(.*?)((?: by (?!\[).*)?)$", code, re.S).groups()     # what a letter turns into is one glyph
                 parts = re.split(r"(\[[^\]]*\])", code)
                 parts = [name.sub(letter + " " + twin if p.startswith("[") else "[" + letter + " " + twin + "]", p) for p in parts]
-                lines.append("".join(parts) + by + mark + note)
+                code = "".join(parts)
+                if PAIR.match(line):       # still single pairs: as a class rule it would hide the letter's other kerning
+                    code = re.sub(r"^(\s*)pos\b", r"\1enum pos", code) if "[" in code else code
+                lines.append(code + by + mark + note)
             text = "\n".join(lines)
     return text
 

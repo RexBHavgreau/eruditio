@@ -14253,7 +14253,7 @@ lookup eruditio_kern {
     pos chi uni025F 89;
     pos chi uni0283 51;
     pos chi uni0284 51;
-    pos chi [uni029D uni029D.dotless] 5;
+    enum pos chi [uni029D uni029D.dotless] 5;
     pos d uni028C 17;
     pos d uni028D 14;
     pos d uni028E 22;
@@ -14822,7 +14822,7 @@ lookup eruditio_kern {
     pos f uni020D 0;
     pos f uni022B 0;
     pos f uni022D 0;
-    pos f [uni0268 uni0268.dotless] 16;
+    enum pos f [uni0268 uni0268.dotless] 16;
     pos f uni026B 91;
     pos f uni026C 71;
     pos f uni026D 91;
@@ -14830,7 +14830,7 @@ lookup eruditio_kern {
     pos f uni0294 78;
     pos f uni0295 41;
     pos f uni0296 63;
-    pos f [uni029D uni029D.dotless] 6;
+    enum pos f [uni029D uni029D.dotless] 6;
     pos f uni029E 13;
     pos f uni02A1 78;
     pos f uni02A2 41;
@@ -15474,7 +15474,7 @@ lookup eruditio_kern {
     pos q uni025F 110;
     pos q uni0283 62;
     pos q uni0284 62;
-    pos q [uni029D uni029D.dotless] 19;
+    enum pos q [uni029D uni029D.dotless] 19;
     pos q.sc a-cy.sc 0;
     pos q.sc a.sc 0;
     pos q.sc aacute.sc 0;
@@ -16229,11 +16229,11 @@ lookup eruditio_kern {
     pos uni0266 uni028C 15;
     pos uni0266 uni028D 11;
     pos uni0266 uni028E 19;
-    pos [uni0268 uni0268.dotless] [uni0268 uni0268.dotless] 32;
-    pos [uni0268 uni0268.dotless] uni0275 24;
-    pos [uni0268 uni0268.dotless] uni0289 32;
-    pos [uni0268 uni0268.dotless] uni02B2 22;
-    pos [uni0268 uni0268.dotless] uni02DE 19;
+    enum pos [uni0268 uni0268.dotless] [uni0268 uni0268.dotless] 32;
+    enum pos [uni0268 uni0268.dotless] uni0275 24;
+    enum pos [uni0268 uni0268.dotless] uni0289 32;
+    enum pos [uni0268 uni0268.dotless] uni02B2 22;
+    enum pos [uni0268 uni0268.dotless] uni02DE 19;
     pos uni0269 uni028C 11;
     pos uni0269 uni028D 7;
     pos uni0269 uni028E 16;
@@ -16295,7 +16295,7 @@ lookup eruditio_kern {
     pos uni0273 uni025F 79;
     pos uni0273 uni0283 28;
     pos uni0273 uni0284 28;
-    pos uni0275 [uni0268 uni0268.dotless] 26;
+    enum pos uni0275 [uni0268 uni0268.dotless] 26;
     pos uni0275 uni0275 17;
     pos uni0275 uni0289 25;
     pos uni0275 uni02B2 16;
@@ -16398,7 +16398,7 @@ lookup eruditio_kern {
     pos uni0289 uni0258 14;
     pos uni0289 uni025E 14;
     pos uni0289 uni0262 14;
-    pos uni0289 [uni0268 uni0268.dotless] 51;
+    enum pos uni0289 [uni0268 uni0268.dotless] 51;
     pos uni0289 uni0275 42;
     pos uni0289 uni0276 14;
     pos uni0289 uni0278 5;
@@ -16433,7 +16433,7 @@ lookup eruditio_kern {
     pos uni0290 uni025F 96;
     pos uni0290 uni0283 46;
     pos uni0290 uni0284 46;
-    pos uni0290 [uni029D uni029D.dotless] 5;
+    enum pos uni0290 [uni029D uni029D.dotless] 5;
     pos uni029B quotedblright 13;
     pos uni029B quoteright 13;
     pos uni029E uni025F 92;

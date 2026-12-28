@@ -24,6 +24,8 @@ Checks:
   * a Hebrew vowel or accent with no letter (alone, after a space or punctuation) is shown on
     one dotted circle (U+25CC), the circle holds the mark, and pointed words get no circle;
   * two vowels on one letter are drawn alike in any typed order, as MAM orders them with a CGJ;
+  * no letter's kerning is hidden: programs stop at the first class table that lists a letter, so
+    a second table for the same letter in the same lookup would never be read;
   * HarfBuzz accepts the GSUB and GPOS tables: a table whose 16-bit offsets wrap past 64 KB
     (as FontForge writes thousands of contextual rules) is dropped whole without a word; this is
     why the feature files are compiled by fontTools.
@@ -120,6 +122,19 @@ def main(path):
         if tag in tt and not face.get_table_script_tags(tag):
             n = sum(lk.SubTableCount for lk in tt[tag].table.LookupList.Lookup)
             fails.append(f"{tag}: HarfBuzz rejects the table ({n} subtables)")
+
+    gpos = tt["GPOS"].table
+    kern = {i for r in gpos.FeatureList.FeatureRecord if r.FeatureTag == "kern" for i in r.Feature.LookupListIndex}
+    hidden = set()
+    for i in kern:
+        seen = set()
+        for st in gpos.LookupList.Lookup[i].SubTable:
+            st = getattr(st, "ExtSubTable", st)
+            if st.LookupType == 2 and st.Format == 2:
+                hidden |= seen & set(st.Coverage.glyphs)
+                seen |= set(st.Coverage.glyphs)
+    if hidden:
+        fails.append(f"{len(hidden)} letters whose kerning is partly hidden by an earlier table: " + " ".join(sorted(hidden)[:12]))
 
     def shape(s):
         buf = hb.Buffer(); buf.add_str(s); buf.guess_segment_properties()

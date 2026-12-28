@@ -23,6 +23,7 @@ Google Fonts builds from UFO, so `make_ufos.py` converts the two into one UFO fo
 - `features/` — the FEA files, organized by shared and script-specific behavior.
 - `family.json` — the family's name, designer and version, and each style's master and feature files, in order.
 - `make_ufos.py` — writes `ufo/` from the three above.
+- `pack_kerning.py`: stores the kerning of the finished fonts compactly; `build.sh` runs it last
 - `ufo/` — generated; one UFO for each style, complete with its features.
 - `config.yaml` — tells gftools builder what to build.
 - `build.sh` — the whole build in one command.

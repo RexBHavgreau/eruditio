@@ -31,6 +31,7 @@ WHAT YOU GET
 HOW IT WORKS
     1. make_ufos.py writes sources/ufo/ from the FontForge masters and the feature files.
     2. gftools builder, Google Fonts' build tool, makes the fonts from sources/config.yaml.
+    3. pack_kerning.py stores their kerning compactly, for smaller files.
 HELP
   exit 0
 fi
@@ -52,4 +53,6 @@ fi
 
 python3 make_ufos.py "$@"
 gftools builder config.yaml
+python3 pack_kerning.py ../fonts/otf/*.otf
+python3 pack_kerning.py ../fonts/ttf/*.ttf --web ../fonts/webfonts
 rm -f build.ninja .ninja_log
