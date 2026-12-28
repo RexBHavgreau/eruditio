@@ -80,6 +80,7 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 - Capitals before lowercase: T, V, W, Y and others stood too close to the next letter in Regular and Bold (You, To, We) and unevenly in the italics. Capitals that touched the next letter are separated (Khan, VV).
 - Italic and Bold Italic: the period and ellipsis no longer touch the letter before them.
 - The ff ligature no longer leaves a gap after it, and the apostrophe stands clear of tall letters and capitals (he’ll, L’Heureux).
+- The TrueType fonts are no longer hinted: hinting changed how the letters look on screen. The files are about a sixth smaller.
 
 **0.032**
 

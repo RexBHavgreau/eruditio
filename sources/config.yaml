@@ -9,8 +9,7 @@ sources:
 buildVariable: false
 buildOTF: true
 buildWebfont: true
-# Automatic hinting (ttfautohint) for the TrueType fonts: steadier heights and horizontal
-# strokes in Windows programs on ordinary screens. The OpenType CFF fonts stay unhinted.
-autohintTTF: true
+# No hinting: on Windows screens it cut off the ends of strokes.
+autohintTTF: false
 # Small capitals stay a feature of the family; no separate Eruditio SC.
 buildSmallCap: false
