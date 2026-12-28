@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="nine.osf" format="2">
   <advance width="457"/>
+  <unicode hex="0039"/>
   <outline>
     <component base="nine.tab" xOffset="-18.0" yOffset="-184.0"/>
   </outline>

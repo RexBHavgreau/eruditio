@@ -1,9 +1,10 @@
 # Italic variant of substitutions.fea (generated): entries for glyphs the italic lacks are removed.
 # Latin substitution features: liga, dlig, c2sc, smcp, zero, onum, lnum, pnum, tnum.
 #
-# Figures: the default figures are proportional lining. tnum gives tabular
-# (.tab), for columns; onum gives oldstyle (.osf), and onum with tnum tabular
-# oldstyle (.tosf). Spacing: masters/glyphs/figures/figures.py.
+# Figures: proportional lining (no suffix) and oldstyle (.osf), tabular lining (.tab)
+# and oldstyle (.tosf). "default_figures" in family.json sets which of the first two are
+# the default; onum, lnum, pnum and tnum switch. make_ufos.py adds the rule (calt) that
+# puts lining figures beside capitals. Spacing: masters/glyphs/figures/figures.py.
 #
 # Glyph classes are defined here because FontForge does not share classes
 # between separately merged FEA files.

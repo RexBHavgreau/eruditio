@@ -1,7 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="one" format="2">
   <advance width="321"/>
-  <unicode hex="0031"/>
   <outline>
     <component base="one.tab" xOffset="-78.0"/>
   </outline>

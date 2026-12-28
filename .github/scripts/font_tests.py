@@ -24,11 +24,15 @@ Checks:
   * a Hebrew vowel or accent with no letter (alone, after a space or punctuation) is shown on
     one dotted circle (U+25CC), the circle holds the mark, and pointed words get no circle;
   * two vowels on one letter are drawn alike in any typed order, as MAM orders them with a CGJ;
+  * no letter's kerning is hidden: programs stop at the first class table that lists a letter, so
+    a second table for the same letter in the same lookup would never be read;
+  * the default figures are those sources/family.json names, and figures beside capitals are lining;
   * HarfBuzz accepts the GSUB and GPOS tables: a table whose 16-bit offsets wrap past 64 KB
     (as FontForge writes thousands of contextual rules) is dropped whole without a word; this is
     why the feature files are compiled by fontTools.
 """
 import itertools
+import json
 import re
 import sys
 import unicodedata
@@ -52,6 +56,11 @@ COVERAGE = Path(__file__).resolve().parents[1] / "qa/coverage.txt"
 # marks that stand beside or between letters, or that programs replace by others
 LOOSE = {0x315, 0x31A, 0x31B, 0x340, 0x341, 0x344, 0x34F, 0x35C, 0x361}
 LICENSE = Path(__file__).resolve().parents[2] / "OFL.txt"
+FAMILY = Path(__file__).resolve().parents[2] / "sources/family.json"
+# which figures old-style text gets: o old-style, L lining
+FIGURES = {"in 1611 the": "oooo", "Gen 12:3, 15": "ooooo", "See I 12": "oo", "1995. In 2010": "oooooooo",
+           "2 Corinthians 5": "oo", "THE BIBLE OF 1611": "LLLL", "1–2 SAMUEL 13:4–7": "LLLLLL", "WORLD, 1995": "LLLL",
+           "P46 4QSam 11Q5": "LLLLLL", "ΚΕΦ 12": "LL", "ГЛАВА 12": "LL"}
 LINE_SPACING = 1.35      # times the type size, the same in every style and program
 
 
@@ -120,6 +129,19 @@ def main(path):
         if tag in tt and not face.get_table_script_tags(tag):
             n = sum(lk.SubTableCount for lk in tt[tag].table.LookupList.Lookup)
             fails.append(f"{tag}: HarfBuzz rejects the table ({n} subtables)")
+
+    gpos = tt["GPOS"].table
+    kern = {i for r in gpos.FeatureList.FeatureRecord if r.FeatureTag == "kern" for i in r.Feature.LookupListIndex}
+    hidden = set()
+    for i in kern:
+        seen = set()
+        for st in gpos.LookupList.Lookup[i].SubTable:
+            st = getattr(st, "ExtSubTable", st)
+            if st.LookupType == 2 and st.Format == 2:
+                hidden |= seen & set(st.Coverage.glyphs)
+                seen |= set(st.Coverage.glyphs)
+    if hidden:
+        fails.append(f"{len(hidden)} letters whose kerning is partly hidden by an earlier table: " + " ".join(sorted(hidden)[:12]))
 
     def shape(s):
         buf = hb.Buffer(); buf.add_str(s); buf.guess_segment_properties()
@@ -212,6 +234,18 @@ def main(path):
         marks = [p for i, p in zip(infos, pos) if font.glyph_to_string(i.codepoint) != dc]
         if not marks or marks[0].x_offset == 0 and marks[0].y_offset == 0:
             fails.append("dotted circle: a lone qamats is not attached to the circle")
+
+    default = json.loads(FAMILY.read_text(encoding="utf-8"))["default_figures"]
+    for text, want in FIGURES.items():
+        for feature in ({}, {"onum": True}, {"tnum": True, "onum": True}):
+            buf = hb.Buffer()
+            buf.add_str(text)
+            buf.guess_segment_properties()
+            hb.shape(font, buf, feature)
+            names = [font.glyph_to_string(i.codepoint) for i in buf.glyph_infos if text[i.cluster].isdigit()]
+            got = "".join("o" if n.endswith((".osf", ".tosf")) else "L" for n in names)
+            if got != ("L" * len(want) if default == "lining" and not feature else want):
+                fails.append(f"figures: {text!r} with {feature or 'no feature'} gives {got}, not {want} (o: old-style, L: lining)")
 
     def drawn(s):   # glyphs and their positions, without the invisible CGJ
         infos, pos = shape(s); out, x = [], 0

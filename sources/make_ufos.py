@@ -25,6 +25,9 @@ WHAT IT DOES
     fontmake or any other UFO tool makes the finished font from the UFO alone. Names that two
     feature files both define get a number, since one file may define a name only once; rules about
     a letter are extended to its alternates (TWINS).
+
+    "default_figures" in sources/family.json is "oldstyle" or "lining": the figures one gets without
+    turning on a feature. Either way, figures beside capitals are lining (feature calt).
 """
 import argparse
 import json
@@ -47,6 +50,10 @@ DOTLESS = {"i": "idotless", "i-cy": "idotless", "j": "jdotless", "je-cy": "jdotl
            "iogonek": None, "idotbelow": None, "itildebelow": None, "uni0268": None, "uni0249": None, "uni029D": None}
 
 
+FIGURES = "zero one two three four five six seven eight nine".split()
+PAIR = re.compile(r"\s*pos\s+[\w.-]+\s+[\w.-]+\s+-?\d+\s*;")          # kerning of one letter against one letter
+
+
 def with_twins(text, glyphs, twins=TWINS):
     """The feature text, with each alternate the font has named beside its letter."""
     source = text
@@ -59,7 +66,10 @@ def with_twins(text, glyphs, twins=TWINS):
                 code, by = re.match(r"(.*?)((?: by (?!\[).*)?)$", code, re.S).groups()     # what a letter turns into is one glyph
                 parts = re.split(r"(\[[^\]]*\])", code)
                 parts = [name.sub(letter + " " + twin if p.startswith("[") else "[" + letter + " " + twin + "]", p) for p in parts]
-                lines.append("".join(parts) + by + mark + note)
+                code = "".join(parts)
+                if PAIR.match(line):       # still single pairs: as a class rule it would hide the letter's other kerning
+                    code = re.sub(r"^(\s*)pos\b", r"\1enum pos", code) if "[" in code else code
+                lines.append(code + by + mark + note)
             text = "\n".join(lines)
     return text
 
@@ -196,6 +206,33 @@ def add_dotless(font, fea):
     return fea + "\n".join(rule), {plain: letter for letter, plain in swaps.items() if plain.endswith(".dotless")}
 
 
+def add_figures(font, fea, default):
+    """Give 0-9 the default figures, old-style or lining, and add the rule (calt) that puts lining figures
+    beside capitals: P46, 4QSam, CHAPTER 12, KJV 1611. It comes last, so it also acts on what onum and tnum give."""
+    import unicodedata
+    if default == "oldstyle":
+        for d in FIGURES:
+            font[d + ".osf"].unicodes, font[d].unicodes = font[d].unicodes, []
+    elif default != "lining":
+        sys.exit('make_ufos.py: "default_figures" in family.json is "oldstyle" or "lining".')
+    capitals = sorted(g.name for g in font if g.unicode and unicodedata.category(chr(g.unicode)) == "Lu")
+    out = ["", "# ---- lining figures beside capitals (made by make_ufos.py) ----",
+           "@figCapital = [" + " ".join(capitals) + "];"]
+    for kind, old, lining in (("Figures", ".osf", ""), ("TabularFigures", ".tosf", ".tab")):
+        o, n, swap = f"@old{kind}", f"@lining{kind}", f"' lookup To{kind}"
+        before = ["@figCapital", "@figCapital [hyphen endash]", "@figCapital @figCapital space",
+                  "@figCapital @figCapital [comma colon] space", n, f"{n} [period comma colon hyphen endash slash]"]
+        ends = ["@figCapital", "space @figCapital @figCapital", "hyphen @figCapital @figCapital"]
+        after = [f"{o} " * k + e for k in range(4) for e in ends]                              # 1611 KJV
+        after += [f"{o} " * j + "[hyphen endash colon] " + f"{o} " * k + ends[1] for j in range(4) for k in range(1, 5)]   # 1-2 SAMUEL
+        out += [f"{o} = [{' '.join(d + old for d in FIGURES)}];", f"{n} = [{' '.join(d + lining for d in FIGURES)}];",
+                f"lookup To{kind} {{", f"  sub {o} by {n};", f"}} To{kind};", f"lookup {kind}ByCapitals {{"]
+        out += [f"  sub {b} {o}{swap};" for b in before] + [f"  sub {o}{swap} {a};" for a in after]
+        out += [f"}} {kind}ByCapitals;"]
+    out += ["feature calt {", "  lookup FiguresByCapitals;", "  lookup TabularFiguresByCapitals;", "} calt;", ""]
+    return fea + "\n".join(out)
+
+
 def drop_points(font):
     """Take out segments that come to nothing when coordinates are rounded to whole units."""
     from fontTools.misc.roundTools import otRound
@@ -261,6 +298,7 @@ def make(style, family, version, outdir):
             glyph.unicodes = [u for u in glyph.unicodes if not 0xE000 <= u <= 0xF8FF]
     glyphs = set(font.keys())
     font.features.text = joined_features(base, [HERE / p for p in conf["features"]], glyphs, made)
+    font.features.text = add_figures(font, font.features.text, family["default_figures"])
     font.features.text = glyph_classes(font, sfd, font.features.text)
     # Final glyph names may not hold a hyphen or pass 31 letters: A-cy becomes uni0410 (fontmake renames them last).
     final = {"nbspace": "uni00A0"} if "nbspace" in font else {}

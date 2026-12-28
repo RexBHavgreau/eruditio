@@ -461,9 +461,12 @@ class Specimen:
         self.line(LATIN_ACCENTED, 36)
         self.gap(4)
         self.line("0123456789", 34, {"onum": True}, label="onum (oldstyle figures)")
+        self.line("0123456789", 34, {"lnum": True}, label="lnum (lining figures)")
+        self.line("KJV 1611, P46, 4QSam, 1 CORINTHIANS 13:4–7", 34, {"onum": True},
+                  label="calt (lining figures beside capitals)")
         self.line("Small Capitals: Quick Brown Fox", 34, {"smcp": True, "c2sc": True},
                   label="smcp + c2sc")
-        self.line("0 O 0", 30, {"zero": True}, label="zero (slashed)")
+        self.line("0 O 0", 30, {"zero": True, "lnum": True}, label="zero + lnum (slashed)")
         self.line("Th ff fi fl ffi ffl", 30, {"liga": True, "dlig": True}, label="liga + dlig")
         self.gap(4)
         self.line("  ".join(KERN_PAIRS), 40, label="kerning pairs")

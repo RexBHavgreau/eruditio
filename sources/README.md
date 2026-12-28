@@ -23,6 +23,7 @@ Google Fonts builds from UFO, so `make_ufos.py` converts the two into one UFO fo
 - `features/` — the FEA files, organized by shared and script-specific behavior.
 - `family.json` — the family's name, designer and version, and each style's master and feature files, in order.
 - `make_ufos.py` — writes `ufo/` from the three above.
+- `pack_kerning.py`: stores the kerning of the finished fonts compactly; `build.sh` runs it last
 - `ufo/` — generated; one UFO for each style, complete with its features.
 - `config.yaml` — tells gftools builder what to build.
 - `build.sh` — the whole build in one command.
@@ -42,7 +43,8 @@ sources/build.sh
 2. extends kerning and Hebrew rules to alternates (short and tall lamed, dotless i and j);
 3. makes the dotless forms of į, ị, ḭ, ɨ and the like from the letters themselves, with the rule that uses them under an accent;
 4. sets the names, version, license and glyph classes, and gives glyphs like `A-cy` the final names (`uni0410`) that fonts require. Draft builds keep the master's names, which the scripts in `features/` read;
-5. drops outline segments shorter than half a unit, which rounding would leave empty.
+5. drops outline segments shorter than half a unit, which rounding would leave empty;
+6. gives 0–9 the default figures, `"default_figures"` in `family.json` (`oldstyle` or `lining`), and adds the rule that makes figures beside capitals lining.
 
 It stops with a message if something does not fit; fontTools then reports any mistake in a feature file with its line in `features.fea`, where a comment names the file it came from.
 

@@ -1,7 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="eight" format="2">
   <advance width="476"/>
-  <unicode hex="0038"/>
   <outline>
     <contour>
       <point x="48.0" y="154.0" type="curve" smooth="yes"/>

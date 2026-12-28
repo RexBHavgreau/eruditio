@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="five.osf" format="2">
   <advance width="335"/>
+  <unicode hex="0035"/>
   <outline>
     <contour>
       <point x="402.183" y="462.0" type="curve"/>

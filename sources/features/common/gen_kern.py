@@ -2,7 +2,7 @@
 r"""gen_kern.py - write the kerning a weight of Eruditio uses, from its kerning sources.
 
 USAGE
-    python3 gen_kern.py FONT.otf --out FILE.fea [--source FILE ...] [--clearance N] [--separate N] [--punct F] [--min N] [--report]
+    python3 gen_kern.py FONT.otf --out FILE.fea [--source FILE ...] [--clearance N] [--separate N] [--figures N] [--punct F] [--min N] [--report]
     python3 gen_kern.py -h
 
     FONT.otf         a built font of the weight to kern (only its outlines and advance widths
@@ -16,6 +16,7 @@ USAGE
     --separate N     the closest a letter may come to a bracket, quote, ? ! or * (default 30)
     --letters-like FONT  kern apart letters that touch here but not in FONT, the lighter weight (Bold Italic)
     --letters N      the closest two phonetic letters may come, and with --letters-like any two (default 15)
+    --figures N      the closest a proportional figure may come to another, a sign or a lowercase letter (default 20)
     --report         also print the pairs the clearance and separation changed most, and a summary
 
 CHEAT SHEET (from the repository root)
@@ -82,6 +83,8 @@ WHAT IT DOES, IN ORDER
        Phonetic letters and signs (IPA) next to each other, a lowercase letter, a bracket or a
        slash are kerned apart to --letters units (default 15) in every style: their hooks and
        tails reach over the letter beside them.
+       Proportional figures, lining and old-style, are kerned apart to --figures units (default 20)
+       from each other, from signs such as ( - % and from lowercase letters: 7) 3. 12b.
     8. Joins dashes: an em, two-em or three-em dash next to another is kerned until their
        ends overlap in one unbroken line. The liga feature already turns two or three em
        dashes into the long dashes; this closes longer runs, and programs with ligatures off.
@@ -536,6 +539,25 @@ def separate_phonetic(final, outl, font, c, minimum=4):
     return out, n
 
 
+# what stands beside a figure: signs, and the letters of 2nd, 12b, 14v
+BY_FIGURES = [*map(ord, "()[]{}/*%?!-'\""), *map(ord, "\u2013\u2014\u2018\u2019\u201c\u201d$\u20ac\u00a3\u00a7\u00b6\u2020\u2021\u00b0"),
+              *map(ord, ".,:;"), *range(0x61, 0x7B)]
+
+
+def separate_figures(final, outl, font, c, minimum=4):
+    """proportional figures closer than c units to each other, a sign or a lowercase letter: kerned apart"""
+    cmap = font.getBestCmap(); names = set(font.getGlyphOrder())
+    beside = [cmap[u] for u in BY_FIGURES if u in cmap]
+    out = dict(final); n = 0
+    for style in ("", ".osf"):
+        figs = [d + style for d in DIGITS if d + style in names]
+        for l, r in [(a, b) for a in figs for b in figs + beside] + [(a, b) for a in beside for b in figs]:
+            k = outl.kern_for(l, r, c)
+            if k is not None and math.ceil(k) - out.get((l, r), 0) >= minimum:
+                out[(l, r)] = int(math.ceil(k)); n += 1
+    return out, n
+
+
 def join_dashes(final, outl, font):
     """dashes next to each other: overlap the slanted ends, so the line has no gap or notch"""
     names = set(font.getGlyphOrder())
@@ -608,6 +630,8 @@ def main():
                     help="the closest a letter may come to a bracket, quote, ? ! or *, font units (default 30)")
     ap.add_argument("--letters-like", metavar="FONT", help="also kern apart letters that touch here but not in this lighter font")
     ap.add_argument("--letters", type=int, default=15, help="the closest two phonetic letters may come, and with --letters-like any two letters (default 15)")
+    ap.add_argument("--figures", type=int, default=20,
+                    help="the closest a proportional figure may come to another, a sign or a lowercase letter (default 20)")
     ap.add_argument("--report", action="store_true", help="print the pairs the clearance and separation changed most")
     a = ap.parse_args()
     font = TTFont(a.font); outl = Outlines(font)
@@ -645,6 +669,8 @@ def main():
     print("separation %d: %d letter-punctuation pairs kerned apart" % (a.separate, len(sep)))
     final, n = separate_phonetic(final, outl, font, a.letters)
     print("phonetic letters %d: %d pairs kerned apart" % (a.letters, n))
+    final, n = separate_figures(final, outl, font, a.figures)
+    print("figures %d: %d pairs kerned apart" % (a.figures, n))
     final, n = join_dashes(final, outl, font); print("dashes: %d pairs joined" % n)
     nl, nr, nc, ne = write(a.out, pairs, final, a.clearance, os.path.basename(a.font), a.separate)
     print("wrote %s: %d left and %d right classes, %d class pairs, %d single pairs" % (a.out, nl, nr, nc, ne))
