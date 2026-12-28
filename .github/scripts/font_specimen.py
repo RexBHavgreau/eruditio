@@ -467,6 +467,10 @@ class Specimen:
         self.line("Small Capitals: Quick Brown Fox", 34, {"smcp": True, "c2sc": True},
                   label="smcp + c2sc")
         self.line("0 O 0", 30, {"zero": True, "lnum": True}, label="zero + lnum (slashed)")
+        self.line("text¹²³ 1234567890", 30, {"sups": True}, label="sups (superior figures)")
+        self.line("1/2 13/16", 30, {"frac": True}, label="frac")
+        self.line("ACTS 1–2 «A» ¿QUÉ?", 30, {"case": True}, label="case (all capitals)")
+        self.line("⸀a ⸂a b⸃ ⸄a b⸅ ⸆ ⸇ ⸈ ⸉a⸊ ⸋a⸌ ⸍ ⸢a⸣ ⸤a⸥ ⟦a⟧ ⟨a⟩ ⌈a⌉ ⌊a⌋ 𝔊 𝔐 𝔓 𝔖", 30, label="text-critical signs")
         self.line("Th ff fi fl ffi ffl", 30, {"liga": True, "dlig": True}, label="liga + dlig")
         self.gap(4)
         self.line("  ".join(KERN_PAIRS), 40, label="kerning pairs")

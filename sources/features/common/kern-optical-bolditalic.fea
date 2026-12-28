@@ -1,0 +1,217 @@
+# Optical corrections for the Bold Italic lowercase: a source for gen_kern.py, added to the style's other sources.
+#
+# {c d} means c and d with all their accented forms (gen_kern.py fills them in); each
+# lookup adds to what the other sources give the pair.
+#
+# Found by measuring the white between each two lowercase letters and comparing it with
+# the same pair in six book faces (EB Garamond, Source Serif, Crimson Pro, Gentium, Literata,
+# Spectral), each at its own overall fit. Only pairs both looser or tighter than those faces
+# and out of line with this style's similar pairs are here.
+
+# ly: had none, beside -60 for iy and -69 for dy
+lookup optical_0 { pos {l} {y} -55; } optical_0;
+
+# fa, fe, fo
+lookup optical_1 { pos {f} {a c d e g o q s} -45; } optical_1;
+
+# fl
+lookup optical_2 { pos {f} {l} -30; } optical_2;
+
+# fr, fu
+lookup optical_3 { pos {f} {r u} -15; } optical_3;
+
+# sy
+lookup optical_4 { pos {s} {y} -25; } optical_4;
+
+# ra, rd, re, ro
+lookup optical_5 { pos {r} {a c d e g o q} -20; } optical_5;
+
+# rl, rp
+lookup optical_6 { pos {r} {h l p} -20; } optical_6;
+
+# ca, ch, cl
+lookup optical_7 { pos {c} {a d g h k l q} -20; } optical_7;
+
+# ce, co
+lookup optical_8 { pos {c} {c e o} -12; } optical_8;
+
+# ll
+lookup optical_9 { pos {l} {b h k l} -20; } optical_9;
+
+# li, lu
+lookup optical_10 { pos {l} {i m n u} -12; } optical_10;
+
+# el
+lookup optical_11 { pos {e} {b l} -15; } optical_11;
+
+# ga, ge, go: too close
+lookup optical_12 { pos {g} {a e g o} 12; } optical_12;
+
+# bt, ot: too close
+lookup optical_13 { pos {b o} {t} 10; } optical_13;
+
+# the apostrophe stood too close to tall letters (he'll, L'Heureux); ff before round letters, as f
+lookup optical_14 { pos [quoteright] {b h l} 62; } optical_14;
+lookup optical_15 { pos [quoteright] {k} 78; } optical_15;
+lookup optical_16 { pos [quoteright] {i j} 65; } optical_16;
+lookup optical_17 { pos [quoteright] {B D E F H I K L N P R} 55; } optical_17;
+lookup optical_18 { pos [quoteright] {M} 25; } optical_18;
+lookup optical_19 { pos [quoteright] {t} 45; } optical_19;
+lookup optical_20 { pos [quoteright] {O S C G Q} 30; } optical_20;
+lookup optical_21 { pos [f_f] {a e o g} -45; } optical_21;
+lookup optical_22 { pos [f_f] {c d q} -45; } optical_22;
+lookup optical_23 { pos [f_f] {s} -32; } optical_23;
+
+# Capitals: T V W Y and others were kerned nearly twice as far as in other book faces
+# (To, Ve), and Y and X too little (You). Fitted between Junicode, EB Garamond and the faces named above.
+lookup optical_24 { pos {L} {v w} 40; } optical_24;
+lookup optical_25 { pos {P} {c d e o q} 32; } optical_25;
+lookup optical_26 { pos {R} {u} 32; } optical_26;
+lookup optical_27 { pos {R} {v w} 36; } optical_27;
+lookup optical_28 { pos {T} {c d e o q s z} 48; } optical_28;
+lookup optical_29 { pos {T} {a i} 36; } optical_29;
+lookup optical_30 { pos {T} {g} 56; } optical_30;
+lookup optical_31 { pos {T} {m n p r f} 64; } optical_31;
+lookup optical_32 { pos {T} {u} 60; } optical_32;
+lookup optical_33 { pos {T} {t} 44; } optical_33;
+lookup optical_34 { pos {T} {v w} 68; } optical_34;
+lookup optical_35 { pos {T} {y} 28; } optical_35;
+lookup optical_36 { pos {T} {x} 52; } optical_36;
+lookup optical_37 { pos {U} {x} 36; } optical_37;
+lookup optical_38 { pos {V} {c d e o q} 56; } optical_38;
+lookup optical_39 { pos {V} {a m n p r i} 48; } optical_39;
+lookup optical_40 { pos {V} {g} 40; } optical_40;
+lookup optical_41 { pos {V} {s x} 44; } optical_41;
+lookup optical_42 { pos {V} {u} 60; } optical_42;
+lookup optical_43 { pos {V} {t} 68; } optical_43;
+lookup optical_44 { pos {V} {v w} 52; } optical_44;
+lookup optical_45 { pos {V} {f} 64; } optical_45;
+lookup optical_46 { pos {W} {u} 24; } optical_46;
+lookup optical_47 { pos {W} {v w} 28; } optical_47;
+lookup optical_48 { pos {X} {a m n p r u y} -44; } optical_48;
+lookup optical_49 { pos {X} {s f} -32; } optical_49;
+lookup optical_50 { pos {X} {i} -40; } optical_50;
+lookup optical_51 { pos {Y} {c d e o q a s m n p r z i} -40; } optical_51;
+lookup optical_52 { pos {Y} {u v w y A} -44; } optical_52;
+lookup optical_53 { pos {A} {T V W} 36; } optical_53;
+lookup optical_54 { pos {A} {Y} 52; } optical_54;
+lookup optical_55 { pos {D} {Y} 44; } optical_55;
+lookup optical_56 { pos {G} {V W} 40; } optical_56;
+lookup optical_57 { pos {L} {V W} 32; } optical_57;
+lookup optical_58 { pos {O} {Y} 44; } optical_58;
+lookup optical_59 { pos {R} {Y} 40; } optical_59;
+lookup optical_60 { pos {W} {A} -44; } optical_60;
+lookup optical_61 { pos {k} [period ellipsis comma semicolon] 35; } optical_61;
+lookup optical_62 { pos {a h m n A K R} [period ellipsis comma] 15; } optical_62;
+
+# capitals that touched or nearly touched the next letter
+lookup optical_63 { pos {A} {x} 16; } optical_63;
+lookup optical_64 { pos {K} {x} 16; } optical_64;
+lookup optical_65 { pos {L} {a c e o} 12; } optical_65;
+lookup optical_66 { pos {L} {d S} 16; } optical_66;
+lookup optical_67 { pos {O} {i m u v w} 12; } optical_67;
+lookup optical_68 { pos {U} {b} 12; } optical_68;
+lookup optical_69 { pos {W} {b} 12; } optical_69;
+lookup optical_70 { pos {W} {h} 20; } optical_70;
+lookup optical_71 { pos {J} {V} 12; } optical_71;
+lookup optical_72 { pos {K} {A} 24; } optical_72;
+lookup optical_73 { pos {R} {A B D E F H I K L M N P R X} 16; } optical_73;
+lookup optical_74 { pos {W} {T V} 28; } optical_74;
+lookup optical_75 { pos {W} {U} 32; } optical_75;
+lookup optical_76 { pos {W} {W} 24; } optical_76;
+lookup optical_77 { pos {W} {Y} 16; } optical_77;
+lookup optical_78 { pos {X} {W} 16; } optical_78;
+lookup optical_79 { pos {Y} {W} 20; } optical_79;
+lookup optical_80 { pos {W} {W} 66; } optical_80;
+lookup optical_81 { pos {W} {V Y} 14; } optical_81;
+lookup optical_82 { pos {R} {A} 20; } optical_82;
+lookup optical_83 { pos {X} {W} 36; } optical_83;
+lookup optical_84 { pos {A} {x} 34; } optical_84;
+
+feature kern {
+    lookup optical_0;
+    lookup optical_1;
+    lookup optical_2;
+    lookup optical_3;
+    lookup optical_4;
+    lookup optical_5;
+    lookup optical_6;
+    lookup optical_7;
+    lookup optical_8;
+    lookup optical_9;
+    lookup optical_10;
+    lookup optical_11;
+    lookup optical_12;
+    lookup optical_13;
+    lookup optical_14;
+    lookup optical_15;
+    lookup optical_16;
+    lookup optical_17;
+    lookup optical_18;
+    lookup optical_19;
+    lookup optical_20;
+    lookup optical_21;
+    lookup optical_22;
+    lookup optical_23;
+    lookup optical_24;
+    lookup optical_25;
+    lookup optical_26;
+    lookup optical_27;
+    lookup optical_28;
+    lookup optical_29;
+    lookup optical_30;
+    lookup optical_31;
+    lookup optical_32;
+    lookup optical_33;
+    lookup optical_34;
+    lookup optical_35;
+    lookup optical_36;
+    lookup optical_37;
+    lookup optical_38;
+    lookup optical_39;
+    lookup optical_40;
+    lookup optical_41;
+    lookup optical_42;
+    lookup optical_43;
+    lookup optical_44;
+    lookup optical_45;
+    lookup optical_46;
+    lookup optical_47;
+    lookup optical_48;
+    lookup optical_49;
+    lookup optical_50;
+    lookup optical_51;
+    lookup optical_52;
+    lookup optical_53;
+    lookup optical_54;
+    lookup optical_55;
+    lookup optical_56;
+    lookup optical_57;
+    lookup optical_58;
+    lookup optical_59;
+    lookup optical_60;
+    lookup optical_61;
+    lookup optical_62;
+    lookup optical_63;
+    lookup optical_64;
+    lookup optical_65;
+    lookup optical_66;
+    lookup optical_67;
+    lookup optical_68;
+    lookup optical_69;
+    lookup optical_70;
+    lookup optical_71;
+    lookup optical_72;
+    lookup optical_73;
+    lookup optical_74;
+    lookup optical_75;
+    lookup optical_76;
+    lookup optical_77;
+    lookup optical_78;
+    lookup optical_79;
+    lookup optical_80;
+    lookup optical_81;
+    lookup optical_82;
+    lookup optical_83;
+    lookup optical_84;
+} kern;

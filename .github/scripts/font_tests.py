@@ -27,6 +27,8 @@ Checks:
   * no letter's kerning is hidden: programs stop at the first class table that lists a letter, so
     a second table for the same letter in the same lookup would never be read;
   * the default figures are those sources/family.json names, and figures beside capitals are lining;
+  * superior and inferior figures, fractions and all-capital setting give the right glyphs, whatever kind
+    of figures is on;
   * HarfBuzz accepts the GSUB and GPOS tables: a table whose 16-bit offsets wrap past 64 KB
     (as FontForge writes thousands of contextual rules) is dropped whole without a word; this is
     why the feature files are compiled by fontTools.
@@ -246,6 +248,21 @@ def main(path):
             got = "".join("o" if n.endswith((".osf", ".tosf")) else "L" for n in names)
             if got != ("L" * len(want) if default == "lining" and not feature else want):
                 fails.append(f"figures: {text!r} with {feature or 'no feature'} gives {got}, not {want} (o: old-style, L: lining)")
+
+    cmap_ = tt.getBestCmap()
+    named = lambda s: [cmap_[ord(c)] for c in s]
+    for text, tag, want in (("0123456789", "sups", named("\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2078\u2079")),
+                            ("0123456789", "subs", named("\u2080\u2081\u2082\u2083\u2084\u2085\u2086\u2087\u2088\u2089")),
+                            ("13/16", "frac", ["one.numr", "three.numr", "fraction", "one.dnom", "six.dnom"]),
+                            ("1\u20132", "case", ["one", "endash.case", "two"]), ("\u00bfA?", "case", ["questiondown.case", "A", "question"])):
+        for other in ({}, {"lnum": True}, {"tnum": True}, {"onum": True, "tnum": True}):
+            buf = hb.Buffer()
+            buf.add_str(text)
+            buf.guess_segment_properties()
+            hb.shape(font, buf, {**other, tag: True})
+            got = [font.glyph_to_string(i.codepoint).removesuffix(".tab") for i in buf.glyph_infos]
+            if got != want:
+                fails.append(f"{tag}: {text!r} with {other or 'nothing else'} gives {got}, not {want}")
 
     def drawn(s):   # glyphs and their positions, without the invisible CGJ
         infos, pos = shape(s); out, x = [], 0

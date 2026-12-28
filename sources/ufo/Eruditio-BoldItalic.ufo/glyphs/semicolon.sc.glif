@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="semicolon.sc" format="2">
-  <advance width="293"/>
+  <advance width="321"/>
   <outline>
     <component base="semicolon" xOffset="11.0"/>
   </outline>

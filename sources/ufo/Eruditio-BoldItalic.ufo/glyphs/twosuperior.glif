@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="twosuperior" format="2">
-  <advance width="316"/>
+  <advance width="275"/>
   <unicode hex="00B2"/>
   <outline>
-    <component base="two.dnom" xOffset="112.56" yOffset="363.0"/>
+    <component base="two.dnom" xOffset="73.0" yOffset="363.0"/>
   </outline>
 </glyph>

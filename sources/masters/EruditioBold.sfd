@@ -66,7 +66,7 @@ WinInfo: 0 19 9
 BeginPrivate: 0
 EndPrivate
 AnchorClass2: "bottom_mk" "MarkStackBelow-1" "top_mk" "MarkStackAbove-1" "hb_above_mk" "HebrewMkmkAbove-1" "hb_below_mk" "HebrewMkmkBelow-1" "hb_sindot" "HebrewMark-1" "hb_shindot" "HebrewMark-1" "hb_holam" "HebrewMark-1" "hb_dagesh" "HebrewMark-1" "hb_above" "HebrewMark-1" "hb_below" "HebrewMark-1" "top_3" "CrimsonTextMark-1" "caret_2" "CrimsonTextMark-1" "bottom_3" "CrimsonTextMark-1" "top_2" "CrimsonTextMark-1" "top_1" "CrimsonTextMark-1" "center_2" "CrimsonTextMark-1" "center_1" "CrimsonTextMark-1" "caret_1" "CrimsonTextMark-1" "bottom_2" "CrimsonTextMark-1" "bottom_1" "CrimsonTextMark-1" "topright" "CrimsonTextMark-1" "topleft" "CrimsonTextMark-1" "center" "CrimsonTextMark-1" "top_viet" "CrimsonTextMark-1" "top" "CrimsonTextMark-1" "ogonek" "CrimsonTextMark-1" "bottom" "CrimsonTextMark-1"
-BeginChars: 1114723 2524
+BeginChars: 1114741 2572
 
 StartChar: .notdef
 Encoding: 1114112 -1 0
@@ -17951,7 +17951,7 @@ EndChar
 StartChar: a
 Encoding: 97 97 459
 GlifName: a
-Width: 472
+Width: 458
 Flags: HW
 AnchorPoint: "center" 290.5 202 basechar 0
 AnchorPoint: "top" 293.5 443 basechar 0
@@ -18001,7 +18001,7 @@ EndChar
 StartChar: a-cy
 Encoding: 1072 1072 460
 GlifName: a-cy
-Width: 472
+Width: 458
 Flags: HW
 AnchorPoint: "center" 290.5 202 basechar 0
 AnchorPoint: "top" 293.5 443 basechar 0
@@ -18078,7 +18078,7 @@ EndChar
 StartChar: aacute
 Encoding: 225 225 462
 GlifName: aacute
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18124,7 +18124,7 @@ EndChar
 StartChar: abreve
 Encoding: 259 259 464
 GlifName: abreve
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18169,7 +18169,7 @@ EndChar
 StartChar: abreveacute
 Encoding: 7855 7855 466
 GlifName: abreveacute
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18192,7 +18192,7 @@ EndChar
 StartChar: abrevedotbelow
 Encoding: 7863 7863 467
 GlifName: abrevedotbelow
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18216,7 +18216,7 @@ EndChar
 StartChar: abrevegrave
 Encoding: 7857 7857 468
 GlifName: abrevegrave
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18239,7 +18239,7 @@ EndChar
 StartChar: abrevehookabove
 Encoding: 7859 7859 469
 GlifName: abrevehookabove
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18262,7 +18262,7 @@ EndChar
 StartChar: abrevetilde
 Encoding: 7861 7861 470
 GlifName: abrevetilde
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18285,7 +18285,7 @@ EndChar
 StartChar: acaron
 Encoding: 462 462 471
 GlifName: acaron
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18330,7 +18330,7 @@ EndChar
 StartChar: acircumflex
 Encoding: 226 226 473
 GlifName: acircumflex
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18377,7 +18377,7 @@ EndChar
 StartChar: acircumflexacute
 Encoding: 7845 7845 475
 GlifName: acircumflexacute
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18404,7 +18404,7 @@ EndChar
 StartChar: acircumflexdotbelow
 Encoding: 7853 7853 476
 GlifName: acircumflexdotbelow
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18429,7 +18429,7 @@ EndChar
 StartChar: acircumflexgrave
 Encoding: 7847 7847 477
 GlifName: acircumflexgrave
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18456,7 +18456,7 @@ EndChar
 StartChar: acircumflexhookabove
 Encoding: 7849 7849 478
 GlifName: acircumflexhookabove
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18495,7 +18495,7 @@ EndChar
 StartChar: acircumflextilde
 Encoding: 7851 7851 479
 GlifName: acircumflextilde
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18624,7 +18624,7 @@ EndChar
 StartChar: adieresis
 Encoding: 228 228 483
 GlifName: adieresis
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18669,7 +18669,7 @@ EndChar
 StartChar: adotbelow
 Encoding: 7841 7841 485
 GlifName: adotbelow
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18939,7 +18939,7 @@ EndChar
 StartChar: agrave
 Encoding: 224 224 492
 GlifName: agrave
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -18984,7 +18984,7 @@ EndChar
 StartChar: ahookabove
 Encoding: 7843 7843 494
 GlifName: ahookabove
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -20260,7 +20260,7 @@ EndChar
 StartChar: amacron
 Encoding: 257 257 522
 GlifName: amacron
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -20355,7 +20355,7 @@ EndChar
 StartChar: aogonek
 Encoding: 261 261 525
 GlifName: aogonek
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 236.5 215 basechar 0
@@ -20547,7 +20547,7 @@ EndChar
 StartChar: aring
 Encoding: 229 229 529
 GlifName: aring
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -20606,7 +20606,7 @@ EndChar
 StartChar: aringacute
 Encoding: 507 507 531
 GlifName: aringacute
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -20679,7 +20679,7 @@ EndChar
 StartChar: aringbelow
 Encoding: 7681 7681 533
 GlifName: aringbelow
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -20877,7 +20877,7 @@ EndChar
 StartChar: atilde
 Encoding: 227 227 538
 GlifName: atilde
-Width: 472
+Width: 458
 VWidth: 0
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
@@ -29149,7 +29149,7 @@ EndChar
 StartChar: f_f
 Encoding: 64256 -1 744
 GlifName: f_f
-Width: 800
+Width: 683
 VWidth: 0
 Flags: HW
 AnchorPoint: "caret_1" 400 0 basechar 0
@@ -30813,27 +30813,12 @@ EndChar
 
 StartChar: fourinferior
 Encoding: 8324 8324 767
-GlifName: fourinferior
-Width: 314
+Width: 307
 VWidth: 0
-Flags: HW
+Flags: W
 LayerCount: 2
 Fore
-Refer: 764 -1 N 1 0 0 1 0 0 2
-PickledDataWithLists: "(dp0
-Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d\\u000d\\u000d
-p1
-Vfour\\u000d\\u000d\\u000d
-p2
-sVcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d
-p3
-Vfour\\u000d\\u000d\\u000d
-p4
-sVpublic.markColor\\u000d\\u000d\\u000d
-p5
-V0.75,0.75,0.75,1\\u000d\\u000d\\u000d
-p6
-s."
+Refer: 764 -1 N 1 0 0 1 2 0 2
 EndChar
 
 StartChar: fourperemspace
@@ -30855,27 +30840,12 @@ EndChar
 
 StartChar: foursuperior
 Encoding: 8308 8308 769
-GlifName: foursuperior
-Width: 314
+Width: 307
 VWidth: 0
-Flags: HW
+Flags: W
 LayerCount: 2
 Fore
-Refer: 764 -1 N 1 0 0 1 0 363 2
-PickledDataWithLists: "(dp0
-Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d\\u000d\\u000d
-p1
-Vfour\\u000d\\u000d\\u000d
-p2
-sVcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d
-p3
-Vfour\\u000d\\u000d\\u000d
-p4
-sVpublic.markColor\\u000d\\u000d\\u000d
-p5
-V0.75,0.75,0.75,1\\u000d\\u000d\\u000d
-p6
-s."
+Refer: 764 -1 N 1 0 0 1 2 363 2
 EndChar
 
 StartChar: fraction
@@ -41412,27 +41382,12 @@ EndChar
 
 StartChar: oneinferior
 Encoding: 8321 8321 1052
-GlifName: oneinferior
-Width: 272
+Width: 233
 VWidth: 0
-Flags: HW
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1047 -1 N 1 0 0 1 0 0 2
-PickledDataWithLists: "(dp0
-Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d\\u000d\\u000d
-p1
-Vone\\u000d\\u000d\\u000d
-p2
-sVcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d
-p3
-Vone\\u000d\\u000d\\u000d
-p4
-sVpublic.markColor\\u000d\\u000d\\u000d
-p5
-V0.75,0.75,0.75,1\\u000d\\u000d\\u000d
-p6
-s."
+Refer: 1047 -1 N 1 0 0 1 9 0 2
 EndChar
 
 StartChar: onequarter
@@ -41457,27 +41412,12 @@ EndChar
 
 StartChar: onesuperior
 Encoding: 185 185 1054
-GlifName: onesuperior
-Width: 272
+Width: 233
 VWidth: 0
-Flags: HW
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1047 -1 N 1 0 0 1 0 370 2
-PickledDataWithLists: "(dp0
-Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d\\u000d\\u000d
-p1
-Vone\\u000d\\u000d\\u000d
-p2
-sVcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d
-p3
-Vone\\u000d\\u000d\\u000d
-p4
-sVpublic.markColor\\u000d\\u000d\\u000d
-p5
-V0.75,0.75,0.75,1\\u000d\\u000d\\u000d
-p6
-s."
+Refer: 1047 -1 N 1 0 0 1 9 370 2
 EndChar
 
 StartChar: oogonek
@@ -47417,27 +47357,12 @@ EndChar
 
 StartChar: threeinferior
 Encoding: 8323 8323 1207
-GlifName: threeinferior
-Width: 293
+Width: 266
 VWidth: 0
-Flags: HW
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1204 -1 N 1 0 0 1 0 0 2
-PickledDataWithLists: "(dp0
-Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d\\u000d\\u000d
-p1
-Vthree\\u000d\\u000d\\u000d
-p2
-sVcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d
-p3
-Vthree\\u000d\\u000d\\u000d
-p4
-sVpublic.markColor\\u000d\\u000d\\u000d
-p5
-V0.75,0.75,0.75,1\\u000d\\u000d\\u000d
-p6
-s."
+Refer: 1204 -1 N 1 0 0 1 -16 0 2
 EndChar
 
 StartChar: threeperemspace
@@ -47479,27 +47404,12 @@ EndChar
 
 StartChar: threesuperior
 Encoding: 179 179 1210
-GlifName: threesuperior
-Width: 293
+Width: 266
 VWidth: 0
-Flags: HW
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1204 -1 N 1 0 0 1 0 364 2
-PickledDataWithLists: "(dp0
-Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d\\u000d\\u000d
-p1
-Vthree\\u000d\\u000d\\u000d
-p2
-sVcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d
-p3
-Vthree\\u000d\\u000d\\u000d
-p4
-sVpublic.markColor\\u000d\\u000d\\u000d
-p5
-V0.75,0.75,0.75,1\\u000d\\u000d\\u000d
-p6
-s."
+Refer: 1204 -1 N 1 0 0 1 -16 364 2
 EndChar
 
 StartChar: tilde
@@ -48034,52 +47944,22 @@ EndChar
 
 StartChar: twoinferior
 Encoding: 8322 8322 1223
-GlifName: twoinferior
-Width: 320
+Width: 290
 VWidth: 0
-Flags: HW
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1220 -1 N 1 0 0 1 0 0 2
-PickledDataWithLists: "(dp0
-Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d\\u000d\\u000d
-p1
-Vtwo\\u000d\\u000d\\u000d
-p2
-sVcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d
-p3
-Vtwo\\u000d\\u000d\\u000d
-p4
-sVpublic.markColor\\u000d\\u000d\\u000d
-p5
-V0.75,0.75,0.75,1\\u000d\\u000d\\u000d
-p6
-s."
+Refer: 1220 -1 N 1 0 0 1 -30 0 2
 EndChar
 
 StartChar: twosuperior
 Encoding: 178 178 1224
-GlifName: twosuperior
-Width: 320
+Width: 290
 VWidth: 0
-Flags: HW
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1220 -1 N 1 0 0 1 0 366 2
-PickledDataWithLists: "(dp0
-Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d\\u000d\\u000d
-p1
-Vtwo\\u000d\\u000d\\u000d
-p2
-sVcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d
-p3
-Vtwo\\u000d\\u000d\\u000d
-p4
-sVpublic.markColor\\u000d\\u000d\\u000d
-p5
-V0.75,0.75,0.75,1\\u000d\\u000d\\u000d
-p6
-s."
+Refer: 1220 -1 N 1 0 0 1 -30 366 2
 EndChar
 
 StartChar: u
@@ -52636,52 +52516,22 @@ EndChar
 
 StartChar: zeroinferior
 Encoding: 8320 8320 1358
-GlifName: zeroinferior
-Width: 393
+Width: 371
 VWidth: 0
-Flags: HW
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1354 -1 N 1 0 0 1 0 0 2
-PickledDataWithLists: "(dp0
-Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d\\u000d\\u000d
-p1
-Vone\\u000d\\u000d\\u000d
-p2
-sVcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d
-p3
-Vone\\u000d\\u000d\\u000d
-p4
-sVpublic.markColor\\u000d\\u000d\\u000d
-p5
-V0.75,0.75,0.75,1\\u000d\\u000d\\u000d
-p6
-s."
+Refer: 1354 -1 N 1 0 0 1 -11 0 2
 EndChar
 
 StartChar: zerosuperior
 Encoding: 8304 8304 1359
-GlifName: zerosuperior
-Width: 393
+Width: 371
 VWidth: 0
-Flags: HW
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1354 -1 N 1 0 0 1 0 365 2
-PickledDataWithLists: "(dp0
-Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d\\u000d\\u000d
-p1
-Vone\\u000d\\u000d\\u000d
-p2
-sVcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d
-p3
-Vone\\u000d\\u000d\\u000d
-p4
-sVpublic.markColor\\u000d\\u000d\\u000d
-p5
-V0.75,0.75,0.75,1\\u000d\\u000d\\u000d
-p6
-s."
+Refer: 1354 -1 N 1 0 0 1 -11 365 2
 EndChar
 
 StartChar: zeta
@@ -56085,7 +55935,7 @@ EndChar
 
 StartChar: uni01DF
 Encoding: 479 479 1494
-Width: 472
+Width: 458
 Flags: H
 AnchorPoint: "center" 245 215 basechar 0
 AnchorPoint: "top" 236 698 basechar 0
@@ -56111,7 +55961,7 @@ EndChar
 
 StartChar: uni01E1
 Encoding: 481 481 1496
-Width: 472
+Width: 458
 Flags: H
 AnchorPoint: "center" 245 215 basechar 0
 AnchorPoint: "top" 236 752 basechar 0
@@ -56293,7 +56143,7 @@ EndChar
 
 StartChar: uni0203
 Encoding: 515 515 1510
-Width: 472
+Width: 458
 Flags: HW
 AnchorPoint: "center" 226.5 215 basechar 0
 AnchorPoint: "top" 236 618 basechar 0
@@ -56475,7 +56325,7 @@ EndChar
 
 StartChar: uni0227
 Encoding: 551 551 1524
-Width: 472
+Width: 458
 Flags: H
 AnchorPoint: "center" 226.5 215 basechar 0
 AnchorPoint: "top" 236 679 basechar 0
@@ -56707,7 +56557,7 @@ EndChar
 
 StartChar: uni04D1
 Encoding: 1233 1233 1543
-Width: 472
+Width: 458
 Flags: HW
 AnchorPoint: "center" 253.5 215 basechar 0
 AnchorPoint: "top" 236 618 basechar 0
@@ -56733,7 +56583,7 @@ EndChar
 
 StartChar: uni04D3
 Encoding: 1235 1235 1545
-Width: 472
+Width: 458
 Flags: HW
 AnchorPoint: "center" 253.5 215 basechar 0
 AnchorPoint: "top" 236 643 basechar 0
@@ -58636,47 +58486,52 @@ EndChar
 
 StartChar: uni2075
 Encoding: 8309 8309 1711
-Width: 320
-Flags: HW
+Width: 273
+VWidth: 0
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1482 -1 N 1 0 0 1 0 366 2
+Refer: 1482 -1 N 1 0 0 1 -28 366 2
 EndChar
 
 StartChar: uni2076
 Encoding: 8310 8310 1712
-Width: 308
-Flags: HW
+Width: 284
+VWidth: 0
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1484 -1 N 1 0 0 1 0 366 2
+Refer: 1484 -1 N 1 0 0 1 -11 366 2
 EndChar
 
 StartChar: uni2077
 Encoding: 8311 8311 1713
-Width: 308
-Flags: HW
+Width: 272
+VWidth: 0
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1486 -1 N 1 0 0 1 0 366 2
+Refer: 1486 -1 N 1 0 0 1 -16 366 2
 EndChar
 
 StartChar: uni2078
 Encoding: 8312 8312 1714
-Width: 322
-Flags: HW
+Width: 291
+VWidth: 0
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1488 -1 N 1 0 0 1 0 366 2
+Refer: 1488 -1 N 1 0 0 1 -13 366 2
 EndChar
 
 StartChar: uni2079
 Encoding: 8313 8313 1715
-Width: 309
-Flags: HW
+Width: 284
+VWidth: 0
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1490 -1 N 1 0 0 1 0 366 2
+Refer: 1490 -1 N 1 0 0 1 -14 366 2
 EndChar
 
 StartChar: uni207A
@@ -58799,47 +58654,52 @@ EndChar
 
 StartChar: uni2085
 Encoding: 8325 8325 1729
-Width: 320
-Flags: HW
+Width: 273
+VWidth: 0
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1482 -1 N 1 0 0 1 0 0 2
+Refer: 1482 -1 N 1 0 0 1 -28 0 2
 EndChar
 
 StartChar: uni2086
 Encoding: 8326 8326 1730
-Width: 308
-Flags: HW
+Width: 284
+VWidth: 0
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1484 -1 N 1 0 0 1 0 0 2
+Refer: 1484 -1 N 1 0 0 1 -11 0 2
 EndChar
 
 StartChar: uni2087
 Encoding: 8327 8327 1731
-Width: 308
-Flags: HW
+Width: 272
+VWidth: 0
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1486 -1 N 1 0 0 1 0 0 2
+Refer: 1486 -1 N 1 0 0 1 -16 0 2
 EndChar
 
 StartChar: uni2088
 Encoding: 8328 8328 1732
-Width: 322
-Flags: HW
+Width: 291
+VWidth: 0
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1488 -1 N 1 0 0 1 0 0 2
+Refer: 1488 -1 N 1 0 0 1 -13 0 2
 EndChar
 
 StartChar: uni2089
 Encoding: 8329 8329 1733
-Width: 309
-Flags: HW
+Width: 284
+VWidth: 0
+Flags: W
 LayerCount: 2
 Fore
-Refer: 1490 -1 N 1 0 0 1 0 0 2
+Refer: 1490 -1 N 1 0 0 1 -14 0 2
 EndChar
 
 StartChar: uni208A
@@ -62660,7 +62520,7 @@ EndChar
 
 StartChar: uni0201
 Encoding: 513 513 1887
-Width: 472
+Width: 458
 Flags: HW
 AnchorPoint: "top" 236 659 basechar 0
 AnchorPoint: "bottom" 236 0 basechar 0
@@ -66108,7 +65968,7 @@ EndChar
 
 StartChar: uni2C65
 Encoding: 11365 11365 1977
-Width: 472
+Width: 458
 VWidth: 0
 Flags: W
 AnchorPoint: "center" 290 202 basechar 0
@@ -82108,6 +81968,1167 @@ Fore
 Refer: 741 -1 N 1 0 0 1 0 0 2
 Refer: 741 -1 N 1 0 0 1 439 0 2
 Refer: 911 -1 N 1 0 0 1 878 0 2
+EndChar
+
+StartChar: uni2E00
+Encoding: 11776 11776 2524
+Width: 287
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+93 321 m 1
+ 86.3 317.5 76.9 313 64.6 307.4 c 1
+ 52.4 301.8 42.7 298.1 35.7 296.3 c 1
+ 18.9 312.6 l 1
+ 18.9 615.2 l 1
+ 24.9 618 34.1 621.1 46.5 624.4 c 1
+ 58.9 627.8 68.7 630.1 75.7 631.5 c 1
+ 93 610.5 l 1
+ 93 321 l 1
+262.7 654.6 m 1
+ 260.6 646.9 256 636.5 249 623.4 c 1
+ 242 610.2 237.1 601.1 234.3 595.8 c 1
+ 32 595.8 l 1
+ 18.9 615.2 l 1
+ 21 622.9 24.8 632.4 30.2 643.6 c 1
+ 35.6 654.8 39.8 663.6 42.6 669.9 c 1
+ 245.4 669.9 l 1
+ 262.7 654.6 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E01
+Encoding: 11777 11777 2525
+Width: 293
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+93 321 m 1
+ 86.3 317.5 76.9 313 64.6 307.4 c 1
+ 52.4 301.8 42.7 298.1 35.7 296.3 c 1
+ 18.9 312.6 l 1
+ 18.9 615.2 l 1
+ 24.9 618 34.7 621.1 48.3 624.4 c 1
+ 62 627.8 72.3 630.1 79.3 631.5 c 1
+ 93 618.4 l 1
+ 93 321 l 1
+262.7 654.6 m 1
+ 260.6 646.9 256.1 636.5 249.3 623.4 c 1
+ 242.5 610.2 237.5 601.1 234.3 595.8 c 1
+ 32 595.8 l 1
+ 18.9 615.2 l 1
+ 21 622.9 24.8 632.4 30.2 643.6 c 1
+ 35.6 654.8 39.8 663.6 42.6 669.9 c 1
+ 245.4 669.9 l 1
+ 262.7 654.6 l 1
+234.9 499.1 m 1
+ 234.9 483.4 230.3 470.1 221.2 459.2 c 1
+ 212.1 448.3 200.7 442.9 187 442.9 c 1
+ 163.6 442.9 151.8 455.9 151.8 481.8 c 1
+ 151.8 497.2 156.7 510.5 166.6 521.7 c 1
+ 176.4 532.9 187.7 538.5 200.7 538.5 c 1
+ 223.5 538.5 234.9 525.4 234.9 499.1 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E02
+Encoding: 11778 11778 2526
+Width: 259
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+93 317.3 m 1
+ 86.3 313.8 76.9 309.9 64.6 305.5 c 1
+ 52.4 301.1 42.7 298.1 35.7 296.3 c 1
+ 18.9 312.6 l 1
+ 18.9 546.9 l 1
+ 24.9 549.4 34.7 551.9 48.3 554.6 c 1
+ 62 557.2 72.3 559.2 79.3 560.6 c 1
+ 93 547.5 l 1
+ 93 317.3 l 1
+18.9 546.9 m 1
+ 160.8 678.3 l 1
+ 167.8 676.9 178.1 673.9 191.8 669.4 c 1
+ 205.4 664.8 215.4 660.8 221.7 657.3 c 1
+ 222.8 635.2 l 1
+ 78.8 502.8 l 1
+ 18.9 546.9 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E03
+Encoding: 11779 11779 2527
+Width: 257
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+238.5 321 m 1
+ 231.9 317.5 222.4 313 210.2 307.4 c 1
+ 197.9 301.8 188.3 298.1 181.3 296.3 c 1
+ 164.4 312.6 l 1
+ 164.4 541.2 l 1
+ 170.4 544 180.7 546.8 195.4 549.6 c 1
+ 210.2 552.4 224.5 551.3 238.5 546.4 c 1
+ 238.5 321 l 1
+182.8 495.4 m 1
+ 35.7 633.1 l 1
+ 36.8 654.6 l 1
+ 43.1 659.2 52.2 663.9 64.1 668.8 c 1
+ 76 673.7 86.3 677.4 95.1 679.9 c 1
+ 238.5 546.4 l 1
+ 182.8 495.4 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E04
+Encoding: 11780 11780 2528
+Width: 268
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+243.8 499.1 m 1
+ 243.8 483.4 239.2 470.1 230.1 459.2 c 1
+ 221 448.3 209.6 442.9 196 442.9 c 1
+ 172.5 442.9 160.8 455.9 160.8 481.8 c 1
+ 160.8 497.2 165.7 510.5 175.5 521.7 c 1
+ 185.3 532.9 196.7 538.5 209.6 538.5 c 1
+ 232.4 538.5 243.8 525.4 243.8 499.1 c 1
+93 317.3 m 1
+ 86.3 313.8 76.9 309.9 64.6 305.5 c 1
+ 52.4 301.1 42.7 298.1 35.7 296.3 c 1
+ 18.9 312.6 l 1
+ 18.9 546.9 l 1
+ 24.9 549.4 33.4 551.9 44.4 554.6 c 1
+ 55.4 557.2 64.4 559.2 71.5 560.6 c 1
+ 93 547.5 l 1
+ 93 317.3 l 1
+18.9 546.9 m 1
+ 160.8 678.3 l 1
+ 167.4 676.9 177.7 673.9 191.5 669.4 c 1
+ 205.3 664.8 215.4 660.8 221.7 657.3 c 1
+ 222.8 635.7 l 1
+ 79.9 503.3 l 1
+ 18.9 546.9 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E05
+Encoding: 11781 11781 2529
+Width: 267
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+107.2 499.1 m 1
+ 107.2 483.4 102.6 470.1 93.5 459.2 c 1
+ 84.4 448.3 73 442.9 59.4 442.9 c 1
+ 35.9 442.9 24.2 455.9 24.2 481.8 c 1
+ 24.2 497.2 29.1 510.5 38.9 521.7 c 1
+ 48.7 532.9 60.1 538.5 73 538.5 c 1
+ 95.8 538.5 107.2 525.4 107.2 499.1 c 1
+248 321 m 1
+ 241.3 317.5 231.9 313 219.6 307.4 c 1
+ 207.4 301.8 197.7 298.1 190.7 296.3 c 1
+ 173.9 312.6 l 1
+ 173.9 541.2 l 1
+ 179.9 544 190.3 546.8 205.2 549.6 c 1
+ 220.1 552.4 234.3 551.3 248 546.4 c 1
+ 248 321 l 1
+192.3 495.4 m 1
+ 45.7 633.1 l 1
+ 46.8 654.6 l 1
+ 53.1 659.2 62.6 663.9 75.4 668.8 c 1
+ 88.2 673.7 97.9 677.4 104.6 679.9 c 1
+ 248 546.4 l 1
+ 192.3 495.4 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E06
+Encoding: 11782 11782 2530
+Width: 455
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+264.8 333.1 m 1
+ 257.8 329.6 248.2 325 235.9 319.4 c 1
+ 223.6 313.8 214 310.2 207 308.4 c 1
+ 190.7 324.2 l 1
+ 190.7 615.2 l 1
+ 196.3 618 206 621.1 219.6 624.4 c 1
+ 233.3 627.8 243.8 630.1 251.1 631.5 c 1
+ 264.8 618.4 l 1
+ 264.8 333.1 l 1
+430.3 654.6 m 1
+ 428.2 646.9 424.3 636.5 418.5 623.4 c 1
+ 412.7 610.2 408.6 601.1 406.1 595.8 c 1
+ 42 595.8 l 1
+ 25.2 611.6 l 1
+ 27 618.9 30.6 628.9 36 641.5 c 1
+ 41.4 654.1 45.7 663.6 48.9 669.9 c 1
+ 413 669.9 l 1
+ 430.3 654.6 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E07
+Encoding: 11783 11783 2531
+Width: 455
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+264.8 333.1 m 1
+ 257.8 329.6 248.2 325 235.9 319.4 c 1
+ 223.6 313.8 214 310.2 207 308.4 c 1
+ 190.7 324.2 l 1
+ 190.7 615.2 l 1
+ 196.3 618 206 621.1 219.6 624.4 c 1
+ 233.3 627.8 243.8 630.1 251.1 631.5 c 1
+ 264.8 618.4 l 1
+ 264.8 333.1 l 1
+394 499.1 m 1
+ 394 483.4 389.4 470.1 380.1 459.2 c 1
+ 370.8 448.3 359.4 442.9 345.7 442.9 c 1
+ 322.6 442.9 311 455.9 311 481.8 c 1
+ 311 497.2 315.9 510.5 325.5 521.7 c 1
+ 335.1 532.9 346.4 538.5 359.4 538.5 c 1
+ 382.5 538.5 394 525.4 394 499.1 c 1
+430.3 654.6 m 1
+ 428.2 646.9 424.3 636.5 418.5 623.4 c 1
+ 412.7 610.2 408.6 601.1 406.1 595.8 c 1
+ 42 595.8 l 1
+ 25.2 611.6 l 1
+ 27 618.9 30.6 628.9 36 641.5 c 1
+ 41.4 654.1 45.7 663.6 48.9 669.9 c 1
+ 413 669.9 l 1
+ 430.3 654.6 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E08
+Encoding: 11784 11784 2532
+Width: 365
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+137.7 370.4 m 1
+ 146.8 370.4 152.9 375.4 156 385.4 c 1
+ 159.2 395.4 160.8 404.6 160.8 413 c 1
+ 160.8 429.1 157 445.9 149.5 463.4 c 1
+ 141.9 480.9 134.4 498.5 126.9 516.2 c 1
+ 119.4 533.9 115.6 551.1 115.6 568 c 1
+ 115.6 592.5 128.9 615.4 155.5 636.8 c 1
+ 170.9 648.7 188.7 658.7 208.8 666.7 c 1
+ 229 674.8 244.3 678.8 254.8 678.8 c 1
+ 267.1 678.8 279.9 675.8 293.2 669.9 c 1
+ 306.5 663.9 317.7 657.2 326.8 649.7 c 1
+ 335.9 642.1 340.5 636.1 340.5 631.5 c 1
+ 340.5 628.4 337.2 623.4 330.7 616.6 c 1
+ 324.3 609.7 316.6 603.1 307.9 596.6 c 1
+ 299.1 590.1 291.6 585.5 285.3 582.7 c 1
+ 272 594.2 258.8 602.8 245.6 608.4 c 1
+ 232.5 614 222.2 616.8 214.9 616.8 c 1
+ 205.1 616.8 198.6 612.9 195.4 605 c 1
+ 192.3 597.1 190.7 589.3 190.7 581.6 c 1
+ 190.7 565.5 194.6 548.4 202.3 530.4 c 1
+ 210 512.3 217.7 494 225.4 475.5 c 1
+ 233.1 456.9 237 438.7 237 420.8 c 1
+ 237 395.3 223.5 372 196.5 351 c 1
+ 181.4 338.7 163.8 328.5 143.7 320.5 c 1
+ 123.6 312.4 108.2 308.4 97.7 308.4 c 1
+ 85.1 308.4 72.2 311.4 58.8 317.3 c 1
+ 45.5 323.3 34.4 330 25.5 337.6 c 1
+ 16.6 345.1 12.1 351.1 12.1 355.7 c 1
+ 12.1 358.8 15.2 363.8 21.5 370.7 c 1
+ 27.8 377.5 35.4 384.2 44.1 390.9 c 1
+ 52.9 397.6 60.6 402.1 67.3 404.6 c 1
+ 80.2 393 93.3 384.4 106.7 378.8 c 1
+ 120 373.2 130.3 370.4 137.7 370.4 c 1
+351 499.1 m 1
+ 351 483.4 346.3 470.1 337 459.2 c 1
+ 327.8 448.3 316.3 442.9 302.6 442.9 c 1
+ 279.5 442.9 268 455.9 268 481.8 c 1
+ 268 497.2 272.8 510.5 282.4 521.7 c 1
+ 292 532.9 303.3 538.5 316.3 538.5 c 1
+ 339.4 538.5 351 525.4 351 499.1 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E09
+Encoding: 11785 11785 2533
+Width: 352
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+137.7 370.4 m 1
+ 146.8 370.4 152.9 375.4 156 385.4 c 1
+ 159.2 395.4 160.8 404.6 160.8 413 c 1
+ 160.8 429.1 157 445.9 149.5 463.4 c 1
+ 141.9 480.9 134.4 498.5 126.9 516.2 c 1
+ 119.4 533.9 115.6 551.1 115.6 568 c 1
+ 115.6 592.5 128.9 615.4 155.5 636.8 c 1
+ 170.9 648.7 188.7 658.7 208.8 666.7 c 1
+ 229 674.8 244.3 678.8 254.8 678.8 c 1
+ 267.1 678.8 279.9 675.8 293.2 669.9 c 1
+ 306.5 663.9 317.7 657.2 326.8 649.7 c 1
+ 335.9 642.1 340.5 636.1 340.5 631.5 c 1
+ 340.5 628.4 337.2 623.4 330.7 616.6 c 1
+ 324.3 609.7 316.6 603.1 307.9 596.6 c 1
+ 299.1 590.1 291.6 585.5 285.3 582.7 c 1
+ 272 594.2 258.8 602.8 245.6 608.4 c 1
+ 232.5 614 222.2 616.8 214.9 616.8 c 1
+ 205.1 616.8 198.6 612.9 195.4 605 c 1
+ 192.3 597.1 190.7 589.3 190.7 581.6 c 1
+ 190.7 565.5 194.6 548.4 202.3 530.4 c 1
+ 210 512.3 217.7 494 225.4 475.5 c 1
+ 233.1 456.9 237 438.7 237 420.8 c 1
+ 237 395.3 223.5 372 196.5 351 c 1
+ 181.4 338.7 163.8 328.5 143.7 320.5 c 1
+ 123.6 312.4 108.2 308.4 97.7 308.4 c 1
+ 85.1 308.4 72.2 311.4 58.8 317.3 c 1
+ 45.5 323.3 34.4 330 25.5 337.6 c 1
+ 16.6 345.1 12.1 351.1 12.1 355.7 c 1
+ 12.1 358.8 15.2 363.8 21.5 370.7 c 1
+ 27.8 377.5 35.4 384.2 44.1 390.9 c 1
+ 52.9 397.6 60.6 402.1 67.3 404.6 c 1
+ 80.2 393 93.3 384.4 106.7 378.8 c 1
+ 120 373.2 130.3 370.4 137.7 370.4 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E0A
+Encoding: 11786 11786 2534
+Width: 372
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+218.6 306.3 m 1
+ 191.2 306.3 168.7 313.1 150.8 326.8 c 1
+ 132.9 340.5 124 362.3 124 392.5 c 1
+ 124 413.5 127.8 434.8 135.3 456.3 c 1
+ 142.8 477.8 150.4 499.1 157.9 520.1 c 1
+ 165.4 541.2 169.2 561.1 169.2 580 c 1
+ 169.2 597.6 165.1 609.3 156.8 615.2 c 1
+ 148.6 621.2 140.6 624.2 132.9 624.2 c 1
+ 119.3 624.2 110.2 619.4 105.9 609.7 c 1
+ 101.5 600.1 101.8 590.9 106.7 582.1 c 1
+ 107.7 580.7 102.9 577.6 92.2 572.7 c 1
+ 81.5 567.8 69.9 563.2 57.3 559 c 1
+ 44.7 554.8 36.1 553.1 31.5 553.8 c 1
+ 23.1 571.6 l 1
+ 21.4 586 26.4 601.2 38.1 617.3 c 1
+ 49.8 633.5 65.9 647.1 86.4 658.3 c 1
+ 106.9 669.5 129.2 675.1 153.4 675.1 c 1
+ 180.7 675.1 203.3 668.3 221.2 654.6 c 1
+ 239.1 641 248 621 248 594.7 c 1
+ 248 569.9 244.2 547.1 236.7 526.4 c 1
+ 229.2 505.8 221.6 485.9 214.1 466.8 c 1
+ 206.6 447.7 202.8 427.8 202.8 407.2 c 1
+ 202.8 389.7 206.3 377 213.3 369.1 c 1
+ 220.3 361.2 229.2 357.3 240.1 357.3 c 1
+ 250.6 357.3 258.9 361.8 265.1 370.9 c 1
+ 271.2 380 271.3 389.7 265.3 399.8 c 1
+ 264.6 401.2 269.5 404.3 280 409 c 1
+ 290.5 413.8 302.1 418.2 314.7 422.4 c 1
+ 327.3 426.6 336.1 428.4 341 427.7 c 1
+ 349.4 410.3 l 1
+ 350.8 395.6 345.6 380.2 333.9 364.1 c 1
+ 322.2 348 306 334.3 285.6 323.1 c 1
+ 265.1 311.9 242.7 306.3 218.6 306.3 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E0B
+Encoding: 11787 11787 2535
+Width: 387
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+97.2 347.3 m 1
+ 90.2 343.8 79.9 340.9 66.5 338.6 c 1
+ 53 336.3 42.7 334.3 35.7 332.6 c 1
+ 23.1 346.2 l 1
+ 23.1 615.2 l 1
+ 27 617 32.1 621.8 38.6 629.7 c 1
+ 45.1 637.6 51.7 645.3 58.3 652.8 c 1
+ 65 660.3 70.8 664.6 75.7 665.7 c 1
+ 97.2 652.5 l 1
+ 97.2 347.3 l 1
+364.1 655.2 m 1
+ 362 647.5 359.4 637 356.2 623.9 c 1
+ 353.1 610.8 350.3 601.6 347.8 596.3 c 1
+ 36.3 596.3 l 1
+ 23.1 615.8 l 1
+ 24.9 623.5 27.8 632.9 32 644.1 c 1
+ 36.3 655.3 39.8 664.1 42.6 670.4 c 1
+ 351 670.4 l 1
+ 364.1 655.2 l 1
+364.1 381.4 m 1
+ 359.5 379 353.9 373.9 347.3 366.2 c 1
+ 340.6 358.5 334 351 327.3 343.6 c 1
+ 320.7 336.3 315.1 331.9 310.5 330.5 c 1
+ 290 342.6 l 1
+ 290 655.2 l 1
+ 295.6 658 305.3 660.3 319.2 662.3 c 1
+ 333 664.2 343.4 665.9 350.4 667.3 c 1
+ 364.1 654.6 l 1
+ 364.1 381.4 l 1
+364.1 381.4 m 1
+ 362 373.7 358.8 364.6 354.4 354.1 c 1
+ 350 343.6 346.4 335.7 343.6 330.5 c 1
+ 36.3 330.5 l 1
+ 23.1 346.2 l 1
+ 24.9 353.6 27.2 363.6 30.2 376.2 c 1
+ 33.2 388.8 36.1 398.3 38.9 404.6 c 1
+ 351 404.6 l 1
+ 364.1 381.4 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E0C
+Encoding: 11788 11788 2536
+Width: 371
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+352 374.1 m 1
+ 345.4 370.6 335 366.1 321 360.7 c 1
+ 307 355.3 297.2 351.8 291.6 350.4 c 1
+ 33.1 629.4 l 1
+ 35.2 651 l 1
+ 41.5 654.8 51.3 659.1 64.6 663.8 c 1
+ 77.9 668.6 87.9 672 94.6 674.1 c 1
+ 354.1 396.1 l 1
+ 352 374.1 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E0D
+Encoding: 11789 11789 2537
+Width: 371
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+17.3 396.1 m 1
+ 276.4 674.1 l 1
+ 283.4 672 293.4 668.6 306.6 663.8 c 1
+ 319.7 659.1 329.6 654.8 336.3 651 c 1
+ 338.4 629.4 l 1
+ 79.9 350.4 l 1
+ 73.9 351.8 63.9 355.3 49.9 360.7 c 1
+ 35.9 366.1 25.7 370.6 19.4 374.1 c 1
+ 17.3 396.1 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E22
+Encoding: 11810 11810 2538
+Width: 379
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+158.3 242.8 m 1
+ 55.7 242.8 l 1
+ 55.7 749 l 1
+ 277.9 749 l 1
+ 296.1 734.3 l 1
+ 294.7 726.8 292.1 717.6 288.6 706.4 c 1
+ 285 695.3 282.3 687.9 280.5 684.3 c 1
+ 158.3 684.3 l 1
+ 158.3 242.8 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E23
+Encoding: 11811 11811 2539
+Width: 379
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+220.3 242.8 m 1
+ 220.3 684.3 l 1
+ 98.1 684.3 l 1
+ 96.3 687.9 93.7 695.3 90.1 706.4 c 1
+ 86.5 717.6 84 726.8 82.5 734.3 c 1
+ 100.8 749 l 1
+ 322.9 749 l 1
+ 322.9 242.8 l 1
+ 220.3 242.8 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E24
+Encoding: 11812 11812 2540
+Width: 379
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+158.3 358.8 m 1
+ 158.3 -49.3 l 1
+ 280.5 -49.3 l 1
+ 282.3 -52.9 285 -60.3 288.6 -71.4 c 1
+ 292.1 -82.6 294.7 -91.7 296.1 -98.8 c 1
+ 277.9 -114 l 1
+ 55.7 -114 l 1
+ 55.7 358.8 l 1
+ 158.3 358.8 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2E25
+Encoding: 11813 11813 2541
+Width: 379
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+220.3 358.8 m 1
+ 322.9 358.8 l 1
+ 322.9 -114 l 1
+ 100.8 -114 l 1
+ 82.5 -98.8 l 1
+ 84 -91.7 86.5 -82.6 90.1 -71.4 c 1
+ 93.7 -60.3 96.3 -52.9 98.1 -49.3 c 1
+ 220.3 -49.3 l 1
+ 220.3 358.8 l 1
+EndSplineSet
+EndChar
+
+StartChar: u1D50A
+Encoding: 120074 120074 2542
+Width: 798
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+755.5 279.5 m 1
+ 755.5 242.7 747 206.9 730 172.1 c 1
+ 713.1 137.2 688.7 105.8 657 77.8 c 1
+ 625.3 49.7 587.5 27.5 543.5 11 c 1
+ 499.6 -5.4 450.6 -13.7 396.7 -13.7 c 1
+ 318.6 -13.7 253.2 -0.3 200.4 26.5 c 1
+ 147.7 53.3 108.1 90.6 81.7 138.4 c 1
+ 55.3 186.3 42 241.5 42 304.2 c 1
+ 42 353.9 53.7 396.8 77 432.9 c 1
+ 100.3 469 131.9 504.2 171.8 538.5 c 1
+ 343.1 686.7 l 1
+ 655.2 686.7 l 1
+ 664.6 654.6 l 1
+ 582.1 563.8 l 1
+ 334.2 563.8 l 1
+ 419.8 419.8 l 1
+ 583.2 530.7 l 1
+ 598.3 524.7 615.5 516.3 634.9 505.4 c 1
+ 654.4 494.6 673.3 479.7 691.7 460.8 c 1
+ 710.1 441.9 725.3 417.7 737.4 388.3 c 1
+ 749.5 358.8 755.5 322.6 755.5 279.5 c 1
+622.6 254.8 m 1
+ 622.6 279.7 618 302.4 608.7 322.9 c 1
+ 599.4 343.3 587.7 360.3 573.5 373.8 c 1
+ 559.3 387.3 544.5 396.3 529.1 400.9 c 1
+ 513.7 405.4 499.8 404.2 487.6 397.2 c 1
+ 446.6 375.1 l 1
+ 478.1 320.5 l 1
+ 492.1 297 497.3 276.6 493.6 259.3 c 1
+ 489.9 241.9 482 224.5 469.7 207 c 1
+ 357.3 44.1 l 1
+ 372 40.6 386.3 38.9 400.4 38.9 c 1
+ 453.2 38.9 496 49 528.5 69.4 c 1
+ 561.1 89.7 584.9 116.3 600 149.2 c 1
+ 615.1 182.1 622.6 217.3 622.6 254.8 c 1
+209.1 497.6 m 1
+ 196.8 476.2 187.1 452.7 179.9 427.1 c 1
+ 172.8 401.6 169.2 370.6 169.2 334.2 c 1
+ 169.2 317 171.9 296.3 177.3 272.2 c 1
+ 182.8 248 191.1 222.9 202.3 196.8 c 1
+ 213.5 170.7 227.8 146 245.1 122.7 c 1
+ 262.4 99.4 283 80.4 306.8 65.7 c 1
+ 361.5 140.3 l 1
+ 366 146.9 370.5 156.5 374.9 168.9 c 1
+ 379.2 181.3 377.4 194.7 369.4 209.1 c 1
+ 209.1 497.6 l 1
+EndSplineSet
+EndChar
+
+StartChar: u1D510
+Encoding: 120080 120080 2543
+Width: 1049
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+858.5 -4.2 m 1
+ 823.8 2.1 797.2 18.4 778.6 44.7 c 1
+ 760.1 70.9 750.8 115.1 750.8 177.1 c 1
+ 750.8 367.8 l 1
+ 750.8 386.7 753.9 401.7 760 412.7 c 1
+ 766.1 423.7 774.1 433.1 783.9 440.8 c 1
+ 946.8 567.4 l 1
+ 966.2 542.2 l 1
+ 911 496 l 1
+ 902.3 488.3 895.5 476.5 890.5 460.8 c 1
+ 885.6 445 883.2 427.3 883.2 407.7 c 1
+ 883.2 161.8 l 1
+ 883.2 145.7 888.4 132.8 899 123.2 c 1
+ 909.5 113.6 922 107.6 936.5 105.3 c 1
+ 951.1 103.1 964.3 104.9 976.2 110.9 c 1
+ 993 84.1 l 1
+ 858.5 -4.2 l 1
+852.2 554.3 m 1
+ 845.5 549 839.5 545.2 834.1 542.7 c 1
+ 828.6 540.3 824.9 539.1 822.8 539.1 c 1
+ 814.4 539.1 800.7 543.4 781.8 552.2 c 1
+ 781.8 552.2 776.7 554.8 766.6 560.1 c 1
+ 756.4 565.3 746.1 570.5 735.6 575.6 c 1
+ 725 580.7 719.3 583.2 718.2 583.2 c 1
+ 705.6 589.8 694.7 593.2 685.6 593.2 c 1
+ 673.7 593.2 661.5 589.9 648.9 583.5 c 1
+ 636.3 577 627 571.3 621 566.4 c 1
+ 590 543.8 l 1
+ 592.1 527.7 593.2 514 593.2 502.8 c 1
+ 593.2 0 l 1
+ 463.9 0 l 1
+ 463.9 457.1 l 1
+ 463.9 478.1 460.8 498.4 454.5 518 c 1
+ 448.2 537.7 439.1 553.8 427.4 566.4 c 1
+ 415.7 579 401.9 585.1 386.2 584.8 c 1
+ 370.1 584.8 351.3 576.7 329.9 560.6 c 1
+ 301.1 539.1 l 1
+ 306.3 525.7 310.4 512.2 313.4 498.3 c 1
+ 316.4 484.5 317.9 470.8 317.9 457.1 c 1
+ 317.9 426.6 312.6 397 302.1 368.3 c 1
+ 291.6 339.6 278.6 312.7 263.2 287.7 c 1
+ 247.8 262.6 232.3 240.7 216.7 222 c 1
+ 201.1 203.2 188.1 188.5 177.6 177.8 c 1
+ 167.1 167.2 161.8 161.8 161.8 161.8 c 1
+ 280.6 114.5 l 1
+ 298.8 107.5 314.6 104.2 328.1 104.6 c 1
+ 341.6 104.9 356.9 111 374.1 122.9 c 1
+ 395.6 96.1 l 1
+ 273.7 -14.2 l 1
+ 42 77.8 l 1
+ 42 100.4 l 1
+ 42 100.4 47.4 105.4 58.1 115.6 c 1
+ 68.7 125.7 81.9 139.5 97.5 156.8 c 1
+ 113 174.2 128.6 194.1 144.2 216.7 c 1
+ 159.8 239.3 172.9 263 183.6 287.9 c 1
+ 194.3 312.8 199.7 337.7 199.7 362.5 c 1
+ 199.7 398.3 194.6 428.5 184.4 453.2 c 1
+ 174.3 477.8 161.6 498.1 146.3 513.8 c 1
+ 131.1 529.6 115.6 541.6 99.8 549.8 c 1
+ 84.1 558.1 70.6 563.6 59.4 566.4 c 1
+ 59.4 591.1 l 1
+ 179.2 695.6 l 1
+ 195.3 685.5 213.8 668.7 234.9 645.5 c 1
+ 255.9 622.2 273.9 595.4 289 565.3 c 1
+ 382 635.2 l 1
+ 404 651.7 424.3 665.9 442.9 677.8 c 1
+ 461.5 689.7 475.7 695.6 485.5 695.6 c 1
+ 501.9 695.6 516.4 690 528.8 678.8 c 1
+ 541.2 667.6 551.8 653.3 560.3 636 c 1
+ 568.9 618.7 575.8 600.7 581.1 582.1 c 1
+ 665.2 644.7 l 1
+ 684.1 658.3 701.8 670.2 718.5 680.4 c 1
+ 735.1 690.5 745.2 695.6 748.7 695.6 c 1
+ 761.3 695.6 773.7 692.8 786 687.2 c 1
+ 869 648.3 l 1
+ 872.5 646.9 877.1 645.1 882.7 642.8 c 1
+ 888.3 640.5 891.4 639.4 892.1 639.4 c 1
+ 896 639.4 899.5 639.9 902.6 641 c 1
+ 905.8 642 910.2 644.5 915.8 648.3 c 1
+ 943.6 667.8 l 1
+ 965.2 643.6 l 1
+ 852.2 554.3 l 1
+EndSplineSet
+EndChar
+
+StartChar: u1D513
+Encoding: 120083 120083 2544
+Width: 846
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+798.1 241.7 m 1
+ 798.1 192.3 789.9 148.5 773.6 110.3 c 1
+ 757.4 72.2 734.5 42.2 705.1 20.5 c 1
+ 675.7 -1.2 641.5 -12.1 602.6 -12.1 c 1
+ 577.4 -12.1 554.1 -8.2 532.8 -0.5 c 1
+ 511.4 7.2 490.7 16.1 470.8 26.3 c 1
+ 450.8 36.4 429.8 44.8 407.7 51.5 c 1
+ 407.7 -105.6 l 1
+ 407.7 -126.3 403.6 -146.9 395.4 -167.6 c 1
+ 387.1 -188.3 375.3 -205.4 359.9 -219.1 c 1
+ 344.5 -232.8 325.6 -239.6 303.2 -239.6 c 1
+ 286 -239.6 269.3 -237.3 253 -232.8 c 1
+ 236.7 -228.2 223.5 -222.4 213.3 -215.4 c 1
+ 213.3 -171.3 l 1
+ 237.8 -178.3 260.2 -176.4 280.3 -165.5 c 1
+ 300.4 -154.6 310.5 -137.7 310.5 -114.5 c 1
+ 310.5 59.4 l 1
+ 277.2 56.9 249 51.9 225.7 44.4 c 1
+ 202.4 36.9 183.5 29.2 169.2 21.5 c 1
+ 169.2 66.7 l 1
+ 184.9 81.4 206.3 93.5 233.3 103 c 1
+ 260.2 112.4 286 118.4 310.5 120.8 c 1
+ 309.5 472.3 l 1
+ 309.5 502.1 302.5 529.2 288.7 553.8 c 1
+ 274.9 578.3 258 597.8 238 612.4 c 1
+ 218 626.9 199.1 634.2 181.3 634.2 c 1
+ 156.7 634.2 134.8 625.6 115.3 608.4 c 1
+ 95.9 591.2 86.2 562.7 86.2 522.8 c 1
+ 86.2 503.2 90.4 486.1 98.8 471.5 c 1
+ 107.2 457 117.6 443.4 130 430.8 c 1
+ 142.5 418.2 154.9 405.3 167.3 391.9 c 1
+ 179.8 378.6 190.2 363.7 198.6 347 c 1
+ 207 330.4 211.2 310.7 211.2 287.9 c 1
+ 211.2 257.8 203.9 234.4 189.1 217.8 c 1
+ 174.4 201.1 157.4 189.1 137.9 181.8 c 1
+ 118.5 174.4 101.6 169.9 87.2 168.1 c 1
+ 87.2 197.5 l 1
+ 102.6 200.7 117.9 207 132.9 216.5 c 1
+ 148 225.9 155.5 240.1 155.5 259 c 1
+ 155.5 271.6 150.4 284.3 140.3 297.1 c 1
+ 130.1 309.9 118.1 323.5 104.3 337.8 c 1
+ 90.5 352.2 77.9 367.6 66.7 384.1 c 1
+ 58.7 396.3 52.5 411.9 48.3 430.8 c 1
+ 44.1 449.7 42 469.7 42 490.7 c 1
+ 42 517.7 45.8 544.9 53.3 572.4 c 1
+ 60.9 599.9 72.2 625.2 87.2 648.3 c 1
+ 102.3 671.5 120.9 690.1 143.2 704.3 c 1
+ 165.4 718.5 191.1 725.6 220.1 725.6 c 1
+ 251.3 725.6 279.2 717.2 303.9 700.4 c 1
+ 328.6 683.5 350.2 663.6 368.6 640.5 c 1
+ 387 617.3 402.5 596.2 415.1 576.9 c 1
+ 430.8 601.4 447.7 624.3 465.8 645.5 c 1
+ 483.8 666.6 503.3 677.2 524.3 677.2 c 1
+ 535.6 677.2 552.1 668 574 649.7 c 1
+ 595.9 631.3 619.6 606.6 645.2 575.6 c 1
+ 670.8 544.6 695.2 510.1 718.5 472.1 c 1
+ 741.8 434.1 760.9 395.1 775.7 355.2 c 1
+ 790.6 315.2 798.1 277.4 798.1 241.7 c 1
+733.5 165 m 1
+ 733.5 175.8 729.3 193.3 720.8 217.5 c 1
+ 712.4 241.7 701.1 269.3 686.7 300.3 c 1
+ 672.3 331.3 656.1 362.9 638.1 395.1 c 1
+ 620.1 427.3 601.2 457.2 581.6 484.7 c 1
+ 562 512.2 542.8 534.4 524.1 551.4 c 1
+ 505.3 568.4 488.1 576.9 472.3 576.9 c 1
+ 456.6 576.9 441.9 569.1 428.2 553.5 c 1
+ 414.5 537.9 407.7 515.6 407.7 486.5 c 1
+ 407.7 115.6 l 1
+ 448.7 109.6 486.8 101.1 522 90.1 c 1
+ 557.2 79.1 588.8 73.6 616.8 73.6 c 1
+ 663.4 73.6 694.5 80.6 710.1 94.6 c 1
+ 725.7 108.6 733.5 132 733.5 165 c 1
+EndSplineSet
+EndChar
+
+StartChar: u1D516
+Encoding: 120086 120086 2545
+Width: 668
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+626.3 283.7 m 1
+ 626.3 259.2 621.2 236.2 611 214.6 c 1
+ 600.9 193.1 589.1 174.1 575.6 157.6 c 1
+ 562.1 141.2 550.6 128.2 541.2 118.7 c 1
+ 422.9 0 l 1
+ 60.4 0 l 1
+ 48.9 34.2 l 1
+ 132.9 124 l 1
+ 372.5 124 l 1
+ 432.1 124 477.3 131.8 508.3 147.4 c 1
+ 539.3 163 554.5 186.2 553.8 217 c 1
+ 553.4 231.3 547.7 243.3 536.7 252.7 c 1
+ 525.7 262.2 513 269.2 498.6 273.7 c 1
+ 484.2 278.3 472 280.6 461.8 280.6 c 1
+ 433.8 281.3 401.1 281.1 363.8 280 c 1
+ 326.5 279 287.6 278.5 246.9 278.5 c 1
+ 220.7 278.5 196.6 285.2 174.7 298.7 c 1
+ 152.8 312.2 135.3 329.2 122.2 349.7 c 1
+ 109 370.1 102.5 390.7 102.5 411.4 c 1
+ 102.5 437.7 107.4 461.9 117.4 484.2 c 1
+ 127.4 506.4 143.5 530.3 165.8 555.9 c 1
+ 188 581.4 217.3 612.4 253.8 648.9 c 1
+ 262.9 658 274.3 668 287.9 679.1 c 1
+ 301.6 690.1 312.8 695.6 321.5 695.6 c 1
+ 329.2 695.6 343.2 693 363.3 687.7 c 1
+ 383.5 682.5 405.5 676.5 429.5 669.9 c 1
+ 453.5 663.2 475.4 657.3 495.2 652 c 1
+ 515 646.8 528.4 644.1 535.4 644.1 c 1
+ 543.4 644.1 551.6 645.1 559.8 647 c 1
+ 568 649 575 651.7 580.6 655.2 c 1
+ 595.8 639.9 l 1
+ 497.6 527.5 l 1
+ 494.4 524 489.7 521.9 483.4 521.2 c 1
+ 477.1 520.5 470.9 520.1 465 520.1 c 1
+ 458.7 520.1 445.6 522.9 425.8 528.3 c 1
+ 406 533.7 384 540 359.6 547.2 c 1
+ 335.3 554.4 312.9 560.7 292.4 566.1 c 1
+ 271.9 571.5 257.8 574.3 250.1 574.3 c 1
+ 244.1 574.3 235.2 570.3 223.3 562.4 c 1
+ 211.4 554.6 200.5 544.7 190.7 532.8 c 1
+ 180.9 520.8 176 509.1 176 497.6 c 1
+ 176 486 179 473.4 184.9 459.7 c 1
+ 190.9 446.1 202 434.2 218.3 424.3 c 1
+ 234.6 414.3 258.5 409.3 290 409.3 c 1
+ 471.8 409.3 l 1
+ 486.5 409.3 502.7 407.4 520.4 403.8 c 1
+ 538.1 400.1 555 393.6 571.1 384.3 c 1
+ 587.2 375 600.4 362.3 610.8 346 c 1
+ 621.1 329.7 626.3 308.9 626.3 283.7 c 1
+EndSplineSet
+EndChar
+
+StartChar: uni27E6
+Encoding: 10214 10214 2546
+Width: 489
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 552 91 N 1 0 0 1 0 0 2
+Refer: 552 91 N 1 0 0 1 180 0 2
+EndChar
+
+StartChar: uni27E7
+Encoding: 10215 10215 2547
+Width: 489
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 553 93 N 1 0 0 1 0 0 2
+Refer: 553 93 N 1 0 0 1 180 0 2
+EndChar
+
+StartChar: uni27E8
+Encoding: 10216 10216 2548
+Width: 348
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+230 749 m 1
+ 302.5 749 l 1
+ 132.5 317.5 l 1
+ 302.5 -114 l 1
+ 230 -114 l 1
+ 60 317.5 l 1
+ 230 749 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni27E9
+Encoding: 10217 10217 2549
+Width: 348
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+45 749 m 1
+ 117.5 749 l 1
+ 287.5 317.5 l 1
+ 117.5 -114 l 1
+ 45 -114 l 1
+ 215 317.5 l 1
+ 45 749 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2308
+Encoding: 8968 8968 2550
+Width: 320
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+135 -114 m 1
+ 60 -114 l 1
+ 60 749 l 1
+ 250 749 l 1
+ 250 689 l 1
+ 135 689 l 1
+ 135 -114 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni2309
+Encoding: 8969 8969 2551
+Width: 320
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+260 -114 m 1
+ 185 -114 l 1
+ 185 689 l 1
+ 70 689 l 1
+ 70 749 l 1
+ 260 749 l 1
+ 260 -114 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni230A
+Encoding: 8970 8970 2552
+Width: 320
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+60 749 m 1
+ 135 749 l 1
+ 135 -54 l 1
+ 250 -54 l 1
+ 250 -114 l 1
+ 60 -114 l 1
+ 60 749 l 1
+EndSplineSet
+EndChar
+
+StartChar: uni230B
+Encoding: 8971 8971 2553
+Width: 320
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+185 749 m 1
+ 260 749 l 1
+ 260 -114 l 1
+ 70 -114 l 1
+ 70 -54 l 1
+ 185 -54 l 1
+ 185 749 l 1
+EndSplineSet
+EndChar
+
+StartChar: hyphen.case
+Encoding: 1114723 -1 2554
+Width: 375
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 824 45 N 1 0 0 1 0 92 2
+EndChar
+
+StartChar: uni00AD.case
+Encoding: 1114724 -1 2555
+Width: 374
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 2042 173 N 1 0 0 1 0 96 2
+EndChar
+
+StartChar: nonbreakinghyphen.case
+Encoding: 1114725 -1 2556
+Width: 374
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 967 8209 N 1 0 0 1 0 96 2
+EndChar
+
+StartChar: figuredash.case
+Encoding: 1114726 -1 2557
+Width: 557
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 757 8210 N 1 0 0 1 0 100 2
+EndChar
+
+StartChar: endash.case
+Encoding: 1114727 -1 2558
+Width: 560
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 685 8211 N 1 0 0 1 0 100 2
+EndChar
+
+StartChar: emdash.case
+Encoding: 1114728 -1 2559
+Width: 944
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 681 8212 N 1 0 0 1 0 100 2
+EndChar
+
+StartChar: horizontalbar.case
+Encoding: 1114729 -1 2560
+Width: 1138
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 819 8213 N 1 0 0 1 0 100 2
+EndChar
+
+StartChar: uni2E3A.case
+Encoding: 1114730 -1 2561
+Width: 1765
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 2055 11834 N 1 0 0 1 0 100 2
+EndChar
+
+StartChar: uni2E3B.case
+Encoding: 1114731 -1 2562
+Width: 2589
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 2082 11835 N 1 0 0 1 0 100 2
+EndChar
+
+StartChar: guillemetleft.case
+Encoding: 1114732 -1 2563
+Width: 494
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 796 171 N 1 0 0 1 0 83 2
+EndChar
+
+StartChar: guillemetright.case
+Encoding: 1114733 -1 2564
+Width: 502
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 797 187 N 1 0 0 1 0 83 2
+EndChar
+
+StartChar: guilsinglleft.case
+Encoding: 1114734 -1 2565
+Width: 315
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 798 8249 N 1 0 0 1 0 83 2
+EndChar
+
+StartChar: guilsinglright.case
+Encoding: 1114735 -1 2566
+Width: 315
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 799 8250 N 1 0 0 1 0 83 2
+EndChar
+
+StartChar: questiondown.case
+Encoding: 1114736 -1 2567
+Width: 388
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 1102 191 N 1 0 0 1 0 216 2
+EndChar
+
+StartChar: exclamdown.case
+Encoding: 1114737 -1 2568
+Width: 247
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 739 161 N 1 0 0 1 0 214 2
+EndChar
+
+StartChar: at.case
+Encoding: 1114738 -1 2569
+Width: 767
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 537 64 N 1 0 0 1 0 104 2
+EndChar
+
+StartChar: bullet.case
+Encoding: 1114739 -1 2570
+Width: 421
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 567 8226 N 1 0 0 1 0 68 2
+EndChar
+
+StartChar: periodcentered.case
+Encoding: 1114740 -1 2571
+Width: 241
+VWidth: 0
+Flags: W
+LayerCount: 2
+Fore
+Refer: 1080 183 N 1 0 0 1 0 68 2
 EndChar
 
 EndChars

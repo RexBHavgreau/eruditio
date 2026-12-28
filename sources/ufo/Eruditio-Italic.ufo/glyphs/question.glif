@@ -48,6 +48,6 @@
       <point x="91.0" y="230.0"/>
       <point x="157.0" y="181.0"/>
     </contour>
-    <component base="period" xOffset="77.0" yOffset="1.0"/>
+    <component base="period" xOffset="29.0" yOffset="1.0"/>
   </outline>
 </glyph>

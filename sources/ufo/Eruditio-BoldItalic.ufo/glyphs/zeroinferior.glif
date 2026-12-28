@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zeroinferior" format="2">
-  <advance width="393"/>
+  <advance width="364"/>
   <unicode hex="2080"/>
   <outline>
-    <component base="zero.dnom"/>
+    <component base="zero.dnom" xOffset="16.0"/>
   </outline>
 </glyph>

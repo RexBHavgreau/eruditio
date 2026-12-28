@@ -1,0 +1,66 @@
+# Superior and inferior figures, fractions, and all-capital setting (all four styles): sups, subs, sinf, frac, case.
+#
+# Every one of these is off until the user or program turns it on:
+#   sups  1 2 3 -> superior figures: note numbers that are drawn, not shrunk (InDesign: Superscript/Superior)
+#   subs, sinf  -> inferior figures: P46 with a small lowered 46
+#   frac  3/16 -> a true fraction; for the fraction only, since it takes every figure for a numerator or denominator
+#   case  for text in capitals: lining figures, and dashes, quotation marks, inverted signs and dots raised to the
+#         middle of the capitals (glyphs .case, made by masters/glyphs/signs/critical_signs.py)
+#
+# All four kinds of figures go in, so it does not matter which one is the default or is turned on.
+
+include(../common/languagesystems.fea);
+
+@pos_lining = [zero one two three four five six seven eight nine];
+@pos_oldstyle = [zero.osf one.osf two.osf three.osf four.osf five.osf six.osf seven.osf eight.osf nine.osf];
+@pos_tablining = [zero.tab one.tab two.tab three.tab four.tab five.tab six.tab seven.tab eight.tab nine.tab];
+@pos_taboldstyle = [zero.tosf one.tosf two.tosf three.tosf four.tosf five.tosf six.tosf seven.tosf eight.tosf nine.tosf];
+@pos_superior = [zerosuperior onesuperior twosuperior threesuperior foursuperior uni2075 uni2076 uni2077 uni2078 uni2079];
+@pos_inferior = [zeroinferior oneinferior twoinferior threeinferior fourinferior uni2085 uni2086 uni2087 uni2088 uni2089];
+@pos_numerator = [zero.numr one.numr two.numr three.numr four.numr five.numr six.numr seven.numr eight.numr nine.numr];
+@pos_denominator = [zero.dnom one.dnom two.dnom three.dnom four.dnom five.dnom six.dnom seven.dnom eight.dnom nine.dnom];
+
+feature sups {
+	sub @pos_lining by @pos_superior;
+	sub @pos_oldstyle by @pos_superior;
+	sub @pos_tablining by @pos_superior;
+	sub @pos_taboldstyle by @pos_superior;
+} sups;
+
+feature subs {
+	sub @pos_lining by @pos_inferior;
+	sub @pos_oldstyle by @pos_inferior;
+	sub @pos_tablining by @pos_inferior;
+	sub @pos_taboldstyle by @pos_inferior;
+} subs;
+
+feature sinf {
+	sub @pos_lining by @pos_inferior;
+	sub @pos_oldstyle by @pos_inferior;
+	sub @pos_tablining by @pos_inferior;
+	sub @pos_taboldstyle by @pos_inferior;
+} sinf;
+
+feature frac {
+	lookup FractionNumerators {
+		sub @pos_lining by @pos_numerator;
+		sub @pos_oldstyle by @pos_numerator;
+		sub @pos_tablining by @pos_numerator;
+		sub @pos_taboldstyle by @pos_numerator;
+	} FractionNumerators;
+	lookup FractionBar {
+		sub slash by fraction;
+	} FractionBar;
+	lookup FractionDenominators {
+		sub [fraction @pos_denominator] @pos_numerator' by @pos_denominator;
+	} FractionDenominators;
+} frac;
+
+@case_low = [hyphen uni00AD nonbreakinghyphen figuredash endash emdash horizontalbar uni2E3A uni2E3B guillemetleft guillemetright guilsinglleft guilsinglright questiondown exclamdown at bullet periodcentered];
+@case_raised = [hyphen.case uni00AD.case nonbreakinghyphen.case figuredash.case endash.case emdash.case horizontalbar.case uni2E3A.case uni2E3B.case guillemetleft.case guillemetright.case guilsinglleft.case guilsinglright.case questiondown.case exclamdown.case at.case bullet.case periodcentered.case];
+
+feature case {
+	sub @case_low by @case_raised;
+	sub @pos_oldstyle by @pos_lining;
+	sub @pos_taboldstyle by @pos_tablining;
+} case;

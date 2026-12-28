@@ -3,17 +3,17 @@
   <advance width="680"/>
   <unicode hex="25CC"/>
   <outline>
-    <component base="period" xScale="0.55" yScale="0.55" xOffset="528.70635" yOffset="140.8"/>
-    <component base="period" xScale="0.55" yScale="0.55" xOffset="437.2" yOffset="49.29365"/>
-    <component base="period" xScale="0.55" yScale="0.55" xOffset="312.2" yOffset="15.8"/>
-    <component base="period" xScale="0.55" yScale="0.55" xOffset="187.2" yOffset="49.29365"/>
-    <component base="period" xScale="0.55" yScale="0.55" xOffset="95.69365" yOffset="140.8"/>
-    <component base="period" xScale="0.55" yScale="0.55" xOffset="62.2" yOffset="265.8"/>
-    <component base="period" xScale="0.55" yScale="0.55" xOffset="95.69365" yOffset="390.8"/>
-    <component base="period" xScale="0.55" yScale="0.55" xOffset="187.2" yOffset="482.30635"/>
-    <component base="period" xScale="0.55" yScale="0.55" xOffset="312.2" yOffset="515.8"/>
-    <component base="period" xScale="0.55" yScale="0.55" xOffset="437.2" yOffset="482.30635"/>
-    <component base="period" xScale="0.55" yScale="0.55" xOffset="528.70635" yOffset="390.8"/>
-    <component base="period" xScale="0.55" yScale="0.55" xOffset="562.2" yOffset="265.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="502.30635" yOffset="140.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="410.8" yOffset="49.29365"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="285.8" yOffset="15.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="160.8" yOffset="49.29365"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="69.29365" yOffset="140.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="35.8" yOffset="265.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="69.29365" yOffset="390.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="160.8" yOffset="482.30635"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="285.8" yOffset="515.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="410.8" yOffset="482.30635"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="502.30635" yOffset="390.8"/>
+    <component base="period" xScale="0.55" yScale="0.55" xOffset="535.8" yOffset="265.8"/>
   </outline>
 </glyph>
