@@ -47,6 +47,9 @@ lookup optical_11 { pos {y} {t} 10; } optical_11;
 # ry, rv, rw
 lookup optical_12 { pos {r} {v w y} 10; } optical_12;
 
+# serifs of v w x y overlapped (savvy, www)
+lookup optical_13 { pos {v w y} {v w y} 18; } optical_13;
+
 feature kern {
     lookup optical_0;
     lookup optical_1;
@@ -61,4 +64,5 @@ feature kern {
     lookup optical_10;
     lookup optical_11;
     lookup optical_12;
+    lookup optical_13;
 } kern;

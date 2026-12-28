@@ -76,7 +76,7 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 - Text-critical signs: ⸀ ⸁ ⸂ ⸃ ⸄ ⸅ ⸆ ⸇ ⸈ ⸉ ⸊ ⸋ ⸌ ⸍, half brackets ⸢ ⸣ ⸤ ⸥, double brackets ⟦ ⟧, angle brackets ⟨ ⟩, ⌈ ⌉ ⌊ ⌋, and the sigla 𝔊 𝔐 𝔓 𝔖.
 - New OpenType features: superior and inferior figures (`sups`, `subs`, `sinf`), fractions (`frac`), and all-capital setting (`case`), which raises dashes and « » and takes lining figures.
 - Superior and inferior figures: even spacing in all styles; 5–9 now match the weight of 0–4 in Regular and Bold Italic.
-- Lowercase spacing: pairs that stood out are corrected, among them au, co, ed, ro, ba and ew in Regular, everything after a in Bold, and ly in the italics. y and t no longer touch.
+- Lowercase spacing: pairs that stood out are corrected, among them au, co, ed, ro, ba and ew in Regular, everything after a in Bold, and ly in the italics. y and t no longer touch, nor do v, w and y beside each other (savvy, www).
 
 **0.032**
 
