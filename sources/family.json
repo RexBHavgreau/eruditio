@@ -2,6 +2,7 @@
   "family": "Eruditio",
   "designer": "Beaux Hargrove",
   "version": "0.032",
+  "default_figures": "oldstyle",
   "styles": {
     "Regular": {
       "master": "masters/EruditioRegular.sfd",

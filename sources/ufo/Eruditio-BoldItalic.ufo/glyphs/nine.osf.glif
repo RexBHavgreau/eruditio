@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="nine.osf" format="2">
   <advance width="421"/>
+  <unicode hex="0039"/>
   <outline>
     <contour>
       <point x="238.611" y="97.0" type="curve" smooth="yes"/>

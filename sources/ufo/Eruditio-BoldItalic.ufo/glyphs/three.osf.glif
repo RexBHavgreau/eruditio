@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="three.osf" format="2">
   <advance width="393"/>
+  <unicode hex="0033"/>
   <outline>
     <contour>
       <point x="306.245" y="463.0" type="curve" smooth="yes"/>

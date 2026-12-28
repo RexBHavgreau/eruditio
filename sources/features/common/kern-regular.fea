@@ -7956,8 +7956,11 @@ lookup eruditio_kern {
     pos f ocircumflextilde 0;
     pos f odieresis 0;
     pos f ograve 0;
+    pos f one 29;
     pos f otildedieresis 0;
     pos f question 52;
+    pos f seven 53;
+    pos f three 9;
     pos f uni01C0 37;
     pos f uni01C1 37;
     pos f uni01C3 5;
@@ -8230,6 +8233,7 @@ lookup eruditio_kern {
     pos k ccedillaacute -44;
     pos k ccircumflex -44;
     pos k cdotaccent -44;
+    pos k two 5;
     pos k uni025F 13;
     pos k uni026B 4;
     pos k uni026D 4;
@@ -9911,6 +9915,7 @@ lookup eruditio_kern {
     pos upsilondieresis.sc Omicrontonos 0;
     pos upsilondieresis.sc Phi 0;
     pos ushort-cy.sc Ef-cy -23;
+    pos v one.osf 4;
     pos v uni0250 12;
     pos v uni0264 14;
     pos v uni0265 10;
@@ -10115,6 +10120,8 @@ lookup eruditio_kern {
     pos xdotaccent uni1E4C -13;
     pos xdotaccent uni1E50 -13;
     pos xdotaccent uni1E52 -13;
+    pos y one.osf 10;
+    pos y seven.osf 7;
     pos y uni0250 17;
     pos y uni0254 5;
     pos y uni0264 19;

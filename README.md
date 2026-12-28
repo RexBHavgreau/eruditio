@@ -74,6 +74,8 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 **0.032** (not yet released)
 
 - About 10,000 letter pairs, most in the bold and italic styles, had lost their kerning and have it again: W before a period, VÆ, f before a quotation mark.
+- Figures are old-style by default, for running text; lining figures (`lnum`) suit tables. Beside capitals the figures are lining by themselves: KJV 1611, P46, CHAPTER 12 (`calt`; in Word, tick *Use Contextual Alternates*).
+- Figures no longer touch signs such as ( * † in the italics.
 - The TrueType fonts (`.ttf`) are hinted, for sharper text on ordinary Windows screens.
 - Smaller files; Bold Italic most of all.
 

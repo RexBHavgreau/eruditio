@@ -1,7 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="seven" format="2">
   <advance width="454"/>
-  <unicode hex="0037"/>
   <outline>
     <contour>
       <point x="17.0" y="483.0" type="curve"/>
