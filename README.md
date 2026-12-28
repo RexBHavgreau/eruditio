@@ -74,6 +74,7 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 **0.034** (not yet released)
 
 - A single quotation mark next to a double one (‘“ ’” “‘ ”’, also „‚ and straight quotes) stands apart by about a hair space, so none needs to be typed.
+- Italic and Bold Italic: a quotation mark after a period, comma or ellipsis stands close to it (*said.”*), as in Regular.
 
 **0.033**
 

@@ -142,6 +142,29 @@ lookup optical_85 {
     pos quotedbl quotesingle 132;
 } optical_85;
 
+# Period, comma and ellipsis before a quotation mark: the mark stood far to the right
+# (said.”), where Regular tucks it over the point.
+lookup optical_86 {
+    pos period quotedblright -127;
+    pos period quoteright -127;
+    pos period quotedblleft -123;
+    pos period quoteleft -123;
+    pos period quotedbl -32;
+    pos period quotesingle -32;
+    pos comma quotedblright -130;
+    pos comma quoteright -130;
+    pos comma quotedblleft -126;
+    pos comma quoteleft -126;
+    pos comma quotedbl -35;
+    pos comma quotesingle -35;
+    pos ellipsis quotedblright -127;
+    pos ellipsis quoteright -127;
+    pos ellipsis quotedblleft -123;
+    pos ellipsis quoteleft -123;
+    pos ellipsis quotedbl -32;
+    pos ellipsis quotesingle -32;
+} optical_86;
+
 feature kern {
     lookup optical_0;
     lookup optical_1;
@@ -229,4 +252,5 @@ feature kern {
     lookup optical_83;
     lookup optical_84;
     lookup optical_85;
+    lookup optical_86;
 } kern;
