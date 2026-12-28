@@ -1,7 +1,7 @@
 {
   "family": "Eruditio",
   "designer": "Beaux Hargrove",
-  "version": "0.032",
+  "version": "0.033",
   "default_figures": "oldstyle",
   "styles": {
     "Regular": {
@@ -10,6 +10,7 @@
         "features/cyrillic/smallcaps.fea",
         "features/latin/smallcaps-more.fea",
         "features/latin/substitutions.fea",
+        "features/latin/positions.fea",
         "features/common/kern-regular.fea",
         "features/hebrew/below-pairs.fea",
         "features/hebrew/kaf-dagesh.fea",
@@ -26,6 +27,7 @@
         "features/cyrillic/smallcaps-italic.fea",
         "features/latin/smallcaps-more-italic.fea",
         "features/latin/substitutions-italic.fea",
+        "features/latin/positions.fea",
         "features/latin/two-story-g.fea",
         "features/common/kern-italic.fea",
         "features/hebrew/below-pairs-italic.fea",
@@ -44,6 +46,7 @@
         "features/cyrillic/smallcaps.fea",
         "features/latin/smallcaps-more.fea",
         "features/latin/substitutions.fea",
+        "features/latin/positions.fea",
         "features/common/kern-bold.fea",
         "features/hebrew/below-pairs.fea",
         "features/hebrew/lone-marks.fea",
@@ -59,6 +62,7 @@
         "features/cyrillic/smallcaps-italic.fea",
         "features/latin/smallcaps-more-italic.fea",
         "features/latin/substitutions-italic.fea",
+        "features/latin/positions.fea",
         "features/latin/two-story-g.fea",
         "features/common/kern-bolditalic.fea",
         "features/hebrew/below-pairs-bolditalic.fea",

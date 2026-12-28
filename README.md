@@ -71,7 +71,14 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 
 ## Changelog
 
-**0.032** (not yet released)
+**0.033** (not yet released)
+
+- Text-critical signs: ⸀ ⸁ ⸂ ⸃ ⸄ ⸅ ⸆ ⸇ ⸈ ⸉ ⸊ ⸋ ⸌ ⸍, half brackets ⸢ ⸣ ⸤ ⸥, double brackets ⟦ ⟧, angle brackets ⟨ ⟩, ⌈ ⌉ ⌊ ⌋, and the sigla 𝔊 𝔐 𝔓 𝔖.
+- New OpenType features: superior and inferior figures (`sups`, `subs`, `sinf`), fractions (`frac`), and all-capital setting (`case`), which raises dashes and « » and takes lining figures.
+- Superior and inferior figures: even spacing in all styles; 5–9 now match the weight of 0–4 in Regular and Bold Italic.
+- Lowercase spacing: pairs that stood out are corrected, among them au, co, ed, ro, ba and ew in Regular, everything after a in Bold, and ly in the italics. y and t no longer touch.
+
+**0.032**
 
 - About 10,000 letter pairs, most in the bold and italic styles, had lost their kerning and have it again: W before a period, VÆ, f before a quotation mark.
 - Figures are old-style by default, for running text; lining figures (`lnum`) suit tables. Beside capitals the figures are lining by themselves: KJV 1611, P46, CHAPTER 12 (`calt`; in Word, tick *Use Contextual Alternates*).

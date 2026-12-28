@@ -1,0 +1,48 @@
+# Optical corrections for the Italic lowercase: a source for gen_kern.py, added to the style's other sources.
+#
+# {c d} means c and d with all their accented forms (gen_kern.py fills them in); each
+# lookup adds to what the other sources give the pair.
+#
+# Found by measuring the white between each two lowercase letters and comparing it with
+# the same pair in six book faces (EB Garamond, Source Serif, Crimson Pro, Gentium, Literata,
+# Spectral), each at its own overall fit. Only pairs both looser or tighter than those faces
+# and out of line with this style's similar pairs are here.
+
+# ly: had none, beside -60 for iy and -70 for dy
+lookup optical_0 { pos {l} {y} -55; } optical_0;
+
+# ca, ce, ck, ch
+lookup optical_1 { pos {c} {a b d e g h k l o q c} -24; } optical_1;
+
+# at, ak
+lookup optical_2 { pos {a} {k t} -12; } optical_2;
+
+# ek, ep, ex
+lookup optical_3 { pos {e} {k p x} -15; } optical_3;
+
+# ki
+lookup optical_4 { pos {k} {i} -15; } optical_4;
+
+# xi, xp
+lookup optical_5 { pos {x} {i p} -15; } optical_5;
+
+# rp
+lookup optical_6 { pos {r} {p} -20; } optical_6;
+
+# sy
+lookup optical_7 { pos {s} {y} -25; } optical_7;
+
+# we, wa, ve: too close
+lookup optical_8 { pos {v w} {a c d e g o q s} 12; } optical_8;
+
+feature kern {
+    lookup optical_0;
+    lookup optical_1;
+    lookup optical_2;
+    lookup optical_3;
+    lookup optical_4;
+    lookup optical_5;
+    lookup optical_6;
+    lookup optical_7;
+    lookup optical_8;
+} kern;

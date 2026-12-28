@@ -2,39 +2,36 @@
 r"""gen_kern.py - write the kerning a weight of Eruditio uses, from its kerning sources.
 
 USAGE
-    python3 gen_kern.py FONT.otf --out FILE.fea [--source FILE ...] [--clearance N] [--separate N] [--figures N] [--punct F] [--min N] [--report]
+    python3 gen_kern.py --style STYLE [--out FILE.fea] [options]
+    python3 gen_kern.py FONT.otf --out FILE.fea [--source FILE ...] [--letters-like FONT] [options]
     python3 gen_kern.py -h
 
-    FONT.otf         a built font of the weight to kern (only its outlines and advance widths
-                     are read; whatever kerning it already has is ignored)
-    --out FILE.fea   where to write the kerning (kern-regular.fea, kern-bold.fea, kern-italic.fea)
-    --source FILE    a kerning source in this folder, once per file (default: kern.fea,
-                     kern-stored.fea and kern-spacing.fea; the Italic: --source kern-stored-italic.fea --source kern-italic-added.fea --source kern-italic-fitted.fea)
+    --style STYLE    Regular, Italic, Bold or BoldItalic: reads fonts/draft/Eruditio-STYLE.otf and the
+                     style's sources, and writes kern-STYLE.fea in this folder (or --out)
+    FONT.otf         a built font to kern (only its outlines and advance widths are read;
+                     whatever kerning it already has is ignored)
+    --out FILE.fea   where to write the kerning
+    --source FILE    a kerning source in this folder, once per file (default: the style's, or
+                     kern.fea, kern-stored.fea and kern-spacing.fea)
     --clearance N    the closest two kerned letters may come, in font units (default 45)
     --min N          drop pairs smaller than N units (default 10)
     --punct F        how far punctuation tucks under T V W Y P F, 0 to 1 (default 0.5)
     --separate N     the closest a letter may come to a bracket, quote, ? ! or * (default 30)
-    --letters-like FONT  kern apart letters that touch here but not in FONT, the lighter weight (Bold Italic)
+    --letters-like FONT  kern apart letters that touch here but not in FONT, the lighter weight
+                     (--style BoldItalic uses the Italic)
     --letters N      the closest two phonetic letters may come, and with --letters-like any two (default 15)
     --figures N      the closest a proportional figure may come to another, a sign or a lowercase letter (default 20)
     --report         also print the pairs the clearance and separation changed most, and a summary
 
 CHEAT SHEET (from the repository root)
-    build, then regenerate both weights, then build again:
+    after changing a kerning source or an outline:
         sources/build.sh --draft
-        python3 sources/features/common/gen_kern.py fonts/draft/Eruditio-Regular.otf \
-            --out sources/features/common/kern-regular.fea
-        python3 sources/features/common/gen_kern.py fonts/draft/Eruditio-Bold.otf \
-            --out sources/features/common/kern-bold.fea
-        (then build the drafts again)
-    the Italic, which has its own kerning source:
-        sources/build.sh --draft
-        python3 sources/features/common/gen_kern.py fonts/draft/Eruditio-Italic.otf \
-            --source kern-stored-italic.fea --source kern-italic-added.fea --source kern-italic-fitted.fea --out sources/features/common/kern-italic.fea
-        (then build the drafts again)
+        for s in Regular Italic Bold BoldItalic; do
+            python3 sources/features/common/gen_kern.py --style $s
+        done
+        sources/build.sh
     try another clearance without touching the sources:
-        python3 sources/features/common/gen_kern.py fonts/draft/Eruditio-Regular.otf \
-            --clearance 60 --out /tmp/kern-test.fea --report
+        python3 sources/features/common/gen_kern.py --style Regular --clearance 60 --out /tmp/kern-test.fea --report
 
 SOURCES (edit these, never the generated files)
     kern.fea                 pair kerning from Crimson's feature file (Latin, Greek, Cyrillic)
@@ -45,8 +42,10 @@ SOURCES (edit these, never the generated files)
     kern-italic-added.fea    Italic pairs for L, F and P, which the Italic's own kerning lacks
     kern-italic-fitted.fea   the other pairs Regular kerns and the Italic did not, fitted to the Italic's
                              outlines; written by fit_italic.py (run that again rather than edit it)
-    Regular and Bold: every pair gets the sum of the first three (the first two are what text
-    with no script set got before). Italic: the last three (kern.fea is fitted to the upright letters).
+    kern-bolditalic-fitted.fea  the same, for the Bold Italic
+    kern-optical-STYLE.fea   corrections of lowercase pairs that stand out as loose or tight (au, ly, co),
+                             one file per style; {a c} in them means a and c with all their accents
+    Every pair gets the sum of its style's sources: see STYLES in this file.
 
 WHAT IT DOES, IN ORDER
     1. Adds the sources together, pair by pair, reading each the way HarfBuzz applies it
@@ -119,6 +118,11 @@ PUNCT_RIGHT = ["period", "comma", "ellipsis"]
 
 # -- reading the two sources --------------------------------------------------------------
 DEFAULT_SOURCES = ["kern.fea", "kern-stored.fea", "kern-spacing.fea"]
+ITALIC = ["kern-stored-italic.fea", "kern-italic-added.fea"]
+STYLES = {"Regular": DEFAULT_SOURCES + ["kern-optical-regular.fea"],
+          "Bold": DEFAULT_SOURCES + ["kern-optical-bold.fea"],
+          "Italic": ITALIC + ["kern-italic-fitted.fea", "kern-optical-italic.fea"],
+          "BoldItalic": ITALIC + ["kern-bolditalic-fitted.fea", "kern-optical-bolditalic.fea"]}
 
 
 def source_pairs(font_path, sources=DEFAULT_SOURCES):
@@ -133,6 +137,9 @@ def source_pairs(font_path, sources=DEFAULT_SOURCES):
     # FontForge accepts uniXXXX for a glyph with another name (the font has U-cy for U+0423);
     # fontTools does not, so such names are replaced by the font's own.
     names, cmap = set(font.getGlyphOrder()), font.getBestCmap()
+    def family(m):                    # {c d}: c, d and their accented forms
+        return "[" + " ".join(sorted(g for u, g in cmap.items() if unicodedata.normalize("NFD", chr(u))[0] in m.group(1).split())) + "]"
+    text = re.sub(r"(?<=\s)\{((?:[a-z] )*[a-z])\}(?=\s)", family, text)
     def own(m):
         g = m.group(0)
         return g if g in names else cmap.get(int(m.group(1), 16), g)
@@ -614,8 +621,9 @@ def write(path, base, final, clearance, font_name, separation=30):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("font", help="a built font of the weight to kern")
-    ap.add_argument("--out", required=True, help="the .fea file to write")
+    ap.add_argument("font", nargs="?", help="a built font to kern (not with --style)")
+    ap.add_argument("--style", choices=STYLES, help="kern this style's draft with its own sources")
+    ap.add_argument("--out", help="the .fea file to write (with --style: kern-STYLE.fea)")
     ap.add_argument("--clearance", type=int, default=45, help="closest approach of kerned outlines, font units (default 45)")
     ap.add_argument("--min", type=int, default=10,
                     help="drop pairs kerned by less than this many units, which contribute "
@@ -634,6 +642,15 @@ def main():
                     help="the closest a proportional figure may come to another, a sign or a lowercase letter (default 20)")
     ap.add_argument("--report", action="store_true", help="print the pairs the clearance and separation changed most")
     a = ap.parse_args()
+    if bool(a.font) == bool(a.style) or not (a.out or a.style):
+        ap.error("give --style STYLE, or a font and --out (see -h)")
+    if a.style:
+        draft = os.path.join(HERE, "..", "..", "..", "fonts", "draft", "Eruditio-%s.otf")
+        a.font = draft % a.style
+        a.out = a.out or os.path.join(HERE, "kern-%s.fea" % a.style.lower())
+        a.source = a.source or STYLES[a.style]
+        if a.style == "BoldItalic":
+            a.letters_like = a.letters_like or draft % "Italic"
     font = TTFont(a.font); outl = Outlines(font)
     pairs = source_pairs(a.font, a.source or DEFAULT_SOURCES)
     print("sources: %d pairs" % len(pairs))

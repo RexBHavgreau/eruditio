@@ -20,8 +20,7 @@ CHEAT SHEET (from the repository root)
     write it, then rebuild and regenerate the kerning:
         python3 sources/masters/glyphs/latin/thin_diagonals.py v:7 w:5 x:3 y:8 --apply
         sources/build.sh --draft
-        python3 sources/features/common/gen_kern.py fonts/draft/Eruditio-Regular.otf \
-            --out sources/features/common/kern-regular.fea
+        python3 sources/features/common/gen_kern.py --style Regular
         sources/build.sh --draft
 
 HOW IT WORKS

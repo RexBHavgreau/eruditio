@@ -1756,6 +1756,10 @@
       <string>uni2296</string>
       <string>uni2297</string>
       <string>uni2298</string>
+      <string>uni2308</string>
+      <string>uni2309</string>
+      <string>uni230A</string>
+      <string>uni230B</string>
       <string>uni2460</string>
       <string>uni2461</string>
       <string>uni2462</string>
@@ -1852,10 +1856,32 @@
       <string>uni25CC</string>
       <string>reversedRotatedFloralHeartBullet</string>
       <string>rotatedFloralHeartBullet</string>
+      <string>uni27E6</string>
+      <string>uni27E7</string>
+      <string>uni27E8</string>
+      <string>uni27E9</string>
       <string>uni2C63</string>
       <string>uni2C65</string>
       <string>uni2C6F</string>
       <string>uni2C71</string>
+      <string>uni2E00</string>
+      <string>uni2E01</string>
+      <string>uni2E02</string>
+      <string>uni2E03</string>
+      <string>uni2E04</string>
+      <string>uni2E05</string>
+      <string>uni2E06</string>
+      <string>uni2E07</string>
+      <string>uni2E08</string>
+      <string>uni2E09</string>
+      <string>uni2E0A</string>
+      <string>uni2E0B</string>
+      <string>uni2E0C</string>
+      <string>uni2E0D</string>
+      <string>uni2E22</string>
+      <string>uni2E23</string>
+      <string>uni2E24</string>
+      <string>uni2E25</string>
       <string>uni2E3A</string>
       <string>uni2E3B</string>
       <string>uniA71B</string>
@@ -1915,6 +1941,10 @@
       <string>uniFB4E</string>
       <string>uniFB4F</string>
       <string>uniFEFF</string>
+      <string>u1D50A</string>
+      <string>u1D510</string>
+      <string>u1D513</string>
+      <string>u1D516</string>
       <string>AE.alt</string>
       <string>Idotaccent.sc</string>
       <string>Q.alt</string>
@@ -2528,6 +2558,24 @@
       <string>f_f.sc</string>
       <string>f_f_i.sc</string>
       <string>f_f_l.sc</string>
+      <string>hyphen.case</string>
+      <string>uni00AD.case</string>
+      <string>nonbreakinghyphen.case</string>
+      <string>figuredash.case</string>
+      <string>endash.case</string>
+      <string>emdash.case</string>
+      <string>horizontalbar.case</string>
+      <string>uni2E3A.case</string>
+      <string>uni2E3B.case</string>
+      <string>guillemetleft.case</string>
+      <string>guillemetright.case</string>
+      <string>guilsinglleft.case</string>
+      <string>guilsinglright.case</string>
+      <string>questiondown.case</string>
+      <string>exclamdown.case</string>
+      <string>at.case</string>
+      <string>bullet.case</string>
+      <string>periodcentered.case</string>
     </array>
     <key>public.openTypeCategories</key>
     <dict>
@@ -3645,6 +3693,8 @@
       <string>base</string>
       <key>at</key>
       <string>base</string>
+      <key>at.case</key>
+      <string>base</string>
       <key>at.sc</key>
       <string>base</string>
       <key>atilde</key>
@@ -3726,6 +3776,8 @@
       <key>brokenbar</key>
       <string>base</string>
       <key>bullet</key>
+      <string>base</string>
+      <key>bullet.case</key>
       <string>base</string>
       <key>c</key>
       <string>base</string>
@@ -4019,6 +4071,8 @@
       <string>base</string>
       <key>emdash</key>
       <string>base</string>
+      <key>emdash.case</key>
+      <string>base</string>
       <key>emquad</key>
       <string>base</string>
       <key>emspace</key>
@@ -4028,6 +4082,8 @@
       <key>en-cy.sc</key>
       <string>base</string>
       <key>endash</key>
+      <string>base</string>
+      <key>endash.case</key>
       <string>base</string>
       <key>eng</key>
       <string>base</string>
@@ -4153,6 +4209,8 @@
       <string>base</string>
       <key>exclamdown</key>
       <string>base</string>
+      <key>exclamdown.case</key>
+      <string>base</string>
       <key>exclamdown.sc</key>
       <string>base</string>
       <key>f</key>
@@ -4202,6 +4260,8 @@
       <key>fi.sc</key>
       <string>base</string>
       <key>figuredash</key>
+      <string>base</string>
+      <key>figuredash.case</key>
       <string>base</string>
       <key>figurespace</key>
       <string>base</string>
@@ -4311,11 +4371,19 @@
       <string>base</string>
       <key>guillemetleft</key>
       <string>base</string>
+      <key>guillemetleft.case</key>
+      <string>base</string>
       <key>guillemetright</key>
+      <string>base</string>
+      <key>guillemetright.case</key>
       <string>base</string>
       <key>guilsinglleft</key>
       <string>base</string>
+      <key>guilsinglleft.case</key>
+      <string>base</string>
       <key>guilsinglright</key>
+      <string>base</string>
+      <key>guilsinglright.case</key>
       <string>base</string>
       <key>h</key>
       <string>base</string>
@@ -4377,6 +4445,8 @@
       <string>base</string>
       <key>horizontalbar</key>
       <string>base</string>
+      <key>horizontalbar.case</key>
+      <string>base</string>
       <key>horncomb</key>
       <string>mark</string>
       <key>hungarumlaut</key>
@@ -4386,6 +4456,8 @@
       <key>hungarumlautcomb.case</key>
       <string>mark</string>
       <key>hyphen</key>
+      <string>base</string>
+      <key>hyphen.case</key>
       <string>base</string>
       <key>hyphentwo</key>
       <string>base</string>
@@ -4761,6 +4833,8 @@
       <string>base</string>
       <key>nonbreakinghyphen</key>
       <string>base</string>
+      <key>nonbreakinghyphen.case</key>
+      <string>base</string>
       <key>notelement</key>
       <string>base</string>
       <key>notequal</key>
@@ -5041,6 +5115,8 @@
       <string>base</string>
       <key>periodcentered</key>
       <string>base</string>
+      <key>periodcentered.case</key>
+      <string>base</string>
       <key>periodcentered.loclCAT</key>
       <string>base</string>
       <key>periodcentered.loclCAT.case</key>
@@ -5090,6 +5166,8 @@
       <key>question.sc</key>
       <string>base</string>
       <key>questiondown</key>
+      <string>base</string>
+      <key>questiondown.case</key>
       <string>base</string>
       <key>questiondown.sc</key>
       <string>base</string>
@@ -5437,6 +5515,14 @@
       <string>base</string>
       <key>u.sc</key>
       <string>base</string>
+      <key>u1D50A</key>
+      <string>base</string>
+      <key>u1D510</key>
+      <string>base</string>
+      <key>u1D513</key>
+      <string>base</string>
+      <key>u1D516</key>
+      <string>base</string>
       <key>uacute</key>
       <string>base</string>
       <key>uacute.sc</key>
@@ -5532,6 +5618,8 @@
       <key>underscore</key>
       <string>base</string>
       <key>uni00AD</key>
+      <string>base</string>
+      <key>uni00AD.case</key>
       <string>base</string>
       <key>uni0149</key>
       <string>base</string>
@@ -7025,6 +7113,14 @@
       <string>base</string>
       <key>uni2298</key>
       <string>base</string>
+      <key>uni2308</key>
+      <string>base</string>
+      <key>uni2309</key>
+      <string>base</string>
+      <key>uni230A</key>
+      <string>base</string>
+      <key>uni230B</key>
+      <string>base</string>
       <key>uni2460</key>
       <string>base</string>
       <key>uni2461</key>
@@ -7213,6 +7309,14 @@
       <string>base</string>
       <key>uni25CC</key>
       <string>base</string>
+      <key>uni27E6</key>
+      <string>base</string>
+      <key>uni27E7</key>
+      <string>base</string>
+      <key>uni27E8</key>
+      <string>base</string>
+      <key>uni27E9</key>
+      <string>base</string>
       <key>uni2C63</key>
       <string>base</string>
       <key>uni2C63.sc</key>
@@ -7227,10 +7331,50 @@
       <string>base</string>
       <key>uni2C71.sc</key>
       <string>base</string>
+      <key>uni2E00</key>
+      <string>base</string>
+      <key>uni2E01</key>
+      <string>base</string>
+      <key>uni2E02</key>
+      <string>base</string>
+      <key>uni2E03</key>
+      <string>base</string>
+      <key>uni2E04</key>
+      <string>base</string>
+      <key>uni2E05</key>
+      <string>base</string>
+      <key>uni2E06</key>
+      <string>base</string>
+      <key>uni2E07</key>
+      <string>base</string>
+      <key>uni2E08</key>
+      <string>base</string>
+      <key>uni2E09</key>
+      <string>base</string>
+      <key>uni2E0A</key>
+      <string>base</string>
+      <key>uni2E0B</key>
+      <string>base</string>
+      <key>uni2E0C</key>
+      <string>base</string>
+      <key>uni2E0D</key>
+      <string>base</string>
+      <key>uni2E22</key>
+      <string>base</string>
+      <key>uni2E23</key>
+      <string>base</string>
+      <key>uni2E24</key>
+      <string>base</string>
+      <key>uni2E25</key>
+      <string>base</string>
       <key>uni2E3A</key>
       <string>ligature</string>
+      <key>uni2E3A.case</key>
+      <string>base</string>
       <key>uni2E3B</key>
       <string>ligature</string>
+      <key>uni2E3B.case</key>
+      <string>base</string>
       <key>uniA71B</key>
       <string>base</string>
       <key>uniA71C</key>

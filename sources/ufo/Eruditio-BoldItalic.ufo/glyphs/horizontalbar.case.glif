@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="horizontalbar.case" format="2">
+  <advance width="815"/>
+  <outline>
+    <component base="horizontalbar" xOffset="19.0" yOffset="100.0"/>
+  </outline>
+</glyph>

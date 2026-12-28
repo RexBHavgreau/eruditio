@@ -17,13 +17,13 @@ CHEAT SHEET (from the repository root)
     build it, keeping a bold italic g drawn by hand:
         python3 sources/masters/glyphs/bold/bold_italic.py --write --keep g
     after --write, from the repository root (build again after each step):
+        signs/critical_signs.py --write (see its -h), which draws the critical signs again
         build() { sources/build.sh --draft; }
         F=fonts/draft/Eruditio-BoldItalic.otf; C=sources/features/common; build
         python3 sources/masters/glyphs/figures/figures.py $F sources/masters/EruditioBoldItalic.sfd --width 460 --oldstyle-room 12 --apply; build
         the three Hebrew commands in sources/features/hebrew/README.md (The Italic); build
         python3 $C/fit_italic.py fonts/draft/Eruditio-Bold.otf $F --regular-kern kern-bold.fea --out $C/kern-bolditalic-fitted.fea
-        python3 $C/gen_kern.py $F --source kern-stored-italic.fea --source kern-italic-added.fea \\
-            --source kern-bolditalic-fitted.fea --clearance 45 --letters-like fonts/draft/Eruditio-Italic.otf --out $C/kern-bolditalic.fea; build
+        python3 $C/gen_kern.py --style BoldItalic; build
         python3 .github/scripts/reference_check.py sources/masters/EruditioBoldItalic.sfd --update
 
     CAREFUL: --write makes the whole master again. Name every glyph redrawn by hand in --keep, or add

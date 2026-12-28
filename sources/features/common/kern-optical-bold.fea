@@ -1,0 +1,64 @@
+# Optical corrections for the Bold lowercase: a source for gen_kern.py, added to the style's other sources.
+#
+# {c d} means c and d with all their accented forms (gen_kern.py fills them in); each
+# lookup adds to what the other sources give the pair.
+#
+# Found by measuring the white between each two lowercase letters and comparing it with
+# the same pair in six book faces (EB Garamond, Source Serif, Crimson Pro, Gentium, Literata,
+# Spectral), each at its own overall fit. Only pairs both looser or tighter than those faces
+# and out of line with this style's similar pairs are here.
+
+# hu, mu, nu: the pull made for Regular is too much here
+lookup optical_0 { pos {h m n} {u} 15; } optical_0;
+
+# ic, ac: as in Regular
+lookup optical_1 { pos {a d h i l m n u} {c} 10; } optical_1;
+
+# co, ce
+lookup optical_2 { pos {c} {c d e o q} -22; } optical_2;
+
+# ch, cl
+lookup optical_3 { pos {c} {b h k l} -12; } optical_3;
+
+# ed, ee
+lookup optical_4 { pos {e} {c d e o q} -14; } optical_4;
+
+# ex
+lookup optical_5 { pos {e} {x} -12; } optical_5;
+
+# re, rd
+lookup optical_6 { pos {r} {c d e o q} -15; } optical_6;
+
+# ba, pa, oa
+lookup optical_7 { pos {b o p} {a} -16; } optical_7;
+
+# ve, wo, ye
+lookup optical_8 { pos {v w y} {c d e o q} -14; } optical_8;
+
+# va, wa
+lookup optical_9 { pos {v w} {a} -16; } optical_9;
+
+# ty, tw: nearly touched
+lookup optical_10 { pos {t} {v w y} 12; } optical_10;
+
+# yt
+lookup optical_11 { pos {y} {t} 10; } optical_11;
+
+# ry, rv, rw
+lookup optical_12 { pos {r} {v w y} 10; } optical_12;
+
+feature kern {
+    lookup optical_0;
+    lookup optical_1;
+    lookup optical_2;
+    lookup optical_3;
+    lookup optical_4;
+    lookup optical_5;
+    lookup optical_6;
+    lookup optical_7;
+    lookup optical_8;
+    lookup optical_9;
+    lookup optical_10;
+    lookup optical_11;
+    lookup optical_12;
+} kern;

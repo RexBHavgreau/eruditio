@@ -1,0 +1,88 @@
+# Optical corrections for the Regular lowercase: a source for gen_kern.py, added to the style's other sources.
+#
+# {c d} means c and d with all their accented forms (gen_kern.py fills them in); each
+# lookup adds to what the other sources give the pair.
+#
+# Found by measuring the white between each two lowercase letters and comparing it with
+# the same pair in six book faces (EB Garamond, Source Serif, Crimson Pro, Gentium, Literata,
+# Spectral), each at its own overall fit. Only pairs both looser or tighter than those faces
+# and out of line with this style's similar pairs are here.
+
+# au, iu, lu: as close as hu and nu
+lookup optical_0 { pos {a i l u} {u} -20; } optical_0;
+
+# du
+lookup optical_1 { pos {d} {u} -12; } optical_1;
+
+# aw, iv, lw
+lookup optical_2 { pos {a d i l u} {v w} -12; } optical_2;
+
+# ac, ic: c is rounder than o and came too close to a stem
+lookup optical_3 { pos {a d h i l m n u} {c} 10; } optical_3;
+
+# co, cc
+lookup optical_4 { pos {c} {c d e o q} -20; } optical_4;
+
+# ch, cl
+lookup optical_5 { pos {c} {b h k l} -15; } optical_5;
+
+# ed, eo
+lookup optical_6 { pos {e} {c d e o q} -18; } optical_6;
+
+# ew, ev
+lookup optical_7 { pos {e} {v w} -18; } optical_7;
+
+# en, er
+lookup optical_8 { pos {e} {b f h i k l m n r} -10; } optical_8;
+
+# ro, re, rd
+lookup optical_9 { pos {r} {c d e o q} -20; } optical_9;
+
+# ba, pa, oa
+lookup optical_10 { pos {b o p} {a} -20; } optical_10;
+
+# ha, ma, na
+lookup optical_11 { pos {h m n} {a} -12; } optical_11;
+
+# ga, ge, go
+lookup optical_12 { pos {g} {a c d e o q} -14; } optical_12;
+
+# va, wa
+lookup optical_13 { pos {v w} {a} -14; } optical_13;
+
+# to
+lookup optical_14 { pos {t} {o} -12; } optical_14;
+
+# ts
+lookup optical_15 { pos {t} {s} -12; } optical_15;
+
+# yt: the two touched
+lookup optical_16 { pos {y} {t} 20; } optical_16;
+
+# ty, tw
+lookup optical_17 { pos {t} {v w y} 10; } optical_17;
+
+# ry, rv
+lookup optical_18 { pos {r} {v y} 10; } optical_18;
+
+feature kern {
+    lookup optical_0;
+    lookup optical_1;
+    lookup optical_2;
+    lookup optical_3;
+    lookup optical_4;
+    lookup optical_5;
+    lookup optical_6;
+    lookup optical_7;
+    lookup optical_8;
+    lookup optical_9;
+    lookup optical_10;
+    lookup optical_11;
+    lookup optical_12;
+    lookup optical_13;
+    lookup optical_14;
+    lookup optical_15;
+    lookup optical_16;
+    lookup optical_17;
+    lookup optical_18;
+} kern;

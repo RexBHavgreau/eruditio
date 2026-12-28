@@ -14,6 +14,13 @@
 - **Copyright:** `Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)`
 - **Used for:** the Hebrew consonants of the Italic and Bold Italic, scaled, slanted and in part redrawn; several letters are drawn by hand.
 
+## Gentium Plus
+
+- **Source:** Gentium Plus 6.200, SIL International (package `fonts-sil-gentiumplus` of Debian and Ubuntu).
+- **License:** SIL Open Font License 1.1.
+- **Copyright:** `Copyright (c) 2003-2023 SIL International (http://www.sil.org/) with Reserved Font Names "Gentium" and "SIL"`. Eruditio uses neither name.
+- **Used for:** the New Testament editorial signs (U+2E00–2E0D), the half brackets (U+2E22–2E25) and the sigla 𝔊 𝔐 𝔓 𝔖, scaled to Eruditio's capitals.
+
 ## Historic Hebrew types
 
 The Hebrew of Regular and Bold was drawn from prints of the 16th century:
@@ -30,13 +37,14 @@ The Hebrew checks download word lists based on Miqra according to the Masorah (M
 
 ## Scripts that need the original fonts
 
-The fonts build without them, but two drawing scripts read a source font that is not included. Put the file at the path shown to run them:
+The fonts build without them, but three drawing scripts read a source font that is not included. Put the file at the path shown to run them:
 
 | Script (in `sources/masters/glyphs/`) | File |
 |---|---|
 | `bold/bold_italic.py` | `donor-fonts/crimson/sources/CrimsonText-Italic.glyphs` |
 | `italic/rashi_hebrew.py` | `donor-fonts/noto-rashi-hebrew/fonts/variable/NotoRashiHebrew[wght].ttf` (or name it with `--donor`) |
+| `signs/critical_signs.py` | the four Gentium Plus fonts, in the folder named with `--donor` |
 
 ## How the license travels with the fonts
 
-Every font carries the project's copyright line (name record 0), the license notice (13) and the license's address (14), in the wording Google Fonts asks for, and allows installable embedding. `OFL.txt` opens with the same line, keeps the notices of Crimson and Noto below it, as the license requires, and gives the full text. It is part of each release. `font_tests.py` checks in every build that the two agree.
+Every font carries the project's copyright line (name record 0), the license notice (13) and the license's address (14), in the wording Google Fonts asks for, and allows installable embedding. `OFL.txt` opens with the same line, keeps the notices of Crimson, Noto and Gentium below it, as the license requires, and gives the full text. It is part of each release. `font_tests.py` checks in every build that the two agree.

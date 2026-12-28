@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni2075" format="2">
-  <advance width="320"/>
+  <advance width="273"/>
   <unicode hex="2075"/>
   <outline>
-    <component base="five.dnom" yOffset="366.0"/>
+    <component base="five.dnom" xOffset="-28.0" yOffset="366.0"/>
   </outline>
 </glyph>
