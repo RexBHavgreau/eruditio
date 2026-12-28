@@ -77,6 +77,8 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 - New OpenType features: superior and inferior figures (`sups`, `subs`, `sinf`), fractions (`frac`), and all-capital setting (`case`), which raises dashes and « » and takes lining figures.
 - Superior and inferior figures: even spacing in all styles; 5–9 now match the weight of 0–4 in Regular and Bold Italic.
 - Lowercase spacing: pairs that stood out are corrected, among them au, co, ed, ro, ba and ew in Regular, everything after a in Bold, and ly in the italics. y and t no longer touch, nor do v, w and y beside each other (savvy, www).
+- Capitals before lowercase: T, V, W, Y and others stood too close to the next letter in Regular and Bold (You, To, We) and unevenly in the italics. Capitals that touched the next letter are separated (Khan, VV).
+- Italic and Bold Italic: the period and ellipsis no longer touch the letter before them.
 - The ff ligature no longer leaves a gap after it, and the apostrophe stands clear of tall letters and capitals (he’ll, L’Heureux).
 
 **0.032**

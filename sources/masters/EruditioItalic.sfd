@@ -3914,7 +3914,7 @@ AnchorPoint: "topright" 494 658 basechar 0
 LayerCount: 2
 Fore
 Refer: 125 76 N 1 0 0 1 0 0 2
-Refer: 633 46 N 1 0 0 1 379 294 2
+Refer: 633 46 N 1 0 0 1 331 294 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1
@@ -11234,8 +11234,8 @@ VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 633 46 N 1 0 0 1 73 1 2
-Refer: 633 46 N 1 0 0 1 138 334 2
+Refer: 633 46 N 1 0 0 1 25 1 2
+Refer: 633 46 N 1 0 0 1 90 334 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1
@@ -13038,7 +13038,7 @@ EndChar
 StartChar: ellipsis
 Encoding: 8230 8230 428
 GlifName: ellipsis
-Width: 664
+Width: 712
 VWidth: 0
 Flags: W
 LayerCount: 2
@@ -13456,7 +13456,7 @@ SplineSet
  163 445 136 233 130 166 c 256
  129 154 132 148 136 148 c 256
 EndSplineSet
-Refer: 633 46 N 1 0 0 1 81 1 2
+Refer: 633 46 N 1 0 0 1 33 1 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.shapeOrder\\u000d
 p1
@@ -13487,7 +13487,7 @@ SplineSet
  95 -84 131 195 137 262 c 256
  138 274 135 280 131 280 c 256
 EndSplineSet
-Refer: 633 46 N -1 0 0 -1 190 427 2
+Refer: 633 46 N -1 0 0 -1 238 427 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.shapeOrder\\u000d
 p1
@@ -17421,7 +17421,7 @@ AnchorPoint: "topright" 311 658 basechar 0
 LayerCount: 2
 Fore
 Refer: 534 108 N 1 0 0 1 0 0 2
-Refer: 633 46 N 1 0 0 1 269 256 2
+Refer: 633 46 N 1 0 0 1 221 256 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.ComponentInfo\\u000d
 p1
@@ -19579,7 +19579,7 @@ EndChar
 StartChar: onedotenleader
 Encoding: 8228 8228 609
 GlifName: onedotenleader
-Width: 169
+Width: 217
 VWidth: 0
 Flags: W
 LayerCount: 2
@@ -20275,17 +20275,17 @@ EndChar
 StartChar: period
 Encoding: 46 46 633
 GlifName: period
-Width: 189
+Width: 237
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
 SplineSet
-40 -14 m 256
- 73 -14 106 21 106 57 c 256
- 106 84 88 102 63 102 c 256
- 30 102 -4 69 -4 33 c 256
- -4 6 15 -14 40 -14 c 256
+88 -14 m 256
+ 121 -14 154 21 154 57 c 256
+ 154 84 136 102 111 102 c 256
+ 78 102 44 69 44 33 c 256
+ 44 6 63 -14 88 -14 c 256
 EndSplineSet
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
@@ -20304,7 +20304,7 @@ VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 633 46 N 1 0 0 1 23 220 2
+Refer: 633 46 N 1 0 0 1 -25 220 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1
@@ -20322,7 +20322,7 @@ VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 633 46 N 1 0 0 1 25 256 2
+Refer: 633 46 N 1 0 0 1 -23 256 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.ComponentInfo\\u000d
 p1
@@ -20353,7 +20353,7 @@ VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 633 46 N 1 0 0 1 -117 294 2
+Refer: 633 46 N 1 0 0 1 -165 294 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1
@@ -20623,7 +20623,7 @@ SplineSet
  105 342 91 315 91 279 c 256
  91 230 157 181 189 181 c 257
 EndSplineSet
-Refer: 633 46 N 1 0 0 1 77 1 2
+Refer: 633 46 N 1 0 0 1 29 1 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.shapeOrder\\u000d
 p1
@@ -20663,7 +20663,7 @@ SplineSet
  234 82 248 109 248 145 c 256
  248 194 182 243 150 243 c 257
 EndSplineSet
-Refer: 633 46 N -1 0 0 -1 262 423 2
+Refer: 633 46 N -1 0 0 -1 310 423 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.shapeOrder\\u000d
 p1
@@ -21730,13 +21730,13 @@ EndChar
 StartChar: semicolon
 Encoding: 59 59 679
 GlifName: semicolon
-Width: 239
+Width: 259
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 633 46 N 1 0 0 1 139 334 2
-Refer: 374 44 N 1 0 0 1 -14 -6 2
+Refer: 633 46 N 1 0 0 1 111 334 2
+Refer: 374 44 N 1 0 0 1 6 -6 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1
@@ -25878,7 +25878,7 @@ EndChar
 
 StartChar: semicolon.sc
 Encoding: 1114251 -1 824
-Width: 246
+Width: 266
 VWidth: 0
 Flags: W
 LayerCount: 2
@@ -36476,13 +36476,13 @@ EndChar
 StartChar: questiongreek
 Encoding: 894 894 1267
 GlifName: questiongreek
-Width: 239
+Width: 259
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 633 46 N 1 0 0 1 139 334 2
-Refer: 374 44 N 1 0 0 1 -14 -6 2
+Refer: 633 46 N 1 0 0 1 111 334 2
+Refer: 374 44 N 1 0 0 1 6 -6 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1
@@ -37535,7 +37535,7 @@ EndChar
 
 StartChar: uni2025
 Encoding: 8229 8229 1345
-Width: 422
+Width: 470
 Flags: HW
 LayerCount: 2
 Fore
@@ -43111,7 +43111,7 @@ AnchorPoint: "bottom" 121 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 1072 1010 N 1 0 0 1 0 0 2
-Refer: 633 46 N 0.8 0 0 0.8 138.51548 180.8 2
+Refer: 633 46 N 0.8 0 0 0.8 100.11548 180.8 2
 Comment: "build_from_refs"
 EndChar
 StartChar: sigmaLunateDottedReversedSymbol
@@ -43124,7 +43124,7 @@ AnchorPoint: "bottom" 241 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 1794 891 N 1 0 0 1 0 0 2
-Refer: 633 46 N 0.8 0 0 0.8 237.13171 180.8 2
+Refer: 633 46 N 0.8 0 0 0.8 198.73171 180.8 2
 Comment: "build_from_refs"
 EndChar
 StartChar: uni04DB
@@ -43658,18 +43658,18 @@ AnchorPoint: "hb_above" 340 571 basechar 0
 AnchorPoint: "hb_below" 340 8 basechar 0
 LayerCount: 2
 Fore
-Refer: 633 46 N 0.55 0 0 0.55 562.2 265.8 2
-Refer: 633 46 N 0.55 0 0 0.55 528.70635 390.8 2
-Refer: 633 46 N 0.55 0 0 0.55 437.2 482.30635 2
-Refer: 633 46 N 0.55 0 0 0.55 312.2 515.8 2
-Refer: 633 46 N 0.55 0 0 0.55 187.2 482.30635 2
-Refer: 633 46 N 0.55 0 0 0.55 95.69365 390.8 2
-Refer: 633 46 N 0.55 0 0 0.55 62.2 265.8 2
-Refer: 633 46 N 0.55 0 0 0.55 95.69365 140.8 2
-Refer: 633 46 N 0.55 0 0 0.55 187.2 49.29365 2
-Refer: 633 46 N 0.55 0 0 0.55 312.2 15.8 2
-Refer: 633 46 N 0.55 0 0 0.55 437.2 49.29365 2
-Refer: 633 46 N 0.55 0 0 0.55 528.70635 140.8 2
+Refer: 633 46 N 0.55 0 0 0.55 535.8 265.8 2
+Refer: 633 46 N 0.55 0 0 0.55 502.30635 390.8 2
+Refer: 633 46 N 0.55 0 0 0.55 410.8 482.30635 2
+Refer: 633 46 N 0.55 0 0 0.55 285.8 515.8 2
+Refer: 633 46 N 0.55 0 0 0.55 160.8 482.30635 2
+Refer: 633 46 N 0.55 0 0 0.55 69.29365 390.8 2
+Refer: 633 46 N 0.55 0 0 0.55 35.8 265.8 2
+Refer: 633 46 N 0.55 0 0 0.55 69.29365 140.8 2
+Refer: 633 46 N 0.55 0 0 0.55 160.8 49.29365 2
+Refer: 633 46 N 0.55 0 0 0.55 285.8 15.8 2
+Refer: 633 46 N 0.55 0 0 0.55 410.8 49.29365 2
+Refer: 633 46 N 0.55 0 0 0.55 502.30635 140.8 2
 Comment: "build_from_refs"
 EndChar
 StartChar: five.dnom
@@ -54194,7 +54194,7 @@ AnchorPoint: "bottom" 290 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 148 79 N 1 0 0 1 0 0 2
-Refer: 633 46 N 1 0 0 1 308.772 284.5 2
+Refer: 633 46 N 1 0 0 1 260.772 284.5 2
 EndChar
 
 StartChar: uni01C0
