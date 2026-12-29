@@ -71,7 +71,12 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 
 ## Changelog
 
-**0.034** (not yet released)
+**0.035** (not yet released)
+
+- New curly quotation marks (‘ ’ “ ” ‚ „ ‛ ‟) and a new comma, all from one drawing, in all four styles. The semicolon and the Greek question mark follow the comma.
+- Quotation marks and apostrophes are spaced anew beside every letter, figure and sign; the apostrophe stands a little closer to its letters than the other marks do.
+
+**0.034**
 
 - A single quotation mark next to a double one (‘“ ’” “‘ ”’, also „‚ and straight quotes) stands apart by about a hair space, so none needs to be typed.
 - Italic and Bold Italic: a quotation mark after a period, comma or ellipsis stands close to it (*said.”*), as in Regular.

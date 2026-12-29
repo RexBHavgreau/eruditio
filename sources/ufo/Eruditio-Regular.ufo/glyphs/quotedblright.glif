@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="quotedblright" format="2">
-  <advance width="310"/>
+  <advance width="387"/>
   <unicode hex="201D"/>
   <outline>
-    <component base="quotesinglbase" xOffset="142.0" yOffset="582.0"/>
-    <component base="quotesinglbase" yOffset="582.0"/>
+    <component base="comma" xOffset="147.0" yOffset="580.0"/>
+    <component base="comma" xOffset="-38.0" yOffset="580.0"/>
   </outline>
 </glyph>

@@ -1,7 +1,8 @@
-# A quotation mark after a capital with a wide top and a period or comma (W.” P,”): the mark
+# A straight quotation mark after a capital with a wide top and a period or comma (W." P,"): the mark
 # moves right, clear of the capital. Pairs cannot do this: they do not see the capital.
 # After W and V less is needed, since the period itself stands farther out there
 # (kern-optical-*.fea). For Bold Italic, which has more room to begin with. In 1024ths of an em.
+# The curly marks stand clear of the capitals here without help.
 include(../common/languagesystems.fea);
 
 @QuoteCapsWV = [
@@ -16,7 +17,7 @@ include(../common/languagesystems.fea);
     Upsilonvaria Upsilonoxia Rhodasia
 ];
 @QuotePoints = [period comma ellipsis];
-@QuoteMarks = [quotedblright quoteright quotedblleft quoteleft quotedbl quotesingle];
+@QuoteMarks = [quotedbl quotesingle];
 
 feature kern {
     lookup QuoteAfterCapital {

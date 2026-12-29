@@ -1,53 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni201F" format="2">
-  <advance width="347"/>
+  <advance width="447"/>
   <unicode hex="201F"/>
   <outline>
-    <contour>
-      <point x="105.0" y="634.8" type="curve" smooth="yes"/>
-      <point x="78.7" y="540.7"/>
-      <point x="170.6" y="483.0"/>
-      <point x="179.7" y="483.0" type="curve" smooth="yes"/>
-      <point x="189.6" y="483.0"/>
-      <point x="200.7" y="493.0"/>
-      <point x="210.7" y="508.2" type="curve"/>
-      <point x="165.9" y="541.7"/>
-      <point x="169.8" y="584.9"/>
-      <point x="171.7" y="593.3" type="curve" smooth="yes"/>
-      <point x="178.5" y="618.2"/>
-      <point x="216.7" y="635.7"/>
-      <point x="224.4" y="662.6" type="curve" smooth="yes"/>
-      <point x="231.1" y="689.1"/>
-      <point x="204.5" y="710.0"/>
-      <point x="171.4" y="710.0" type="curve" smooth="yes"/>
-      <point x="162.9" y="710.0"/>
-      <point x="156.9" y="708.6"/>
-      <point x="148.5" y="706.3" type="curve"/>
-      <point x="135.1" y="692.2"/>
-      <point x="112.2" y="660.5"/>
-    </contour>
-    <contour>
-      <point x="239.0" y="634.8" type="curve" smooth="yes"/>
-      <point x="212.7" y="540.7"/>
-      <point x="303.6" y="483.0"/>
-      <point x="312.7" y="483.0" type="curve" smooth="yes"/>
-      <point x="322.4" y="483.0"/>
-      <point x="334.8" y="493.0"/>
-      <point x="344.7" y="508.2" type="curve"/>
-      <point x="299.9" y="541.7"/>
-      <point x="302.8" y="584.9"/>
-      <point x="304.7" y="593.3" type="curve" smooth="yes"/>
-      <point x="311.5" y="618.2"/>
-      <point x="349.7" y="635.7"/>
-      <point x="357.4" y="662.6" type="curve" smooth="yes"/>
-      <point x="364.1" y="689.1"/>
-      <point x="337.5" y="710.0"/>
-      <point x="304.4" y="710.0" type="curve" smooth="yes"/>
-      <point x="295.9" y="710.0"/>
-      <point x="289.9" y="708.6"/>
-      <point x="281.5" y="706.3" type="curve"/>
-      <point x="268.1" y="692.1"/>
-      <point x="246.2" y="660.5"/>
-    </contour>
+    <component base="comma" xScale="-1.0" yxScale="0.3888" xOffset="544.0" yOffset="580.0"/>
+    <component base="comma" xScale="-1.0" yxScale="0.3888" xOffset="351.0" yOffset="580.0"/>
   </outline>
 </glyph>
