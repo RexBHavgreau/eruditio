@@ -69,11 +69,6 @@ lookup optical_18 { pos {r} {v y} 10; } optical_18;
 lookup optical_19 { pos {v y} {v w x y} 30; } optical_19;
 lookup optical_20 { pos {w} {v w y} 22; } optical_20;
 
-# the apostrophe stood too close to tall letters (he'll, L'Heureux)
-lookup optical_21 { pos [quoteright quotedblright] {b h k l} 45; } optical_21;
-lookup optical_22 { pos [quoteright quotedblright] {B D E F H I K L N P R} 32; } optical_22;
-lookup optical_23 { pos [quoteright quotedblright] {M U} 25; } optical_23;
-lookup optical_24 { pos [quoteright quotedblright] {i j} 20; } optical_24;
 
 # Capitals: T V W Y and others were kerned nearly twice as far as in other book faces
 # (Yo, To, We). Fitted between Junicode, EB Garamond and the faces named above.
@@ -134,16 +129,9 @@ lookup optical_76 { pos {R} {N} 12; } optical_76;
 lookup optical_77 { pos {R} {X} 24; } optical_77;
 lookup optical_78 { pos {X} {X} 16; } optical_78;
 
-# Nested quotation marks: a hair space or so between single and double, so that they
+# Nested straight quotation marks (gen_kern.py sets the curly ones): a hair space or so between single and double, so that they
 # read as two marks. The same visible gap, 160/1000 em, in every style.
 lookup optical_79 {
-    pos quoteleft quotedblleft 103;
-    pos quotedblleft quoteleft 96;
-    pos quoteright quotedblright 101;
-    pos quotedblright quoteright 92;
-    pos quotedblleft quoteright 86;
-    pos quotesinglbase quotedblbase 101;
-    pos quotedblbase quotesinglbase 93;
     pos quotesingle quotedbl 75;
     pos quotedbl quotesingle 78;
 } optical_79;
@@ -174,10 +162,6 @@ feature kern {
     lookup optical_18;
     lookup optical_19;
     lookup optical_20;
-    lookup optical_21;
-    lookup optical_22;
-    lookup optical_23;
-    lookup optical_24;
     lookup optical_25;
     lookup optical_26;
     lookup optical_27;

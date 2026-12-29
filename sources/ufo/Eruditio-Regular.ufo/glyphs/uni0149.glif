@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0149" format="2">
-  <advance width="833"/>
+  <advance width="710"/>
   <unicode hex="0149"/>
   <outline>
-    <component base="apostrophemod"/>
-    <component base="n" xOffset="292.0"/>
+    <component base="n" xOffset="174.0"/>
+    <component base="quoteright"/>
   </outline>
 </glyph>

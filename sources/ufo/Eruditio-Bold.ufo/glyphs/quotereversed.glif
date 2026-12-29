@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="quotereversed" format="2">
-  <advance width="187"/>
+  <advance width="244"/>
   <unicode hex="201B"/>
   <outline>
-    <component base="quoteleft" xScale="-1.0" yScale="-1.0" xOffset="211.0" yOffset="1180.0"/>
+    <component base="comma" xScale="-1.0" xOffset="239.0" yOffset="580.0"/>
   </outline>
 </glyph>

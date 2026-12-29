@@ -84,11 +84,19 @@ WHAT IT DOES, IN ORDER
        tails reach over the letter beside them.
        Proportional figures, lining and old-style, are kerned apart to --figures units (default 20)
        from each other, from signs such as ( - % and from lowercase letters: 7) 3. 12b.
-    8. Joins dashes: an em, two-em or three-em dash next to another is kerned until their
+    8. Comma: it takes the period's kerning after a letter (before step 4), and its tail is kept
+       --clearance units from the tails of letters such as j and y.
+    9. Quotation marks: the kerning of the curly marks with letters, figures, signs, period, comma
+       and each other is worked out from the outlines alone; what the sources say about them is not
+       used. The distances are the QUOTE_ values in this file: letters stand closer to the right
+       single mark, which is also the apostrophe, than to the other marks. After a redesign of the
+       marks (sources/masters/glyphs/signs/quotation_marks.py) run this again; nothing else is needed.
+       The straight marks still follow the sources.
+    10. Joins dashes: an em, two-em or three-em dash next to another is kerned until their
        ends overlap in one unbroken line. The liga feature already turns two or three em
        dashes into the long dashes; this closes longer runs, and programs with ligatures off.
-    9. Writes one lookup: glyph classes for the shared values, and single-glyph exceptions
-       where steps 5 to 8 changed a pair. (fontTools then packs the table.)
+    11. Writes one lookup for the letters and two for the quotation marks: glyph classes for the shared values, and single-glyph exceptions
+       where steps 5 to 10 changed a pair. (fontTools then packs the table.)
 
 The generated files are compiled by fontTools (sources/family.json lists them); the
 outlines do not depend on them, so one regeneration after a build is enough.
@@ -565,6 +573,110 @@ def separate_figures(final, outl, font, c, minimum=4):
     return out, n
 
 
+# -- quotation marks ----------------------------------------------------------------------
+# glyph: (which kind, raised). The right single mark is also the apostrophe.
+QUOTES = {"quoteright": "apostrophe", "quoteleft": "single", "quotereversed": "single", "quotesinglbase": "single",
+          "quotedblright": "double", "quotedblleft": "double", "uni201F": "double", "quotedblbase": "double"}
+QUOTE_NEAR = {"apostrophe": 51, "single": 70, "double": 70}      # the closest a letter comes to the mark
+QUOTE_SIDE = {"apostrophe": 23, "single": 43, "double": 43}      # and the least room between their outer edges
+QUOTE_TUCK = {"A": 87, "J": 87, "Alpha": 87, "Lambda": 87, "Delta": 87, "Alpha-cy": 87}   # less room: leaves space beside its top
+QUOTE_OPEN = {"L": 15, "R": 15, "K": 15, "Q": 15}                # the same, for a mark after the letter
+QUOTE_POINT = -30                                                # a period or comma and a raised mark tuck together
+QUOTE_NEST = 143                                                 # a single mark beside a double one
+QUOTE_HALF = 45                                                  # two single marks typed as a double one
+QUOTE_ACCENT = 40                                                # the closest an accent comes to a mark
+QUOTE_SIGNS = [*map(ord, "()[]{}/!?:;-*&"), 0xBF, 0xA1, *range(0x2010, 0x2016), 0x2E3A, 0x2E3B]
+
+
+def quotation(pairs, outl, font, bases, twin):
+    """the curly quotation marks: every pair with a letter, figure, sign or another mark is set from the
+    outlines, whatever the sources say. Distances are measured with the italics stood upright."""
+    names = set(font.getGlyphOrder()); cmap = font.getBestCmap(); quotes = [q for q in QUOTES if q in names]
+    lean = math.tan(math.radians(-font["post"].italicAngle))
+    mid = Y0 + (np.arange(NROW) + .5) * STEP
+    up = {}
+    def upright(g):
+        if g not in up:
+            L, R = outl.profile(g); up[g] = (L - lean * mid, R - lean * mid)
+        return up[g]
+    def grown(R, c):
+        D = np.full(NROW, -np.inf); m = int(c // STEP)
+        for j in range(-m, m + 1):
+            sh = np.full(NROW, -np.inf)
+            sh[max(0, -j):NROW - max(0, j)] = R[max(0, j):NROW - max(0, -j)]
+            D = np.maximum(D, sh + math.sqrt(c * c - (j * STEP) ** 2))
+        return D
+    near = {}
+    def shift(l, r, c):                       # how far right of l's origin r must start to stay c away
+        if (l, c) not in near:
+            near[l, c] = grown(upright(l)[1], c) if l in quotes else upright(l)[1]
+        if (r, c, 1) not in near:
+            near[r, c, 1] = upright(r)[0] if l in quotes else -grown(-upright(r)[0], c)
+        d = near[l, c] - near[r, c, 1]; d = d[np.isfinite(d)]
+        return float(d.max()) if len(d) else -np.inf
+    def edges(l, r):
+        return float(upright(l)[1].max() - upright(r)[0].min())
+    def plain(g):                             # the letter without its accents, or the Latin letter it is drawn like
+        sc = g.endswith(".sc"); g = g[:-3] if sc else g
+        g = bases.get(g, g); return twin.get(g, g), .7 if sc else 1
+    letters = letter_glyphs(font); letters |= {g + ".sc" for g in letters if g + ".sc" in names}
+    letters |= {g for g in names if "." in g and g.split(".")[0] in letters and not g.endswith(".sc")}
+    others = letters | {d + s for d in DIGITS for s in ("", ".osf") if d + s in names} | {cmap[u] for u in QUOTE_SIGNS if u in cmap}
+    base = {}
+    for g in others:
+        b = bases.get(g, g); base[g] = b if b in names else g
+    points = [p for p in PUNCT_RIGHT if p in names]
+    low = {"quotesinglbase", "quotedblbase"}
+    def side(l, r, q, g, table):
+        name, size = plain(g)
+        return QUOTE_SIDE[QUOTES[q]] - size * (table.get(name, 0))
+    fits = {}
+    for q in quotes:
+        near.clear(); c, kind = QUOTE_NEAR[QUOTES[q]], QUOTES[q]
+        for g in others:
+            b = base[g]
+            for l, r, lb, rb in ((g, q, b, q), (q, g, q, b)):
+                tuck = {} if q in low else {**QUOTE_TUCK, **(QUOTE_OPEN if g == l else {})}
+                k = max(shift(lb, rb, c), edges(lb, rb) + side(l, r, q, g, tuck))
+                if b != g:
+                    # the accented letter stands as its base does (its accent may reach toward the mark, not touch it)
+                    k += (outl.width(g) - outl.width(b)) if g == l and outl.width(g) != outl.width(b) else 0
+                    k = max(k, shift(l, r, QUOTE_ACCENT))
+                fits[l, r] = k
+        for p in points:
+            if q not in low:
+                fits[p, q] = edges(p, q) + QUOTE_POINT; fits[q, p] = edges(q, p) + QUOTE_POINT
+        for p in quotes:
+            alike = p == q and kind != "double"
+            fits[q, p] = shift(q, p, QUOTE_HALF if alike else QUOTE_NEST) if (p in low) == (q in low) else -np.inf
+    out = {(l, r): v for (l, r), v in pairs.items() if l not in quotes and r not in quotes}
+    n = 0
+    for (l, r), k in fits.items():
+        if np.isfinite(k):
+            v = 5 * round((k - outl.width(l)) / 5)                # in fives, so that the pairs make classes
+            if abs(v) >= 10:
+                out[l, r] = v; n += 1
+    return out, n
+
+
+def comma_like_period(pairs):
+    """a comma stands after a letter as a period does"""
+    out = {k: v for k, v in pairs.items() if k[1] != "comma"}
+    out.update({(l, "comma"): v for (l, r), v in pairs.items() if r == "period"})
+    return out
+
+
+def clear_comma(final, outl, font, c):
+    """the comma's tail hangs below the line: keep it c units from tails such as j and y have"""
+    out = dict(final); n = 0
+    for l in letter_glyphs(font):
+        for r in ("comma", "semicolon"):
+            k = outl.kern_for(l, r, c)
+            if k is not None and math.ceil(k) > out.get((l, r), 0):
+                out[l, r] = int(math.ceil(k)); n += 1
+    return out, n
+
+
 def join_dashes(final, outl, font):
     """dashes next to each other: overlap the slanted ends, so the line has no gap or notch"""
     names = set(font.getGlyphOrder())
@@ -594,29 +706,40 @@ def classes(pairs):
     return group(rows), group(cols)
 
 
-def write(path, base, final, clearance, font_name, separation=30):
+def lookup(name, letter, base, final):
+    """one lookup: its classes, then the single pairs that differ from them, then the class pairs"""
     L, R = classes(base)
-    lname = {g: "@kL%d" % i for i, gs in enumerate(L) for g in gs}
-    rname = {g: "@kR%d" % i for i, gs in enumerate(R) for g in gs}
+    lname = {g: "@%sL%d" % (letter, i) for i, gs in enumerate(L) for g in gs}
+    rname = {g: "@%sR%d" % (letter, i) for i, gs in enumerate(R) for g in gs}
     cls = {}
     for (l, r), v in base.items():
         cls[(lname[l], rname[r])] = v
     exc = sorted((k, v) for k, v in final.items() if base.get(k) != v)
+    out = ["%s = [%s];" % (lname[gs[0]], " ".join(gs)) for gs in L]
+    out += ["%s = [%s];" % (rname[gs[0]], " ".join(gs)) for gs in R]
+    out += ["", "lookup %s {" % name]
+    if exc:
+        out += ["    # pairs the clearance changed"] + ["    pos %s %s %d;" % (l, r, v) for (l, r), v in exc] + ["    subtable;"]
+    out += ["    # class pairs"]
+    out += ["    pos %s %s %d;" % (a, b, v) for (a, b), v in sorted(cls.items(), key=lambda kv: (int(kv[0][0][3:]), int(kv[0][1][3:])))]
+    return out + ["} %s;" % name, ""], (len(L), len(R), len(cls), len(exc))
+
+
+def write(path, base, final, clearance, font_name, separation=30):
+    """the curly quotation marks get a lookup of their own, so that they do not split the letters' classes"""
+    curly = lambda d, yes: {k: v for k, v in d.items() if (k[0] in QUOTES or k[1] in QUOTES) == yes}
     out = ["# GENERATED by gen_kern.py from its kerning sources for %s," % font_name,
            "# clearance %d units, separation %d. Do not edit: change the sources and run gen_kern.py again." % (clearance, separation),
            "", "include(../common/languagesystems.fea);", ""]
-    for i, gs in enumerate(L):
-        out.append("@kL%d = [%s];" % (i, " ".join(gs)))
-    for i, gs in enumerate(R):
-        out.append("@kR%d = [%s];" % (i, " ".join(gs)))
-    out += ["", "lookup eruditio_kern {", "    # pairs the clearance changed"]
-    out += ["    pos %s %s %d;" % (l, r, v) for (l, r), v in exc]
-    out += ["    subtable;", "    # class pairs"]
-    out += ["    pos %s %s %d;" % (a, b, v) for (a, b), v in sorted(cls.items(), key=lambda kv: (int(kv[0][0][3:]), int(kv[0][1][3:])))]
-    out += ["} eruditio_kern;", "", "feature kern {", "    lookup eruditio_kern;", "} kern;", ""]
+    a, count = lookup("eruditio_kern", "k", curly(base, False), curly(final, False))
+    marks = curly(final, True)
+    b, count2 = lookup("eruditio_quotes_after", "p", {k: v for k, v in marks.items() if k[1] in QUOTES}, {})
+    c, count3 = lookup("eruditio_quotes_before", "q", {k: v for k, v in marks.items() if k[1] not in QUOTES}, {})
+    out += a + b + c + ["feature kern {", "    lookup eruditio_kern;", "    lookup eruditio_quotes_after;",
+                        "    lookup eruditio_quotes_before;", "} kern;", ""]
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(out))
-    return len(L), len(R), len(cls), len(exc)
+    return count
 
 
 def main():
@@ -655,6 +778,7 @@ def main():
     pairs = source_pairs(a.font, a.source or DEFAULT_SOURCES)
     print("sources: %d pairs" % len(pairs))
     bases = accent_bases(font)
+    pairs = comma_like_period(pairs)
     pairs, n = inherit(pairs, bases); print("accented letters: %d pairs added from their base letters" % n)
     names = set(font.getGlyphOrder())
     pairs, n = inherit(pairs, {g: b for g, b in LONG_DASHES.items() if g in names})
@@ -688,6 +812,8 @@ def main():
     print("phonetic letters %d: %d pairs kerned apart" % (a.letters, n))
     final, n = separate_figures(final, outl, font, a.figures)
     print("figures %d: %d pairs kerned apart" % (a.figures, n))
+    final, n = clear_comma(final, outl, font, a.clearance); print("comma %d: %d pairs kerned apart" % (a.clearance, n))
+    final, n = quotation(final, outl, font, bases, twin); print("quotation marks: %d pairs set from the outlines" % n)
     final, n = join_dashes(final, outl, font); print("dashes: %d pairs joined" % n)
     nl, nr, nc, ne = write(a.out, pairs, final, a.clearance, os.path.basename(a.font), a.separate)
     print("wrote %s: %d left and %d right classes, %d class pairs, %d single pairs" % (a.out, nl, nr, nc, ne))

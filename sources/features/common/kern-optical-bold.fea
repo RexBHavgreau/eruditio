@@ -50,8 +50,6 @@ lookup optical_12 { pos {r} {v w y} 10; } optical_12;
 # serifs of v w x y overlapped (savvy, www)
 lookup optical_13 { pos {v w y} {v w y} 18; } optical_13;
 
-# the apostrophe stood too close to tall letters (he'll, L'Heureux)
-lookup optical_14 { pos [quoteright quotedblright] {b} 18; } optical_14;
 
 # Capitals: T V W Y and others were kerned nearly twice as far as in other book faces
 # (Yo, To, We). Fitted between Junicode, EB Garamond and the faces named above.
@@ -140,16 +138,9 @@ lookup optical_94 { pos {Y} {U X} 20; } optical_94;
 lookup optical_95 { pos {Y} {V W} 44; } optical_95;
 lookup optical_96 { pos {Y} {Y} 36; } optical_96;
 
-# Nested quotation marks: a hair space or so between single and double, so that they
+# Nested straight quotation marks (gen_kern.py sets the curly ones): a hair space or so between single and double, so that they
 # read as two marks. The same visible gap, 160/1000 em, in every style.
 lookup optical_97 {
-    pos quoteleft quotedblleft 87;
-    pos quotedblleft quoteleft 88;
-    pos quoteright quotedblright 73;
-    pos quotedblright quoteright 67;
-    pos quotedblleft quoteright 90;
-    pos quotesinglbase quotedblbase 73;
-    pos quotedblbase quotesinglbase 68;
     pos quotesingle quotedbl 86;
     pos quotedbl quotesingle 112;
 } optical_97;
@@ -173,7 +164,6 @@ feature kern {
     lookup optical_11;
     lookup optical_12;
     lookup optical_13;
-    lookup optical_14;
     lookup optical_15;
     lookup optical_16;
     lookup optical_17;

@@ -1,30 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="quotereversed" format="2">
-  <advance width="193"/>
+  <advance width="227"/>
   <unicode hex="201B"/>
   <outline>
-    <contour>
-      <point x="105.0" y="635.0" type="curve" smooth="yes"/>
-      <point x="79.0" y="541.0"/>
-      <point x="158.0" y="484.0"/>
-      <point x="166.0" y="484.0" type="curve" smooth="yes"/>
-      <point x="173.0" y="484.0"/>
-      <point x="182.0" y="491.0"/>
-      <point x="189.0" y="502.0" type="curve"/>
-      <point x="143.0" y="538.0"/>
-      <point x="146.0" y="584.0"/>
-      <point x="148.0" y="593.0" type="curve" smooth="yes"/>
-      <point x="155.0" y="619.0"/>
-      <point x="197.0" y="637.0"/>
-      <point x="205.0" y="665.0" type="curve" smooth="yes"/>
-      <point x="211.0" y="689.0"/>
-      <point x="187.0" y="708.0"/>
-      <point x="157.0" y="708.0" type="curve" smooth="yes"/>
-      <point x="150.0" y="708.0"/>
-      <point x="145.0" y="707.0"/>
-      <point x="138.0" y="705.0" type="curve"/>
-      <point x="126.0" y="692.0"/>
-      <point x="112.0" y="660.0"/>
-    </contour>
+    <component base="comma" xScale="-1.0" yxScale="0.3888" xOffset="335.0" yOffset="580.0"/>
   </outline>
 </glyph>

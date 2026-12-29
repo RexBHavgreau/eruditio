@@ -11238,23 +11238,19 @@ EndChar
 StartChar: comma
 Encoding: 44 44 374
 GlifName: comma
-Width: 243
+Width: 268
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
 SplineSet
--6.7 -168 m 1
- 70.3 -119 101.3 -89 141.3 -20 c 0
- 160.3 13 170.3 52 170.3 95 c 0
- 170.3 111 170.3 121 169.3 126 c 1
- 163.3 131 151.3 134 134.3 134 c 0
- 83.3 134 43.3 104 43.3 61 c 0
- 43.3 52 46.3 39 51.3 24 c 0
- 56.3 9 59.3 -2 59.3 -9 c 0
- 59.3 -40 46.3 -70 30.3 -88 c 0
- 14.3 -106 0.3 -117 -22.7 -134 c 1
- -22.7 -149 -17.7 -160 -6.7 -168 c 1
+68.5 34.9 m 1
+ 48.4 38.1 54 128 132.6 128 c 1
+ 179.8 128 217.9 84.2 202.2 3.6 c 1
+ 191.1 -53.5 135.5 -125.1 21.8 -147.1 c 1
+ 13.7 -104.5 l 1
+ 92.6 -77.2 116.6 -51.9 123.2 -17.9 c 1
+ 127.5 4.4 119 26.7 68.5 34.9 c 1
 EndSplineSet
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
@@ -20684,13 +20680,13 @@ EndChar
 StartChar: quotedblbase
 Encoding: 8222 8222 645
 GlifName: quotedblbase
-Width: 101
+Width: 449
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 650 8218 N 1 0 0 1 -1 0 2
-Refer: 650 8218 N 1 0 0 1 78 0 2
+Refer: 374 44 N 1 0 0 1 3 0 2
+Refer: 374 44 N 1 0 0 1 196 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1
@@ -20703,13 +20699,13 @@ EndChar
 StartChar: quotedblleft
 Encoding: 8220 8220 646
 GlifName: quotedblleft
-Width: 360
+Width: 447
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 648 8216 N 1 0 0 1 134 0 2
-Refer: 648 8216 N 1 0 0 1 0 0 2
+Refer: 374 44 N -1 0 0 -1 348 561 2
+Refer: 374 44 N -1 0 0 -1 541 561 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1
@@ -20722,13 +20718,13 @@ EndChar
 StartChar: quotedblright
 Encoding: 8221 8221 647
 GlifName: quotedblright
-Width: 371
+Width: 445
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 649 8217 N 1 0 0 1 138 0 2
-Refer: 649 8217 N 1 0 0 1 0 0 2
+Refer: 374 44 N 1 0 0 1 81 580 2
+Refer: 374 44 N 1 0 0 1 274 580 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1
@@ -20741,22 +20737,12 @@ EndChar
 StartChar: quoteleft
 Encoding: 8216 8216 648
 GlifName: quoteleft
-Width: 148
+Width: 254
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-SplineSet
-146.6 474 m 1
- 177.6 474 211.6 494 216.6 518 c 0
- 218.6 527 214.6 540 204.6 555 c 0
- 194.6 570 190.6 581 191.6 590 c 1
- 198.6 614 229.6 654 274.6 680 c 1
- 273.6 691 253.6 706 245.6 706 c 0
- 206.6 706 123.6 606 113.6 555 c 0
- 107.6 524 107.6 500 114.6 485 c 1
- 121.6 478 132.6 474 146.6 474 c 0
-EndSplineSet
+Refer: 374 44 N -1 0 0 -1 348 561 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1
@@ -20769,22 +20755,12 @@ EndChar
 StartChar: quoteright
 Encoding: 8217 8217 649
 GlifName: quoteright
-Width: 153
+Width: 232
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-SplineSet
-137.3 474 m 1
- 175.3 474 258.3 573 268.3 625 c 0
- 275.3 658 275.3 681 268.3 695 c 1
- 261.3 702 250.3 706 236.3 706 c 0
- 205.3 706 171.3 686 166.3 662 c 0
- 164.3 653 168.3 641 178.3 626 c 0
- 188.3 611 192.3 599 191.3 590 c 1
- 184.3 566 153.3 526 108.3 500 c 1
- 109.3 489 129.3 474 137.3 474 c 0
-EndSplineSet
+Refer: 374 44 N 1 0 0 1 81 580 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1
@@ -20797,22 +20773,12 @@ EndChar
 StartChar: quotesinglbase
 Encoding: 8218 8218 650
 GlifName: quotesinglbase
-Width: 155
+Width: 256
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-SplineSet
--5.2 -108 m 1
- 32.8 -108 115.8 -9 125.8 43 c 0
- 132.8 76 132.8 99 125.8 113 c 1
- 118.8 120 107.8 124 93.8 124 c 0
- 62.8 124 28.8 104 23.8 80 c 0
- 21.8 71 25.8 59 35.8 44 c 0
- 45.8 29 49.8 17 48.8 8 c 1
- 41.8 -16 10.8 -56 -34.2 -82 c 1
- -33.2 -93 -13.2 -108 -5.2 -108 c 0
-EndSplineSet
+Refer: 374 44 N 1 0 0 1 3 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1
@@ -21692,13 +21658,13 @@ EndChar
 StartChar: semicolon
 Encoding: 59 59 679
 GlifName: semicolon
-Width: 314
+Width: 268
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 633 46 N 1 0 0 1 135 334 2
-Refer: 374 44 N 1 0 0 1 14 -6 2
+Refer: 374 44 N 1 0 0 1 -1 -6 2
+Refer: 633 46 N 1 0 0 1 74 334 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1
@@ -25401,14 +25367,14 @@ EndChar
 
 StartChar: uni0149
 Encoding: 329 329 806
-Width: 672
+Width: 751
 Flags: W
 AnchorPoint: "top" 358 670 basechar 0
 AnchorPoint: "bottom" 287 0 basechar 0
 LayerCount: 2
 Fore
-Refer: 561 110 N 1 0 0 1 153 0 2
 Refer: 649 8217 N 1 0 0 1 0 0 2
+Refer: 561 110 N 1 0 0 1 232 0 2
 EndChar
 
 StartChar: f.short
@@ -25836,7 +25802,7 @@ EndChar
 
 StartChar: semicolon.sc
 Encoding: 1114251 -1 824
-Width: 321
+Width: 275
 VWidth: 0
 Flags: W
 LayerCount: 2
@@ -36277,46 +36243,21 @@ EndChar
 
 StartChar: quotereversed
 Encoding: 8219 8219 1223
-Width: 213
+Width: 254
 Flags: HW
 LayerCount: 2
 Fore
-SplineSet
-105 634.8 m 1
- 78.7 540.7 169.6 483 178.7 483 c 0
- 188.4 483 200.8 493 210.7 508.2 c 1
- 165.9 541.7 168.8 584.9 170.7 593.3 c 0
- 177.5 618.2 215.7 635.7 223.4 662.6 c 0
- 230.1 689.1 203.5 710 170.4 710 c 0
- 162 710 155.9 708.6 147.5 706.3 c 1
- 134.1 692.1 112.2 660.5 105 634.8 c 0
-EndSplineSet
+Refer: 374 44 N -1 0 0.3888 1 351 580 2
 EndChar
 
 StartChar: uni201F
 Encoding: 8223 8223 1224
-Width: 347
+Width: 447
 Flags: HW
 LayerCount: 2
 Fore
-SplineSet
-105 634.8 m 1
- 78.7 540.7 170.6 483 179.7 483 c 0
- 189.6 483 200.7 493 210.7 508.2 c 1
- 165.9 541.7 169.8 584.9 171.7 593.3 c 0
- 178.5 618.2 216.7 635.7 224.4 662.6 c 0
- 231.1 689.1 204.5 710 171.4 710 c 0
- 162.9 710 156.9 708.6 148.5 706.3 c 1
- 135.1 692.2 112.2 660.5 105 634.8 c 0
-239 634.8 m 1
- 212.7 540.7 303.6 483 312.7 483 c 0
- 322.4 483 334.8 493 344.7 508.2 c 1
- 299.9 541.7 302.8 584.9 304.7 593.3 c 0
- 311.5 618.2 349.7 635.7 357.4 662.6 c 0
- 364.1 689.1 337.5 710 304.4 710 c 0
- 295.9 710 289.9 708.6 281.5 706.3 c 1
- 268.1 692.1 246.2 660.5 239 634.8 c 0
-EndSplineSet
+Refer: 374 44 N -1 0 0.3888 1 351 580 2
+Refer: 374 44 N -1 0 0.3888 1 544 580 2
 EndChar
 
 StartChar: zero
@@ -37353,13 +37294,13 @@ EndChar
 StartChar: questiongreek
 Encoding: 894 894 1267
 GlifName: questiongreek
-Width: 314
+Width: 268
 VWidth: 0
 Flags: W
 LayerCount: 2
 Fore
-Refer: 633 46 N 1 0 0 1 135 334 2
-Refer: 374 44 N 1 0 0 1 14 -6 2
+Refer: 374 44 N 1 0 0 1 -1 -6 2
+Refer: 633 46 N 1 0 0 1 74 334 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d
 p1

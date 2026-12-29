@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="semicolon" format="2">
-  <advance width="229"/>
+  <advance width="246"/>
   <unicode hex="003B"/>
   <outline>
-    <component base="period" xOffset="3.0" yOffset="326.0"/>
-    <component base="comma" xOffset="-1.0" yOffset="-8.0"/>
+    <component base="period" xOffset="4.0" yOffset="326.0"/>
+    <component base="comma" yOffset="-8.0"/>
   </outline>
 </glyph>

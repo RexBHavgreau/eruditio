@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="questiongreek" format="2">
-  <advance width="259"/>
+  <advance width="252"/>
   <unicode hex="037E"/>
   <outline>
-    <component base="comma" xOffset="6.0" yOffset="-6.0"/>
-    <component base="period" xOffset="111.0" yOffset="334.0"/>
+    <component base="period" xOffset="92.0" yOffset="334.0"/>
+    <component base="comma" xOffset="-1.0" yOffset="-6.0"/>
   </outline>
 </glyph>

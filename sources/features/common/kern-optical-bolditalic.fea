@@ -50,14 +50,7 @@ lookup optical_12 { pos {g} {a e g o} 12; } optical_12;
 # bt, ot: too close
 lookup optical_13 { pos {b o} {t} 10; } optical_13;
 
-# the apostrophe stood too close to tall letters (he'll, L'Heureux); ff before round letters, as f
-lookup optical_14 { pos [quoteright] {b h l} 62; } optical_14;
-lookup optical_15 { pos [quoteright] {k} 78; } optical_15;
-lookup optical_16 { pos [quoteright] {i j} 65; } optical_16;
-lookup optical_17 { pos [quoteright] {B D E F H I K L N P R} 55; } optical_17;
-lookup optical_18 { pos [quoteright] {M} 25; } optical_18;
-lookup optical_19 { pos [quoteright] {t} 45; } optical_19;
-lookup optical_20 { pos [quoteright] {O S C G Q} 30; } optical_20;
+# ff before round letters, as f
 lookup optical_21 { pos [f_f] {a e o g} -45; } optical_21;
 lookup optical_22 { pos [f_f] {c d q} -45; } optical_22;
 lookup optical_23 { pos [f_f] {s} -32; } optical_23;
@@ -128,39 +121,20 @@ lookup optical_82 { pos {R} {A} 20; } optical_82;
 lookup optical_83 { pos {X} {W} 36; } optical_83;
 lookup optical_84 { pos {A} {x} 34; } optical_84;
 
-# Nested quotation marks: a hair space or so between single and double, so that they
+# Nested straight quotation marks (gen_kern.py sets the curly ones): a hair space or so between single and double, so that they
 # read as two marks. The same visible gap, 160/1000 em, in every style.
 lookup optical_85 {
-    pos quoteleft quotedblleft 122;
-    pos quotedblleft quoteleft 44;
-    pos quoteright quotedblright 118;
-    pos quotedblright quoteright 38;
-    pos quotedblleft quoteright 36;
-    pos quotesinglbase quotedblbase 117;
-    pos quotedblbase quotesinglbase 247;
     pos quotesingle quotedbl 132;
     pos quotedbl quotesingle 132;
 } optical_85;
 
-# Period, comma and ellipsis before a quotation mark: the mark stood far to the right
+# Period, comma and ellipsis before a straight quotation mark: the mark stood far to the right
 # (said.”), where Regular tucks it over the point.
 lookup optical_86 {
-    pos period quotedblright -127;
-    pos period quoteright -127;
-    pos period quotedblleft -123;
-    pos period quoteleft -123;
     pos period quotedbl -32;
     pos period quotesingle -32;
-    pos comma quotedblright -130;
-    pos comma quoteright -130;
-    pos comma quotedblleft -126;
-    pos comma quoteleft -126;
-    pos comma quotedbl -35;
-    pos comma quotesingle -35;
-    pos ellipsis quotedblright -127;
-    pos ellipsis quoteright -127;
-    pos ellipsis quotedblleft -123;
-    pos ellipsis quoteleft -123;
+    pos comma quotedbl -14;
+    pos comma quotesingle -14;
     pos ellipsis quotedbl -32;
     pos ellipsis quotesingle -32;
 } optical_86;
@@ -184,13 +158,6 @@ feature kern {
     lookup optical_11;
     lookup optical_12;
     lookup optical_13;
-    lookup optical_14;
-    lookup optical_15;
-    lookup optical_16;
-    lookup optical_17;
-    lookup optical_18;
-    lookup optical_19;
-    lookup optical_20;
     lookup optical_21;
     lookup optical_22;
     lookup optical_23;
