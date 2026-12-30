@@ -143,6 +143,16 @@ lookup optical_86 {
 # back to its own value (--punct).
 lookup optical_87 { pos {V W} [period comma ellipsis] 50; } optical_87;
 
+# Capitals before y: its tail left it farther from them than the other letters stand (My, Sy);
+# Q's tail touched it
+lookup optical_88 { pos {M} {y} -40; } optical_88;
+lookup optical_89 { pos {E} {y} -35; } optical_89;
+lookup optical_90 { pos {N} {y} -30; } optical_90;
+lookup optical_91 { pos {Z} {y} -25; } optical_91;
+lookup optical_92 { pos {F H L} {y} -20; } optical_92;
+lookup optical_93 { pos {A I K R X} {y} -15; } optical_93;
+lookup optical_94 { pos {Q} {y} 40; } optical_94;
+
 feature kern {
     lookup optical_0;
     lookup optical_1;
@@ -225,4 +235,11 @@ feature kern {
     lookup optical_85;
     lookup optical_86;
     lookup optical_87;
+    lookup optical_88;
+    lookup optical_89;
+    lookup optical_90;
+    lookup optical_91;
+    lookup optical_92;
+    lookup optical_93;
+    lookup optical_94;
 } kern;
