@@ -22116,29 +22116,28 @@ EndChar
 StartChar: c
 Encoding: 99 99 568
 GlifName: c
-Width: 437
+Width: 450
 Flags: HW
-AnchorPoint: "center" 218.28 220 basechar 0
-AnchorPoint: "bottom" 207.28 -3 basechar 0
-AnchorPoint: "top" 242.28 442 basechar 0
+AnchorPoint: "center" 227.28 220 basechar 0
+AnchorPoint: "bottom" 216.28 -3 basechar 0
+AnchorPoint: "top" 251.28 442 basechar 0
 LayerCount: 2
 Fore
 SplineSet
-259.79 -7.69 m 0
- 129.56 -7.69 22.79 90.39 22.79 214.27 c 0
- 22.79 341.21 104.24 448.54 251.79 448.54 c 0
- 306.79 448.54 370.77 437 381.77 430 c 0
- 390.77 420 401.77 408 401.77 382 c 0
- 401.77 353 379.77 320 343.77 320 c 0
- 316.77 320 295.68 344.07 283.77 365 c 0
- 271.09 387.12 258.79 407.53 243.79 407.53 c 0
- 204.07 407.53 152.79 369.95 152.79 245.03 c 0
- 152.79 146.41 219.19 61 284.79 61 c 0
- 340.35 61 377.99 83.47 395.91 96.6 c 0
- 403.31 102.01 l 0
- 409.71 102.01 413.77 97.6 413.77 87.66 c 0
- 413.77 82.54 411.77 76.39 407.77 69.21 c 0
- 380.03 30.23 322.48 -7.69 259.79 -7.69 c 0
+242 -9 m 0
+ 337 -9 405 60 423 88 c 0
+ 425 91 426 100 426 107 c 0
+ 426 113 421 123 414 125 c 1
+ 393 102 360 75 302 75 c 0
+ 248 75 162 122 162 262 c 0
+ 162 355 201 406 248 406 c 0
+ 267 406 279 388 292 365 c 0
+ 305 342 325 319 352 319 c 0
+ 385 319 406 344 406 375 c 0
+ 406 392 400 405 387 415 c 0
+ 358 437 310 447 254 447 c 0
+ 139 447 32 326 32 200 c 0
+ 32 69 130 -9 242 -9 c 0
 EndSplineSet
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d
@@ -22187,16 +22186,16 @@ EndChar
 StartChar: cacute
 Encoding: 263 263 570
 GlifName: cacute
-Width: 437
+Width: 450
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 218.28 215 basechar 0
-AnchorPoint: "bottom" 207.28 0 basechar 0
-AnchorPoint: "top" 151 612 basechar 0
+AnchorPoint: "center" 227.28 215 basechar 0
+AnchorPoint: "bottom" 216.28 0 basechar 0
+AnchorPoint: "top" 160 612 basechar 0
 LayerCount: 2
 Fore
 Refer: 568 99 N 1 0 0 1 0 0 2
-Refer: 481 769 N 1 0 0 1 161.28 -25 2
+Refer: 481 769 N 1 0 0 1 170.28 -25 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d
 p1
@@ -22383,16 +22382,16 @@ EndChar
 StartChar: ccaron
 Encoding: 269 269 577
 GlifName: ccaron
-Width: 437
+Width: 450
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 218.28 215 basechar 0
-AnchorPoint: "bottom" 207.28 0 basechar 0
-AnchorPoint: "top" 242.28 591 basechar 0
+AnchorPoint: "center" 227.28 215 basechar 0
+AnchorPoint: "bottom" 216.28 0 basechar 0
+AnchorPoint: "top" 251.28 591 basechar 0
 LayerCount: 2
 Fore
 Refer: 568 99 N 1 0 0 1 0 0 2
-Refer: 574 780 N 1 0 0 1 93.28 0 2
+Refer: 574 780 N 1 0 0 1 102.28 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d
 p1
@@ -22426,16 +22425,16 @@ EndChar
 StartChar: ccedilla
 Encoding: 231 231 579
 GlifName: ccedilla
-Width: 437
+Width: 450
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 218.28 215 basechar 0
-AnchorPoint: "bottom" 206.28 -152 basechar 0
-AnchorPoint: "top" 242.28 430 basechar 0
+AnchorPoint: "center" 227.28 215 basechar 0
+AnchorPoint: "bottom" 215.28 -152 basechar 0
+AnchorPoint: "top" 251.28 430 basechar 0
 LayerCount: 2
 Fore
 Refer: 568 99 N 1 0 0 1 0 0 2
-Refer: 587 807 N 1 0 0 1 -25.72 0 2
+Refer: 587 807 N 1 0 0 1 -16.72 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d
 p1
@@ -22469,17 +22468,17 @@ EndChar
 StartChar: ccedillaacute
 Encoding: 7689 7689 581
 GlifName: ccedillaacute
-Width: 437
+Width: 450
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 218.28 215 basechar 0
-AnchorPoint: "bottom" 206.28 -152 basechar 0
-AnchorPoint: "top" 151 612 basechar 0
+AnchorPoint: "center" 227.28 215 basechar 0
+AnchorPoint: "bottom" 215.28 -152 basechar 0
+AnchorPoint: "top" 160 612 basechar 0
 LayerCount: 2
 Fore
 Refer: 568 99 N 1 0 0 1 0 0 2
-Refer: 587 807 N 1 0 0 1 -25.72 0 2
-Refer: 481 769 N 1 0 0 1 161.28 -25 2
+Refer: 587 807 N 1 0 0 1 -16.72 0 2
+Refer: 481 769 N 1 0 0 1 170.28 -25 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d
 p1
@@ -22492,17 +22491,17 @@ EndChar
 StartChar: ccircumflex
 Encoding: 265 265 582
 GlifName: ccircumflex
-Width: 437
+Width: 450
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 218.28 215 basechar 0
-AnchorPoint: "bottom" 207.28 0 basechar 0
-AnchorPoint: "top" 242.28 594 basechar 0
-AnchorPoint: "top_viet" 405.28 539 basechar 0
+AnchorPoint: "center" 227.28 215 basechar 0
+AnchorPoint: "bottom" 216.28 0 basechar 0
+AnchorPoint: "top" 251.28 594 basechar 0
+AnchorPoint: "top_viet" 414.28 539 basechar 0
 LayerCount: 2
 Fore
 Refer: 568 99 N 1 0 0 1 0 0 2
-Refer: 593 770 N 1 0 0 1 92.28 0 2
+Refer: 593 770 N 1 0 0 1 101.28 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d
 p1
@@ -22537,16 +22536,16 @@ EndChar
 StartChar: cdotaccent
 Encoding: 267 267 584
 GlifName: cdotaccent
-Width: 437
+Width: 450
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 218.28 215 basechar 0
-AnchorPoint: "bottom" 207.28 0 basechar 0
-AnchorPoint: "top" 242.28 643 basechar 0
+AnchorPoint: "center" 227.28 215 basechar 0
+AnchorPoint: "bottom" 216.28 0 basechar 0
+AnchorPoint: "top" 251.28 643 basechar 0
 LayerCount: 2
 Fore
 Refer: 568 99 N 1 0 0 1 0 0 2
-Refer: 640 775 N 1 0 0 1 88.28 22 2
+Refer: 640 775 N 1 0 0 1 97.28 22 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d
 p1
@@ -27411,12 +27410,12 @@ EndChar
 StartChar: es-cy
 Encoding: 1089 1089 707
 GlifName: es-cy
-Width: 437
+Width: 450
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 218.28 215 basechar 0
-AnchorPoint: "bottom" 207.28 0 basechar 0
-AnchorPoint: "top" 242.28 430 basechar 0
+AnchorPoint: "center" 227.28 215 basechar 0
+AnchorPoint: "bottom" 216.28 0 basechar 0
+AnchorPoint: "top" 251.28 430 basechar 0
 LayerCount: 2
 Fore
 Refer: 568 99 N 1 0 0 1 0 0 2
@@ -57529,7 +57528,7 @@ EndChar
 
 StartChar: uni2100
 Encoding: 8448 8448 1619
-Width: 1333
+Width: 1346
 Flags: HW
 LayerCount: 2
 Fore
@@ -57561,23 +57560,23 @@ EndChar
 
 StartChar: uni2105
 Encoding: 8453 8453 1622
-Width: 1393
+Width: 1406
 Flags: HW
 LayerCount: 2
 Fore
-Refer: 975 111 N 1 0 0 1 861.28 0 2
-Refer: 1175 47 N 1 0 0 1 455.28 0 2
+Refer: 975 111 N 1 0 0 1 874.28 0 2
+Refer: 1175 47 N 1 0 0 1 468.28 0 2
 Refer: 568 99 N 1 0 0 1 0 0 2
 EndChar
 
 StartChar: uni2106
 Encoding: 8454 8454 1623
-Width: 1427
+Width: 1440
 Flags: HW
 LayerCount: 2
 Fore
-Refer: 1225 117 N 1 0 0 1 861.28 0 2
-Refer: 1175 47 N 1 0 0 1 455.28 0 2
+Refer: 1225 117 N 1 0 0 1 874.28 0 2
+Refer: 1175 47 N 1 0 0 1 468.28 0 2
 Refer: 568 99 N 1 0 0 1 0 0 2
 EndChar
 
@@ -57928,7 +57927,7 @@ EndChar
 
 StartChar: uni217D
 Encoding: 8573 8573 1659
-Width: 437
+Width: 450
 Flags: HW
 LayerCount: 2
 Fore
@@ -58411,7 +58410,7 @@ EndChar
 
 StartChar: uni1D9C
 Encoding: 7580 7580 1707
-Width: 267
+Width: 275
 Flags: HW
 LayerCount: 2
 Fore
@@ -59995,7 +59994,7 @@ SplineSet
  40 520.92 219.08 700 440 700 c 0
  660.92 700 840 520.92 840 300 c 0
 EndSplineSet
-Refer: 568 99 N 0.64 0 0 0.64 316.62 162.4 2
+Refer: 568 99 N 0.64 0 0 0.64 310.86 162.4 2
 EndChar
 
 StartChar: uni24D3
