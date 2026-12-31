@@ -126,10 +126,6 @@ lookup optical_73 { pos [alphatonos epsilontonos etatonos iotatonos upsilondiere
 lookup optical_74 { pos {l} [periodcentered] -50; } optical_74;
 lookup optical_75 { pos [periodcentered] {l} -36; } optical_75;
 
-lookup optical_76 {
-    pos {i u n m h d l} [s_s] 12;
-} optical_76;
-
 feature kern {
     lookup optical_0;
     lookup optical_1;
@@ -200,5 +196,4 @@ feature kern {
     lookup optical_73;
     lookup optical_74;
     lookup optical_75;
-    lookup optical_76;
 } kern;
