@@ -76,6 +76,7 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 - Figures beside capitals are no longer made lining: 1011/1010 BC, KJV 1611 and P46 have old-style figures like the rest of the text. Lining figures come only when they are turned on.
 - Regular and Bold: c has the bowl and foot of e, its top bends down instead of running out flat, and it stands as far from the letter before it as e does (*ec* was tight). The signs ¢, ȼ and ɕ follow it.
 - Italic and Bold Italic: the middle dot (·) is centered in the width of a space, so the marks Word shows for spaces stand between the words.
+- Regular and Bold: *v w x y* are slightly lower, because flat tops look taller than round ones of the same height. The arm of Bold's *k* comes down to where Regular's is.
 - Italic and Bold Italic: the *ss* ligature is redrawn as a true ligature, one stroke joining the foot of the first s to the top of the second. It now comes only when discretionary ligatures are turned on (`dlig`; in Word: Font > Advanced > Ligatures > Standard and Discretionary).
 
 **0.036**
