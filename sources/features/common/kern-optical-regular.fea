@@ -17,9 +17,6 @@ lookup optical_1 { pos {d} {u} -12; } optical_1;
 # aw, iv, lw
 lookup optical_2 { pos {a d i l u} {v w} -12; } optical_2;
 
-# ac, ic: c is rounder than o and came too close to a stem
-lookup optical_3 { pos {a d h i l m n u} {c} 10; } optical_3;
-
 # co, cc
 lookup optical_4 { pos {c} {c d e o q} -20; } optical_4;
 
@@ -144,7 +141,6 @@ feature kern {
     lookup optical_0;
     lookup optical_1;
     lookup optical_2;
-    lookup optical_3;
     lookup optical_4;
     lookup optical_5;
     lookup optical_6;

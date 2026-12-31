@@ -462,8 +462,6 @@ class Specimen:
         self.gap(4)
         self.line("0123456789", 34, {"onum": True}, label="onum (oldstyle figures)")
         self.line("0123456789", 34, {"lnum": True}, label="lnum (lining figures)")
-        self.line("KJV 1611, P46, 4QSam, 1 CORINTHIANS 13:4–7", 34, {"onum": True},
-                  label="calt (lining figures beside capitals)")
         self.line("Small Capitals: Quick Brown Fox", 34, {"smcp": True, "c2sc": True},
                   label="smcp + c2sc")
         self.line("0 O 0", 30, {"zero": True, "lnum": True}, label="zero + lnum (slashed)")

@@ -153,6 +153,21 @@ lookup optical_92 { pos {F H L} {y} -20; } optical_92;
 lookup optical_93 { pos {A I K R X} {y} -15; } optical_93;
 lookup optical_94 { pos {Q} {y} 40; } optical_94;
 
+# The middle dot is as wide as a space, so that programs that mark spaces with it show it in the middle;
+# as the Greek raised stop and in Catalan l·l it stands closer
+lookup optical_95 { pos [alphatonos epsilontonos etatonos iotatonos upsilondieresistonos alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigmafinal sigma tau upsilon phi chi psi omega iotadieresis upsilondieresis omicrontonos upsilontonos omegatonos alphapsili alphadasia alphapsilivaria alphadasiavaria alphapsilioxia alphadasiaoxia alphapsiliperispomeni alphadasiaperispomeni epsilonpsili epsilondasia epsilonpsilivaria epsilondasiavaria epsilonpsilioxia epsilondasiaoxia etapsili etadasia etapsilivaria etadasiavaria etapsilioxia etadasiaoxia etapsiliperispomeni etadasiaperispomeni iotapsili iotadasia iotapsilivaria iotadasiavaria iotapsilioxia iotadasiaoxia iotapsiliperispomeni iotadasiaperispomeni omicronpsili omicrondasia omicronpsilivaria omicrondasiavaria omicronpsilioxia omicrondasiaoxia upsilonpsili upsilondasia upsilonpsilivaria upsilondasiavaria upsilonpsilioxia upsilondasiaoxia upsilonpsiliperispomeni upsilondasiaperispomeni omegapsili omegadasia omegapsilivaria omegadasiavaria omegapsilioxia omegadasiaoxia omegapsiliperispomeni omegadasiaperispomeni alphavaria alphaoxia epsilonvaria epsilonoxia etavaria etaoxia iotavaria iotaoxia omicronvaria omicronoxia upsilonvaria upsilonoxia omegavaria omegaoxia alphapsiliypogegrammeni alphadasiaypogegrammeni alphapsilivariaypogegrammeni alphadasiavariaypogegrammeni alphapsilioxiaypogegrammeni alphadasiaoxiaypogegrammeni alphapsiliperispomeniypogegrammeni alphadasiaperispomeniypogegrammeni etapsiliypogegrammeni etadasiaypogegrammeni etapsilivariaypogegrammeni etadasiavariaypogegrammeni etapsilioxiaypogegrammeni etadasiaoxiaypogegrammeni etapsiliperispomeniypogegrammeni etadasiaperispomeniypogegrammeni omegapsiliypogegrammeni omegadasiaypogegrammeni omegapsilivariaypogegrammeni omegadasiavariaypogegrammeni omegapsilioxiaypogegrammeni omegadasiaoxiaypogegrammeni omegapsiliperispomeniypogegrammeni omegadasiaperispomeniypogegrammeni alphavrachy alphamacron alphavariaypogegrammeni alphaypogegrammeni alphaoxiaypogegrammeni alphaperispomeni alphaperispomeniypogegrammeni prosgegrammeni etavariaypogegrammeni etaypogegrammeni etaoxiaypogegrammeni etaperispomeni etaperispomeniypogegrammeni iotavrachy iotamacron iotadialytikavaria iotadialytikaoxia iotaperispomeni iotadialytikaperispomeni upsilonvrachy upsilonmacron upsilondialytikavaria upsilondialytikaoxia rhopsili rhodasia upsilonperispomeni upsilondialytikaperispomeni omegavariaypogegrammeni omegaypogegrammeni omegaoxiaypogegrammeni omegaperispomeni omegaperispomeniypogegrammeni] [periodcentered uni0387] -42; } optical_95;
+lookup optical_96 { pos {l} [periodcentered] -45; } optical_96;
+lookup optical_97 { pos [periodcentered] {l} -28; } optical_97;
+
+lookup optical_98 {
+    pos {a i u n m h d} [s_s] 20;
+    pos {k} [s_s] 45;
+} optical_98;
+
+lookup optical_99 {
+    pos [s_s] {i u n m r p t} 12;
+} optical_99;
+
 feature kern {
     lookup optical_0;
     lookup optical_1;
@@ -242,4 +257,9 @@ feature kern {
     lookup optical_92;
     lookup optical_93;
     lookup optical_94;
+    lookup optical_95;
+    lookup optical_96;
+    lookup optical_97;
+    lookup optical_98;
+    lookup optical_99;
 } kern;

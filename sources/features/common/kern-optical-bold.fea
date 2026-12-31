@@ -11,11 +11,8 @@
 # hu, mu, nu: the pull made for Regular is too much here
 lookup optical_0 { pos {h m n} {u} 15; } optical_0;
 
-# ic, ac: as in Regular
-lookup optical_1 { pos {a d h i l m n u} {c} 10; } optical_1;
-
 # co, ce
-lookup optical_2 { pos {c} {c d e o q} -22; } optical_2;
+lookup optical_2 { pos {c} {c d e o q} -16; } optical_2;
 
 # ch, cl
 lookup optical_3 { pos {c} {b h k l} -12; } optical_3;
@@ -151,7 +148,6 @@ lookup optical_98 { pos {V W} [period comma ellipsis] 50; } optical_98;
 
 feature kern {
     lookup optical_0;
-    lookup optical_1;
     lookup optical_2;
     lookup optical_3;
     lookup optical_4;

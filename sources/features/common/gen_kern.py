@@ -69,7 +69,8 @@ WHAT IT DOES, IN ORDER
        never gains positive kerning this way). This is what keeps accents clear of T, V, W
        and Y, and what fits the Bold to its own heavier letters.
     6. Drops every pair kerned by less than --min units (default 10, about 1% of the em:
-       under a pixel at text sizes); a pair the clearance brings under it gets no kerning.
+       under a pixel at text sizes); a pair the clearance brings under it gets no kerning,
+       except that two lowercase Latin letters keep what is left down to 6 units (wa, va).
     7. Separation: a letter (Latin, Greek or Cyrillic, accented ones and ligatures such as
        f_f included) followed by ) ] } ? ! * ' " ' or ", or preceded by ( [ { ¿ ¡ ' " ' or ",
        whose outlines would come closer than --separate units (default 30) is kerned apart,
@@ -436,6 +437,9 @@ def punctuation(pairs, outl, font, bases, strength=0.5):
 
 
 # -- step 4 ------------------------------------------------------------------------------
+KEEP = 6            # what the clearance leaves of a lowercase pair is kept down to this many units
+
+
 def clear(pairs, outl, c):
     out = {}
     for (l, r), v in pairs.items():
@@ -803,7 +807,9 @@ def main():
         pairs, apart = separate_letters(pairs, outl, font, TTFont(a.letters_like), a.letters, 8, bases)
         print("letters %d: %d letter pairs kerned apart" % (a.letters, len(apart)))
     final = clear(pairs, outl, a.clearance)
-    final = {k: (v if abs(v) >= a.min else 0) for k, v in final.items()}
+    latin = {g for u, g in font.getBestCmap().items() if unicodedata.normalize("NFD", chr(u))[0] in "abcdefghijklmnopqrstuvwxyz"}
+    final = {(l, r): (v if abs(v) >= (min(a.min, KEEP) if v < 0 and l in latin and r in latin else a.min) else 0)
+             for (l, r), v in final.items()}
     changed = {k: (pairs[k], v) for k, v in final.items() if v != pairs[k]}
     print("clearance %d: %d of %d pairs kerned less" % (a.clearance, len(changed), len(final)))
     final, sep = separate(final, outl, font, a.separate, a.min)
