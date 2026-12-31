@@ -62,7 +62,10 @@ FAMILY = Path(__file__).resolve().parents[2] / "sources/family.json"
 # which figures old-style text gets: o old-style, L lining
 FIGURES = {"in 1611 the": "oooo", "Gen 12:3, 15": "ooooo", "See I 12": "oo", "1995. In 2010": "oooooooo",
            "2 Corinthians 5": "oo", "THE BIBLE OF 1611": "LLLL", "1–2 SAMUEL 13:4–7": "LLLLLL", "WORLD, 1995": "LLLL",
-           "P46 4QSam 11Q5": "LLLLLL", "ΚΕΦ 12": "LL", "ГЛАВА 12": "LL"}
+           "P46 4QSam 11Q5": "LLLLLL",
+           "1011/1010 BC": "L" * 8, "1,234,567 BC": "L" * 7, "12345 BC": "LLLLL", "970/969–931/930 BC": "L" * 12,
+           "586 – 539 BC": "L" * 6, "KJV 1611 / 1769": "L" * 8, "Gen 1:1–3 NASB": "LLL", "1011/1010 bc": "oooooooo",
+           "in 1995–1996, NASB": "oooooooo", "3:16. NASB": "ooo", "ΚΕΦ 12": "LL", "ГЛАВА 12": "LL"}
 LINE_SPACING = 1.35      # times the type size, the same in every style and program
 
 

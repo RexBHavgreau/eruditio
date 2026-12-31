@@ -71,7 +71,11 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 
 ## Changelog
 
-**0.036** (not yet released)
+**0.037** (not yet released)
+
+- Dates and numbers beside capitals take one kind of figure throughout: 1011/1010 BC, 1,234,567 BC, Gen 1:1–3 NASB. Before, the part farther from the capitals could stay old-style.
+
+**0.036**
 
 - Italic and Bold Italic: y is as light as the letters around it, and stands closer to the capital before it (*My*, *Sylvia*).
 

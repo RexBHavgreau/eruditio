@@ -208,7 +208,8 @@ def add_dotless(font, fea):
 
 def add_figures(font, fea, default):
     """Give 0-9 the default figures, old-style or lining, and add the rule (calt) that puts lining figures
-    beside capitals: P46, 4QSam, CHAPTER 12, KJV 1611. It comes last, so it also acts on what onum and tnum give."""
+    beside capitals: P46, 4QSam, CHAPTER 12, KJV 1611. Figures joined by a sign go together, so that all of
+    1011/1010 BC is lining. It comes last, so it also acts on what onum and tnum give."""
     import unicodedata
     if default == "oldstyle":
         for d in FIGURES:
@@ -229,7 +230,17 @@ def add_figures(font, fea, default):
                 f"lookup To{kind} {{", f"  sub {o} by {n};", f"}} To{kind};", f"lookup {kind}ByCapitals {{"]
         out += [f"  sub {b} {o}{swap};" for b in before] + [f"  sub {o}{swap} {a};" for a in after]
         out += [f"}} {kind}ByCapitals;"]
-    out += ["feature calt {", "  lookup FiguresByCapitals;", "  lookup TabularFiguresByCapitals;", "} calt;", ""]
+        # What stands before lining figures joins them. A pass carries this back over one sign, and forward
+        # over spaced ones; three passes reach the start of 1,234,567 BC or 970/969-931/930 BC.
+        joined = ["", "[period comma colon hyphen endash slash] ", "space [slash endash] space "]
+        for i in range(1, 4):
+            out += [f"lookup {kind}Joined{i} {{"]
+            out += [f"  sub {b} {o}{swap};" for b in (n, f"{n} [period comma colon hyphen endash slash]", f"{n} space [slash endash] space")]
+            out += [f"  sub {o}{swap} " + f"{o} " * k + f"{sign}{n};" for sign in joined for k in range(4)]
+            out += [f"}} {kind}Joined{i};"]
+    out += ["feature calt {"]
+    out += [f"  lookup {kind}{part};" for kind in ("Figures", "TabularFigures") for part in ("ByCapitals", "Joined1", "Joined2", "Joined3")]
+    out += ["} calt;", ""]
     return fea + "\n".join(out)
 
 

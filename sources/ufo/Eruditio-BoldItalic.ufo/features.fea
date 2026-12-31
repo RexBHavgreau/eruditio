@@ -55242,6 +55242,57 @@ lookup FiguresByCapitals {
   sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @oldFigures [hyphen endash colon] @oldFigures @oldFigures @oldFigures space @figCapital @figCapital;
   sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @oldFigures [hyphen endash colon] @oldFigures @oldFigures @oldFigures @oldFigures space @figCapital @figCapital;
 } FiguresByCapitals;
+lookup FiguresJoined1 {
+  sub @liningFigures @oldFigures' lookup ToFigures;
+  sub @liningFigures [period comma colon hyphen endash slash] @oldFigures' lookup ToFigures;
+  sub @liningFigures space [slash endash] space @oldFigures' lookup ToFigures;
+  sub @oldFigures' lookup ToFigures @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @oldFigures @liningFigures;
+  sub @oldFigures' lookup ToFigures [period comma colon hyphen endash slash] @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures [period comma colon hyphen endash slash] @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures [period comma colon hyphen endash slash] @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @oldFigures [period comma colon hyphen endash slash] @liningFigures;
+  sub @oldFigures' lookup ToFigures space [slash endash] space @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures space [slash endash] space @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures space [slash endash] space @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @oldFigures space [slash endash] space @liningFigures;
+} FiguresJoined1;
+lookup FiguresJoined2 {
+  sub @liningFigures @oldFigures' lookup ToFigures;
+  sub @liningFigures [period comma colon hyphen endash slash] @oldFigures' lookup ToFigures;
+  sub @liningFigures space [slash endash] space @oldFigures' lookup ToFigures;
+  sub @oldFigures' lookup ToFigures @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @oldFigures @liningFigures;
+  sub @oldFigures' lookup ToFigures [period comma colon hyphen endash slash] @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures [period comma colon hyphen endash slash] @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures [period comma colon hyphen endash slash] @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @oldFigures [period comma colon hyphen endash slash] @liningFigures;
+  sub @oldFigures' lookup ToFigures space [slash endash] space @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures space [slash endash] space @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures space [slash endash] space @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @oldFigures space [slash endash] space @liningFigures;
+} FiguresJoined2;
+lookup FiguresJoined3 {
+  sub @liningFigures @oldFigures' lookup ToFigures;
+  sub @liningFigures [period comma colon hyphen endash slash] @oldFigures' lookup ToFigures;
+  sub @liningFigures space [slash endash] space @oldFigures' lookup ToFigures;
+  sub @oldFigures' lookup ToFigures @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @oldFigures @liningFigures;
+  sub @oldFigures' lookup ToFigures [period comma colon hyphen endash slash] @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures [period comma colon hyphen endash slash] @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures [period comma colon hyphen endash slash] @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @oldFigures [period comma colon hyphen endash slash] @liningFigures;
+  sub @oldFigures' lookup ToFigures space [slash endash] space @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures space [slash endash] space @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures space [slash endash] space @liningFigures;
+  sub @oldFigures' lookup ToFigures @oldFigures @oldFigures @oldFigures space [slash endash] space @liningFigures;
+} FiguresJoined3;
 @oldTabularFigures = [zero.tosf one.tosf two.tosf three.tosf four.tosf five.tosf six.tosf seven.tosf eight.tosf nine.tosf];
 @liningTabularFigures = [zero.tab one.tab two.tab three.tab four.tab five.tab six.tab seven.tab eight.tab nine.tab];
 lookup ToTabularFigures {
@@ -55283,9 +55334,66 @@ lookup TabularFiguresByCapitals {
   sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @oldTabularFigures [hyphen endash colon] @oldTabularFigures @oldTabularFigures @oldTabularFigures space @figCapital @figCapital;
   sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @oldTabularFigures [hyphen endash colon] @oldTabularFigures @oldTabularFigures @oldTabularFigures @oldTabularFigures space @figCapital @figCapital;
 } TabularFiguresByCapitals;
+lookup TabularFiguresJoined1 {
+  sub @liningTabularFigures @oldTabularFigures' lookup ToTabularFigures;
+  sub @liningTabularFigures [period comma colon hyphen endash slash] @oldTabularFigures' lookup ToTabularFigures;
+  sub @liningTabularFigures space [slash endash] space @oldTabularFigures' lookup ToTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @oldTabularFigures @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures [period comma colon hyphen endash slash] @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures [period comma colon hyphen endash slash] @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures [period comma colon hyphen endash slash] @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @oldTabularFigures [period comma colon hyphen endash slash] @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures space [slash endash] space @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures space [slash endash] space @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures space [slash endash] space @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @oldTabularFigures space [slash endash] space @liningTabularFigures;
+} TabularFiguresJoined1;
+lookup TabularFiguresJoined2 {
+  sub @liningTabularFigures @oldTabularFigures' lookup ToTabularFigures;
+  sub @liningTabularFigures [period comma colon hyphen endash slash] @oldTabularFigures' lookup ToTabularFigures;
+  sub @liningTabularFigures space [slash endash] space @oldTabularFigures' lookup ToTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @oldTabularFigures @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures [period comma colon hyphen endash slash] @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures [period comma colon hyphen endash slash] @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures [period comma colon hyphen endash slash] @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @oldTabularFigures [period comma colon hyphen endash slash] @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures space [slash endash] space @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures space [slash endash] space @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures space [slash endash] space @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @oldTabularFigures space [slash endash] space @liningTabularFigures;
+} TabularFiguresJoined2;
+lookup TabularFiguresJoined3 {
+  sub @liningTabularFigures @oldTabularFigures' lookup ToTabularFigures;
+  sub @liningTabularFigures [period comma colon hyphen endash slash] @oldTabularFigures' lookup ToTabularFigures;
+  sub @liningTabularFigures space [slash endash] space @oldTabularFigures' lookup ToTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @oldTabularFigures @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures [period comma colon hyphen endash slash] @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures [period comma colon hyphen endash slash] @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures [period comma colon hyphen endash slash] @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @oldTabularFigures [period comma colon hyphen endash slash] @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures space [slash endash] space @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures space [slash endash] space @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures space [slash endash] space @liningTabularFigures;
+  sub @oldTabularFigures' lookup ToTabularFigures @oldTabularFigures @oldTabularFigures @oldTabularFigures space [slash endash] space @liningTabularFigures;
+} TabularFiguresJoined3;
 feature calt {
   lookup FiguresByCapitals;
+  lookup FiguresJoined1;
+  lookup FiguresJoined2;
+  lookup FiguresJoined3;
   lookup TabularFiguresByCapitals;
+  lookup TabularFiguresJoined1;
+  lookup TabularFiguresJoined2;
+  lookup TabularFiguresJoined3;
 } calt;
 
 table GDEF {
