@@ -73,7 +73,7 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 
 **0.037** (not yet released)
 
-- Dates and numbers beside capitals take one kind of figure throughout: 1011/1010 BC, 1,234,567 BC, Gen 1:1–3 NASB. Before, the part farther from the capitals could stay old-style.
+- Figures beside capitals are no longer made lining: 1011/1010 BC, KJV 1611 and P46 have old-style figures like the rest of the text. Lining figures come only when they are turned on.
 
 **0.036**
 
@@ -104,7 +104,7 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 **0.032**
 
 - About 10,000 letter pairs, most in the bold and italic styles, had lost their kerning and have it again: W before a period, VÆ, f before a quotation mark.
-- Figures are old-style by default, for running text; lining figures (`lnum`) suit tables. Beside capitals the figures are lining by themselves: KJV 1611, P46, CHAPTER 12 (`calt`; in Word, tick *Use Contextual Alternates*).
+- Figures are old-style by default, for running text; lining figures (`lnum`) suit tables. In text set entirely in capitals, programs that use `case` (InDesign's *All Caps*) switch to lining figures; elsewhere turn them on (in Word: Font > Advanced > Number forms > Lining).
 - Figures no longer touch signs such as ( * † in the italics.
 - The TrueType fonts (`.ttf`) are hinted, for sharper text on ordinary Windows screens.
 - Smaller files; Bold Italic most of all.

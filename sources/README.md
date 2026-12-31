@@ -44,7 +44,7 @@ sources/build.sh
 3. makes the dotless forms of į, ị, ḭ, ɨ and the like from the letters themselves, with the rule that uses them under an accent;
 4. sets the names, version, license and glyph classes, and gives glyphs like `A-cy` the final names (`uni0410`) that fonts require. Draft builds keep the master's names, which the scripts in `features/` read;
 5. drops outline segments shorter than half a unit, which rounding would leave empty;
-6. gives 0–9 the default figures, `"default_figures"` in `family.json` (`oldstyle` or `lining`), and adds the rule that makes figures beside capitals lining.
+6. gives 0–9 the default figures, `"default_figures"` in `family.json` (`oldstyle` or `lining`).
 
 It stops with a message if something does not fit; fontTools then reports any mistake in a feature file with its line in `features.fea`, where a comment names the file it came from.
 

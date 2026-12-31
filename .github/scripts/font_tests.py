@@ -26,7 +26,7 @@ Checks:
   * two vowels on one letter are drawn alike in any typed order, as MAM orders them with a CGJ;
   * no letter's kerning is hidden: programs stop at the first class table that lists a letter, so
     a second table for the same letter in the same lookup would never be read;
-  * the default figures are those sources/family.json names, and figures beside capitals are lining;
+  * the default figures are those sources/family.json names, beside capitals too;
   * superior and inferior figures, fractions and all-capital setting give the right glyphs, whatever kind
     of figures is on;
   * HarfBuzz accepts the GSUB and GPOS tables: a table whose 16-bit offsets wrap past 64 KB
@@ -59,13 +59,8 @@ COVERAGE = Path(__file__).resolve().parents[1] / "qa/coverage.txt"
 LOOSE = {0x315, 0x31A, 0x31B, 0x340, 0x341, 0x344, 0x34F, 0x35C, 0x361}
 LICENSE = Path(__file__).resolve().parents[2] / "OFL.txt"
 FAMILY = Path(__file__).resolve().parents[2] / "sources/family.json"
-# which figures old-style text gets: o old-style, L lining
-FIGURES = {"in 1611 the": "oooo", "Gen 12:3, 15": "ooooo", "See I 12": "oo", "1995. In 2010": "oooooooo",
-           "2 Corinthians 5": "oo", "THE BIBLE OF 1611": "LLLL", "1–2 SAMUEL 13:4–7": "LLLLLL", "WORLD, 1995": "LLLL",
-           "P46 4QSam 11Q5": "LLLLLL",
-           "1011/1010 BC": "L" * 8, "1,234,567 BC": "L" * 7, "12345 BC": "LLLLL", "970/969–931/930 BC": "L" * 12,
-           "586 – 539 BC": "L" * 6, "KJV 1611 / 1769": "L" * 8, "Gen 1:1–3 NASB": "LLL", "1011/1010 bc": "oooooooo",
-           "in 1995–1996, NASB": "oooooooo", "3:16. NASB": "ooo", "ΚΕΦ 12": "LL", "ГЛАВА 12": "LL"}
+# texts whose figures must all be of the kind asked for
+FIGURES = ["in 1611 the", "Gen 12:3, 15", "1–2 SAMUEL 13:4–7", "P46 4QSam 11Q5", "1011/1010 BC", "KJV 1611", "ΚΕΦ 12", "ГЛАВА 12"]
 LINE_SPACING = 1.35      # times the type size, the same in every style and program
 
 
@@ -241,16 +236,15 @@ def main(path):
             fails.append("dotted circle: a lone qamats is not attached to the circle")
 
     default = json.loads(FAMILY.read_text(encoding="utf-8"))["default_figures"]
-    for text, want in FIGURES.items():
-        for feature in ({}, {"onum": True}, {"tnum": True, "onum": True}):
+    for text in FIGURES:
+        for feature, want in (({}, default), ({"onum": True}, "oldstyle"), ({"tnum": True, "onum": True}, "oldstyle"), ({"lnum": True}, "lining")):
             buf = hb.Buffer()
             buf.add_str(text)
             buf.guess_segment_properties()
             hb.shape(font, buf, feature)
             names = [font.glyph_to_string(i.codepoint) for i in buf.glyph_infos if text[i.cluster].isdigit()]
-            got = "".join("o" if n.endswith((".osf", ".tosf")) else "L" for n in names)
-            if got != ("L" * len(want) if default == "lining" and not feature else want):
-                fails.append(f"figures: {text!r} with {feature or 'no feature'} gives {got}, not {want} (o: old-style, L: lining)")
+            if {n.endswith((".osf", ".tosf")) for n in names} != {want == "oldstyle"}:
+                fails.append(f"figures: {text!r} with {feature or 'no feature'} are not all {want}")
 
     cmap_ = tt.getBestCmap()
     named = lambda s: [cmap_[ord(c)] for c in s]

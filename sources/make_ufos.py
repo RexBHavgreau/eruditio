@@ -27,7 +27,7 @@ WHAT IT DOES
     a letter are extended to its alternates (TWINS).
 
     "default_figures" in sources/family.json is "oldstyle" or "lining": the figures one gets without
-    turning on a feature. Either way, figures beside capitals are lining (feature calt).
+    turning on a feature.
 """
 import argparse
 import json
@@ -206,42 +206,13 @@ def add_dotless(font, fea):
     return fea + "\n".join(rule), {plain: letter for letter, plain in swaps.items() if plain.endswith(".dotless")}
 
 
-def add_figures(font, fea, default):
-    """Give 0-9 the default figures, old-style or lining, and add the rule (calt) that puts lining figures
-    beside capitals: P46, 4QSam, CHAPTER 12, KJV 1611. Figures joined by a sign go together, so that all of
-    1011/1010 BC is lining. It comes last, so it also acts on what onum and tnum give."""
-    import unicodedata
+def set_figures(font, default):
+    """Give 0-9 the default figures, old-style or lining."""
     if default == "oldstyle":
         for d in FIGURES:
             font[d + ".osf"].unicodes, font[d].unicodes = font[d].unicodes, []
     elif default != "lining":
         sys.exit('make_ufos.py: "default_figures" in family.json is "oldstyle" or "lining".')
-    capitals = sorted(g.name for g in font if g.unicode and unicodedata.category(chr(g.unicode)) == "Lu")
-    out = ["", "# ---- lining figures beside capitals (made by make_ufos.py) ----",
-           "@figCapital = [" + " ".join(capitals) + "];"]
-    for kind, old, lining in (("Figures", ".osf", ""), ("TabularFigures", ".tosf", ".tab")):
-        o, n, swap = f"@old{kind}", f"@lining{kind}", f"' lookup To{kind}"
-        before = ["@figCapital", "@figCapital [hyphen endash]", "@figCapital @figCapital space",
-                  "@figCapital @figCapital [comma colon] space", n, f"{n} [period comma colon hyphen endash slash]"]
-        ends = ["@figCapital", "space @figCapital @figCapital", "hyphen @figCapital @figCapital"]
-        after = [f"{o} " * k + e for k in range(4) for e in ends]                              # 1611 KJV
-        after += [f"{o} " * j + "[hyphen endash colon] " + f"{o} " * k + ends[1] for j in range(4) for k in range(1, 5)]   # 1-2 SAMUEL
-        out += [f"{o} = [{' '.join(d + old for d in FIGURES)}];", f"{n} = [{' '.join(d + lining for d in FIGURES)}];",
-                f"lookup To{kind} {{", f"  sub {o} by {n};", f"}} To{kind};", f"lookup {kind}ByCapitals {{"]
-        out += [f"  sub {b} {o}{swap};" for b in before] + [f"  sub {o}{swap} {a};" for a in after]
-        out += [f"}} {kind}ByCapitals;"]
-        # What stands before lining figures joins them. A pass carries this back over one sign, and forward
-        # over spaced ones; three passes reach the start of 1,234,567 BC or 970/969-931/930 BC.
-        joined = ["", "[period comma colon hyphen endash slash] ", "space [slash endash] space "]
-        for i in range(1, 4):
-            out += [f"lookup {kind}Joined{i} {{"]
-            out += [f"  sub {b} {o}{swap};" for b in (n, f"{n} [period comma colon hyphen endash slash]", f"{n} space [slash endash] space")]
-            out += [f"  sub {o}{swap} " + f"{o} " * k + f"{sign}{n};" for sign in joined for k in range(4)]
-            out += [f"}} {kind}Joined{i};"]
-    out += ["feature calt {"]
-    out += [f"  lookup {kind}{part};" for kind in ("Figures", "TabularFigures") for part in ("ByCapitals", "Joined1", "Joined2", "Joined3")]
-    out += ["} calt;", ""]
-    return fea + "\n".join(out)
 
 
 def drop_points(font):
@@ -309,7 +280,7 @@ def make(style, family, version, outdir):
             glyph.unicodes = [u for u in glyph.unicodes if not 0xE000 <= u <= 0xF8FF]
     glyphs = set(font.keys())
     font.features.text = joined_features(base, [HERE / p for p in conf["features"]], glyphs, made)
-    font.features.text = add_figures(font, font.features.text, family["default_figures"])
+    set_figures(font, family["default_figures"])
     font.features.text = glyph_classes(font, sfd, font.features.text)
     # Final glyph names may not hold a hyphen or pass 31 letters: A-cy becomes uni0410 (fontmake renames them last).
     final = {"nbspace": "uni00A0"} if "nbspace" in font else {}
