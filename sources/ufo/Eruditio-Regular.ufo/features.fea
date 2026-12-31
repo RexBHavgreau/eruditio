@@ -2021,7 +2021,7 @@ lookup CrimsonTextMark {
   pos base uni0252 <anchor 255 430> mark @top;
   pos base uni0253 <anchor 248 717> mark @top;
   pos base uni0254 <anchor 192 436> mark @top;
-  pos base uni0255 <anchor 220 430> mark @top;
+  pos base uni0255 <anchor 230 430> mark @top;
   pos base uni0256 <anchor 284 694> mark @top;
   pos base uni0257 <anchor 280 717> mark @top;
   pos base uni0258 <anchor 209 436> mark @top;
@@ -4129,7 +4129,7 @@ lookup CrimsonTextMark {
   pos base uni0252 <anchor 255 -6> mark @bottom;
   pos base uni0253 <anchor 248 0> mark @bottom;
   pos base uni0254 <anchor 192 -6> mark @bottom;
-  pos base uni0255 <anchor 220 -103> mark @bottom;
+  pos base uni0255 <anchor 230 -103> mark @bottom;
   pos base uni0256 <anchor 284 -231> mark @bottom;
   pos base uni0257 <anchor 280 0> mark @bottom;
   pos base uni0258 <anchor 209 -6> mark @bottom;
@@ -13797,7 +13797,7 @@ lookup eruditio_kern {
     pos uni0289 o 5;
     pos uni0289 oe 5;
     pos uni0289 oslash 5;
-    pos uni0289 uni0255 16;
+    pos uni0289 uni0255 5;
     pos uni0289 uni0258 14;
     pos uni0289 uni025E 14;
     pos uni0289 uni0262 14;
@@ -28063,7 +28063,7 @@ lookup eruditio_kern {
 @pL34 = [K Kacute Kappa Kcommaaccent Kdotbelow Kmacronbelow e-cy kappaSymbol m macute mdotaccent mdotbelow sigmaLunateDottedSymbol uni01E8 uni0287.sc uni0291 uni02A5 uni04DF.sc uni209B ze-cy.sc];
 @pL35 = [Ka-cy Kje-cy a a-cy aacute abreve abreveacute abrevedotbelow abrevegrave abrevehookabove abrevetilde acaron acircumflex acircumflexdotbelow acircumflexgrave acircumflextilde adieresis adotbelow agrave ahookabove amacron aogonek aring aringacute aringbelow atilde h hardsign-cy.sc hbrevebelow hcedilla hcircumflex hdieresis hdotaccent hdotbelow hmacronbelow i i-cy iacute ibreve icaron icircumflex idieresis idieresisacute idotbelow idotbelow.dotless igrave ihookabove imacron iogonek itildebelow ka-cy kje-cy l lacute lcircumflexbelow lcommaaccent ldotbelow ldotbelowmacron lje-cy.sc lmacronbelow nje-cy.sc softsign-cy.sc uni01DF uni01E1 uni0201 uni0203 uni0209 uni020B uni021F uni0227 uni0245 uni0266 uni0287 uni04C2 uni04D1 uni04D3 uni04DD yi-cy zhe-cy];
 @pL36 = [KaiSymbol];
-@pL37 = [Koppa c.sc cacute.sc ccaron.sc ccedilla.sc ccedillaacute.sc ccircumflex.sc cdotaccent.sc es-cy.sc two.osf];
+@pL37 = [Koppa c.sc cacute.sc ccaron.sc ccedilla.sc ccedillaacute.sc ccircumflex.sc cdotaccent.sc es-cy.sc two.osf uni0255 uni02A8];
 @pL38 = [L Lacute Lcircumflexbelow Lcommaaccent Ldotbelow Ldotbelowmacron Lmacronbelow ae.sc aeacute.sc aemacron.sc dze-cy.sc e.sc eacute.sc ebreve.sc ecaron.sc ecircumflex.sc ecircumflexbelow.sc ecircumflexdotbelow.sc ecircumflexgrave.sc ecircumflexhookabove.sc ecircumflextilde.sc edieresis.sc edotaccent.sc edotbelow.sc egrave.sc ehookabove.sc emacron.sc eogonek.sc etilde.sc etildebelow.sc germandbls.sc ie-cy.sc iegrave-cy.sc io-cy.sc oe.sc s.sc sacute.sc scaron.sc scedilla.sc scircumflex.sc scommaaccent.sc sdotaccent.sc sdotbelow.sc sdotbelowdotaccent.sc uni01C6.sc uni01F3.sc uni0205.sc uni0207.sc uni0229.sc uni0276 uni04D7.sc uni1E15.sc uni1E17.sc uni1E1D.sc uni1E65.sc uni1E67.sc z.sc zacute.sc zcaron.sc zcircumflex.sc zdotaccent.sc zdotbelow.sc zmacronbelow.sc];
 @pL39 = [Lcaron];
 @pL40 = [Ldot itilde u uacute ubreve ucaron ucircumflex ucircumflexbelow udieresis udieresisacute udieresisbelow udieresiscaron udieresisgrave udieresismacron udotbelow ugrave uhookabove uhungarumlaut umacron umacrondieresis uni0215 uni0217 uogonek uring utilde utildeacute utildebelow];
@@ -28112,7 +28112,7 @@ lookup eruditio_kern {
 @pL83 = [archaicsampi];
 @pL84 = [archaicsampi.sc];
 @pL85 = [asterisk];
-@pL86 = [b.sc bdotaccent.sc bdotbelow.sc bmacronbelow.sc f_f_l.sc fl.sc l.sc lacute.sc lcaron.sc lcircumflexbelow.sc lcommaaccent.sc ldot.sc ldotbelow.sc ldotbelowmacron.sc lmacronbelow.sc lslash.sc uni0255 uni0299 uni029F uni02A8 ve-cy.sc];
+@pL86 = [b.sc bdotaccent.sc bdotbelow.sc bmacronbelow.sc f_f_l.sc fl.sc l.sc lacute.sc lcaron.sc lcircumflexbelow.sc lcommaaccent.sc ldot.sc ldotbelow.sc ldotbelowmacron.sc lmacronbelow.sc lslash.sc uni0299 uni029F ve-cy.sc];
 @pL87 = [betaSymbol];
 @pL88 = [braceleft];
 @pL89 = [braceright];
@@ -29701,14 +29701,14 @@ lookup eruditio_quotes_after {
     pos @pL212 @pR4 -10;
     pos @pL212 @pR6 -15;
     pos @pL212 @pR7 -10;
-    pos @pL213 @pR0 20;
-    pos @pL213 @pR1 25;
-    pos @pL213 @pR2 75;
-    pos @pL213 @pR3 25;
-    pos @pL213 @pR4 20;
-    pos @pL213 @pR5 55;
-    pos @pL213 @pR6 20;
-    pos @pL213 @pR7 20;
+    pos @pL213 @pR0 15;
+    pos @pL213 @pR1 15;
+    pos @pL213 @pR2 65;
+    pos @pL213 @pR3 15;
+    pos @pL213 @pR4 15;
+    pos @pL213 @pR5 45;
+    pos @pL213 @pR6 15;
+    pos @pL213 @pR7 15;
     pos @pL214 @pR0 -10;
     pos @pL214 @pR1 -25;
     pos @pL214 @pR2 20;
@@ -30226,7 +30226,7 @@ lookup eruditio_quotes_after {
 @qR99 = [archaicsampi.sc];
 @qR100 = [asterisk];
 @qR101 = [b bdotaccent bdotbelow bmacronbelow];
-@qR102 = [be-cy c cacute ccaron ccedilla ccedillaacute ccircumflex cdotaccent delta e eacute ebreve ecaron ecircumflex ecircumflexacute ecircumflexbelow ecircumflexdotbelow ecircumflexgrave ecircumflexhookabove ecircumflextilde edieresis edotaccent edotbelow ef-cy egrave ehookabove emacron eogonek es-cy etilde etildebelow fita-cy ie-cy iegrave-cy io-cy koppaArchaic o o-cy oacute obreve ocaron ocircumflex ocircumflexacute ocircumflexdotbelow ocircumflexgrave ocircumflexhookabove ocircumflextilde odieresis odotbelow oe ograve ohookabove ohorn ohornacute ohorndotbelow ohorngrave ohornhookabove ohorntilde ohungarumlaut omacron omicron omicrondasia omicrondasiaoxia omicrondasiavaria omicronoxia omicronpsili omicronpsilioxia omicronpsilivaria omicrontonos omicronvaria oogonek oslash oslashacute otilde otildeacute otildedieresis phi sigma sigmaLunateDottedSymbol sigmaLunateSymbol uni01ED uni0207 uni020F uni0229 uni022B uni022D uni022F uni0231 uni0278 uni04D7 uni04E7 uni1E15 uni1E17 uni1E1D uni1E51 uni1E53];
+@qR102 = [be-cy c cacute ccaron ccedilla ccedillaacute ccircumflex cdotaccent delta e eacute ebreve ecaron ecircumflex ecircumflexacute ecircumflexbelow ecircumflexdotbelow ecircumflexgrave ecircumflexhookabove ecircumflextilde edieresis edotaccent edotbelow ef-cy egrave ehookabove emacron eogonek es-cy etilde etildebelow fita-cy ie-cy iegrave-cy io-cy koppaArchaic o o-cy oacute obreve ocaron ocircumflex ocircumflexacute ocircumflexdotbelow ocircumflexgrave ocircumflexhookabove ocircumflextilde odieresis odotbelow oe ograve ohookabove ohorn ohornacute ohorndotbelow ohorngrave ohornhookabove ohorntilde ohungarumlaut omacron omicron omicrondasia omicrondasiaoxia omicrondasiavaria omicronoxia omicronpsili omicronpsilioxia omicronpsilivaria omicrontonos omicronvaria oogonek oslash oslashacute otilde otildeacute otildedieresis phi sigma sigmaLunateDottedSymbol sigmaLunateSymbol uni01ED uni0207 uni020F uni0229 uni022B uni022D uni022F uni0231 uni0255 uni0278 uni04D7 uni04E7 uni1E15 uni1E17 uni1E1D uni1E51 uni1E53];
 @qR103 = [be-cy.sc];
 @qR104 = [beta];
 @qR105 = [betaSymbol];
@@ -30257,7 +30257,7 @@ lookup eruditio_quotes_after {
 @qR130 = [eng.sc];
 @qR131 = [epsilon epsilondasia epsilondasiaoxia epsilondasiavaria epsilonoxia epsilonpsili epsilonpsilioxia epsilonpsilivaria epsilontonos epsilonvaria uni023C.sc uni025B];
 @qR132 = [ereversed-cy.sc uni04ED.sc];
-@qR133 = [eta etadasia etadasiaoxia etadasiaoxiaypogegrammeni etadasiaperispomeni etadasiaperispomeniypogegrammeni etadasiavaria etadasiavariaypogegrammeni etadasiaypogegrammeni etaoxia etaoxiaypogegrammeni etaperispomeni etaperispomeniypogegrammeni etapsili etapsilioxia etapsilioxiaypogegrammeni etapsiliperispomeni etapsiliperispomeniypogegrammeni etapsilivaria etapsilivariaypogegrammeni etapsiliypogegrammeni etatonos etavaria etavariaypogegrammeni etaypogegrammeni kappa six.osf u uacute ubreve ucaron ucircumflex ucircumflexbelow udieresis udieresisacute udieresisbelow udieresiscaron udieresisgrave udieresismacron udotbelow ugrave uhookabove uhorn uhornacute uhorndotbelow uhorngrave uhornhookabove uhorntilde uhungarumlaut umacron umacrondieresis uni0215 uni0217 uni0255 uni0259.sc uni025A.sc uogonek uring utilde utildeacute utildebelow];
+@qR133 = [eta etadasia etadasiaoxia etadasiaoxiaypogegrammeni etadasiaperispomeni etadasiaperispomeniypogegrammeni etadasiavaria etadasiavariaypogegrammeni etadasiaypogegrammeni etaoxia etaoxiaypogegrammeni etaperispomeni etaperispomeniypogegrammeni etapsili etapsilioxia etapsilioxiaypogegrammeni etapsiliperispomeni etapsiliperispomeniypogegrammeni etapsilivaria etapsilivariaypogegrammeni etapsiliypogegrammeni etatonos etavaria etavariaypogegrammeni etaypogegrammeni kappa six.osf u uacute ubreve ucaron ucircumflex ucircumflexbelow udieresis udieresisacute udieresisbelow udieresiscaron udieresisgrave udieresismacron udotbelow ugrave uhookabove uhorn uhornacute uhorndotbelow uhorngrave uhornhookabove uhorntilde uhungarumlaut umacron umacrondieresis uni0215 uni0217 uni0259.sc uni025A.sc uogonek uring utilde utildeacute utildebelow];
 @qR134 = [exclam uni01C3];
 @qR135 = [five idotless kaiSymbol r racute rcaron rcommaaccent rdotaccent rdotbelow rdotbelowmacron rmacronbelow sigmaLunateDottedReversedSymbol.sc sigmaLunateReversedSymbol.sc uni0213 uni0273 uni0290 uni0291 z zacute zcaron zcircumflex zdotaccent zdotbelow zmacronbelow];
 @qR136 = [five.osf j.sc jcircumflex.sc je-cy.sc nine.osf uni01F0.sc yat-cy.sc zero.osf];
