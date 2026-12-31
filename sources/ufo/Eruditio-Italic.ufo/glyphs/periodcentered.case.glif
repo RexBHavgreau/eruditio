@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="periodcentered.case" format="2">
-  <advance width="131"/>
+  <advance width="228"/>
   <outline>
     <component base="periodcentered" xOffset="13.0" yOffset="65.0"/>
   </outline>
