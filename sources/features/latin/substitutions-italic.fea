@@ -180,13 +180,13 @@ feature liga {
 	sub f j by f_j;
 	sub f k by f_k;
 	sub f l by fl;
-	sub s s by s_s;
 
 	language TRK exclude_dflt;
 } liga;
 
 feature dlig {
 	sub T h by T_h;
+	sub s s by s_s;
 
 	language TRK exclude_dflt;
 } dlig;
