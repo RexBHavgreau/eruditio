@@ -113,6 +113,8 @@ jobs:
             python3 .github/scripts/font_tests.py "$f"
             python3 .github/scripts/accent_clearance.py "$f"
           done
+          # No white gaps where the build merged a letter with its tail, hook or stroke.
+          python3 .github/scripts/merge_check.py all --otf
           {
             echo "FONT=$PWD/fonts/ttf/Eruditio-Regular.ttf"
             echo "BOLD_FONT=$PWD/fonts/ttf/Eruditio-Bold.ttf"
