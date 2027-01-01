@@ -1,4 +1,5 @@
 # What the scripts in .github/scripts need besides ../../requirements.txt
+freetype-py
 numpy
 pillow
 reportlab

@@ -3,7 +3,7 @@
   <advance width="266"/>
   <unicode hex="012F"/>
   <outline>
-    <component base="ogonekcomb" xOffset="119.0"/>
+    <component base="ogonekcomb" xOffset="57.0" yOffset="10.0"/>
     <component base="dotaccentcomb" xOffset="88.0"/>
     <component base="idotless"/>
   </outline>

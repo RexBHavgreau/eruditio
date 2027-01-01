@@ -2,7 +2,7 @@
 <glyph name="iogonek.dotless" format="2">
   <advance width="266"/>
   <outline>
-    <component base="ogonekcomb" xOffset="119.0"/>
+    <component base="ogonekcomb" xOffset="57.0" yOffset="10.0"/>
     <component base="idotless"/>
   </outline>
 </glyph>

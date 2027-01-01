@@ -168,6 +168,28 @@ lookup optical_99 {
     pos [s_s] {i u n m r p t} 12;
 } optical_99;
 
+# a slash before a letter: loose beside the same pairs in nine book faces; A is the widest
+lookup optical_100 { pos [slash] {A} -80; } optical_100;
+lookup optical_101 { pos [slash] [Alpha Lambda Delta uni0410 uni041B AE] -80; } optical_101;
+lookup optical_102 { pos [slash] {a c d e g o q} -45; } optical_102;
+lookup optical_103 { pos [slash] [alpha omicron sigma sigmafinal omega delta phi oe uni0435 uni043E uni0441 uni0430] -45; } optical_103;
+lookup optical_104 { pos [slash] {b h k l} -30; } optical_104;
+lookup optical_105 { pos [slash] {f i j m n p r s t u v w x y z} -40; } optical_105;
+lookup optical_106 { pos [slash] [epsilon ae uni0440 uni0443 uni0445] -40; } optical_106;
+lookup optical_107 { pos [slash] {C G O Q S} -20; } optical_107;
+lookup optical_108 { pos [slash] [Omicron uni041E uni0421 OE] -20; } optical_108;
+# accented letters after a slash: what the plain letter already had
+lookup optical_109 { pos [slash] [Aacute Abreve Abreveacute Abrevedotbelow Abrevegrave Abrevehookabove Abrevetilde Acaron Acircumflex Acircumflexacute Acircumflexdotbelow Acircumflexgrave Acircumflexhookabove Acircumflextilde Adieresis Adotbelow Agrave Ahookabove Amacron Aogonek Aring Aringbelow Atilde uni01DE uni01E0 uni01FA uni0200 uni0202 uni0226] -35; } optical_109;
+lookup optical_110 { pos [slash] [cacute ccaron ccedilla ccedillaacute ccircumflex cdotaccent] -32; } optical_110;
+lookup optical_111 { pos [slash] [dcaron dcedilla dcircumflexbelow ddotaccent ddotbelow dmacronbelow eacute ebreve ecaron ecircumflex ecircumflexacute ecircumflexbelow ecircumflexdotbelow ecircumflexgrave ecircumflexhookabove ecircumflextilde edieresis edotaccent edotbelow egrave ehookabove emacron eogonek etilde etildebelow oacute obreve ocaron ocircumflex ocircumflexacute ocircumflexdotbelow ocircumflexgrave ocircumflexhookabove ocircumflextilde odieresis odotbelow ograve ohookabove ohorn ohornacute ohorndotbelow ohorngrave ohornhookabove ohorntilde ohungarumlaut omacron oogonek otilde otildeacute otildedieresis uni01ED uni0205 uni0207 uni020D uni020F uni0229 uni022B uni022D uni022F uni0231 uni1E15 uni1E17 uni1E1D uni1E51 uni1E53] -30; } optical_111;
+lookup optical_112 { pos [slash] [gbreve gcircumflex gcommaaccent gdotaccent gmacron uni01E7 uni01F5] -29; } optical_112;
+lookup optical_113 { pos [slash] [aacute abreve abreveacute abrevedotbelow abrevegrave abrevehookabove abrevetilde acaron acircumflex acircumflexacute acircumflexdotbelow acircumflexgrave acircumflexhookabove acircumflextilde adieresis adotbelow agrave ahookabove amacron aogonek aring aringacute aringbelow atilde uni01DF uni01E1 uni0201 uni0203 uni0227] -28; } optical_113;
+lookup optical_114 { pos [slash] [sacute scaron scedilla scircumflex scommaaccent sdotaccent sdotbelow sdotbelowdotaccent uni1E65 uni1E67] -26; } optical_114;
+lookup optical_115 { pos [slash] [zacute zcaron zcircumflex zdotaccent zdotbelow zmacronbelow] -21; } optical_115;
+lookup optical_116 { pos [slash] [macute mdotaccent mdotbelow nacute ncaron ncircumflexbelow ncommaaccent ndotaccent ndotbelow nmacronbelow ntilde racute rcaron rcommaaccent rdotaccent rdotbelow rdotbelowmacron rmacronbelow uni01F9 uni0211 uni0213] -18; } optical_116;
+lookup optical_117 { pos [slash] [fdotaccent pacute pdotaccent tcaron tcedilla tcircumflexbelow tcommaaccent tdieresis tdotaccent tdotbelow tmacronbelow uacute ubreve ucaron ucircumflex ucircumflexbelow udieresis udieresisacute udieresisbelow udieresiscaron udieresisgrave udieresismacron udotbelow ugrave uhookabove uhorn uhornacute uhorndotbelow uhorngrave uhornhookabove uhorntilde uhungarumlaut umacron umacrondieresis uni0215 uni0217 uogonek uring utilde utildeacute utildebelow] -12; } optical_117;
+lookup optical_118 { pos [slash] [vdotbelow vtilde wacute wcircumflex wdieresis wdotaccent wdotbelow wgrave wring yacute ycircumflex ydieresis ydotaccent ydotbelow ygrave yhookabove ymacron yring ytilde] -11; } optical_118;
+
 feature kern {
     lookup optical_0;
     lookup optical_1;
@@ -262,4 +284,23 @@ feature kern {
     lookup optical_97;
     lookup optical_98;
     lookup optical_99;
+    lookup optical_100;
+    lookup optical_101;
+    lookup optical_102;
+    lookup optical_103;
+    lookup optical_104;
+    lookup optical_105;
+    lookup optical_106;
+    lookup optical_107;
+    lookup optical_108;
+    lookup optical_109;
+    lookup optical_110;
+    lookup optical_111;
+    lookup optical_112;
+    lookup optical_113;
+    lookup optical_114;
+    lookup optical_115;
+    lookup optical_116;
+    lookup optical_117;
+    lookup optical_118;
 } kern;

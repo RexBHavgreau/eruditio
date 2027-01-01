@@ -7167,7 +7167,7 @@ AnchorPoint: "bottom" 235 -230 basechar 0
 LayerCount: 2
 Fore
 Refer: 214 85 N 1 0 0 1 0 0 2
-Refer: 593 808 N 1 0 0 1 288 -12 2
+Refer: 593 808 N 1 0 0 1 228 -4 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d
 p1
@@ -9159,7 +9159,7 @@ AnchorPoint: "bottom" 178 -218 basechar 0
 LayerCount: 2
 Fore
 Refer: 278 97 N 1 0 0 1 0 0 2
-Refer: 593 808 N 1 0 0 1 290 0 2
+Refer: 593 808 N 1 0 0 1 228 10 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d
 p1
@@ -13197,7 +13197,7 @@ AnchorPoint: "bottom" 110 -218 basechar 0
 LayerCount: 2
 Fore
 Refer: 406 101 N 1 0 0 1 0 0 2
-Refer: 593 808 N 1 0 0 1 130 0 2
+Refer: 593 808 N 1 0 0 1 80 0 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d
 p1
@@ -16792,7 +16792,7 @@ LayerCount: 2
 Fore
 Refer: 514 305 N 1 0 0 1 0 0 2
 Refer: 401 775 N 1 0 0 1 88 0 2
-Refer: 593 808 N 1 0 0 1 119 0 2
+Refer: 593 808 N 1 0 0 1 57 10 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.shapeOrder\\u000d
 p1
@@ -21863,7 +21863,7 @@ EndChar
 StartChar: slash
 Encoding: 47 47 684
 GlifName: slash
-Width: 463
+Width: 413
 VWidth: 0
 Flags: W
 LayerCount: 2
@@ -23947,7 +23947,7 @@ AnchorPoint: "topright" 524 430 basechar 0
 LayerCount: 2
 Fore
 Refer: 717 117 N 1 0 0 1 0 0 2
-Refer: 593 808 N 1 0 0 1 321 -2 2
+Refer: 593 808 N 1 0 0 1 259 8 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d
 p1
@@ -42953,7 +42953,27 @@ AnchorPoint: "bottom" 198 0 basechar 0
 AnchorPoint: "top" 281 430 basechar 0
 LayerCount: 2
 Fore
-Refer: 983 949 N -1 0 0.38876 1 320 0 2
+SplineSet
+178.342 361 m 1
+ 175.897 365 176.563 377 179.506 382 c 0
+ 189.56 395 231.111 435 283.111 435 c 0
+ 351.111 435 399.675 367 363.909 275 c 0
+ 353.024 247 326.916 221 303.251 209 c 1
+ 338.366 181 354.26 137 331.323 78 c 0
+ 310.33 24 256.056 -5 199.056 -5 c 0
+ 143.056 -5 102.162 39 92.935 77 c 1
+ 92.433 86 94.654 102 101.209 106 c 1
+ 105.209 106 150.993 54 226.993 54 c 0
+ 266.993 54 293.047 67 304.321 96 c 0
+ 326.48 153 241.808 195 175.808 195 c 1
+ 171.197 196 165.307 204 166.473 207 c 0
+ 172.305 222 188.302 240 200.19 250 c 1
+ 204.968 252 212.356 253 217.356 253 c 0
+ 240.356 253 266.525 238 280.86 226 c 1
+ 289.637 228 314.801 249 324.52 274 c 0
+ 348.623 336 306.174 376 234.174 376 c 0
+ 211.174 376 203.619 372 178.342 361 c 1
+EndSplineSet
 Comment: "build_from_refs"
 EndChar
 StartChar: sigmaLunateReversedSymbol
@@ -53002,7 +53022,7 @@ AnchorPoint: "top" 188 430 basechar 0
 LayerCount: 2
 Fore
 Refer: 514 305 N 1 0 0 1 0 0 2
-Refer: 593 808 N 1 0 0 1 119 0 2
+Refer: 593 808 N 1 0 0 1 57 10 2
 EndChar
 
 StartChar: g.ss02
