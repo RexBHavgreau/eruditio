@@ -146,6 +146,14 @@ lookup optical_97 {
 # back to its own value (--punct).
 lookup optical_98 { pos {V W} [period comma ellipsis] 50; } optical_98;
 
+# a slash before a letter: loose beside the same pairs in nine book faces; A is the widest
+lookup optical_99 { pos [slash] {A} -80; } optical_99;
+lookup optical_100 { pos [slash] [Alpha Lambda Delta uni0410 uni041B AE] -80; } optical_100;
+lookup optical_101 { pos [slash] {c d e g o q} -40; } optical_101;
+lookup optical_102 { pos [slash] [alpha omicron sigma sigmafinal omega delta phi oe uni0435 uni043E uni0441] -40; } optical_102;
+lookup optical_103 { pos [slash] {a b f h i j k l m n p r s t u v w x y z} -30; } optical_103;
+lookup optical_104 { pos [slash] [epsilon ae uni0430 uni0440 uni0443 uni0445] -30; } optical_104;
+
 feature kern {
     lookup optical_0;
     lookup optical_2;
@@ -244,4 +252,10 @@ feature kern {
     lookup optical_96;
     lookup optical_97;
     lookup optical_98;
+    lookup optical_99;
+    lookup optical_100;
+    lookup optical_101;
+    lookup optical_102;
+    lookup optical_103;
+    lookup optical_104;
 } kern;

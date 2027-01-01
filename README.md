@@ -76,6 +76,7 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 - Regular: *a* stands a little further from the letter before it and closer to the letter after it, so that it sits evenly between them (*leader*). Its shape and width are unchanged.
 - White gaps closed where parts of a letter overlap: the tail of *ą* in Regular, and the phonetic *ʢ* (Regular and Bold) and *ɝ* (Italic, Bold and Bold Italic). Every build now checks the finished fonts for such gaps.
 - The tails of *ą ę į ų* and their capitals moved left where a stray point stuck out at the join.
+- Letters sit closer after a slash (*n/A*, *and/or*), most of all an *A*; in the italics everything does.
 
 **0.037**
 

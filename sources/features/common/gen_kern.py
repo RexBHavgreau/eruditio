@@ -51,7 +51,8 @@ WHAT IT DOES, IN ORDER
     1. Adds the sources together, pair by pair, reading each the way HarfBuzz applies it
        (in a lookup, the first subtable that covers the left glyph decides).
     2. Accented letters that have no kerning on one side (often those named by code, such as
-       oogonek or uni022B) take their base letter's kerning on that side.  The two- and
+       oogonek or uni022B) take their base letter's kerning on that side (kerning after a
+       slash does not count).  The two- and
        three-em dashes, whose ends and side bearings are the em dash's, take its kerning.
        Greek and Cyrillic letters drawn exactly like a Latin letter (found by comparing the
        outlines and widths) take the Latin pair's value whenever both letters of the pair
@@ -302,12 +303,13 @@ def inherit(pairs, bases):
     lefts = defaultdict(dict); rights = defaultdict(dict)
     for (l, r), v in pairs.items():
         lefts[l][r] = v; rights[r][l] = v
+    kerned = {r for l, r in pairs if l != "slash"}   # the slash's own rules name every accented letter
     out = dict(pairs); added = 0
     for g, b in bases.items():
         if g not in lefts and b in lefts:
             for r, v in lefts[b].items():
                 out.setdefault((g, r), v); added += 1
-        if g not in rights and b in rights:
+        if g not in kerned and b in rights:
             for l, v in rights[b].items():
                 out.setdefault((l, g), v); added += 1
     # pairs of two accented letters whose bases are kerned
@@ -315,7 +317,7 @@ def inherit(pairs, bases):
         if gl in lefts:
             continue
         for gr, br in bases.items():
-            if gr not in rights and (bl, br) in pairs:
+            if gr not in kerned and (bl, br) in pairs:
                 out.setdefault((gl, gr), pairs[(bl, br)]); added += 1
     return out, added
 
