@@ -3,7 +3,7 @@
   <advance width="727"/>
   <unicode hex="01EA"/>
   <outline>
-    <component base="ogonekcomb" xOffset="288.0" yOffset="-6.0"/>
+    <component base="ogonekcomb" xOffset="280.0" yOffset="-6.0"/>
     <component base="O"/>
   </outline>
 </glyph>

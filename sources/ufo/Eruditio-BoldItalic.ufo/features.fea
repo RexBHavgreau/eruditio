@@ -7372,6 +7372,7 @@ lookup eruditio_kern {
     pos A hdotaccent 0;
     pos A hdotbelow 0;
     pos A hmacronbelow 0;
+    pos A iogonek -28;
     pos A k 0;
     pos A kacute 0;
     pos A kcommaaccent 0;
@@ -7538,6 +7539,7 @@ lookup eruditio_kern {
     pos Aacute hdotaccent 0;
     pos Aacute hdotbelow 0;
     pos Aacute hmacronbelow 0;
+    pos Aacute iogonek -28;
     pos Aacute k 0;
     pos Aacute kacute 0;
     pos Aacute kcommaaccent 0;
@@ -7683,6 +7685,7 @@ lookup eruditio_kern {
     pos Aacute.001 hdotaccent 0;
     pos Aacute.001 hdotbelow 0;
     pos Aacute.001 hmacronbelow 0;
+    pos Aacute.001 iogonek -28;
     pos Aacute.001 k 0;
     pos Aacute.001 kacute 0;
     pos Aacute.001 kcommaaccent 0;
@@ -7830,6 +7833,7 @@ lookup eruditio_kern {
     pos Abreve hdotaccent 0;
     pos Abreve hdotbelow 0;
     pos Abreve hmacronbelow 0;
+    pos Abreve iogonek -28;
     pos Abreve k 0;
     pos Abreve kacute 0;
     pos Abreve kcommaaccent 0;
@@ -7975,6 +7979,7 @@ lookup eruditio_kern {
     pos Abreve.001 hdotaccent 0;
     pos Abreve.001 hdotbelow 0;
     pos Abreve.001 hmacronbelow 0;
+    pos Abreve.001 iogonek -28;
     pos Abreve.001 k 0;
     pos Abreve.001 kacute 0;
     pos Abreve.001 kcommaaccent 0;
@@ -8127,6 +8132,7 @@ lookup eruditio_kern {
     pos Acaron hdotaccent 0;
     pos Acaron hdotbelow 0;
     pos Acaron hmacronbelow 0;
+    pos Acaron iogonek -28;
     pos Acaron k 0;
     pos Acaron kacute 0;
     pos Acaron kcommaaccent 0;
@@ -8272,6 +8278,7 @@ lookup eruditio_kern {
     pos Acircumflex hdotaccent 0;
     pos Acircumflex hdotbelow 0;
     pos Acircumflex hmacronbelow 0;
+    pos Acircumflex iogonek -28;
     pos Acircumflex k 0;
     pos Acircumflex kacute 0;
     pos Acircumflex kcommaaccent 0;
@@ -8417,6 +8424,7 @@ lookup eruditio_kern {
     pos Acircumflex.001 hdotaccent 0;
     pos Acircumflex.001 hdotbelow 0;
     pos Acircumflex.001 hmacronbelow 0;
+    pos Acircumflex.001 iogonek -28;
     pos Acircumflex.001 k 0;
     pos Acircumflex.001 kacute 0;
     pos Acircumflex.001 kcommaaccent 0;
@@ -8569,6 +8577,7 @@ lookup eruditio_kern {
     pos Adieresis hdotaccent 0;
     pos Adieresis hdotbelow 0;
     pos Adieresis hmacronbelow 0;
+    pos Adieresis iogonek -28;
     pos Adieresis k 0;
     pos Adieresis kacute 0;
     pos Adieresis kcommaaccent 0;
@@ -8714,6 +8723,7 @@ lookup eruditio_kern {
     pos Adotbelow hdotaccent 0;
     pos Adotbelow hdotbelow 0;
     pos Adotbelow hmacronbelow 0;
+    pos Adotbelow iogonek -28;
     pos Adotbelow k 0;
     pos Adotbelow kacute 0;
     pos Adotbelow kcommaaccent 0;
@@ -8859,6 +8869,7 @@ lookup eruditio_kern {
     pos Adotbelow.001 hdotaccent 0;
     pos Adotbelow.001 hdotbelow 0;
     pos Adotbelow.001 hmacronbelow 0;
+    pos Adotbelow.001 iogonek -28;
     pos Adotbelow.001 k 0;
     pos Adotbelow.001 kacute 0;
     pos Adotbelow.001 kcommaaccent 0;
@@ -9006,6 +9017,7 @@ lookup eruditio_kern {
     pos Agrave hdotaccent 0;
     pos Agrave hdotbelow 0;
     pos Agrave hmacronbelow 0;
+    pos Agrave iogonek -28;
     pos Agrave k 0;
     pos Agrave kacute 0;
     pos Agrave kcommaaccent 0;
@@ -9151,6 +9163,7 @@ lookup eruditio_kern {
     pos Agrave.001 hdotaccent 0;
     pos Agrave.001 hdotbelow 0;
     pos Agrave.001 hmacronbelow 0;
+    pos Agrave.001 iogonek -28;
     pos Agrave.001 k 0;
     pos Agrave.001 kacute 0;
     pos Agrave.001 kcommaaccent 0;
@@ -10125,6 +10138,7 @@ lookup eruditio_kern {
     pos Amacron hdotaccent 0;
     pos Amacron hdotbelow 0;
     pos Amacron hmacronbelow 0;
+    pos Amacron iogonek -28;
     pos Amacron k 0;
     pos Amacron kacute 0;
     pos Amacron kcommaaccent 0;
@@ -10286,6 +10300,7 @@ lookup eruditio_kern {
     pos Aogonek hdotaccent 0;
     pos Aogonek hdotbelow 0;
     pos Aogonek hmacronbelow 0;
+    pos Aogonek iogonek -28;
     pos Aogonek k 0;
     pos Aogonek kacute 0;
     pos Aogonek kcommaaccent 0;
@@ -10434,6 +10449,7 @@ lookup eruditio_kern {
     pos Aring hdotaccent 0;
     pos Aring hdotbelow 0;
     pos Aring hmacronbelow 0;
+    pos Aring iogonek -28;
     pos Aring k 0;
     pos Aring kacute 0;
     pos Aring kcommaaccent 0;
@@ -10579,6 +10595,7 @@ lookup eruditio_kern {
     pos Aringbelow hdotaccent 0;
     pos Aringbelow hdotbelow 0;
     pos Aringbelow hmacronbelow 0;
+    pos Aringbelow iogonek -28;
     pos Aringbelow k 0;
     pos Aringbelow kacute 0;
     pos Aringbelow kcommaaccent 0;
@@ -10724,6 +10741,7 @@ lookup eruditio_kern {
     pos Atilde hdotaccent 0;
     pos Atilde hdotbelow 0;
     pos Atilde hmacronbelow 0;
+    pos Atilde iogonek -28;
     pos Atilde k 0;
     pos Atilde kacute 0;
     pos Atilde kcommaaccent 0;
@@ -10869,6 +10887,7 @@ lookup eruditio_kern {
     pos Atilde.001 hdotaccent 0;
     pos Atilde.001 hdotbelow 0;
     pos Atilde.001 hmacronbelow 0;
+    pos Atilde.001 iogonek -28;
     pos Atilde.001 k 0;
     pos Atilde.001 kacute 0;
     pos Atilde.001 kcommaaccent 0;
@@ -17809,18 +17828,18 @@ lookup eruditio_kern {
     pos aogonek x 0;
     pos aogonek xdieresis 0;
     pos aogonek xdotaccent 0;
-    pos aogonek y -31;
-    pos aogonek yacute -31;
-    pos aogonek yacute.001 -31;
-    pos aogonek ycircumflex -31;
-    pos aogonek ydieresis -31;
-    pos aogonek ydotaccent -31;
-    pos aogonek ygrave -31;
-    pos aogonek ygrave.001 -31;
-    pos aogonek ymacron -31;
-    pos aogonek yring -31;
-    pos aogonek ytilde -31;
-    pos aogonek ytilde.001 -31;
+    pos aogonek y -63;
+    pos aogonek yacute -63;
+    pos aogonek yacute.001 -63;
+    pos aogonek ycircumflex -63;
+    pos aogonek ydieresis -63;
+    pos aogonek ydotaccent -63;
+    pos aogonek ygrave -63;
+    pos aogonek ygrave.001 -63;
+    pos aogonek ymacron -63;
+    pos aogonek yring -63;
+    pos aogonek ytilde -63;
+    pos aogonek ytilde.001 -63;
     pos aogonek.sc ge-cy.sc 0;
     pos aogonek.sc gje-cy.sc 0;
     pos aogonek.sc nje-cy.sc 0;
@@ -19739,18 +19758,6 @@ lookup eruditio_kern {
     pos iogonek x 0;
     pos iogonek xdieresis 0;
     pos iogonek xdotaccent 0;
-    pos iogonek y -28;
-    pos iogonek yacute -28;
-    pos iogonek yacute.001 -28;
-    pos iogonek ycircumflex -28;
-    pos iogonek ydieresis -28;
-    pos iogonek ydotaccent -28;
-    pos iogonek ygrave -28;
-    pos iogonek ygrave.001 -28;
-    pos iogonek ymacron -28;
-    pos iogonek yring -28;
-    pos iogonek ytilde -28;
-    pos iogonek ytilde.001 -28;
     pos iotadialytikaperispomeni asterisk 53;
     pos iotadialytikaperispomeni question 15;
     pos iotadialytikaperispomeni quotedbl 48;
@@ -20377,6 +20384,7 @@ lookup eruditio_kern {
     pos lmacronbelow idieresis 0;
     pos lmacronbelow idieresisacute 0;
     pos lmacronbelow igrave 0;
+    pos lmacronbelow iogonek 0;
     pos lmacronbelow itildebelow 0;
     pos lmacronbelow k 0;
     pos lmacronbelow kacute 0;

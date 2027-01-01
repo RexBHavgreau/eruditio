@@ -4005,7 +4005,7 @@ AnchorPoint: "bottom" 289 -224 basechar 0
 LayerCount: 2
 Fore
 Refer: 86 69 N 1 0 0 1 0 0 2
-Refer: 997 808 N 1 0 0 1 317 -6 2
+Refer: 997 808 N 1 0 0 1 307 -6 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -11714,7 +11714,7 @@ AnchorPoint: "topright" 708 656 basechar 0
 LayerCount: 2
 Fore
 Refer: 256 79 N 1 0 0 1 0 0 2
-Refer: 997 808 N 1 0 0 1 288 -6 2
+Refer: 997 808 N 1 0 0 1 280 -6 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.ComponentInfo\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -14970,7 +14970,7 @@ AnchorPoint: "bottom" 359 -224 basechar 0
 LayerCount: 2
 Fore
 Refer: 377 85 N 1 0 0 1 0 0 2
-Refer: 997 808 N 1 0 0 1 286 -6 2
+Refer: 997 808 N 1 0 0 1 246 -6 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -19450,17 +19450,17 @@ LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
 SplineSet
-268 -223 m 256
- 219 -223 197 -182 197 -146 c 256
- 197 -105 250 -40 303 2 c 257
- 396 29 l 257
- 363 3 314 -31 294 -49 c 256
- 270 -69 251 -95 251 -121 c 256
- 251 -142 261 -164 292 -164 c 256
- 339 -164 370 -126 373 -126 c 256
- 376 -126 378 -130 378 -139 c 256
- 378 -146 376 -152 373 -157 c 256
- 340 -201 305 -223 268 -223 c 256
+258 -223 m 256
+ 209 -223 187 -182 187 -146 c 256
+ 187 -105 240 -40 293 2 c 257
+ 386 29 l 257
+ 353 3 304 -31 284 -49 c 256
+ 260 -69 241 -95 241 -121 c 256
+ 241 -142 251 -164 282 -164 c 256
+ 329 -164 360 -126 363 -126 c 256
+ 366 -126 368 -130 368 -139 c 256
+ 368 -146 366 -152 363 -157 c 256
+ 330 -201 295 -223 258 -223 c 256
 EndSplineSet
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d

@@ -7694,19 +7694,6 @@ lookup eruditio_kern {
     pos aemacron ymacron 0;
     pos aemacron yring 0;
     pos aemacron ytilde 0;
-    pos aogonek bracketright 0;
-    pos aogonek parenright 0;
-    pos aogonek y 0;
-    pos aogonek yacute 0;
-    pos aogonek ycircumflex 0;
-    pos aogonek ydieresis 0;
-    pos aogonek ydotaccent 0;
-    pos aogonek ydotbelow 0;
-    pos aogonek ygrave 0;
-    pos aogonek yhookabove 0;
-    pos aogonek ymacron 0;
-    pos aogonek yring 0;
-    pos aogonek ytilde 0;
     pos asterisk Alphadasiaoxia 0;
     pos asterisk Alphadasiaoxiaprosgegrammeni 0;
     pos asterisk Alphadasiaperispomeni 0;
@@ -8357,7 +8344,6 @@ lookup eruditio_kern {
     pos eng v -41;
     pos eng w -41;
     pos eng y -41;
-    pos eogonek bracketright -17;
     pos eogonek uni1E2C 0;
     pos eogonek y -11;
     pos eogonek yacute -11;
@@ -11093,7 +11079,7 @@ lookup eruditio_kern {
     pos uni029E v 6;
     pos uni029E w 6;
     pos uni029E y 6;
-    pos uni02A2 uni0289 13;
+    pos uni02A2 uni0289 12;
     pos uni02A2 uni028E 4;
     pos uni02A6 uni0289 11;
     pos uni02A7 b 64;
@@ -11345,7 +11331,6 @@ lookup eruditio_kern {
     pos uni2E3B ij.sc 0;
     pos uni2E3B uni2E3A -151;
     pos uni2E3B uni2E3B -155;
-    pos uogonek bracketright -17;
     pos upsilondieresis.sc Alphadasiaoxia -23;
     pos upsilondieresis.sc Alphadasiaperispomeni -34;
     pos upsilondieresis.sc Alphadasiavaria 0;

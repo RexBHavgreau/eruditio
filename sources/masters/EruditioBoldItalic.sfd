@@ -7149,7 +7149,7 @@ AnchorPoint: "bottom" 244 -205 basechar 0
 LayerCount: 2
 Fore
 Refer: 214 85 N 1 0 0 1 0 0 2
-Refer: 593 808 N 1 0 0 1 297.778 22 2
+Refer: 593 808 N 1 0 0 1 233.778 22 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d
 p1
@@ -9139,7 +9139,7 @@ AnchorPoint: "bottom" 185 -193 basechar 0
 LayerCount: 2
 Fore
 Refer: 278 97 N 1 0 0 1 0 0 2
-Refer: 593 808 N 1 0 0 1 296.293 34 2
+Refer: 593 808 N 1 0 0 1 250.293 34 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d
 p1
@@ -13197,7 +13197,7 @@ AnchorPoint: "bottom" 138 -193 basechar 0
 LayerCount: 2
 Fore
 Refer: 406 101 N 1 0 0 1 0 0 2
-Refer: 593 808 N 1 0 0 1 164.36 34 2
+Refer: 593 808 N 1 0 0 1 122.36 34 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d
 p1
@@ -16788,7 +16788,7 @@ LayerCount: 2
 Fore
 Refer: 514 305 N 1 0 0 1 0 0 2
 Refer: 401 775 N 1 0 0 1 54.5415 6 2
-Refer: 593 808 N 1 0 0 1 121.954 34 2
+Refer: 593 808 N 1 0 0 1 75.954 34 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.shapeOrder\\u000d
 p1
@@ -23920,7 +23920,7 @@ AnchorPoint: "topright" 565 430 basechar 0
 LayerCount: 2
 Fore
 Refer: 717 117 N 1 0 0 1 0 0 2
-Refer: 593 808 N 1 0 0 1 335.558 32 2
+Refer: 593 808 N 1 0 0 1 289.558 32 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.leftMetricsKey\\u000d
 p1
@@ -55381,7 +55381,7 @@ AnchorPoint: "top" 172 430 basechar 0
 LayerCount: 2
 Fore
 Refer: 514 305 N 1 0 0 1 0 0 2
-Refer: 593 808 N 1 0 0 1 121.954 34 2
+Refer: 593 808 N 1 0 0 1 75.954 34 2
 EndChar
 
 StartChar: g.ss02
