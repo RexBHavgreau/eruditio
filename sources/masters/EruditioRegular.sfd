@@ -17028,41 +17028,41 @@ Encoding: 97 97 459
 GlifName: a
 Width: 413
 Flags: HW
-AnchorPoint: "center" 206 195 basechar 0
-AnchorPoint: "top" 216 430 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
+AnchorPoint: "center" 212 195 basechar 0
+AnchorPoint: "top" 222 430 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
 LayerCount: 2
 Fore
 SplineSet
-118 96 m 0
- 118 59 137 46 175 46 c 0
- 210 46 252 77 252 87 c 0
- 253.93 193 l 0
- 225 185 187 171 169 164 c 0
- 133 150 118 134 118 96 c 0
-35 87 m 0
- 35 128 63 159 85 167 c 0
- 141 187 211 207 242.45 220 c 0
- 252.53 224 254.59 227 254.94 245 c 0
- 256 311 l 0
- 256.85 355 218.15 393.958 167.55 392 c 0
- 141 391 113 366 113 348 c 0
- 113 337 116 337 116 331 c 0
- 116 316.857 113 314 74 303 c 0
- 44.164 294.585 40 295 40 335 c 0
- 40 339 43 349 47 354 c 0
- 78 383 187.18 436 225.43 436 c 0
- 287.5 436 333.44 388 332 313.5 c 0
- 328 93 l 0
- 327.48 66 336 46 359 46 c 0
- 377 46 389 57 392 59 c 0
- 395 59 396 54 396 51 c 0
- 396 45 394 37 391 32 c 0
- 379 21 337 -6 316 -6 c 0
- 287 -6 261 28 255 59 c 0
- 243 47 177 -8 142 -8 c 0
- 76 -8 35 22 35 87 c 0
+124 96 m 0
+ 124 59 143 46 181 46 c 0
+ 216 46 258 77 258 87 c 0
+ 259.93 193 l 0
+ 231 185 193 171 175 164 c 0
+ 139 150 124 134 124 96 c 0
+41 87 m 0
+ 41 128 69 159 91 167 c 0
+ 147 187 217 207 248.45 220 c 0
+ 258.53 224 260.59 227 260.94 245 c 0
+ 262 311 l 0
+ 262.85 355 224.15 393.958 173.55 392 c 0
+ 147 391 119 366 119 348 c 0
+ 119 337 122 337 122 331 c 0
+ 122 316.857 119 314 80 303 c 0
+ 50.164 294.585 46 295 46 335 c 0
+ 46 339 49 349 53 354 c 0
+ 84 383 193.18 436 231.43 436 c 0
+ 293.5 436 339.44 388 338 313.5 c 0
+ 334 93 l 0
+ 333.48 66 342 46 365 46 c 0
+ 383 46 395 57 398 59 c 0
+ 401 59 402 54 402 51 c 0
+ 402 45 400 37 397 32 c 0
+ 385 21 343 -6 322 -6 c 0
+ 293 -6 267 28 261 59 c 0
+ 249 47 183 -8 148 -8 c 0
+ 82 -8 41 22 41 87 c 0
 EndSplineSet
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
@@ -17079,10 +17079,10 @@ GlifName: a-cy
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 195 basechar 0
-AnchorPoint: "top" 216 430 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
+AnchorPoint: "center" 212 195 basechar 0
+AnchorPoint: "top" 222 430 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
@@ -17162,14 +17162,14 @@ GlifName: aacute
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 135 597 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 141 597 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 481 769 N 1 0 0 1 116 0 2
+Refer: 481 769 N 1 0 0 1 122 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17208,14 +17208,14 @@ GlifName: abreve
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 216 618 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 222 618 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 555 774 N 1 0 0 1 91 0 2
+Refer: 555 774 N 1 0 0 1 97 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17253,14 +17253,14 @@ GlifName: abreveacute
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 226 710 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 232 710 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 558 -1 N 1 0 0 1 85 0 2
+Refer: 558 -1 N 1 0 0 1 91 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17276,15 +17276,15 @@ GlifName: abrevedotbelow
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 -131 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 190 618 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 -131 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 196 618 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 642 803 N 1 0 0 1 46 0 2
-Refer: 555 774 N 1 0 0 1 65 0 2
+Refer: 642 803 N 1 0 0 1 52 0 2
+Refer: 555 774 N 1 0 0 1 71 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17300,14 +17300,14 @@ GlifName: abrevegrave
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 209 710 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 215 710 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 560 -1 N 1 0 0 1 83 0 2
+Refer: 560 -1 N 1 0 0 1 89 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17323,14 +17323,14 @@ GlifName: abrevehookabove
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 206 720 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 212 720 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 562 -1 N 1 0 0 1 77 0 2
+Refer: 562 -1 N 1 0 0 1 83 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17346,14 +17346,14 @@ GlifName: abrevetilde
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 216 659 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 222 659 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 564 -1 N 1 0 0 1 87 0 2
+Refer: 564 -1 N 1 0 0 1 93 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17369,14 +17369,14 @@ GlifName: acaron
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 216 591 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 222 591 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 574 780 N 1 0 0 1 96 0 2
+Refer: 574 780 N 1 0 0 1 102 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17414,15 +17414,15 @@ GlifName: acircumflex
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 216 594 basechar 0
-AnchorPoint: "top_viet" 358 539 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 222 594 basechar 0
+AnchorPoint: "top_viet" 364 539 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 593 770 N 1 0 0 1 96 0 2
+Refer: 593 770 N 1 0 0 1 102 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17461,14 +17461,14 @@ GlifName: acircumflexacute
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 270 677 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 276 677 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 595 -1 N 1 0 0 1 89 0 2
+Refer: 595 -1 N 1 0 0 1 95 0 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17488,16 +17488,16 @@ GlifName: acircumflexdotbelow
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 -131 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 190 594 basechar 0
-AnchorPoint: "top_viet" 358 539 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 -131 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 196 594 basechar 0
+AnchorPoint: "top_viet" 364 539 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 642 803 N 1 0 0 1 46 0 2
-Refer: 593 770 N 1 0 0 1 70 0 2
+Refer: 642 803 N 1 0 0 1 52 0 2
+Refer: 593 770 N 1 0 0 1 76 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17513,14 +17513,14 @@ GlifName: acircumflexgrave
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 232 673 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 238 673 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 597 -1 N 1 0 0 1 96 0 2
+Refer: 597 -1 N 1 0 0 1 102 0 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17540,16 +17540,16 @@ GlifName: acircumflexhookabove
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 335 724 basechar 0
-AnchorPoint: "top_viet" 358 539 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 341 724 basechar 0
+AnchorPoint: "top_viet" 364 539 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 593 770 N 1 0 0 1 96 0 2
-Refer: 816 777 N 1 0 0 1 243 69 2
+Refer: 593 770 N 1 0 0 1 102 0 2
+Refer: 816 777 N 1 0 0 1 249 69 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.ComponentInfo\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17579,16 +17579,16 @@ GlifName: acircumflextilde
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 224 723 basechar 0
-AnchorPoint: "top_viet" 358 539 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 230 723 basechar 0
+AnchorPoint: "top_viet" 364 539 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 593 770 N 1 0 0 1 96 0 2
-Refer: 1212 771 N 1 0 0 1 51 161 2
+Refer: 593 770 N 1 0 0 1 102 0 2
+Refer: 1212 771 N 1 0 0 1 57 161 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.ComponentInfo\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17707,14 +17707,14 @@ GlifName: adieresis
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 216 570 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 222 570 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 631 776 N 1 0 0 1 47 0 2
+Refer: 631 776 N 1 0 0 1 53 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -17752,14 +17752,14 @@ GlifName: adotbelow
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 -131 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 190 430 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 -131 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 196 430 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 642 803 N 1 0 0 1 46 0 2
+Refer: 642 803 N 1 0 0 1 52 0 2
 Guideline: "" "" 212 -151 0 0 0
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
@@ -18018,14 +18018,14 @@ GlifName: agrave
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 216 687 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 222 687 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 792 768 N 1 0 0 1 85 0 2
+Refer: 792 768 N 1 0 0 1 91 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -18063,14 +18063,14 @@ GlifName: ahookabove
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 218 655 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 224 655 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 816 777 N 1 0 0 1 126 0 2
+Refer: 816 777 N 1 0 0 1 132 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -19341,14 +19341,14 @@ GlifName: amacron
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 216 555 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 222 555 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 938 772 N 1 0 0 1 23 0 2
+Refer: 938 772 N 1 0 0 1 29 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -19442,25 +19442,25 @@ GlifName: aogonek
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 216 215 basechar 0
-AnchorPoint: "bottom" 201 -186 basechar 0
-AnchorPoint: "ogonek" 370 10 basechar 0
-AnchorPoint: "top" 201 430 basechar 0
+AnchorPoint: "center" 222 215 basechar 0
+AnchorPoint: "bottom" 207 -186 basechar 0
+AnchorPoint: "ogonek" 376 10 basechar 0
+AnchorPoint: "top" 207 430 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
 SplineSet
-262 -223 m 256
- 299 -223 334 -201 367 -157 c 256
- 370 -152 372 -146 372 -139 c 256
- 372 -130 370 -126 367 -126 c 256
- 364 -126 333 -164 286 -164 c 256
- 255 -164 245 -142 245 -121 c 256
- 245 -95 264 -69 288 -49 c 256
- 308 -31 357 3 390 29 c 257
- 297 2 l 257
- 244 -40 191 -105 191 -146 c 256
- 191 -182 213 -223 262 -223 c 256
+268 -223 m 256
+ 305 -223 340 -201 373 -157 c 256
+ 376 -152 378 -146 378 -139 c 256
+ 378 -130 376 -126 373 -126 c 256
+ 370 -126 339 -164 292 -164 c 256
+ 261 -164 251 -142 251 -121 c 256
+ 251 -95 270 -69 294 -49 c 256
+ 314 -31 363 3 396 29 c 257
+ 303 2 l 257
+ 250 -40 197 -105 197 -146 c 256
+ 197 -182 219 -223 268 -223 c 256
 EndSplineSet
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
@@ -19625,14 +19625,14 @@ GlifName: aring
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 248 669 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 254 669 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 1133 778 N 1 0 0 1 98 0 2
+Refer: 1133 778 N 1 0 0 1 104 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -19684,15 +19684,15 @@ GlifName: aringacute
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 167 836 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 173 836 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 1133 778 N 1 0 0 1 98 0 2
-Refer: 481 769 N 1 0 0 1 148 239 2
+Refer: 1133 778 N 1 0 0 1 104 0 2
+Refer: 481 769 N 1 0 0 1 154 239 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.glyph.rightMetricsKey\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -19757,14 +19757,14 @@ GlifName: aringbelow
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 -205 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 231 408 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 -205 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 237 408 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 1133 778 N 1 0 0 1 81 -729 2
+Refer: 1133 778 N 1 0 0 1 87 -729 2
 PickledDataWithLists: "(dp0
 Vcom.schriftgestaltung.Glyphs.ComponentInfo\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -19962,14 +19962,14 @@ GlifName: atilde
 Width: 413
 VWidth: 0
 Flags: HW
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "top" 216 562 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "top" 222 562 basechar 0
 LayerCount: 2
 Fore
 Refer: 459 97 N 1 0 0 1 0 0 2
-Refer: 1212 771 N 1 0 0 1 43 0 2
+Refer: 1212 771 N 1 0 0 1 49 0 2
 PickledDataWithLists: "(dp0
 Vpublic.markColor\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d\\u000d
 p1
@@ -53462,12 +53462,12 @@ StartChar: uni01DF
 Encoding: 479 479 1494
 Width: 413
 Flags: H
-AnchorPoint: "center" 228 215 basechar 0
-AnchorPoint: "top" 216 696 basechar 0
-AnchorPoint: "bottom" 216 0 basechar 0
+AnchorPoint: "center" 234 215 basechar 0
+AnchorPoint: "top" 222 696 basechar 0
+AnchorPoint: "bottom" 222 0 basechar 0
 LayerCount: 2
 Fore
-Refer: 938 772 N 1 0 0 1 23 140 2
+Refer: 938 772 N 1 0 0 1 29 140 2
 Refer: 483 228 N 1 0 0 1 0 0 2
 EndChar
 
@@ -53488,12 +53488,12 @@ StartChar: uni01E1
 Encoding: 481 481 1496
 Width: 413
 Flags: H
-AnchorPoint: "center" 228 215 basechar 0
-AnchorPoint: "top" 216 750 basechar 0
-AnchorPoint: "bottom" 216 0 basechar 0
+AnchorPoint: "center" 234 215 basechar 0
+AnchorPoint: "top" 222 750 basechar 0
+AnchorPoint: "bottom" 222 0 basechar 0
 LayerCount: 2
 Fore
-Refer: 938 772 N 1 0 0 1 23 194 2
+Refer: 938 772 N 1 0 0 1 29 194 2
 Refer: 1524 551 N 1 0 0 1 0 0 2
 EndChar
 
@@ -53670,12 +53670,12 @@ StartChar: uni0203
 Encoding: 515 515 1510
 Width: 413
 Flags: H
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "top" 216 618 basechar 0
-AnchorPoint: "bottom" 216 0 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "top" 222 618 basechar 0
+AnchorPoint: "bottom" 222 0 basechar 0
 LayerCount: 2
 Fore
-Refer: 1481 785 N 1 0 0 1 91 0 2
+Refer: 1481 785 N 1 0 0 1 97 0 2
 Refer: 459 97 N 1 0 0 1 0 0 3
 EndChar
 
@@ -53852,12 +53852,12 @@ StartChar: uni0227
 Encoding: 551 551 1524
 Width: 413
 Flags: H
-AnchorPoint: "center" 206 215 basechar 0
-AnchorPoint: "top" 216 643 basechar 0
-AnchorPoint: "bottom" 216 0 basechar 0
+AnchorPoint: "center" 212 215 basechar 0
+AnchorPoint: "top" 222 643 basechar 0
+AnchorPoint: "bottom" 222 0 basechar 0
 LayerCount: 2
 Fore
-Refer: 640 775 N 1 0 0 1 93 0 2
+Refer: 640 775 N 1 0 0 1 99 0 2
 Refer: 459 97 N 1 0 0 1 0 0 3
 EndChar
 
@@ -54084,13 +54084,13 @@ StartChar: uni04D1
 Encoding: 1233 1233 1543
 Width: 413
 Flags: H
-AnchorPoint: "center" 228 215 basechar 0
-AnchorPoint: "top" 216 618 basechar 0
-AnchorPoint: "bottom" 216 0 basechar 0
+AnchorPoint: "center" 234 215 basechar 0
+AnchorPoint: "top" 222 618 basechar 0
+AnchorPoint: "bottom" 222 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 460 1072 N 1 0 0 1 0 0 2
-Refer: 555 774 N 1 0 0 1 91 0 2
+Refer: 555 774 N 1 0 0 1 97 0 2
 EndChar
 
 StartChar: uni04D2
@@ -54110,13 +54110,13 @@ StartChar: uni04D3
 Encoding: 1235 1235 1545
 Width: 413
 Flags: H
-AnchorPoint: "center" 228 215 basechar 0
-AnchorPoint: "top" 216 600 basechar 0
-AnchorPoint: "bottom" 216 0 basechar 0
+AnchorPoint: "center" 234 215 basechar 0
+AnchorPoint: "top" 222 600 basechar 0
+AnchorPoint: "bottom" 222 0 basechar 0
 LayerCount: 2
 Fore
 Refer: 460 1072 N 1 0 0 1 0 0 2
-Refer: 631 776 N 1 0 0 1 47 0 2
+Refer: 631 776 N 1 0 0 1 53 0 2
 EndChar
 
 StartChar: uni04D6
@@ -57643,7 +57643,7 @@ SplineSet
  40 520.92 219.08 700 440 700 c 0
  660.92 700 840 520.92 840 300 c 0
 EndSplineSet
-Refer: 459 97 N 0.64 0 0 0.64 316.16 162.4 2
+Refer: 459 97 N 0.64 0 0 0.64 312.32 162.4 2
 EndChar
 
 StartChar: uni24D1
@@ -59791,11 +59791,11 @@ StartChar: uni0201
 Encoding: 513 513 1887
 Width: 413
 Flags: H
-AnchorPoint: "top" 211 658 basechar 0
-AnchorPoint: "bottom" 211 0 basechar 0
+AnchorPoint: "top" 217 658 basechar 0
+AnchorPoint: "bottom" 217 0 basechar 0
 LayerCount: 2
 Fore
-Refer: 1839 783 N 1 0 0 1 19 1 2
+Refer: 1839 783 N 1 0 0 1 25 1 2
 Refer: 459 97 N 1 0 0 1 0 0 3
 EndChar
 
@@ -62910,18 +62910,18 @@ Encoding: 11365 11365 1977
 Width: 413
 VWidth: 0
 Flags: W
-AnchorPoint: "center" 206 195 basechar 0
-AnchorPoint: "top" 216 430 basechar 0
-AnchorPoint: "ogonek" 359 10 basechar 0
-AnchorPoint: "bottom" 190 0 basechar 0
+AnchorPoint: "center" 212 195 basechar 0
+AnchorPoint: "top" 222 430 basechar 0
+AnchorPoint: "ogonek" 365 10 basechar 0
+AnchorPoint: "bottom" 196 0 basechar 0
 LayerCount: 2
 Fore
 SplineSet
-45.7 -46.2 m 1
- 34.9 -40.6 13.7 -22.9 17.8 -18 c 1
- 410.2 476.3 l 1
- 420.9 471.8 443.2 454 439.2 449 c 1
- 45.7 -46.2 l 1
+51.7 -46.2 m 1
+ 40.9 -40.6 19.7 -22.9 23.8 -18 c 1
+ 416.2 476.3 l 1
+ 426.9 471.8 449.2 454 445.2 449 c 1
+ 51.7 -46.2 l 1
 EndSplineSet
 Refer: 459 97 N 1 0 0 1 0 0 2
 EndChar

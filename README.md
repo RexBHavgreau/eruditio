@@ -71,7 +71,11 @@ The Italic and Bold Italic have a single-story g. For the two-story g, select th
 
 ## Changelog
 
-**0.037** (not yet released)
+**0.038** (not yet released)
+
+- Regular: *a* stands a little further from the letter before it and closer to the letter after it, so that it sits evenly between them (*leader*). Its shape and width are unchanged.
+
+**0.037**
 
 - Figures beside capitals are no longer made lining: 1011/1010 BC, KJV 1611 and P46 have old-style figures like the rest of the text. Lining figures come only when they are turned on.
 - Regular and Bold: c has the bowl and foot of e, its top bends down instead of running out flat, and it stands as far from the letter before it as e does (*ec* was tight). The signs ¢, ȼ and ɕ follow it.

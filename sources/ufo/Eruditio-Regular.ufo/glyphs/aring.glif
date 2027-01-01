@@ -3,7 +3,7 @@
   <advance width="413"/>
   <unicode hex="00E5"/>
   <outline>
-    <component base="ringcomb" xOffset="98.0"/>
+    <component base="ringcomb" xOffset="104.0"/>
     <component base="a"/>
   </outline>
 </glyph>

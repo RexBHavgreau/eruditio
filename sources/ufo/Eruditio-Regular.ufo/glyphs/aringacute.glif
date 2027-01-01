@@ -3,8 +3,8 @@
   <advance width="413"/>
   <unicode hex="01FB"/>
   <outline>
-    <component base="acutecomb" xOffset="148.0" yOffset="239.0"/>
-    <component base="ringcomb" xOffset="98.0"/>
+    <component base="acutecomb" xOffset="154.0" yOffset="239.0"/>
+    <component base="ringcomb" xOffset="104.0"/>
     <component base="a"/>
   </outline>
 </glyph>
